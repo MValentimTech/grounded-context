@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from datetime import datetime
 from pathlib import Path
 
@@ -15,6 +16,7 @@ from grounded_context.runner import (
 
 
 DEFAULT_CASES_PATH = Path("data") / "ready" / "examples" / "smoke_prompt_cases.jsonl"
+DEFAULT_RESULTS_DIR = Path("results") / "prompt_ablation"
 
 
 def main() -> None:
@@ -30,6 +32,11 @@ def main() -> None:
         "--output-file",
         default=None,
         help="Destination JSONL file for experiment results.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        default=None,
+        help="Destination directory for organized experiment output.",
     )
     parser.add_argument(
         "--variant",
@@ -52,19 +59,39 @@ def main() -> None:
     if not cases:
         raise SystemExit("No prompt cases were loaded.")
 
+    timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     if args.output_file:
         output_path = Path(args.output_file)
+        run_dir = output_path.parent
+    elif args.output_dir:
+        run_dir = Path(args.output_dir)
+        output_path = run_dir / "responses.jsonl"
     else:
-        timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-        output_path = Path("results") / f"prompt-ablation-{timestamp}.jsonl"
+        run_dir = DEFAULT_RESULTS_DIR / timestamp
+        output_path = run_dir / "responses.jsonl"
     results = run_prompt_suite(cases, prompt_names=args.variant)
     write_results_jsonl(results, output_path)
+
+    run_manifest = {
+        "created_at": datetime.now().isoformat(timespec="seconds"),
+        "input_file": args.input_file,
+        "results_file": str(output_path),
+        "case_count": len(cases),
+        "variant_names": args.variant or list(list_prompt_variants()),
+        "row_count": len(results),
+    }
+    run_dir.mkdir(parents=True, exist_ok=True)
+    (run_dir / "run.json").write_text(
+        json.dumps(run_manifest, indent=2, ensure_ascii=True) + "\n",
+        encoding="utf-8",
+    )
 
     print(f"Cases: {len(cases)}")
     print(
         f"Variants: {len(args.variant) if args.variant else len(list_prompt_variants())}"
     )
     print(f"Results written to: {output_path}")
+    print(f"Run directory: {run_dir}")
 
 
 if __name__ == "__main__":

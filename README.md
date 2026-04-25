@@ -75,7 +75,19 @@ Run the prompt comparison block on the prepared subset:
 python scripts/run_prompt_ablation.py --input-file data/ready/ragtruth/qa_subset.jsonl --limit 5
 ```
 
-Outputs are written to `results/`, which is ignored by git.
+By default each run is written under `results/prompt_ablation/<timestamp>/`.
+
+Create a review file from one run:
+
+```powershell
+python scripts/prepare_review_file.py --input-file results/prompt_ablation/<timestamp>/responses.jsonl
+```
+
+Summarize the review labels:
+
+```powershell
+python scripts/summarize_review.py --input-file results/prompt_ablation/<timestamp>/review.jsonl
+```
 
 ## Configuration
 
@@ -132,6 +144,8 @@ grounded-context/
     ready/
       examples/
       ragtruth/
+  results/
+    prompt_ablation/
   scripts/
   src/
     grounded_context/
