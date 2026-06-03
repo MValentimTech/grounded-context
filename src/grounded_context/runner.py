@@ -6,12 +6,14 @@ import json
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-from grounded_context.config import load_runtime_config
+from grounded_context.config import RuntimeConfig, load_runtime_config
 from grounded_context.ollama_client import ChatResult, OllamaClient
 from grounded_context.prompt_variants import (
+    VariantResources,
     build_variant_messages,
     list_prompt_variants,
 )
+from grounded_context.context_distractors import ContextSource
 from grounded_context.prompting import PromptInput
 
 
@@ -79,13 +81,33 @@ def run_prompt_case(
     model: str,
     prompt_name: str,
     case: PromptCase,
+    all_cases: list[PromptCase],
+    config: RuntimeConfig,
     disable_thinking: bool,
     temperature: float,
     num_predict: int,
 ) -> PromptRunResult:
     prompt_input = PromptInput(question=case.question, context=case.context)
+    distractor_sources = tuple(
+        ContextSource(
+            case_id=other_case.case_id,
+            source_id=other_case.source_id,
+            context=other_case.context,
+        )
+        for other_case in all_cases
+        if other_case.context
+    )
     messages = build_variant_messages(
-        prompt_name, prompt_input, disable_thinking=disable_thinking
+        prompt_name,
+        prompt_input,
+        disable_thinking=disable_thinking,
+        resources=VariantResources(
+            case_id=case.case_id,
+            source_id=case.source_id,
+            distractor_sources=distractor_sources,
+            moderate_noise_target_tokens=config.moderate_noise_target_tokens,
+            full_noise_target_tokens=config.full_noise_target_tokens,
+        ),
     )
     chat_result = client.chat(
         model=model,
@@ -137,9 +159,11 @@ def run_prompt_suite(
                     model=config.ollama_model,
                     prompt_name=prompt_name,
                     case=case,
+                    all_cases=cases,
                     disable_thinking=config.disable_thinking,
                     temperature=config.temperature,
                     num_predict=config.num_predict,
+                    config=config,
                 )
             )
 

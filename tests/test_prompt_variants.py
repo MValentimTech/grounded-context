@@ -1,5 +1,5 @@
 import grounded_context.prompt_variants as prompt_variants
-from grounded_context.context_noise import ContextSource
+from grounded_context.context_distractors import ContextSource
 from grounded_context.prompt_variants import (
     VariantResources,
     build_variant_messages,
@@ -8,11 +8,11 @@ from grounded_context.prompt_variants import (
 from grounded_context.prompting import PromptInput, build_system_message
 
 
-def _noise_resources() -> VariantResources:
+def _distractor_resources() -> VariantResources:
     return VariantResources(
         case_id="case-1",
         source_id="source-1",
-        noise_sources=(
+        distractor_sources=(
             ContextSource(
                 case_id="case-2",
                 source_id="source-2",
@@ -170,7 +170,7 @@ def test_moderate_distractors_context_on_mid_places_context_between_distractors(
     messages = build_variant_messages(
         "system_structured_moderate_distractors_context_on_mid",
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_noise_resources(),
+        resources=_distractor_resources(),
     )
 
     content = messages[1]["content"]
@@ -185,7 +185,7 @@ def test_full_distractors_context_on_top_and_mid_duplicates_context_in_both_posi
     messages = build_variant_messages(
         "system_structured_full_distractors_context_on_top_and_mid",
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_noise_resources(),
+        resources=_distractor_resources(),
     )
 
     content = messages[1]["content"]
@@ -208,12 +208,12 @@ def test_full_distractors_context_structured_variants_use_structured_context(
     mid_messages = build_variant_messages(
         "system_structured_full_distractors_context_structured_on_mid",
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_noise_resources(),
+        resources=_distractor_resources(),
     )
     top_mid_messages = build_variant_messages(
         "system_structured_full_distractors_context_structured_on_top_and_mid",
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_noise_resources(),
+        resources=_distractor_resources(),
     )
 
     assert "[NEGATION] Structured useful context." in mid_messages[1]["content"]
@@ -232,25 +232,8 @@ def test_full_distractors_context_on_mid_window_summarized_uses_summary_layer(
     messages = build_variant_messages(
         "system_structured_full_distractors_context_on_mid_window_summarized",
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_noise_resources(),
+        resources=_distractor_resources(),
     )
 
     assert "Summarized window content." in messages[1]["content"]
     assert "Distractor Context" not in messages[1]["content"]
-
-
-def test_legacy_names_still_resolve_to_supported_variants() -> None:
-    messages = build_variant_messages(
-        "base_system_unstructured",
-        PromptInput(question="What is the goal?", context="Project context."),
-    )
-
-    assert [message["role"] for message in messages] == ["system", "user"]
-
-    structured_messages = build_variant_messages(
-        "mid_full_noise_context_structured",
-        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_noise_resources(),
-    )
-
-    assert [message["role"] for message in structured_messages] == ["system", "user"]

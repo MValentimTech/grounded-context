@@ -20,13 +20,17 @@ If you use another model, set `OLLAMA_MODEL` before running the smoke test.
 python -m pip install -e .[dev]
 ```
 
-To use `context_structured` variants, install the optional context extra and download the
-English `spaCy` model:
+To use `context_structured` variants, install the optional context extra:
 
 ```powershell
 python -m pip install -e .[dev,context]
-python -m spacy download en_core_web_sm
 ```
+
+This extra installs the local semantic stack used by the structured-context engine:
+
+- `GLiNER2` for block-level tags, anchors, and entities
+- `sentence-transformers` for semantic neighbors and relation scoring
+- `faiss-cpu` for fast dense retrieval over block embeddings
 
 ## Quick start
 
@@ -107,6 +111,14 @@ The runtime uses environment variables for the local model setup:
 - `OLLAMA_DISABLE_THINKING`
 - `OLLAMA_MODERATE_NOISE_TARGET_TOKENS`
 - `OLLAMA_FULL_NOISE_TARGET_TOKENS`
+- `STRUCTURED_CONTEXT_GLINER_MODEL`
+- `STRUCTURED_CONTEXT_EMBEDDING_MODEL`
+- `STRUCTURED_CONTEXT_RELATION_MODEL`
+- `STRUCTURED_CONTEXT_TAG_THRESHOLD`
+- `STRUCTURED_CONTEXT_ENTITY_THRESHOLD`
+- `STRUCTURED_CONTEXT_RELATION_THRESHOLD`
+- `STRUCTURED_CONTEXT_NEIGHBOR_COUNT`
+- `STRUCTURED_CONTEXT_MAX_VISIBLE_RELATIONS`
 
 Defaults are defined in the package and are meant for local experimentation.
 

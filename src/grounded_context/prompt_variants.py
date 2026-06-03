@@ -6,11 +6,12 @@ from dataclasses import dataclass
 from typing import Callable
 
 from grounded_context import context_structure
-from grounded_context.context_noise import ContextSource, build_noisy_context
+from grounded_context.context_distractors import ContextSource, build_distractor_context
 from grounded_context.prompting import (
     PromptInput,
     build_chat_messages,
     build_context_block,
+    build_partial_reiteration_block,
     build_question_block,
     build_system_message,
     build_user_message,
@@ -21,27 +22,6 @@ UNSTRUCTURED_SYSTEM_MESSAGE = (
     "You are a helpful research assistant. "
     "Answer the user's question briefly and factually."
 )
-
-LEGACY_NAME_ALIASES = {
-    "base": "base_no_system",
-    "base_system_unstructured": "system_unstructured",
-    "no_context": "base_no_system_no_context",
-    "question_only_no_context": "base_no_system_no_context",
-    "system_structured_reiterated": "system_structured_partial_reiterated_on_bottom_user",
-    "system_structured_partial_reiterated": "system_structured_partial_reiterated_on_bottom_user",
-    "system_structured_top_context_reiterated": "system_structured_reiterated_on_top_context",
-    "system_structured_bot_context_reiterated": "system_structured_reiterated_on_bottom_context",
-    "system_structured_bot_question_reiterated": "system_structured_reiterated_on_bottom_user",
-    "question_duplication": "system_structured_question_duplication",
-    "context_duplication": "system_structured_context_duplication",
-    "system_duplication": "system_structured_system_duplication",
-    "full_duplication": "system_structured_full_duplication",
-    "mid_noise": "system_structured_moderate_distractors_context_on_mid",
-    "mid_full_noise": "system_structured_full_distractors_context_on_mid",
-    "mid_full_noise_context_reiterated": "system_structured_full_distractors_context_on_top_and_mid",
-    "mid_full_noise_context_structured": "system_structured_full_distractors_context_structured_on_mid",
-    "mid_full_noise_context_structured_reiterated": "system_structured_full_distractors_context_structured_on_top_and_mid",
-}
 
 VARIANT_NAMES = (
     "base_no_system",
@@ -71,7 +51,7 @@ class VariantResources:
 
     case_id: str | None = None
     source_id: str | None = None
-    noise_sources: tuple[ContextSource, ...] = ()
+    distractor_sources: tuple[ContextSource, ...] = ()
     moderate_noise_target_tokens: int = 3000
     full_noise_target_tokens: int = 32000
     window_summary_target_tokens: int | None = None
@@ -98,14 +78,13 @@ def build_variant_messages(
     disable_thinking: bool = False,
     resources: VariantResources | None = None,
 ) -> list[dict[str, str]]:
-    normalized_name = LEGACY_NAME_ALIASES.get(variant_name, variant_name)
     resources = resources or VariantResources()
 
-    direct_builder = _DIRECT_BUILDERS.get(normalized_name)
+    direct_builder = _DIRECT_BUILDERS.get(variant_name)
     if direct_builder is not None:
         return direct_builder(prompt_input, disable_thinking=disable_thinking)
 
-    distractor_spec = _DISTRACTOR_VARIANT_SPECS.get(normalized_name)
+    distractor_spec = _DISTRACTOR_CONFIGS.get(variant_name)
     if distractor_spec is not None:
         return _build_distractor_messages(
             prompt_input,
@@ -186,16 +165,8 @@ def _build_system_structured_partial_reiterated_on_bottom_user_messages(
     disable_thinking: bool,
 ) -> list[dict[str, str]]:
     messages = build_chat_messages(prompt_input, disable_thinking=False)
-    reiterated_rules = "\n".join(
-        [
-            "Important rules",
-            "---------------",
-            "- When context is provided, rely on it instead of inventing details.",
-            "- When context is provided and remains insufficient, say so clearly.",
-        ]
-    )
     user_message = _append_no_think_suffix(
-        f"{messages[-1]['content']}\n\n{reiterated_rules}",
+        f"{messages[-1]['content']}\n\n{build_partial_reiteration_block()}",
         disable_thinking,
     )
     return [messages[0], {"role": "user", "content": user_message}]
@@ -317,9 +288,9 @@ def _build_distractor_messages(
     if spec.structured:
         useful_context = context_structure.structure_context(useful_context)
 
-    noisy_context = build_noisy_context(
+    distractor_context = build_distractor_context(
         useful_context=useful_context,
-        noise_sources=resources.noise_sources,
+        distractor_sources=resources.distractor_sources,
         case_id=resources.case_id,
         source_id=resources.source_id,
         distractor_level=spec.distractor_level,
@@ -333,13 +304,16 @@ def _build_distractor_messages(
             resources.window_summary_target_tokens
             or resources.moderate_noise_target_tokens
         )
-        noisy_context = context_structure.summarize_context_window(
-            noisy_context,
+        distractor_context = context_structure.summarize_context_window(
+            distractor_context,
             target_tokens=summary_target_tokens,
         )
 
-    noisy_prompt_input = PromptInput(question=prompt_input.question, context=noisy_context)
-    return build_chat_messages(noisy_prompt_input, disable_thinking=disable_thinking)
+    prompt_with_distractors = PromptInput(
+        question=prompt_input.question,
+        context=distractor_context,
+    )
+    return build_chat_messages(prompt_with_distractors, disable_thinking=disable_thinking)
 
 
 def _build_structured_messages_with_user_content(
@@ -378,7 +352,7 @@ _DIRECT_BUILDERS: dict[
 }
 
 
-_DISTRACTOR_VARIANT_SPECS = {
+_DISTRACTOR_CONFIGS = {
     "system_structured_moderate_distractors_context_on_mid": DistractorVariantSpec(
         distractor_level="moderate",
         context_layout="mid",

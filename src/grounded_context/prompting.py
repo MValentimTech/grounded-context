@@ -13,6 +13,11 @@ SYSTEM_RULES = (
     "Keep the answer concise and factual.",
 )
 
+PARTIAL_REITERATION_RULES = (
+    "When context is provided, rely on it instead of inventing details.",
+    "When context is provided and remains insufficient, say so clearly.",
+)
+
 
 @dataclass(frozen=True)
 class PromptInput:
@@ -28,30 +33,49 @@ def build_system_message() -> str:
     return "\n".join(f"- {rule}" for rule in SYSTEM_RULES)
 
 
+def build_partial_reiteration_block() -> str:
+    """Create the short reiterated rule block used by one prompt variant."""
+
+    return "\n".join(
+        [
+            "Important rules",
+            "---------------",
+            *[f"- {rule}" for rule in PARTIAL_REITERATION_RULES],
+        ]
+    )
+
+
+def build_titled_block(title: str, content: str) -> str:
+    """Create a titled text block with a matching underline."""
+
+    normalized = content.strip()
+    return "\n".join([title, "-" * len(title), normalized])
+
+
+def build_context_block(context: str | None) -> str | None:
+    if not context:
+        return None
+
+    normalized = context.strip()
+    if not normalized:
+        return None
+
+    return build_titled_block("Context", normalized)
+
+
+def build_question_block(question: str) -> str:
+    return build_titled_block("Question", question.strip())
+
+
 def build_user_message(prompt_input: PromptInput) -> str:
     """Create the user message with explicit section boundaries."""
 
     blocks: list[str] = []
+    context_block = build_context_block(prompt_input.context)
+    if context_block:
+        blocks.extend([context_block, ""])
 
-    if prompt_input.context:
-        context = prompt_input.context.strip()
-        if context:
-            blocks.extend(
-                [
-                    "Context",
-                    "-------",
-                    context,
-                    "",
-                ]
-            )
-
-    blocks.extend(
-        [
-            "Question",
-            "--------",
-            prompt_input.question.strip(),
-        ]
-    )
+    blocks.append(build_question_block(prompt_input.question))
 
     return "\n".join(blocks)
 

@@ -35,10 +35,10 @@ def split_context_blocks(context: str) -> list[str]:
     return [block.strip() for block in re.split(r"\n\s*\n", context.strip()) if block.strip()]
 
 
-def build_noisy_context(
+def build_distractor_context(
     *,
     useful_context: str,
-    noise_sources: tuple[ContextSource, ...],
+    distractor_sources: tuple[ContextSource, ...],
     case_id: str | None,
     source_id: str | None,
     distractor_level: str,
@@ -54,7 +54,7 @@ def build_noisy_context(
         full_target_tokens=full_target_tokens,
     )
     distractor_blocks = _select_distractor_blocks(
-        noise_sources=noise_sources,
+        distractor_sources=distractor_sources,
         case_id=case_id,
         source_id=source_id,
         budget_tokens=budget_tokens,
@@ -146,14 +146,14 @@ def _resolve_budget(
 
 def _select_distractor_blocks(
     *,
-    noise_sources: tuple[ContextSource, ...],
+    distractor_sources: tuple[ContextSource, ...],
     case_id: str | None,
     source_id: str | None,
     budget_tokens: int,
     seed_material: str,
 ) -> list[str]:
     blocks: list[str] = []
-    for source in noise_sources:
+    for source in distractor_sources:
         if case_id and source.case_id == case_id:
             continue
         if source_id and source.source_id == source_id:
