@@ -14,6 +14,7 @@ from grounded_context.ragtruth import (
 
 DEFAULT_DOWNLOAD_DIR = Path("data") / "raw" / "ragtruth"
 DEFAULT_OUTPUT_PATH = Path("data") / "ready" / "ragtruth" / "qa_subset.jsonl"
+DEFAULT_LIMIT = 150
 
 
 def main() -> None:
@@ -39,7 +40,7 @@ def main() -> None:
     parser.add_argument(
         "--limit",
         type=int,
-        default=25,
+        default=DEFAULT_LIMIT,
         help="Maximum number of QA source cases to keep.",
     )
     args = parser.parse_args()

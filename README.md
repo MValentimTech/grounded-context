@@ -74,7 +74,7 @@ python scripts/run_prompt_ablation.py `
 Prepare a small `RAGTruth` QA subset from the official files:
 
 ```powershell
-python scripts/prepare_ragtruth_qa.py --limit 25
+python scripts/prepare_ragtruth_qa.py
 ```
 
 Run the prompt comparison block on the prepared subset:
