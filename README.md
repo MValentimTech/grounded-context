@@ -20,6 +20,14 @@ If you use another model, set `OLLAMA_MODEL` before running the smoke test.
 python -m pip install -e .[dev]
 ```
 
+To use `context_structured` variants, install the optional context extra and download the
+English `spaCy` model:
+
+```powershell
+python -m pip install -e .[dev,context]
+python -m spacy download en_core_web_sm
+```
+
 ## Quick start
 
 Check that `Ollama` is reachable:
@@ -58,9 +66,9 @@ Select specific prompt variants:
 
 ```powershell
 python scripts/run_prompt_ablation.py `
-  --variant base `
-  --variant structured `
-  --variant structured_reiterated
+  --variant base_no_system `
+  --variant system_structured `
+  --variant system_structured_partial_reiterated_on_bottom_user
 ```
 
 Prepare a small `RAGTruth` QA subset from the official files:
@@ -77,17 +85,15 @@ python scripts/run_prompt_ablation.py --input-file data/ready/ragtruth/qa_subset
 
 By default each run is written under `results/prompt_ablation/<timestamp>/`.
 
-Create a review file from one run:
+Compute automatic metrics from one run:
 
 ```powershell
-python scripts/prepare_review_file.py --input-file results/prompt_ablation/<timestamp>/responses.jsonl
+python scripts/evaluate_run_auto.py --input-file results/prompt_ablation/<timestamp>/responses.jsonl
 ```
 
-Summarize the review labels:
-
-```powershell
-python scripts/summarize_review.py --input-file results/prompt_ablation/<timestamp>/review.jsonl
-```
+This creates:
+- `auto_eval.jsonl` with per-row automatic metrics
+- `summary_auto.json` with aggregate metrics
 
 ## Configuration
 
@@ -99,6 +105,8 @@ The runtime uses environment variables for the local model setup:
 - `OLLAMA_TEMPERATURE`
 - `OLLAMA_NUM_PREDICT`
 - `OLLAMA_DISABLE_THINKING`
+- `OLLAMA_MODERATE_NOISE_TARGET_TOKENS`
+- `OLLAMA_FULL_NOISE_TARGET_TOKENS`
 
 Defaults are defined in the package and are meant for local experimentation.
 
@@ -115,16 +123,33 @@ The current benchmark input layer starts from the official `RAGTruth` dataset:
 - paper: [RAGTruth (ACL 2024)](https://aclanthology.org/2024.acl-long.585/)
 - license: `MIT`
 
-The prepared subset is an input dataset for local runs. It does not score generated answers.
+The prepared subset is an input dataset for local runs. Automatic analysis is computed from:
+- model execution data already present in `responses.jsonl`
+- lexical comparison against the provided context
+- lexical comparison against grouped benchmark reference answers from the raw `RAGTruth` files
 
 ## Prompt variants
 
 The current comparison block includes:
 
-- `base`
-- `structured`
-- `structured_reiterated`
-- `full_duplication`
+- `base_no_system`
+- `base_no_system_no_context`
+- `system_unstructured`
+- `system_structured`
+- `system_structured_partial_reiterated_on_bottom_user`
+- `system_structured_reiterated_on_top_context`
+- `system_structured_reiterated_on_bottom_context`
+- `system_structured_reiterated_on_bottom_user`
+- `system_structured_system_duplication`
+- `system_structured_question_duplication`
+- `system_structured_context_duplication`
+- `system_structured_full_duplication`
+- `system_structured_moderate_distractors_context_on_mid`
+- `system_structured_full_distractors_context_on_mid`
+- `system_structured_full_distractors_context_on_top_and_mid`
+- `system_structured_full_distractors_context_structured_on_mid`
+- `system_structured_full_distractors_context_structured_on_top_and_mid`
+- `system_structured_full_distractors_context_on_mid_window_summarized`
 
 ## Tests
 
