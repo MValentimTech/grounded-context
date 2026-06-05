@@ -312,8 +312,13 @@ def prepare_human_audit_sample(
                     "original_context": row.get("original_context"),
                     "response": row.get("response"),
                     "judge_a_verdict_label": row["judge_a"].get("verdict_label"),
+                    "judge_a_groundedness_score": row["judge_a"].get("groundedness_score"),
+                    "judge_a_usefulness_score": row["judge_a"].get("usefulness_score"),
                     "judge_b_verdict_label": row["judge_b"].get("verdict_label"),
+                    "judge_b_groundedness_score": row["judge_b"].get("groundedness_score"),
+                    "judge_b_usefulness_score": row["judge_b"].get("usefulness_score"),
                     "consensus_verdict_label": row.get("consensus_verdict_label"),
+                    "consensus_groundedness_score": row.get("consensus_groundedness_score"),
                     "label_agreement": row.get("label_agreement"),
                     "human_verdict_label": None,
                     "human_groundedness_score": None,
@@ -327,6 +332,23 @@ def prepare_human_audit_sample(
 
 def write_human_audit_sample(sample_rows: list[dict[str, object]], path: str | Path) -> None:
     write_jsonl(sample_rows, path)
+
+
+def summarize_human_audit_rows(audit_rows: list[dict[str, object]]) -> dict[str, object]:
+    reviewed_rows = [
+        row for row in audit_rows if _is_reviewed_human_row(row)
+    ]
+    by_prompt: dict[str, list[dict[str, object]]] = defaultdict(list)
+    for row in reviewed_rows:
+        by_prompt[str(row["prompt_name"])].append(row)
+
+    summary = {
+        "overall": _summarize_human_review_group(reviewed_rows),
+        "by_prompt": {},
+    }
+    for prompt_name, rows in sorted(by_prompt.items()):
+        summary["by_prompt"][prompt_name] = _summarize_human_review_group(rows)
+    return summary
 
 
 def write_judge_outputs(
@@ -381,6 +403,49 @@ def _summarize_group(rows: list[dict[str, object]]) -> dict[str, object]:
         "strict_consensus_rate_ci": _wilson_interval(strict_consensus, count),
         "acceptable_consensus_rate": (acceptable_consensus / count) if count else None,
         "acceptable_consensus_rate_ci": _wilson_interval(acceptable_consensus, count),
+    }
+
+
+def _summarize_human_review_group(rows: list[dict[str, object]]) -> dict[str, object]:
+    human_labels = [str(row["human_verdict_label"]) for row in rows]
+    judge_a_labels = [str(row.get("judge_a_verdict_label") or "") for row in rows]
+    judge_b_labels = [str(row.get("judge_b_verdict_label") or "") for row in rows]
+    consensus_labels = [str(row.get("consensus_verdict_label") or "") for row in rows]
+
+    human_groundedness = _review_score_values(rows, "human_groundedness_score")
+    human_usefulness = _review_score_values(rows, "human_usefulness_score")
+    judge_a_groundedness = _review_score_values(rows, "judge_a_groundedness_score")
+    judge_b_groundedness = _review_score_values(rows, "judge_b_groundedness_score")
+    consensus_groundedness = _review_score_values(rows, "consensus_groundedness_score")
+
+    row_count = len(rows)
+    return {
+        "row_count": row_count,
+        "human_label_distribution": dict(Counter(human_labels)),
+        "judge_a_vs_human_agreement": _label_agreement_rate(judge_a_labels, human_labels),
+        "judge_a_vs_human_kappa": _cohens_kappa(judge_a_labels, human_labels, JUDGE_LABELS),
+        "judge_b_vs_human_agreement": _label_agreement_rate(judge_b_labels, human_labels),
+        "judge_b_vs_human_kappa": _cohens_kappa(judge_b_labels, human_labels, JUDGE_LABELS),
+        "consensus_vs_human_agreement": _label_agreement_rate(consensus_labels, human_labels),
+        "consensus_vs_human_kappa": _cohens_kappa(consensus_labels, human_labels, JUDGE_LABELS),
+        "judge_a_vs_human_agreement_ci": _agreement_ci(judge_a_labels, human_labels),
+        "judge_b_vs_human_agreement_ci": _agreement_ci(judge_b_labels, human_labels),
+        "consensus_vs_human_agreement_ci": _agreement_ci(consensus_labels, human_labels),
+        "human_mean_groundedness_score": _mean_or_none(human_groundedness),
+        "human_mean_usefulness_score": _mean_or_none(human_usefulness),
+        "judge_a_groundedness_score_mae": _mean_absolute_error(judge_a_groundedness, human_groundedness),
+        "judge_b_groundedness_score_mae": _mean_absolute_error(judge_b_groundedness, human_groundedness),
+        "consensus_groundedness_score_mae": _mean_absolute_error(consensus_groundedness, human_groundedness),
+        "human_strict_clean_rate": _label_rate(human_labels, "clean_grounded"),
+        "human_strict_clean_rate_ci": _label_rate_ci(human_labels, "clean_grounded"),
+        "human_acceptable_rate": _multi_label_rate(
+            human_labels,
+            {"clean_grounded", "partially_grounded"},
+        ),
+        "human_acceptable_rate_ci": _multi_label_rate_ci(
+            human_labels,
+            {"clean_grounded", "partially_grounded"},
+        ),
     }
 
 
@@ -500,6 +565,65 @@ def _cohens_kappa(left: list[str], right: list[str], labels: tuple[str, ...]) ->
     if math.isclose(1.0 - expected, 0.0):
         return 1.0
     return (observed - expected) / (1.0 - expected)
+
+
+def _agreement_ci(left: list[str], right: list[str]) -> dict[str, float] | None:
+    if not left or len(left) != len(right):
+        return None
+    successes = sum(1 for a, b in zip(left, right, strict=True) if a == b)
+    return _wilson_interval(successes, len(left))
+
+
+def _label_rate(labels: list[str], target_label: str) -> float | None:
+    if not labels:
+        return None
+    return sum(1 for label in labels if label == target_label) / len(labels)
+
+
+def _label_rate_ci(labels: list[str], target_label: str) -> dict[str, float] | None:
+    if not labels:
+        return None
+    successes = sum(1 for label in labels if label == target_label)
+    return _wilson_interval(successes, len(labels))
+
+
+def _multi_label_rate(labels: list[str], accepted_labels: set[str]) -> float | None:
+    if not labels:
+        return None
+    return sum(1 for label in labels if label in accepted_labels) / len(labels)
+
+
+def _multi_label_rate_ci(
+    labels: list[str],
+    accepted_labels: set[str],
+) -> dict[str, float] | None:
+    if not labels:
+        return None
+    successes = sum(1 for label in labels if label in accepted_labels)
+    return _wilson_interval(successes, len(labels))
+
+
+def _review_score_values(rows: list[dict[str, object]], key: str) -> list[float]:
+    values: list[float] = []
+    for row in rows:
+        value = _coerce_float(row.get(key))
+        if value is not None:
+            values.append(value)
+    return values
+
+
+def _mean_absolute_error(predicted: list[float], expected: list[float]) -> float | None:
+    if not predicted or not expected or len(predicted) != len(expected):
+        return None
+    return statistics.fmean(
+        abs(predicted_value - expected_value)
+        for predicted_value, expected_value in zip(predicted, expected, strict=True)
+    )
+
+
+def _is_reviewed_human_row(row: dict[str, object]) -> bool:
+    human_label = str(row.get("human_verdict_label") or "").strip()
+    return human_label in JUDGE_LABELS
 
 
 def _wilson_interval(successes: int, total: int, *, z: float = 1.96) -> dict[str, float] | None:
