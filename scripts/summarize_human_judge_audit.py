@@ -16,12 +16,12 @@ def main() -> None:
     parser.add_argument(
         "--input-file",
         required=True,
-        help="Path to a filled human_audit_sample.jsonl file.",
+        help="Path to a filled human_audit_review_sheet.jsonl file.",
     )
     parser.add_argument(
         "--output-file",
         default=None,
-        help="Destination JSON summary file. Defaults to human_audit_summary.json beside the input.",
+        help="Destination JSON summary file. Defaults to human_audit_vs_judges_summary.json beside the input.",
     )
     args = parser.parse_args()
 
@@ -29,7 +29,7 @@ def main() -> None:
     output_path = (
         Path(args.output_file)
         if args.output_file
-        else input_path.with_name("human_audit_summary.json")
+        else input_path.with_name("human_audit_vs_judges_summary.json")
     )
 
     audit_rows = load_jsonl(input_path)

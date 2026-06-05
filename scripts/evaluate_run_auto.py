@@ -57,7 +57,7 @@ def main() -> None:
     summary_path = (
         Path(args.summary_file)
         if args.summary_file
-        else input_path.with_name("summary_auto.json")
+        else input_path.with_name("auto_eval_summary.json")
     )
 
     run_rows = load_jsonl(input_path)

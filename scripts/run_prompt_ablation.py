@@ -18,7 +18,7 @@ from grounded_context.runner import (
 
 
 DEFAULT_CASES_PATH = Path("data") / "ready" / "examples" / "smoke_prompt_cases.jsonl"
-DEFAULT_RESULTS_DIR = Path("results") / "prompt_ablation"
+DEFAULT_RESULTS_DIR = Path("experiment_results")
 
 
 def main() -> None:

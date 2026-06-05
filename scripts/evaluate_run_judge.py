@@ -1,4 +1,4 @@
-"""Run two local LLM judges over one prompt_ablation responses file."""
+"""Run two local LLM judges over one experiment responses file."""
 
 from __future__ import annotations
 

@@ -364,7 +364,7 @@ def write_judge_outputs(
     write_jsonl(judge_a_rows, output_dir / "judge_a.jsonl")
     write_jsonl(judge_b_rows, output_dir / "judge_b.jsonl")
     write_jsonl(merged_rows, output_dir / "judge_merged.jsonl")
-    write_summary(summary, output_dir / "judge_summary.json")
+    write_summary(summary, output_dir / "judge_eval_summary.json")
 
 
 def _summarize_group(rows: list[dict[str, object]]) -> dict[str, object]:

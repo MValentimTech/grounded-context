@@ -26,7 +26,7 @@ def main() -> None:
     parser.add_argument(
         "--output-file",
         default=None,
-        help="Destination JSONL file. Defaults to human_audit_sample.jsonl beside the input.",
+        help="Destination JSONL file. Defaults to human_audit_review_sheet.jsonl beside the input.",
     )
     parser.add_argument(
         "--per-prompt",
@@ -51,7 +51,7 @@ def main() -> None:
     output_path = (
         Path(args.output_file)
         if args.output_file
-        else input_path.with_name("human_audit_sample.jsonl")
+        else input_path.with_name("human_audit_review_sheet.jsonl")
     )
 
     merged_rows = load_jsonl(input_path)

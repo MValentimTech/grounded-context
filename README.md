@@ -87,17 +87,47 @@ Run the prompt comparison block on the prepared subset:
 python scripts/run_prompt_ablation.py --input-file data/ready/ragtruth/qa_subset.jsonl --limit 5
 ```
 
-By default each run is written under `results/prompt_ablation/<timestamp>/`.
+By default each run is written under `experiment_results/<timestamp>/`.
 
 Compute automatic metrics from one run:
 
 ```powershell
-python scripts/evaluate_run_auto.py --input-file results/prompt_ablation/<timestamp>/responses.jsonl
+python scripts/evaluate_run_auto.py --input-file experiment_results/<timestamp>/responses.jsonl
 ```
 
 This creates:
 - `auto_eval.jsonl` with per-row automatic metrics
-- `summary_auto.json` with aggregate metrics
+- `auto_eval_summary.json` with aggregate metrics
+
+Run two local judges over one experiment:
+
+```powershell
+python scripts/evaluate_run_judge.py --input-file experiment_results/<timestamp>/responses.jsonl
+```
+
+This creates a `judge_eval/` subdirectory with:
+- `judge_a.jsonl`
+- `judge_b.jsonl`
+- `judge_merged.jsonl`
+- `judge_eval_summary.json`
+
+Prepare a human review sheet:
+
+```powershell
+python scripts/prepare_human_audit_sample.py --input-file experiment_results/<timestamp>/judge_eval/judge_merged.jsonl
+```
+
+This creates:
+- `human_audit_review_sheet.jsonl`
+
+Summarize the filled human review sheet against both judges:
+
+```powershell
+python scripts/summarize_human_judge_audit.py --input-file experiment_results/<timestamp>/judge_eval/human_audit_review_sheet.jsonl
+```
+
+This creates:
+- `human_audit_vs_judges_summary.json`
 
 ## Configuration
 
@@ -195,8 +225,7 @@ grounded-context/
     ready/
       examples/
       ragtruth/
-  results/
-    prompt_ablation/
+  experiment_results/
   scripts/
   src/
     grounded_context/
