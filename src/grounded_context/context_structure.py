@@ -7,6 +7,7 @@ from functools import lru_cache
 from time import perf_counter
 from typing import Iterable
 
+from grounded_context.budgeting import build_budgeted_block, pack_ranked_blocks
 from grounded_context.context_schema import (
     ANCHOR_TAG_ORDER,
     ENTITY_SCHEMA,
@@ -37,6 +38,11 @@ from grounded_context.text_blocks import (
     approximate_token_count,
     iter_atomic_blocks,
 )
+
+
+# Small bonuses that help preserve semantically rich blocks during extractive compression.
+SUMMARY_TAG_BONUS_WEIGHT = 0.03
+SUMMARY_ENTITY_BONUS_WEIGHT = 0.02
 
 
 class GLiNER2BlockAnnotator:
@@ -359,8 +365,8 @@ class StructuredContextEngine:
             blocks,
             key=lambda block: (
                 centrality.get(block.block_id, 0.0)
-                + 0.03 * len(block.tags)
-                + 0.02 * len(block.entities)
+                + SUMMARY_TAG_BONUS_WEIGHT * len(block.tags)
+                + SUMMARY_ENTITY_BONUS_WEIGHT * len(block.entities)
             ),
             reverse=True,
         )
@@ -493,18 +499,24 @@ def _select_blocks_for_summary(
     blocks: tuple[StructuredContextBlock, ...],
     target_tokens: int,
 ) -> list[StructuredContextBlock]:
-    remaining_tokens = target_tokens
-    selected_ids: set[str] = set()
-    for block in ranked_blocks:
-        if block.token_count > remaining_tokens and selected_ids:
-            continue
-        selected_ids.add(block.block_id)
-        remaining_tokens -= block.token_count
-        if remaining_tokens <= 0:
-            break
+    ranked_budgeted_blocks = [
+        build_budgeted_block(
+            block_id=block.block_id,
+            text=block.text,
+            rendered_text=_render_block(block),
+        )
+        for block in ranked_blocks
+    ]
+    selected_ids = {
+        block.block_id
+        for block in pack_ranked_blocks(
+            ranked_budgeted_blocks,
+            budget_tokens=target_tokens,
+        )
+    }
 
     if not selected_ids:
-        return list(blocks)
+        return [ranked_blocks[0]] if ranked_blocks else list(blocks)
 
     return [block for block in blocks if block.block_id in selected_ids]
 

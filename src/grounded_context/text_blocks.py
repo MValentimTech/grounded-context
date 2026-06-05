@@ -16,13 +16,21 @@ _PASSAGE_BLOCK_PATTERN = re.compile(
     flags=re.IGNORECASE | re.DOTALL,
 )
 _SENTENCE_BOUNDARY_PATTERN = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9\"'])")
+_FALLBACK_SENTENCE_SPLITTERS = (";", ":", ",")
 _LEXICAL_TOKEN_PATTERN = re.compile(r"\b\w+\b")
+_APPROXIMATE_TOKEN_PATTERN = re.compile(r"\w+|[^\w\s]+", flags=re.UNICODE)
+
+
+# Lightweight fallback guard for chat-like text with missing sentence punctuation.
+DEFAULT_MAX_SENTENCE_TOKENS = 80
 
 
 @dataclass(frozen=True)
 class SourceTextBlock:
     title: str
     text: str
+    case_id: str | None = None
+    source_id: str | None = None
 
 
 def split_source_blocks(context: str) -> tuple[SourceTextBlock, ...]:
@@ -66,8 +74,11 @@ def split_into_sentences(text: str) -> tuple[str, ...]:
     if not cleaned:
         return ()
 
-    parts = _SENTENCE_BOUNDARY_PATTERN.split(cleaned)
-    return tuple(part.strip() for part in parts if part.strip())
+    parts = tuple(part.strip() for part in _SENTENCE_BOUNDARY_PATTERN.split(cleaned) if part.strip())
+    normalized: list[str] = []
+    for part in parts:
+        normalized.extend(_split_long_text_unit(part))
+    return tuple(normalized)
 
 
 def iter_atomic_blocks(context: str) -> Iterable[tuple[str, str]]:
@@ -83,10 +94,38 @@ def iter_atomic_blocks(context: str) -> Iterable[tuple[str, str]]:
 def approximate_token_count(text: str) -> int:
     """Approximate token count with whitespace splitting for budgeting."""
 
-    return len(text.split())
+    return len(_APPROXIMATE_TOKEN_PATTERN.findall(text))
 
 
 def lexical_tokens(text: str) -> list[str]:
     """Tokenize text for lexical retrieval with a compact, stable policy."""
 
     return [token.lower() for token in _LEXICAL_TOKEN_PATTERN.findall(text)]
+
+
+def _split_long_text_unit(text: str) -> list[str]:
+    normalized = text.strip()
+    if not normalized:
+        return []
+
+    if approximate_token_count(normalized) <= DEFAULT_MAX_SENTENCE_TOKENS:
+        return [normalized]
+
+    for delimiter in _FALLBACK_SENTENCE_SPLITTERS:
+        pieces = [piece.strip() for piece in normalized.split(delimiter) if piece.strip()]
+        if len(pieces) <= 1:
+            continue
+
+        rebuilt: list[str] = []
+        for piece in pieces:
+            candidate = f"{piece}{delimiter}".strip()
+            rebuilt.extend(_split_long_text_unit(candidate))
+        return rebuilt
+
+    tokens = normalized.split()
+    fallback_chunks: list[str] = []
+    for start in range(0, len(tokens), DEFAULT_MAX_SENTENCE_TOKENS):
+        fallback_chunks.append(
+            " ".join(tokens[start : start + DEFAULT_MAX_SENTENCE_TOKENS]).strip()
+        )
+    return fallback_chunks

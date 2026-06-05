@@ -2,11 +2,10 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Callable
 
-from grounded_context import context_structure
-from grounded_context.context_distractors import ContextSource, build_distractor_context
+from grounded_context import context_structure, context_summary
 from grounded_context.prompting import (
     PromptInput,
     build_chat_messages,
@@ -14,7 +13,21 @@ from grounded_context.prompting import (
     build_partial_reiteration_block,
     build_question_block,
     build_system_message,
+    build_titled_block,
     build_user_message,
+)
+from grounded_context.text_blocks import (
+    SourceTextBlock,
+    approximate_token_count,
+    split_into_sentences,
+    split_source_blocks,
+)
+from grounded_context.context_distractors import ContextSource, build_distractor_context
+from grounded_context.retrieval import (
+    PreparedRetrievalCorpus,
+    retrieve_hybrid_sentence_neighbors,
+    retrieve_semantic_hard_chunks,
+    retrieve_semantic_sentence_neighbors,
 )
 
 
@@ -41,7 +54,10 @@ VARIANT_NAMES = (
     "system_structured_full_distractors_context_on_top_and_mid",
     "system_structured_full_distractors_context_structured_on_mid",
     "system_structured_full_distractors_context_structured_on_top_and_mid",
-    "system_structured_full_distractors_context_on_mid_window_summarized",
+    "system_structured_full_distractors_context_on_mid_window_structured_summarized",
+    "system_structured_semantic_retrieval_hard_chunks",
+    "system_structured_semantic_retrieval_sentence_window_neighbors",
+    "system_structured_hybrid_retrieval_sentence_window_neighbors",
 )
 
 
@@ -55,6 +71,10 @@ class VariantResources:
     moderate_noise_target_tokens: int = 3000
     full_noise_target_tokens: int = 32000
     window_summary_target_tokens: int | None = None
+    model_context_window: int | None = None
+    prompt_budget_total: int | None = None
+    retrieval_corpus: PreparedRetrievalCorpus | None = None
+    retrieval_prepare_diagnostics: dict[str, object] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -64,11 +84,30 @@ class DistractorVariantSpec:
     distractor_level: str
     context_layout: str
     structured: bool = False
-    summarized: bool = False
+    structured_summarized: bool = False
+
+
+@dataclass(frozen=True)
+class RetrievalVariantSpec:
+    """Settings for a retrieval-backed prompt variant."""
+
+    retrieval_method: str
+
+
+@dataclass(frozen=True)
+class VariantBuildResult:
+    """Prompt messages plus optional preprocessing diagnostics."""
+
+    messages: list[dict[str, str]]
+    diagnostics: dict[str, object] = field(default_factory=dict)
 
 
 def list_prompt_variants() -> tuple[str, ...]:
     return VARIANT_NAMES
+
+
+def is_retrieval_variant(variant_name: str) -> bool:
+    return variant_name in _RETRIEVAL_CONFIGS
 
 
 def build_variant_messages(
@@ -78,19 +117,55 @@ def build_variant_messages(
     disable_thinking: bool = False,
     resources: VariantResources | None = None,
 ) -> list[dict[str, str]]:
+    return build_variant_payload(
+        variant_name,
+        prompt_input,
+        disable_thinking=disable_thinking,
+        resources=resources,
+    ).messages
+
+
+def build_variant_payload(
+    variant_name: str,
+    prompt_input: PromptInput,
+    *,
+    disable_thinking: bool = False,
+    resources: VariantResources | None = None,
+) -> VariantBuildResult:
     resources = resources or VariantResources()
 
     direct_builder = _DIRECT_BUILDERS.get(variant_name)
     if direct_builder is not None:
-        return direct_builder(prompt_input, disable_thinking=disable_thinking)
+        budgeted_prompt_input, budgeting_diagnostics = _budget_direct_prompt_input(
+            direct_builder,
+            prompt_input,
+            disable_thinking=disable_thinking,
+            resources=resources,
+        )
+        return VariantBuildResult(
+            messages=direct_builder(
+                budgeted_prompt_input,
+                disable_thinking=disable_thinking,
+            ),
+            diagnostics=budgeting_diagnostics,
+        )
 
     distractor_spec = _DISTRACTOR_CONFIGS.get(variant_name)
     if distractor_spec is not None:
-        return _build_distractor_messages(
+        return _build_distractor_payload(
             prompt_input,
             disable_thinking=disable_thinking,
             resources=resources,
             spec=distractor_spec,
+        )
+
+    retrieval_spec = _RETRIEVAL_CONFIGS.get(variant_name)
+    if retrieval_spec is not None:
+        return _build_retrieval_payload(
+            prompt_input,
+            disable_thinking=disable_thinking,
+            resources=resources,
+            spec=retrieval_spec,
         )
 
     raise ValueError(f"Unknown prompt variant: {variant_name}")
@@ -277,16 +352,31 @@ def _build_system_structured_full_duplication_messages(
     ]
 
 
-def _build_distractor_messages(
+def _build_distractor_payload(
     prompt_input: PromptInput,
     *,
     disable_thinking: bool,
     resources: VariantResources,
     spec: DistractorVariantSpec,
-) -> list[dict[str, str]]:
+) -> VariantBuildResult:
     useful_context = _require_context(prompt_input)
+    diagnostics: dict[str, object] = {
+        "budgeting": {
+            "model_context_window": resources.model_context_window,
+            "prompt_budget_total": resources.prompt_budget_total,
+        }
+    }
+    context_budget_tokens = _resolve_context_budget_tokens(
+        prompt_input=prompt_input,
+        disable_thinking=disable_thinking,
+        prompt_budget_total=resources.prompt_budget_total,
+    )
+    diagnostics["budgeting"]["context_budget_tokens"] = context_budget_tokens
     if spec.structured:
-        useful_context = context_structure.structure_context(useful_context)
+        useful_context, structure_diagnostics = (
+            context_structure.structure_context_with_diagnostics(useful_context)
+        )
+        diagnostics["context_structuring"] = structure_diagnostics
 
     distractor_context = build_distractor_context(
         useful_context=useful_context,
@@ -297,23 +387,110 @@ def _build_distractor_messages(
         context_layout=spec.context_layout,
         moderate_target_tokens=resources.moderate_noise_target_tokens,
         full_target_tokens=resources.full_noise_target_tokens,
+        total_context_budget_tokens=context_budget_tokens,
     )
 
-    if spec.summarized:
+    if spec.structured_summarized:
         summary_target_tokens = (
             resources.window_summary_target_tokens
             or resources.moderate_noise_target_tokens
         )
-        distractor_context = context_structure.summarize_context_window(
-            distractor_context,
-            target_tokens=summary_target_tokens,
+        if context_budget_tokens is not None:
+            summary_target_tokens = min(summary_target_tokens, context_budget_tokens)
+        distractor_context, summary_diagnostics = (
+            context_summary.structured_summarize_context_window_with_diagnostics(
+                distractor_context,
+                target_tokens=summary_target_tokens,
+            )
         )
+        diagnostics["window_summary"] = summary_diagnostics
 
     prompt_with_distractors = PromptInput(
         question=prompt_input.question,
         context=distractor_context,
     )
-    return build_chat_messages(prompt_with_distractors, disable_thinking=disable_thinking)
+    return VariantBuildResult(
+        messages=build_chat_messages(
+            prompt_with_distractors,
+            disable_thinking=disable_thinking,
+        ),
+        diagnostics=diagnostics,
+    )
+
+
+def _build_retrieval_payload(
+    prompt_input: PromptInput,
+    *,
+    disable_thinking: bool,
+    resources: VariantResources,
+    spec: RetrievalVariantSpec,
+) -> VariantBuildResult:
+    retrieval_corpus = resources.retrieval_corpus
+    if retrieval_corpus is None:
+        raise ValueError("This retrieval variant requires prepared retrieval resources.")
+
+    retrieval_result = _run_retrieval_variant(
+        question=prompt_input.question,
+        corpus=retrieval_corpus,
+        method=spec.retrieval_method,
+        context_budget_tokens=_resolve_context_budget_tokens(
+            prompt_input=prompt_input,
+            disable_thinking=disable_thinking,
+            prompt_budget_total=resources.prompt_budget_total,
+        ),
+    )
+    prompt_with_retrieval = PromptInput(
+        question=prompt_input.question,
+        context=retrieval_result.context,
+    )
+    diagnostics = {
+        "budgeting": {
+            "model_context_window": resources.model_context_window,
+            "prompt_budget_total": resources.prompt_budget_total,
+            "context_budget_tokens": _resolve_context_budget_tokens(
+                prompt_input=prompt_input,
+                disable_thinking=disable_thinking,
+                prompt_budget_total=resources.prompt_budget_total,
+            ),
+        },
+        "retrieval_prepare": resources.retrieval_prepare_diagnostics,
+        "retrieval": retrieval_result.diagnostics,
+    }
+    return VariantBuildResult(
+        messages=build_chat_messages(
+            prompt_with_retrieval,
+            disable_thinking=disable_thinking,
+        ),
+        diagnostics=diagnostics,
+    )
+
+
+def _run_retrieval_variant(
+    *,
+    question: str,
+    corpus: PreparedRetrievalCorpus,
+    method: str,
+    context_budget_tokens: int | None,
+):
+    if method == "semantic_hard_chunks":
+        return retrieve_semantic_hard_chunks(
+            question,
+            corpus,
+            context_budget_tokens=context_budget_tokens,
+        )
+    if method == "semantic_sentence_window_neighbors":
+        return retrieve_semantic_sentence_neighbors(
+            question,
+            corpus,
+            context_budget_tokens=context_budget_tokens,
+        )
+    if method == "hybrid_sentence_window_neighbors":
+        return retrieve_hybrid_sentence_neighbors(
+            question,
+            corpus,
+            context_budget_tokens=context_budget_tokens,
+        )
+    raise ValueError(f"Unknown retrieval method: {method}")
 
 
 def _build_structured_messages_with_user_content(
@@ -332,6 +509,150 @@ def _require_context(prompt_input: PromptInput) -> str:
     if prompt_input.context and prompt_input.context.strip():
         return prompt_input.context.strip()
     raise ValueError("This prompt variant requires a non-empty context.")
+
+
+def _budget_direct_prompt_input(
+    builder: Callable[..., list[dict[str, str]]],
+    prompt_input: PromptInput,
+    *,
+    disable_thinking: bool,
+    resources: VariantResources,
+) -> tuple[PromptInput, dict[str, object]]:
+    diagnostics = {
+        "budgeting": {
+            "model_context_window": resources.model_context_window,
+            "prompt_budget_total": resources.prompt_budget_total,
+            "context_budget_tokens": None,
+            "context_trimmed": False,
+        }
+    }
+    if resources.prompt_budget_total is None or not prompt_input.context:
+        return prompt_input, diagnostics
+
+    placeholder = "__CONTEXT_PLACEHOLDER__"
+    template_messages = builder(
+        PromptInput(question=prompt_input.question, context=placeholder),
+        disable_thinking=disable_thinking,
+    )
+    placeholder_cost = approximate_token_count(placeholder)
+    placeholder_occurrences = sum(
+        message["content"].count(placeholder) for message in template_messages
+    )
+    if placeholder_occurrences <= 0:
+        return prompt_input, diagnostics
+
+    reserved_tokens = sum(
+        approximate_token_count(message["content"]) for message in template_messages
+    ) - placeholder_occurrences * placeholder_cost
+    total_context_budget = max(0, resources.prompt_budget_total - reserved_tokens)
+    per_copy_budget = total_context_budget // placeholder_occurrences
+    trimmed_context = _trim_context_to_budget(prompt_input.context, per_copy_budget)
+
+    diagnostics["budgeting"]["context_budget_tokens"] = per_copy_budget
+    diagnostics["budgeting"]["context_trimmed"] = trimmed_context != prompt_input.context
+    diagnostics["budgeting"]["context_repeat_count"] = placeholder_occurrences
+    return (
+        PromptInput(question=prompt_input.question, context=trimmed_context),
+        diagnostics,
+    )
+
+
+def _resolve_context_budget_tokens(
+    *,
+    prompt_input: PromptInput,
+    disable_thinking: bool,
+    prompt_budget_total: int | None,
+) -> int | None:
+    if prompt_budget_total is None:
+        return None
+
+    placeholder = "__CONTEXT_PLACEHOLDER__"
+    user_message = build_user_message(
+        PromptInput(question=prompt_input.question, context=placeholder)
+    )
+    if disable_thinking:
+        user_message = _append_no_think_suffix(user_message, disable_thinking)
+
+    reserved_tokens = approximate_token_count(build_system_message())
+    reserved_tokens += approximate_token_count(user_message)
+    reserved_tokens -= approximate_token_count(placeholder)
+    return max(0, prompt_budget_total - reserved_tokens)
+
+
+def _trim_context_to_budget(context: str, budget_tokens: int) -> str:
+    if budget_tokens <= 0:
+        return ""
+
+    source_blocks = split_source_blocks(context)
+    if not source_blocks:
+        return ""
+
+    selected_blocks: list[str] = []
+    for source_block in source_blocks:
+        rendered_block = _render_source_block(source_block)
+        candidate_context = _join_context_blocks([*selected_blocks, rendered_block])
+        if _context_block_cost(candidate_context) <= budget_tokens:
+            selected_blocks.append(rendered_block)
+            continue
+
+        partial_block = _trim_source_block_to_budget(
+            source_block,
+            selected_blocks,
+            budget_tokens,
+        )
+        if partial_block:
+            selected_blocks.append(partial_block)
+        break
+
+    return _join_context_blocks(selected_blocks)
+
+
+def _trim_source_block_to_budget(
+    source_block: SourceTextBlock,
+    selected_blocks: list[str],
+    budget_tokens: int,
+) -> str | None:
+    selected_sentences: list[str] = []
+    for sentence in split_into_sentences(source_block.text):
+        candidate_sentences = [*selected_sentences, sentence]
+        rendered_candidate = _render_source_block(
+            SourceTextBlock(
+                title=source_block.title,
+                text=" ".join(candidate_sentences),
+            )
+        )
+        candidate_context = _join_context_blocks([*selected_blocks, rendered_candidate])
+        if _context_block_cost(candidate_context) > budget_tokens:
+            break
+        selected_sentences.append(sentence)
+
+    if not selected_sentences:
+        return None
+    return _render_source_block(
+        SourceTextBlock(
+            title=source_block.title,
+            text=" ".join(selected_sentences),
+        )
+    )
+
+
+def _render_source_block(source_block: SourceTextBlock) -> str:
+    if source_block.title.lower().startswith("passage "):
+        return f"{source_block.title} {source_block.text}".strip()
+    if source_block.title.lower() == "passage":
+        return source_block.text.strip()
+    return build_titled_block(source_block.title, source_block.text)
+
+
+def _join_context_blocks(blocks: list[str]) -> str:
+    return "\n\n".join(block for block in blocks if block.strip())
+
+
+def _context_block_cost(context: str) -> int:
+    if not context.strip():
+        return 0
+    rendered_context = build_context_block(context)
+    return approximate_token_count(rendered_context or "")
 
 
 _DIRECT_BUILDERS: dict[
@@ -375,9 +696,22 @@ _DISTRACTOR_CONFIGS = {
         context_layout="top_and_mid",
         structured=True,
     ),
-    "system_structured_full_distractors_context_on_mid_window_summarized": DistractorVariantSpec(
+    "system_structured_full_distractors_context_on_mid_window_structured_summarized": DistractorVariantSpec(
         distractor_level="full",
         context_layout="mid",
-        summarized=True,
+        structured_summarized=True,
+    ),
+}
+
+
+_RETRIEVAL_CONFIGS = {
+    "system_structured_semantic_retrieval_hard_chunks": RetrievalVariantSpec(
+        retrieval_method="semantic_hard_chunks"
+    ),
+    "system_structured_semantic_retrieval_sentence_window_neighbors": RetrievalVariantSpec(
+        retrieval_method="semantic_sentence_window_neighbors"
+    ),
+    "system_structured_hybrid_retrieval_sentence_window_neighbors": RetrievalVariantSpec(
+        retrieval_method="hybrid_sentence_window_neighbors"
     ),
 }

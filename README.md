@@ -26,7 +26,7 @@ To use `context_structured` variants, install the optional context extra:
 python -m pip install -e .[dev,context]
 ```
 
-This extra installs the local semantic stack used by the structured-context engine:
+This extra installs the local semantic stack used by the structured-context engine and the RAG baselines:
 
 - `GLiNER2` for block-level tags, anchors, and entities
 - `sentence-transformers` for semantic neighbors and relation scoring
@@ -119,6 +119,17 @@ The runtime uses environment variables for the local model setup:
 - `STRUCTURED_CONTEXT_RELATION_THRESHOLD`
 - `STRUCTURED_CONTEXT_NEIGHBOR_COUNT`
 - `STRUCTURED_CONTEXT_MAX_VISIBLE_RELATIONS`
+- `STRUCTURED_CONTEXT_GLINER_BATCH_SIZE`
+- `RETRIEVAL_EMBEDDING_MODEL`
+- `RETRIEVAL_HARD_CHUNK_TOKENS`
+- `RETRIEVAL_HARD_CHUNK_OVERLAP_TOKENS`
+- `RETRIEVAL_SENTENCE_NEIGHBOR_WINDOW`
+- `RETRIEVAL_TOP_K`
+- `RETRIEVAL_HYBRID_CANDIDATE_POOL`
+- `RETRIEVAL_HYBRID_SEMANTIC_WEIGHT`
+- `RETRIEVAL_HYBRID_LEXICAL_WEIGHT`
+- `RETRIEVAL_BM25_K1`
+- `RETRIEVAL_BM25_B`
 
 Defaults are defined in the package and are meant for local experimentation.
 
@@ -161,7 +172,10 @@ The current comparison block includes:
 - `system_structured_full_distractors_context_on_top_and_mid`
 - `system_structured_full_distractors_context_structured_on_mid`
 - `system_structured_full_distractors_context_structured_on_top_and_mid`
-- `system_structured_full_distractors_context_on_mid_window_summarized`
+- `system_structured_full_distractors_context_on_mid_window_structured_summarized`
+- `system_structured_semantic_retrieval_hard_chunks`
+- `system_structured_semantic_retrieval_sentence_window_neighbors`
+- `system_structured_hybrid_retrieval_sentence_window_neighbors`
 
 ## Tests
 

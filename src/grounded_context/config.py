@@ -12,6 +12,10 @@ DEFAULT_REQUEST_TIMEOUT_S = 120
 DEFAULT_TEMPERATURE = 0.0
 DEFAULT_NUM_PREDICT = 256
 DEFAULT_DISABLE_THINKING = True
+DEFAULT_MODERATE_NOISE_TARGET_TOKENS = 3000
+DEFAULT_FULL_NOISE_TARGET_TOKENS = 32000
+DEFAULT_MODEL_CONTEXT_WINDOW = 40960
+DEFAULT_PROMPT_SAFETY_MARGIN_TOKENS = 512
 
 
 @dataclass(frozen=True)
@@ -24,6 +28,10 @@ class RuntimeConfig:
     temperature: float = DEFAULT_TEMPERATURE
     num_predict: int = DEFAULT_NUM_PREDICT
     disable_thinking: bool = DEFAULT_DISABLE_THINKING
+    moderate_noise_target_tokens: int = DEFAULT_MODERATE_NOISE_TARGET_TOKENS
+    full_noise_target_tokens: int = DEFAULT_FULL_NOISE_TARGET_TOKENS
+    model_context_window: int = DEFAULT_MODEL_CONTEXT_WINDOW
+    prompt_safety_margin_tokens: int = DEFAULT_PROMPT_SAFETY_MARGIN_TOKENS
 
 
 def _read_bool(name: str, default: bool) -> bool:
@@ -55,5 +63,29 @@ def load_runtime_config() -> RuntimeConfig:
         num_predict=int(os.getenv("OLLAMA_NUM_PREDICT", str(DEFAULT_NUM_PREDICT))),
         disable_thinking=_read_bool(
             "OLLAMA_DISABLE_THINKING", DEFAULT_DISABLE_THINKING
+        ),
+        moderate_noise_target_tokens=int(
+            os.getenv(
+                "OLLAMA_MODERATE_NOISE_TARGET_TOKENS",
+                str(DEFAULT_MODERATE_NOISE_TARGET_TOKENS),
+            )
+        ),
+        full_noise_target_tokens=int(
+            os.getenv(
+                "OLLAMA_FULL_NOISE_TARGET_TOKENS",
+                str(DEFAULT_FULL_NOISE_TARGET_TOKENS),
+            )
+        ),
+        model_context_window=int(
+            os.getenv(
+                "OLLAMA_MODEL_CONTEXT_WINDOW",
+                str(DEFAULT_MODEL_CONTEXT_WINDOW),
+            )
+        ),
+        prompt_safety_margin_tokens=int(
+            os.getenv(
+                "OLLAMA_PROMPT_SAFETY_MARGIN_TOKENS",
+                str(DEFAULT_PROMPT_SAFETY_MARGIN_TOKENS),
+            )
         ),
     )
