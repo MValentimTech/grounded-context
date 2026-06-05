@@ -59,6 +59,7 @@ def test_variant_registry_matches_current_stage_plus_rag_matrix() -> None:
         "system_structured_semantic_retrieval_hard_chunks",
         "system_structured_semantic_retrieval_sentence_window_neighbors",
         "system_structured_hybrid_retrieval_sentence_window_neighbors",
+        "system_structured_hybrid_semantic_logical_graph_retrieval",
     )
 
 

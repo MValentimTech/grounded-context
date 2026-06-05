@@ -5,11 +5,13 @@ from __future__ import annotations
 import math
 import os
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 from time import perf_counter
 
 from grounded_context.budgeting import build_budgeted_block, pack_ranked_blocks
+from grounded_context.context_schema import ContextRelation, StructuredContextBlock
+from grounded_context.context_structure import get_context_engine, render_structured_blocks
 from grounded_context.prompting import build_titled_block
 from grounded_context.semantic_runtime import (
     build_faiss_index,
@@ -36,6 +38,20 @@ DEFAULT_HYBRID_SEMANTIC_WEIGHT = 0.8
 DEFAULT_HYBRID_LEXICAL_WEIGHT = 0.2
 DEFAULT_BM25_K1 = 1.5
 DEFAULT_BM25_B = 0.75
+DEFAULT_GRAPH_SEED_LIMIT = 4
+DEFAULT_GRAPH_STRONG_EDGE_THRESHOLD = 0.72
+DEFAULT_GRAPH_STRONG_PATH_THRESHOLD = 0.6
+DEFAULT_GRAPH_HOP_DECAY = 0.85
+
+# Edge weighting stays simple on purpose: semantic relevance still leads, but
+# logical relations and entity overlap can lift graph neighbors above raw
+# cosine similarity when the connection is meaningfully grounded.
+GRAPH_SEMANTIC_WEIGHT = 0.45
+GRAPH_RELATION_WEIGHT = 0.45
+GRAPH_ENTITY_WEIGHT = 0.10
+GRAPH_TWO_HOP_RELATIONS = frozenset(
+    {"SUPPORTS", "EVIDENCE_FROM", "CAUSE_FROM", "CONDITION_WITH", "CORROBORATES"}
+)
 
 
 @dataclass(frozen=True)
@@ -50,6 +66,10 @@ class RetrievalConfig:
     hybrid_lexical_weight: float = DEFAULT_HYBRID_LEXICAL_WEIGHT
     bm25_k1: float = DEFAULT_BM25_K1
     bm25_b: float = DEFAULT_BM25_B
+    graph_seed_limit: int = DEFAULT_GRAPH_SEED_LIMIT
+    graph_strong_edge_threshold: float = DEFAULT_GRAPH_STRONG_EDGE_THRESHOLD
+    graph_strong_path_threshold: float = DEFAULT_GRAPH_STRONG_PATH_THRESHOLD
+    graph_hop_decay: float = DEFAULT_GRAPH_HOP_DECAY
 
 
 @dataclass(frozen=True)
@@ -74,6 +94,30 @@ class ScoredChunk:
 
 
 @dataclass(frozen=True)
+class GraphEdge:
+    source_block_id: str
+    target_block_id: str
+    semantic_score: float = 0.0
+    relation_confidence: float = 0.0
+    entity_overlap: float = 0.0
+    relation_labels: tuple[str, ...] = ()
+    strength: float = 0.0
+
+
+@dataclass(frozen=True)
+class GraphRankedBlock:
+    block_id: str
+    final_score: float
+    depth: int
+    parent_block_id: str | None = None
+    semantic_score: float = 0.0
+    relation_score: float = 0.0
+    entity_score: float = 0.0
+    path_strength: float | None = None
+    via_labels: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
 class RetrievedContext:
     context: str
     diagnostics: dict[str, object]
@@ -82,13 +126,19 @@ class RetrievedContext:
 @dataclass(frozen=True)
 class PreparedRetrievalCorpus:
     source_blocks: tuple[SourceTextBlock, ...]
+    source_chunks: tuple[RetrievalChunk, ...]
     sentence_chunks: tuple[RetrievalChunk, ...]
     hard_chunks: tuple[RetrievalChunk, ...]
+    source_embeddings: object
     sentence_embeddings: object
     hard_embeddings: object
+    source_index: object
     sentence_index: object
     hard_index: object
+    source_bm25: "_BM25Scorer"
     sentence_bm25: "_BM25Scorer"
+    graph_blocks: tuple[StructuredContextBlock, ...]
+    graph_edges: dict[str, tuple[GraphEdge, ...]]
     diagnostics: dict[str, object]
     config: RetrievalConfig
 
@@ -139,6 +189,24 @@ def load_retrieval_config() -> RetrievalConfig:
         ),
         bm25_k1=float(os.getenv("RETRIEVAL_BM25_K1", str(DEFAULT_BM25_K1))),
         bm25_b=float(os.getenv("RETRIEVAL_BM25_B", str(DEFAULT_BM25_B))),
+        graph_seed_limit=int(
+            os.getenv("RETRIEVAL_GRAPH_SEED_LIMIT", str(DEFAULT_GRAPH_SEED_LIMIT))
+        ),
+        graph_strong_edge_threshold=float(
+            os.getenv(
+                "RETRIEVAL_GRAPH_STRONG_EDGE_THRESHOLD",
+                str(DEFAULT_GRAPH_STRONG_EDGE_THRESHOLD),
+            )
+        ),
+        graph_strong_path_threshold=float(
+            os.getenv(
+                "RETRIEVAL_GRAPH_STRONG_PATH_THRESHOLD",
+                str(DEFAULT_GRAPH_STRONG_PATH_THRESHOLD),
+            )
+        ),
+        graph_hop_decay=float(
+            os.getenv("RETRIEVAL_GRAPH_HOP_DECAY", str(DEFAULT_GRAPH_HOP_DECAY))
+        ),
     )
 
 
@@ -146,6 +214,7 @@ def load_retrieval_config() -> RetrievalConfig:
 def prepare_retrieval_corpus(
     source_material: str | tuple[SourceTextBlock, ...],
     config: RetrievalConfig | None = None,
+    include_graph: bool = False,
 ) -> PreparedRetrievalCorpus:
     """Build reusable retrieval artifacts for one local or global corpus."""
 
@@ -161,6 +230,7 @@ def prepare_retrieval_corpus(
         context_scope = "global"
 
     chunk_start = perf_counter()
+    source_chunks = _build_source_chunks(source_blocks)
     sentence_chunks = _build_sentence_chunks(source_blocks)
     hard_chunks = _build_hard_chunks(
         source_blocks,
@@ -170,6 +240,10 @@ def prepare_retrieval_corpus(
     timings["chunking"] = perf_counter() - chunk_start
 
     embedding_start = perf_counter()
+    source_embeddings = _encode_texts(
+        [chunk.text for chunk in source_chunks],
+        model_name=config.embedding_model,
+    )
     sentence_embeddings = _encode_texts(
         [chunk.text for chunk in sentence_chunks],
         model_name=config.embedding_model,
@@ -181,17 +255,31 @@ def prepare_retrieval_corpus(
     timings["embedding"] = perf_counter() - embedding_start
 
     index_start = perf_counter()
+    source_index = build_faiss_index(source_embeddings) if len(source_chunks) else None
     sentence_index = build_faiss_index(sentence_embeddings) if len(sentence_chunks) else None
     hard_index = build_faiss_index(hard_embeddings) if len(hard_chunks) else None
     timings["index_build"] = perf_counter() - index_start
 
     lexical_start = perf_counter()
+    source_bm25 = _BM25Scorer(
+        [lexical_tokens(chunk.text) for chunk in source_chunks],
+        k1=config.bm25_k1,
+        b=config.bm25_b,
+    )
     sentence_bm25 = _BM25Scorer(
         [lexical_tokens(chunk.text) for chunk in sentence_chunks],
         k1=config.bm25_k1,
         b=config.bm25_b,
     )
     timings["lexical_index"] = perf_counter() - lexical_start
+
+    graph_blocks: tuple[StructuredContextBlock, ...] = ()
+    graph_edges: dict[str, tuple[GraphEdge, ...]] = {}
+    if include_graph and source_chunks:
+        graph_start = perf_counter()
+        graph_blocks, graph_edges = _build_graph_artifacts(source_chunks)
+        timings["graph_build"] = perf_counter() - graph_start
+
     timings["total"] = perf_counter() - build_start
 
     model = load_sentence_transformer(config.embedding_model)
@@ -203,22 +291,31 @@ def prepare_retrieval_corpus(
         },
         "counts": {
             "source_blocks": len(source_blocks),
+            "source_chunks": len(source_chunks),
             "sentence_chunks": len(sentence_chunks),
             "hard_chunks": len(hard_chunks),
+            "graph_blocks": len(graph_blocks),
         },
         "context_scope": context_scope,
+        "graph_enabled": include_graph,
         "timings_s": timings,
     }
 
     return PreparedRetrievalCorpus(
         source_blocks=source_blocks,
+        source_chunks=source_chunks,
         sentence_chunks=sentence_chunks,
         hard_chunks=hard_chunks,
+        source_embeddings=source_embeddings,
         sentence_embeddings=sentence_embeddings,
         hard_embeddings=hard_embeddings,
+        source_index=source_index,
         sentence_index=sentence_index,
         hard_index=hard_index,
+        source_bm25=source_bm25,
         sentence_bm25=sentence_bm25,
+        graph_blocks=graph_blocks,
+        graph_edges=graph_edges,
         diagnostics=diagnostics,
         config=config,
     )
@@ -409,6 +506,118 @@ def retrieve_hybrid_sentence_neighbors(
     )
 
 
+def retrieve_hybrid_semantic_logical_graph(
+    question: str,
+    corpus: PreparedRetrievalCorpus,
+    *,
+    context_budget_tokens: int | None = None,
+) -> RetrievedContext:
+    """Run the authoral graph retrieval over globally structured source blocks."""
+
+    if not corpus.graph_blocks or not corpus.graph_edges:
+        raise ValueError(
+            "This retrieval variant requires graph-enabled prepared retrieval resources."
+        )
+
+    timings: dict[str, float] = {}
+    query_start = perf_counter()
+    query_embedding = _encode_query(question, model_name=corpus.config.embedding_model)
+    timings["query_embedding"] = perf_counter() - query_start
+
+    semantic_start = perf_counter()
+    semantic_candidates = _semantic_rank(
+        query_embedding=query_embedding,
+        index=corpus.source_index,
+        chunks=corpus.source_chunks,
+        limit=min(corpus.config.hybrid_candidate_pool, len(corpus.source_chunks)),
+    )
+    timings["semantic_search"] = perf_counter() - semantic_start
+
+    lexical_start = perf_counter()
+    lexical_scores = corpus.source_bm25.score(question)
+    lexical_candidates = _top_lexical_candidates(
+        corpus.source_chunks,
+        lexical_scores,
+        limit=min(corpus.config.hybrid_candidate_pool, len(corpus.source_chunks)),
+    )
+    timings["lexical_search"] = perf_counter() - lexical_start
+
+    rerank_start = perf_counter()
+    merged_candidates = _merge_hybrid_candidates(
+        semantic_candidates,
+        lexical_candidates,
+        semantic_weight=corpus.config.hybrid_semantic_weight,
+        lexical_weight=corpus.config.hybrid_lexical_weight,
+    )
+    seed_candidates = merged_candidates[: corpus.config.graph_seed_limit]
+    timings["seed_rerank"] = perf_counter() - rerank_start
+
+    graph_start = perf_counter()
+    ranked_blocks, graph_diagnostics = _expand_graph_candidates(
+        seed_candidates=seed_candidates,
+        corpus=corpus,
+    )
+    timings["graph_expansion"] = perf_counter() - graph_start
+
+    packing_start = perf_counter()
+    packed_blocks = _pack_graph_blocks(
+        ranked_blocks,
+        corpus=corpus,
+        budget_tokens=context_budget_tokens,
+    )
+    timings["packing"] = perf_counter() - packing_start
+
+    render_start = perf_counter()
+    rendered = _render_graph_blocks(packed_blocks, corpus=corpus)
+    timings["render"] = perf_counter() - render_start
+    timings["total"] = sum(timings.values())
+
+    return RetrievedContext(
+        context=rendered,
+        diagnostics={
+            "method": "hybrid_semantic_logical_graph_retrieval",
+            "runtime": corpus.diagnostics["runtime"],
+            "counts": {
+                **corpus.diagnostics["counts"],
+                "seed_count": len(seed_candidates),
+                "selected_blocks": len(packed_blocks),
+                "graph_edge_count": sum(len(edges) for edges in corpus.graph_edges.values()),
+            },
+            "seed_block_ids": [item.chunk.chunk_id for item in seed_candidates],
+            "selected_block_ids": [item.block_id for item in packed_blocks],
+            "selected_depths": {item.block_id: item.depth for item in packed_blocks},
+            "context_budget_tokens": context_budget_tokens,
+            "graph_prepare": {
+                "graph_enabled": corpus.diagnostics.get("graph_enabled", False),
+                "graph_block_count": len(corpus.graph_blocks),
+            },
+            "graph_expansion": graph_diagnostics,
+            "timings_s": timings,
+        },
+    )
+
+
+def _build_source_chunks(
+    source_blocks: tuple[SourceTextBlock, ...],
+) -> tuple[RetrievalChunk, ...]:
+    chunks: list[RetrievalChunk] = []
+    for source_index, source_block in enumerate(source_blocks, start=1):
+        chunks.append(
+            RetrievalChunk(
+                chunk_id=f"P{source_index:03d}",
+                source_index=source_index - 1,
+                source_title=_render_graph_source_title(source_block),
+                text=source_block.text,
+                token_count=approximate_token_count(source_block.text),
+                sentence_start=0,
+                sentence_end=0,
+                case_id=source_block.case_id,
+                source_id=source_block.source_id,
+            )
+        )
+    return tuple(chunks)
+
+
 def _build_sentence_chunks(
     source_blocks: tuple[SourceTextBlock, ...],
 ) -> tuple[RetrievalChunk, ...]:
@@ -500,6 +709,23 @@ def _encode_texts(texts: list[str], *, model_name: str):
     return embeddings.astype("float32")
 
 
+def _build_graph_artifacts(
+    source_chunks: tuple[RetrievalChunk, ...],
+) -> tuple[tuple[StructuredContextBlock, ...], dict[str, tuple[GraphEdge, ...]]]:
+    engine = get_context_engine()
+    annotated_blocks = engine.annotator.annotate_many(
+        (chunk.chunk_id, chunk.source_title, chunk.text) for chunk in source_chunks
+    )
+    neighbors = engine.neighbor_finder.find_neighbors(annotated_blocks)
+    relations = engine.relation_extractor.infer_relations(annotated_blocks, neighbors)
+    graph_blocks = tuple(
+        replace(block, relations=relations.get(block.block_id, ()))
+        for block in annotated_blocks
+    )
+    graph_edges = _build_graph_edges(graph_blocks, neighbors)
+    return graph_blocks, graph_edges
+
+
 def _encode_query(question: str, *, model_name: str):
     model = load_sentence_transformer(model_name)
     if hasattr(model, "encode_query"):
@@ -517,6 +743,303 @@ def _encode_query(question: str, *, model_name: str):
             convert_to_numpy=True,
         )
     return embedding.astype("float32")
+
+
+def _build_graph_edges(
+    graph_blocks: tuple[StructuredContextBlock, ...],
+    neighbors,
+) -> dict[str, tuple[GraphEdge, ...]]:
+    block_map = {block.block_id: block for block in graph_blocks}
+    edges: dict[str, tuple[GraphEdge, ...]] = {}
+
+    for block in graph_blocks:
+        relation_map = _group_relations_by_target(block.relations)
+        candidate_targets = {
+            candidate.target_block_id for candidate in neighbors.get(block.block_id, ())
+        } | set(relation_map)
+        block_edges: list[GraphEdge] = []
+        for target_block_id in candidate_targets:
+            semantic_score = _neighbor_score(
+                neighbors.get(block.block_id, ()),
+                target_block_id,
+            )
+            relation_items = relation_map.get(target_block_id, ())
+            relation_confidence = max(
+                (relation.confidence or 0.0) for relation in relation_items
+            ) if relation_items else 0.0
+            relation_labels = tuple(
+                sorted({relation.label for relation in relation_items})
+            )
+            entity_overlap = _entity_overlap_score(
+                block,
+                block_map[target_block_id],
+            )
+            strength = _compute_graph_edge_strength(
+                semantic_score=semantic_score,
+                relation_confidence=relation_confidence,
+                entity_overlap=entity_overlap,
+            )
+            block_edges.append(
+                GraphEdge(
+                    source_block_id=block.block_id,
+                    target_block_id=target_block_id,
+                    semantic_score=semantic_score,
+                    relation_confidence=relation_confidence,
+                    entity_overlap=entity_overlap,
+                    relation_labels=relation_labels,
+                    strength=strength,
+                )
+            )
+
+        edges[block.block_id] = tuple(
+            sorted(block_edges, key=lambda edge: edge.strength, reverse=True)
+        )
+
+    return edges
+
+
+def _expand_graph_candidates(
+    *,
+    seed_candidates: list[ScoredChunk],
+    corpus: PreparedRetrievalCorpus,
+) -> tuple[list[GraphRankedBlock], dict[str, object]]:
+    ranked_by_id: dict[str, GraphRankedBlock] = {}
+    first_hop_ids: set[str] = set()
+    second_hop_ids: set[str] = set()
+    graph_edges = corpus.graph_edges
+
+    for seed in seed_candidates:
+        ranked_by_id[seed.chunk.chunk_id] = GraphRankedBlock(
+            block_id=seed.chunk.chunk_id,
+            final_score=seed.final_score,
+            depth=0,
+            semantic_score=seed.semantic_score,
+            relation_score=0.0,
+            entity_score=0.0,
+        )
+
+    for seed in seed_candidates:
+        seed_id = seed.chunk.chunk_id
+        seed_record = ranked_by_id[seed_id]
+        for edge in graph_edges.get(seed_id, ()):
+            candidate = GraphRankedBlock(
+                block_id=edge.target_block_id,
+                final_score=_score_graph_hop(
+                    parent_score=seed_record.final_score,
+                    edge=edge,
+                    depth=1,
+                    hop_decay=corpus.config.graph_hop_decay,
+                ),
+                depth=1,
+                parent_block_id=seed_id,
+                semantic_score=edge.semantic_score,
+                relation_score=edge.relation_confidence,
+                entity_score=edge.entity_overlap,
+                path_strength=edge.strength,
+                via_labels=edge.relation_labels,
+            )
+            if _should_keep_graph_candidate(candidate, ranked_by_id):
+                ranked_by_id[candidate.block_id] = candidate
+                first_hop_ids.add(candidate.block_id)
+
+    for first_hop_id in tuple(first_hop_ids):
+        first_hop = ranked_by_id.get(first_hop_id)
+        if first_hop is None or first_hop.path_strength is None:
+            continue
+        if not _allows_second_hop_from_first(first_hop, corpus.config):
+            continue
+
+        for edge in graph_edges.get(first_hop_id, ()):
+            if edge.target_block_id in ranked_by_id:
+                continue
+            path_strength = min(first_hop.path_strength, edge.strength)
+            if not _allows_second_hop_edge(
+                edge,
+                path_strength=path_strength,
+                config=corpus.config,
+            ):
+                continue
+            candidate = GraphRankedBlock(
+                block_id=edge.target_block_id,
+                final_score=_score_graph_hop(
+                    parent_score=first_hop.final_score,
+                    edge=edge,
+                    depth=2,
+                    hop_decay=corpus.config.graph_hop_decay,
+                ),
+                depth=2,
+                parent_block_id=first_hop_id,
+                semantic_score=edge.semantic_score,
+                relation_score=edge.relation_confidence,
+                entity_score=edge.entity_overlap,
+                path_strength=path_strength,
+                via_labels=edge.relation_labels,
+            )
+            if _should_keep_graph_candidate(candidate, ranked_by_id):
+                ranked_by_id[candidate.block_id] = candidate
+                second_hop_ids.add(candidate.block_id)
+
+    ranked = sorted(
+        ranked_by_id.values(),
+        key=lambda item: (item.final_score, -item.depth),
+        reverse=True,
+    )
+    diagnostics = {
+        "first_hop_count": len(first_hop_ids),
+        "second_hop_count": len(second_hop_ids),
+        "first_hop_ids": sorted(first_hop_ids),
+        "second_hop_ids": sorted(second_hop_ids),
+    }
+    return ranked, diagnostics
+
+
+def _pack_graph_blocks(
+    ranked_blocks: list[GraphRankedBlock],
+    *,
+    corpus: PreparedRetrievalCorpus,
+    budget_tokens: int | None,
+) -> list[GraphRankedBlock]:
+    block_map = {block.block_id: block for block in corpus.graph_blocks}
+    ranked_budgeted_blocks = [
+        build_budgeted_block(
+            block_id=item.block_id,
+            text=block_map[item.block_id].text,
+            rendered_text=render_structured_blocks((block_map[item.block_id],)),
+            metadata={
+                "final_score": item.final_score,
+                "depth": item.depth,
+            },
+        )
+        for item in ranked_blocks
+        if item.block_id in block_map
+    ]
+    selected_ids = {
+        block.block_id
+        for block in pack_ranked_blocks(
+            ranked_budgeted_blocks,
+            budget_tokens=budget_tokens,
+        )
+    }
+    return [item for item in ranked_blocks if item.block_id in selected_ids]
+
+
+def _render_graph_blocks(
+    ranked_blocks: list[GraphRankedBlock],
+    *,
+    corpus: PreparedRetrievalCorpus,
+) -> str:
+    if not ranked_blocks:
+        return ""
+
+    selected_ids = {item.block_id for item in ranked_blocks}
+    block_map = {block.block_id: block for block in corpus.graph_blocks}
+    ordered_blocks = tuple(
+        _prefix_graph_block_title(block_map[item.block_id], rank=rank)
+        for rank, item in enumerate(ranked_blocks, start=1)
+        if item.block_id in block_map
+    )
+    return render_structured_blocks(
+        ordered_blocks,
+        visible_block_ids=selected_ids,
+    )
+
+
+def _prefix_graph_block_title(
+    block: StructuredContextBlock,
+    *,
+    rank: int,
+) -> StructuredContextBlock:
+    return replace(block, title=f"Retrieved Graph Context R{rank:02d} | {block.title}")
+
+
+def _group_relations_by_target(
+    relations: tuple[ContextRelation, ...],
+) -> dict[str, tuple[ContextRelation, ...]]:
+    grouped: dict[str, list[ContextRelation]] = {}
+    for relation in relations:
+        grouped.setdefault(relation.target_block_id, []).append(relation)
+    return {key: tuple(value) for key, value in grouped.items()}
+
+
+def _neighbor_score(neighbors, target_block_id: str) -> float:
+    for neighbor in neighbors:
+        if neighbor.target_block_id == target_block_id:
+            return float(neighbor.score)
+    return 0.0
+
+
+def _entity_overlap_score(
+    source_block: StructuredContextBlock,
+    target_block: StructuredContextBlock,
+) -> float:
+    source_entities = {entity.text.strip().lower() for entity in source_block.entities if entity.text.strip()}
+    target_entities = {entity.text.strip().lower() for entity in target_block.entities if entity.text.strip()}
+    if not source_entities or not target_entities:
+        return 0.0
+    overlap = source_entities & target_entities
+    if not overlap:
+        return 0.0
+    union = source_entities | target_entities
+    return len(overlap) / len(union)
+
+
+def _compute_graph_edge_strength(
+    *,
+    semantic_score: float,
+    relation_confidence: float,
+    entity_overlap: float,
+) -> float:
+    return (
+        GRAPH_SEMANTIC_WEIGHT * semantic_score
+        + GRAPH_RELATION_WEIGHT * relation_confidence
+        + GRAPH_ENTITY_WEIGHT * entity_overlap
+    )
+
+
+def _score_graph_hop(
+    *,
+    parent_score: float,
+    edge: GraphEdge,
+    depth: int,
+    hop_decay: float,
+) -> float:
+    depth_penalty = hop_decay ** depth
+    return ((parent_score + edge.strength) / 2.0) * depth_penalty
+
+
+def _should_keep_graph_candidate(
+    candidate: GraphRankedBlock,
+    ranked_by_id: dict[str, GraphRankedBlock],
+) -> bool:
+    current = ranked_by_id.get(candidate.block_id)
+    if current is None:
+        return True
+    return candidate.final_score > current.final_score
+
+
+def _allows_second_hop_from_first(
+    candidate: GraphRankedBlock,
+    config: RetrievalConfig,
+) -> bool:
+    if candidate.path_strength is None:
+        return False
+    if candidate.path_strength >= config.graph_strong_edge_threshold:
+        return True
+    return any(label in GRAPH_TWO_HOP_RELATIONS for label in candidate.via_labels)
+
+
+def _allows_second_hop_edge(
+    edge: GraphEdge,
+    *,
+    path_strength: float,
+    config: RetrievalConfig,
+) -> bool:
+    if path_strength >= config.graph_strong_path_threshold:
+        return True
+    return (
+        edge.relation_confidence >= config.graph_strong_edge_threshold
+        and any(label in GRAPH_TWO_HOP_RELATIONS for label in edge.relation_labels)
+    )
 
 
 def _semantic_rank(
@@ -750,6 +1273,15 @@ def _render_retrieved_title(rank: int, chunk: RetrievalChunk) -> str:
         title = f"{title} | case: {chunk.case_id}"
     if chunk.source_id:
         title = f"{title} | source_id: {chunk.source_id}"
+    return title
+
+
+def _render_graph_source_title(source_block: SourceTextBlock) -> str:
+    title = source_block.title
+    if source_block.case_id:
+        title = f"{title} | case: {source_block.case_id}"
+    if source_block.source_id:
+        title = f"{title} | source_id: {source_block.source_id}"
     return title
 
 

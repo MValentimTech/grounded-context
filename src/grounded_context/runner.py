@@ -16,6 +16,7 @@ from grounded_context.prompt_variants import (
     build_variant_payload,
     is_retrieval_variant,
     list_prompt_variants,
+    requires_graph_retrieval,
 )
 from grounded_context.prompting import PromptInput
 from grounded_context.retrieval import load_retrieval_config, prepare_retrieval_corpus
@@ -263,7 +264,14 @@ def _prepare_global_retrieval_corpus(
                 )
             )
 
-    return prepare_retrieval_corpus(tuple(global_blocks), retrieval_config)
+    include_graph = any(
+        requires_graph_retrieval(prompt_name) for prompt_name in prompt_names
+    )
+    return prepare_retrieval_corpus(
+        tuple(global_blocks),
+        retrieval_config,
+        include_graph=include_graph,
+    )
 
 
 def _resolve_model_context_window(*, client: OllamaClient, config: RuntimeConfig) -> int:

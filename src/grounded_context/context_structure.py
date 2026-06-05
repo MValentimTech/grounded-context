@@ -431,6 +431,31 @@ def summarize_context_window_with_diagnostics(
     )
 
 
+def render_structured_blocks(
+    blocks: Iterable[StructuredContextBlock],
+    *,
+    visible_block_ids: set[str] | None = None,
+) -> str:
+    """Render pre-annotated blocks while optionally filtering visible relation targets."""
+
+    prepared_blocks: list[StructuredContextBlock] = []
+    for block in blocks:
+        if visible_block_ids is None:
+            prepared_blocks.append(block)
+            continue
+        prepared_blocks.append(
+            replace(
+                block,
+                relations=tuple(
+                    relation
+                    for relation in block.relations
+                    if relation.internal_only or relation.target_block_id in visible_block_ids
+                ),
+            )
+        )
+    return "\n\n".join(_render_block(block) for block in prepared_blocks)
+
+
 @lru_cache(maxsize=1)
 def get_context_engine() -> StructuredContextEngine:
     config = load_structuring_config()

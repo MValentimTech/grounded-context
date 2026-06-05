@@ -25,6 +25,7 @@ from grounded_context.text_blocks import (
 from grounded_context.context_distractors import ContextSource, build_distractor_context
 from grounded_context.retrieval import (
     PreparedRetrievalCorpus,
+    retrieve_hybrid_semantic_logical_graph,
     retrieve_hybrid_sentence_neighbors,
     retrieve_semantic_hard_chunks,
     retrieve_semantic_sentence_neighbors,
@@ -58,6 +59,7 @@ VARIANT_NAMES = (
     "system_structured_semantic_retrieval_hard_chunks",
     "system_structured_semantic_retrieval_sentence_window_neighbors",
     "system_structured_hybrid_retrieval_sentence_window_neighbors",
+    "system_structured_hybrid_semantic_logical_graph_retrieval",
 )
 
 
@@ -108,6 +110,13 @@ def list_prompt_variants() -> tuple[str, ...]:
 
 def is_retrieval_variant(variant_name: str) -> bool:
     return variant_name in _RETRIEVAL_CONFIGS
+
+
+def requires_graph_retrieval(variant_name: str) -> bool:
+    spec = _RETRIEVAL_CONFIGS.get(variant_name)
+    if spec is None:
+        return False
+    return spec.retrieval_method == "hybrid_semantic_logical_graph_retrieval"
 
 
 def build_variant_messages(
@@ -490,6 +499,12 @@ def _run_retrieval_variant(
             corpus,
             context_budget_tokens=context_budget_tokens,
         )
+    if method == "hybrid_semantic_logical_graph_retrieval":
+        return retrieve_hybrid_semantic_logical_graph(
+            question,
+            corpus,
+            context_budget_tokens=context_budget_tokens,
+        )
     raise ValueError(f"Unknown retrieval method: {method}")
 
 
@@ -713,5 +728,8 @@ _RETRIEVAL_CONFIGS = {
     ),
     "system_structured_hybrid_retrieval_sentence_window_neighbors": RetrievalVariantSpec(
         retrieval_method="hybrid_sentence_window_neighbors"
+    ),
+    "system_structured_hybrid_semantic_logical_graph_retrieval": RetrievalVariantSpec(
+        retrieval_method="hybrid_semantic_logical_graph_retrieval"
     ),
 }

@@ -160,6 +160,10 @@ The runtime uses environment variables for the local model setup:
 - `RETRIEVAL_HYBRID_LEXICAL_WEIGHT`
 - `RETRIEVAL_BM25_K1`
 - `RETRIEVAL_BM25_B`
+- `RETRIEVAL_GRAPH_SEED_LIMIT`
+- `RETRIEVAL_GRAPH_STRONG_EDGE_THRESHOLD`
+- `RETRIEVAL_GRAPH_STRONG_PATH_THRESHOLD`
+- `RETRIEVAL_GRAPH_HOP_DECAY`
 
 Defaults are defined in the package and are meant for local experimentation.
 
@@ -206,6 +210,7 @@ The current comparison block includes:
 - `system_structured_semantic_retrieval_hard_chunks`
 - `system_structured_semantic_retrieval_sentence_window_neighbors`
 - `system_structured_hybrid_retrieval_sentence_window_neighbors`
+- `system_structured_hybrid_semantic_logical_graph_retrieval`
 
 ## Tests
 
