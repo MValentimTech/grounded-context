@@ -1,7 +1,7 @@
-import json
+﻿import json
 
-from grounded_context.ragtruth import build_ragtruth_qa_cases
-from grounded_context.runner import load_prompt_cases
+from grounded_context.datasets.ragtruth import build_ragtruth_qa_cases
+from grounded_context.pipeline.io import load_prompt_cases
 
 
 def test_build_ragtruth_qa_cases_from_small_sample(tmp_path) -> None:
@@ -105,3 +105,5 @@ def test_load_prompt_cases_preserves_optional_benchmark_metadata(tmp_path) -> No
     assert cases[0].source == "MARCO"
     assert cases[0].source_id == "100"
     assert cases[0].metadata == {"split": "test"}
+
+

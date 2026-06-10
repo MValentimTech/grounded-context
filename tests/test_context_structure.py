@@ -1,4 +1,4 @@
-from grounded_context.context_structure import (
+﻿from grounded_context.context.structure import (
     ContextAnchor,
     ContextEntity,
     ContextRelation,
@@ -105,3 +105,4 @@ def test_summarize_context_window_keeps_highest_ranked_blocks_in_original_order(
 
     assert "First block carries the main evidence." in summarized
     assert "Second block is secondary." not in summarized
+

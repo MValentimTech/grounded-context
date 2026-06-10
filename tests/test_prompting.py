@@ -1,4 +1,4 @@
-from grounded_context.prompting import (
+﻿from grounded_context.prompts.base import (
     PromptInput,
     build_chat_messages,
     build_system_message,
@@ -45,3 +45,4 @@ def test_chat_messages_can_append_no_think_suffix() -> None:
     )
 
     assert messages[-1]["content"].endswith("/no_think")
+

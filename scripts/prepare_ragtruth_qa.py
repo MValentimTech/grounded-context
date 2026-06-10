@@ -1,11 +1,11 @@
-"""Prepare a small QA subset from the official RAGTruth benchmark."""
+﻿"""Prepare a small QA subset from the official RAGTruth benchmark."""
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
 
-from grounded_context.ragtruth import (
+from grounded_context.datasets.ragtruth import (
     build_ragtruth_qa_cases,
     download_ragtruth_files,
     write_benchmark_cases_jsonl,
@@ -61,3 +61,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

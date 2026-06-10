@@ -1,15 +1,15 @@
-from types import SimpleNamespace
+﻿from types import SimpleNamespace
 
-import grounded_context.context_summary as context_summary
-import grounded_context.prompt_variants as prompt_variants
-from grounded_context.context_distractors import ContextSource
-from grounded_context.prompt_variants import (
+import grounded_context.prompts.variants as prompt_variants
+from grounded_context.context.distractors import ContextSource
+from grounded_context.prompts.variants import (
     VariantResources,
     build_variant_messages,
     build_variant_payload,
+    get_instruction_profile,
     list_prompt_variants,
 )
-from grounded_context.prompting import PromptInput, build_system_message
+from grounded_context.prompts.base import PromptInput, build_system_message
 
 
 def _distractor_resources() -> VariantResources:
@@ -37,6 +37,7 @@ def _distractor_resources() -> VariantResources:
 def test_variant_registry_matches_current_stage_plus_rag_matrix() -> None:
     variants = list_prompt_variants()
 
+    assert len(variants) == 28
     assert variants == (
         "base_no_system",
         "base_no_system_no_context",
@@ -52,10 +53,16 @@ def test_variant_registry_matches_current_stage_plus_rag_matrix() -> None:
         "system_structured_full_duplication",
         "system_structured_moderate_distractors_context_on_mid",
         "system_structured_full_distractors_context_on_mid",
+        "system_structured_full_distractors_context_on_top",
+        "system_structured_full_distractors_context_on_bottom",
         "system_structured_full_distractors_context_on_top_and_mid",
+        "system_structured_full_distractors_context_on_mid_and_bottom",
         "system_structured_full_distractors_context_structured_on_mid",
+        "system_structured_full_distractors_context_structured_on_top",
+        "system_structured_full_distractors_context_structured_on_bottom",
         "system_structured_full_distractors_context_structured_on_top_and_mid",
-        "system_structured_full_distractors_context_on_mid_window_structured_summarized",
+        "system_structured_full_distractors_context_structured_on_mid_and_bottom",
+        "system_structured_full_distractors_context_structured_summarized",
         "system_structured_semantic_retrieval_hard_chunks",
         "system_structured_semantic_retrieval_sentence_window_neighbors",
         "system_structured_hybrid_retrieval_sentence_window_neighbors",
@@ -149,6 +156,21 @@ def test_system_structured_reiterated_on_bottom_user_places_rules_after_question
     assert question_index < rules_index
 
 
+def test_instruction_profile_tracks_rule_locations_and_repetitions() -> None:
+    duplicated = get_instruction_profile("system_structured_system_duplication")
+    partial = get_instruction_profile("system_structured_partial_reiterated_on_bottom_user")
+
+    assert duplicated["system"]["repeat_count"] == 2
+    assert partial["system"]["repeat_count"] == 1
+    assert "after_question" in partial
+    assert {
+        rule["rule_id"] for rule in partial["after_question"]["rules"]
+    } == {
+        "do_not_invent_when_context_available",
+        "abstain_if_insufficient_context",
+    }
+
+
 def test_system_structured_duplication_variants_repeat_expected_blocks() -> None:
     system_messages = build_variant_messages(
         "system_structured_system_duplication",
@@ -222,6 +244,58 @@ def test_full_distractors_context_on_top_and_mid_duplicates_context_in_both_posi
     assert top_index < prefix_index < middle_index
 
 
+def test_full_distractors_context_on_top_places_useful_context_before_distractors() -> None:
+    messages = build_variant_messages(
+        "system_structured_full_distractors_context_on_top",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=_distractor_resources(),
+    )
+
+    content = messages[1]["content"]
+    top_index = content.index("Relevant Context (Top)")
+    suffix_index = content.index("Distractor Context (Suffix)")
+
+    assert top_index < suffix_index
+
+
+def test_full_distractors_context_on_bottom_places_useful_context_after_distractors() -> None:
+    messages = build_variant_messages(
+        "system_structured_full_distractors_context_on_bottom",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=_distractor_resources(),
+    )
+
+    content = messages[1]["content"]
+    prefix_index = content.index("Distractor Context (Prefix)")
+    bottom_index = content.index("Relevant Context (Bottom)")
+
+    assert prefix_index < bottom_index
+
+
+def test_full_distractors_context_on_mid_and_bottom_places_context_in_two_late_positions() -> None:
+    resources = VariantResources(
+        **{
+            **_distractor_resources().__dict__,
+            "full_noise_target_tokens": 160,
+        }
+    )
+    messages = build_variant_messages(
+        "system_structured_full_distractors_context_on_mid_and_bottom",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=resources,
+    )
+
+    content = messages[1]["content"]
+    prefix_index = content.index("Distractor Context (Prefix)")
+    middle_index = content.index("Relevant Context (Middle)")
+    bottom_index = content.index("Relevant Context (Bottom)")
+
+    assert prefix_index < middle_index < bottom_index
+    if "Distractor Context (Bridge)" in content:
+        bridge_index = content.index("Distractor Context (Bridge)")
+        assert middle_index < bridge_index < bottom_index
+
+
 def test_full_distractors_context_structured_variants_use_structured_context(
     monkeypatch,
 ) -> None:
@@ -239,36 +313,54 @@ def test_full_distractors_context_structured_variants_use_structured_context(
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
         resources=_distractor_resources(),
     )
-    top_mid_messages = build_variant_messages(
+    top_and_mid_messages = build_variant_messages(
         "system_structured_full_distractors_context_structured_on_top_and_mid",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=_distractor_resources(),
+    )
+    top_messages = build_variant_messages(
+        "system_structured_full_distractors_context_structured_on_top",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=_distractor_resources(),
+    )
+    bottom_messages = build_variant_messages(
+        "system_structured_full_distractors_context_structured_on_bottom",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=_distractor_resources(),
+    )
+    mid_bottom_messages = build_variant_messages(
+        "system_structured_full_distractors_context_structured_on_mid_and_bottom",
         PromptInput(question="What is the goal?", context="passage 1: Useful context."),
         resources=_distractor_resources(),
     )
 
     assert "[NEGATION] Structured useful context." in mid_messages[1]["content"]
-    assert top_mid_messages[1]["content"].count("[NEGATION] Structured useful context.") == 2
+    assert "[NEGATION] Structured useful context." in top_messages[1]["content"]
+    assert "[NEGATION] Structured useful context." in bottom_messages[1]["content"]
+    assert (
+        top_and_mid_messages[1]["content"].count(
+            "[NEGATION] Structured useful context."
+        )
+        == 2
+    )
+    assert mid_bottom_messages[1]["content"].count("[NEGATION] Structured useful context.") == 2
 
 
-def test_full_distractors_context_on_mid_window_structured_summarized_uses_summary_layer(
-    monkeypatch,
-) -> None:
-    monkeypatch.setattr(
-        context_summary,
-        "structured_summarize_context_window_with_diagnostics",
-        lambda context, target_tokens: (
-            "Summarized window content.",
-            {"timings_s": {"total": 0.01}},
+def test_full_distractors_context_structured_summarized_uses_global_summary_resource() -> None:
+    messages = build_variant_messages(
+        "system_structured_full_distractors_context_structured_summarized",
+        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
+        resources=VariantResources(
+            **{
+                **_distractor_resources().__dict__,
+                "global_structured_distractor_summary": "Block B01 | source: passage 1\n--------------------------------\nSummarized distractor pool.",
+            }
         ),
     )
 
-    messages = build_variant_messages(
-        "system_structured_full_distractors_context_on_mid_window_structured_summarized",
-        PromptInput(question="What is the goal?", context="passage 1: Useful context."),
-        resources=_distractor_resources(),
-    )
-
-    assert "Summarized window content." in messages[1]["content"]
-    assert "Distractor Context" not in messages[1]["content"]
+    assert "Global Structured Distractor Summary" in messages[1]["content"]
+    assert "Summarized distractor pool." in messages[1]["content"]
+    assert "Relevant Structured Context" in messages[1]["content"]
 
 
 def test_retrieval_variants_use_prepared_retrieved_context(monkeypatch) -> None:
@@ -296,3 +388,6 @@ def test_retrieval_variants_use_prepared_retrieved_context(monkeypatch) -> None:
 
     assert "Recovered answer span." in payload.messages[1]["content"]
     assert payload.diagnostics["retrieval"]["method"] == "semantic_hard_chunks"
+
+
+

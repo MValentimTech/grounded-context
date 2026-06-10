@@ -1,12 +1,12 @@
-from types import SimpleNamespace
+﻿from types import SimpleNamespace
 
-from grounded_context.context_schema import (
+from grounded_context.context.schema import (
     ContextAnchor,
     ContextEntity,
     ContextRelation,
     StructuredContextBlock,
 )
-from grounded_context.retrieval import (
+from grounded_context.context.retrieval import (
     GraphEdge,
     RetrievalChunk,
     RetrievalConfig,
@@ -20,7 +20,7 @@ from grounded_context.retrieval import (
     _pack_ranked_chunks,
     retrieve_hybrid_semantic_logical_graph,
 )
-from grounded_context.text_blocks import SourceTextBlock
+from grounded_context.context.text_blocks import SourceTextBlock
 
 
 def test_build_sentence_chunks_preserves_source_titles() -> None:
@@ -300,11 +300,11 @@ def test_retrieve_hybrid_semantic_logical_graph_renders_structured_blocks(monkey
     )
 
     monkeypatch.setattr(
-        "grounded_context.retrieval._encode_query",
+        "grounded_context.context.retrieval._encode_query",
         lambda question, model_name: object(),
     )
     monkeypatch.setattr(
-        "grounded_context.retrieval._semantic_rank",
+        "grounded_context.context.retrieval._semantic_rank",
         lambda query_embedding, index, chunks, limit: [
             ScoredChunk(chunk=source_chunks[0], semantic_score=0.9, final_score=0.9),
             ScoredChunk(chunk=source_chunks[1], semantic_score=0.7, final_score=0.7),
@@ -321,3 +321,4 @@ def test_retrieve_hybrid_semantic_logical_graph_renders_structured_blocks(monkey
     assert "Retrieved Graph Context R01" in retrieved.context
     assert "SUPPORTS->P002" in retrieved.context
     assert "EVIDENCE_FROM->P003" in retrieved.context
+
