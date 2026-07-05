@@ -1,1 +1,1 @@
-"""Context-processing modules used by structuring, distractors, and retrieval."""
+"""Context subpackage for scenario builders, shared utilities, retrieval, and structuring."""

@@ -1,1 +1,1 @@
-"""Prompt-building helpers and scenario variants."""
+"""Prompt instruction and message builders."""

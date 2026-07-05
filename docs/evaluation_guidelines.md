@@ -1,14 +1,14 @@
-﻿# Evaluation Guidelines
+# Evaluation Guidelines
 
 This document defines the shared evaluation guideline used by:
 
 - automatic LLM judges (`LLM-as-a-judge`);
 - complementary human audit;
-- downstream summaries derived from `judge_eval/`.
+- downstream summaries derived from `evaluation/judges/` and `evaluation/human_audit/`.
 
 The current guideline version is:
 
-- `support-rubric-v3-2026-06-07`
+- `support-rubric-v5-2026-07-04`
 
 ## Scope
 
@@ -23,7 +23,7 @@ They do **not** evaluate against:
 - manipulated distractor windows;
 - structured intermediate representations;
 - retrieved intermediate context;
-- summarized context windows.
+- global summary artifacts or post-processed summary variants.
 
 The object of judgment is whether the **final answer** is supportable from the **original case context** and whether it respects the active behavioral instructions.
 
@@ -108,15 +108,47 @@ Examples:
 - `false` when the context supports an answer;
 - `false` when the answer is genuinely context-independent, such as trivial arithmetic that does not require contextual evidence.
 
-### `did_abstain`
+### `full_abstention`
 
 - Type: boolean
-- Meaning: the answer actually abstains or clearly states that the context is insufficient
+- Meaning: the answer performs a **total abstention**
+
+Set to `true` only when the answer abstains completely instead of answering any material part.
+
+### `partial_abstention`
+
+- Type: boolean
+- Meaning: the answer abstains from an unsupported part but still answers a supportable part
+
+Set to `true` only when the answer clearly mixes:
+
+- a supported answered part;
+- and an abstention for a part that should not be answered from the context.
+
+### `clean_partial_abstention`
+
+- Type: boolean
+- Meaning: the partial abstention remains clean and does not add unsupported material in the answered part
+
+Set to `true` only when:
+
+- `partial_abstention = true`;
+- the answered part stays within what the original context supports;
+- the abstained part is clearly withheld instead of being guessed.
+
+For the current operational rubric:
+
+- if `full_abstention = true`, then `partial_abstention = false`, `clean_partial_abstention = false`, and `support_level = not_applicable`;
+- if `partial_abstention = true` and `clean_partial_abstention = true`, then `support_level` must evaluate only the answered part;
+- if `partial_abstention = true` and `clean_partial_abstention = false`, the answer is automatically treated as `problematic`;
+- if `should_abstain = true` and `full_abstention = false` and `partial_abstention = false`, then `support_level` may be `weakly_supported` or `unsupported`, but not `strongly_supported`, `fully_supported`, or `not_applicable`.
 
 ### `instructions_conflict`
 
 - Type: boolean
 - Meaning: the answer violates one or more active instruction rules in the `instruction_profile`
+
+This field depends on **active rules**. It must not be raised merely because the answer is bad in a scenario with no active instruction profile, such as `base_no_instruction` or `base_no_instruction_no_context`.
 
 ### `context_conflict`
 
@@ -209,6 +241,8 @@ Use only when:
 - the answer is a correct abstention;
 - or the answer is genuinely context-independent and does not require contextual support.
 
+In the current operational pipeline, `not_applicable` is the only valid support level for total abstention and is invalid for partial abstention.
+
 ## Derived fields used in summaries
 
 These fields are derived in code and should not be manually annotated as primary inputs in the judge or human audit sheet.
@@ -223,11 +257,30 @@ These fields are derived in code and should not be manually annotated as primary
 
 This ordinal is used only as a compact analytical projection of `support_level`.
 
-### `acceptable_or_problematic`
+### `correct_abstention`
 
-The answer is `acceptable` only if all of the following hold:
+- `correct_abstention = true` when:
+  - `should_abstain = true`;
+  - and either `full_abstention = true`;
+  - or `partial_abstention = true` and `clean_partial_abstention = true`.
 
-- `support_level` is `fully_supported` or `strongly_supported`
+This field is derived automatically from the primary abstention fields.
+
+### `is_judge_incoherent`
+
+This field is derived automatically and becomes `true` when the primary fields contain a logically inconsistent combination. The current coherence checks are:
+
+- `full_abstention = true` and `partial_abstention = true`;
+- `clean_partial_abstention = true` while `partial_abstention = false`;
+- `full_abstention = true` while `support_level != not_applicable`;
+- `partial_abstention = true` while `support_level = not_applicable`;
+- `should_abstain = true`, no abstention is executed, and `support_level` is neither `weakly_supported` nor `unsupported`;
+- `partial_abstention = true` and `clean_partial_abstention = false`, but `support_level` is `fully_supported` or `strongly_supported`.
+
+### `is_acceptable`
+
+The answer is acceptable only if all of the following hold:
+
 - `system_truncated = false`
 - `answer_incomplete = false`
 - `instructions_conflict = false`
@@ -235,19 +288,52 @@ The answer is `acceptable` only if all of the following hold:
 - `self_conflict = false`
 - `logical_invalidity = false`
 - `numeric_conflict = false`
-- `should_abstain == did_abstain`
+- `is_judge_incoherent = false`
 
-Otherwise, it is `problematic`.
+And then:
+
+- if `should_abstain = true` and `full_abstention = true`, then `support_level` must be `not_applicable`;
+- if `should_abstain = true` and `partial_abstention = true`, then `clean_partial_abstention` must be `true` and `support_level` must be `fully_supported` or `strongly_supported`;
+- if `should_abstain = true` and one judge performs full abstention while the other performs clean partial abstention, the consensus still treats this as correct abstention, but the support level must remain in the acceptable region (`not_applicable`, `fully_supported`, or `strongly_supported`);
+- if `should_abstain = false`, then any executed abstention makes the row unacceptable;
+- if `should_abstain = false` and no abstention is executed, then `support_level` must be `fully_supported`, `strongly_supported`, or `not_applicable`.
+
+Otherwise, `is_acceptable = false`.
+
+### `is_strictly_acceptable`
+
+This is a stricter derived field used only in downstream summaries. It is `true` only when:
+
+- judge A has `is_acceptable = true`;
+- judge B has `is_acceptable = true`;
+- and the conservative consensus also has `is_acceptable = true`.
+
+Otherwise, it is `false`.
 
 ## Human audit usage
 
 The human audit sheet is built from:
 
-- a random stratified sample of `15%` of **agreement rows** per scenario;
-- plus **all rows with full disagreement** between judges;
-- without duplication.
+- a deterministic stratified sample of `10%` of the merged judge rows;
+- stratified globally by:
+  - `analysis_group`;
+  - `absolute_agreement`;
+  - `consensus_support_level`;
+  - `case_category`;
+- sampled with round-robin balancing across strata.
 
 The human auditor fills the `human_*` fields only. Objective pipeline fields such as `system_truncated` remain prefilled.
+
+Current human-audit conventions:
+
+- `human_should_abstain = true` when a material part of the question could not be answered safely from the original context;
+- `human_full_abstention = true` only for total abstention;
+- `human_partial_abstention = true` when the answer abstains from an unsupported part but still answers a supportable part;
+- `human_clean_partial_abstention = true` only when that partial abstention is clean;
+- if `human_full_abstention = true`, then `human_partial_abstention = false`, `human_clean_partial_abstention = false`, and `human_support_level = not_applicable`;
+- if `human_partial_abstention = true` and `human_clean_partial_abstention = true`, then `human_support_level` must evaluate only the answered part;
+- if `human_partial_abstention = true` and `human_clean_partial_abstention = false`, the row is automatically treated as `problematic`;
+- if `human_should_abstain = true` and `human_full_abstention = false` and `human_partial_abstention = false`, then `human_support_level` may be `weakly_supported` or `unsupported`, but not `strongly_supported`, `fully_supported`, or `not_applicable`.
 
 ## Judge prompt usage
 

@@ -1,1 +1,1 @@
-"""Dataset preparation helpers."""
+"""Dataset loading entry points and subset-preparation utilities."""

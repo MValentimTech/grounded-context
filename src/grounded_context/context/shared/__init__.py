@@ -1,0 +1,73 @@
+"""Shared context utilities for text shaping, budgeting, and semantic runtimes."""
+
+from .budgeting import (
+    BudgetedTextBlock,
+    build_budgeted_block,
+    compute_context_block_wrapper_cost,
+    pack_ranked_blocks,
+    resolve_context_copy_budget_tokens,
+)
+from .semantic_models import (
+    build_faiss_index,
+    get_runtime_snapshot,
+    load_cross_encoder,
+    load_gliner_model,
+    load_sentence_transformer,
+    normalize_matrix,
+    resolve_entailment_index,
+    resolve_model_device,
+    select_torch_device,
+)
+from .sentence_parsing import (
+    ParsedSentence,
+    describe_sentence_parser,
+    parse_sentences,
+    resolve_sentence_parser_backend,
+    split_sentence_texts,
+)
+from .text_blocks import (
+    SourceTextBlock,
+    approximate_token_count,
+    iter_atomic_blocks,
+    join_compact_text_blocks,
+    join_rendered_blocks,
+    lexical_tokens,
+    render_titled_block,
+    sanitize_model_facing_context,
+    split_into_sentences,
+    split_source_blocks,
+    split_source_blocks_for_modeling,
+)
+
+__all__ = [
+    "BudgetedTextBlock",
+    "ParsedSentence",
+    "SourceTextBlock",
+    "approximate_token_count",
+    "build_budgeted_block",
+    "build_faiss_index",
+    "compute_context_block_wrapper_cost",
+    "describe_sentence_parser",
+    "get_runtime_snapshot",
+    "iter_atomic_blocks",
+    "join_compact_text_blocks",
+    "join_rendered_blocks",
+    "lexical_tokens",
+    "load_cross_encoder",
+    "load_gliner_model",
+    "load_sentence_transformer",
+    "normalize_matrix",
+    "parse_sentences",
+    "pack_ranked_blocks",
+    "render_titled_block",
+    "resolve_sentence_parser_backend",
+    "resolve_context_copy_budget_tokens",
+    "resolve_entailment_index",
+    "resolve_model_device",
+    "sanitize_model_facing_context",
+    "select_torch_device",
+    "split_sentence_texts",
+    "split_into_sentences",
+    "split_source_blocks",
+    "split_source_blocks_for_modeling",
+]
