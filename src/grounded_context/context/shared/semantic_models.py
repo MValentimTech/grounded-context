@@ -71,6 +71,7 @@ def get_runtime_snapshot() -> dict[str, object]:
 
     return snapshot
 
+@lru_cache(maxsize=8)
 def load_gliner_model(model_name: str):
     try:
         from gliner2 import GLiNER2
@@ -88,6 +89,7 @@ def load_gliner_model(model_name: str):
         model.to(select_torch_device())
     return model
 
+@lru_cache(maxsize=8)
 def load_sentence_transformer(model_name: str):
     try:
         from sentence_transformers import SentenceTransformer
@@ -101,6 +103,7 @@ def load_sentence_transformer(model_name: str):
     with contextlib.redirect_stdout(buffer), contextlib.redirect_stderr(buffer):
         return SentenceTransformer(model_name, device=select_torch_device())
 
+@lru_cache(maxsize=8)
 def load_cross_encoder(model_name: str):
     try:
         from sentence_transformers import CrossEncoder
