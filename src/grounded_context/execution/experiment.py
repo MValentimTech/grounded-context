@@ -14,7 +14,7 @@ from grounded_context.execution.resources import (
 )
 from grounded_context.execution.records import Case, CaseScenarioResult
 from grounded_context.inference.backend_selection import build_chat_client
-from grounded_context.inference.shared import ChatClient
+from grounded_context.inference.shared import ChatClient, InferenceError
 from grounded_context.prompts.assembler import build_case_scenario_payload
 from grounded_context.prompts.instructions import build_instruction_metadata
 from grounded_context.prompts.messages import UserMessageInput
@@ -114,6 +114,8 @@ def run_experiment(
     shared_resources: SharedExperimentResources | None = None,
     client: ChatClient | None = None,
     skip_pairs: set[tuple[str, str]] | None = None,
+    continue_on_inference_error: bool = False,
+    on_inference_error: Callable[[CaseScenarioExecutionError], None] | None = None,
     on_result: Callable[[CaseScenarioResult], None] | None = None,
 ) -> list[CaseScenarioResult]:
     """Run the configured scenario set over all selected benchmark cases."""
@@ -159,12 +161,17 @@ def run_experiment(
                     resources=resources,
                 )
             except Exception as error:
-                raise CaseScenarioExecutionError(
+                execution_error = CaseScenarioExecutionError(
                     case_id=case.case_id,
                     scenario_name=scenario_name,
                     model=runtime_config.generator_model,
                     error=error,
-                ) from error
+                )
+                if continue_on_inference_error and isinstance(error, InferenceError):
+                    if on_inference_error is not None:
+                        on_inference_error(execution_error)
+                    continue
+                raise execution_error from error
             results.append(result)
             if on_result is not None:
                 on_result(result)
