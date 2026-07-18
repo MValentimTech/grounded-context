@@ -1,0 +1,1517 @@
+{
+  "case_id": "12167",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "33163197aa8cf9b8",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "FIFA 16 Xbox & PC Skill Moves: These button combinations work to execute skill moves on the Xbox 360 & Xbox One consoles and on PC with a controller.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "FIFA 16",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6682612895965576
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Xbox",
+          "start": 103,
+          "end": 107,
+          "confidence": 0.9163364768028259
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PC",
+          "start": 128,
+          "end": 130,
+          "confidence": 0.9109624624252319
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "controller",
+          "start": 138,
+          "end": 148,
+          "confidence": 0.7496367692947388
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9929428100585938,
+          "semantic_score": 0.5092085003852844,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9906570911407471,
+          "semantic_score": 0.6492941975593567,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9900243282318115,
+          "semantic_score": 0.43841496109962463,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9891682863235474,
+          "semantic_score": 0.4495203495025635,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9920843839645386,
+          "semantic_score": 0.6492941975593567,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9840864539146423,
+          "semantic_score": 0.43841496109962463,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9826494455337524,
+          "semantic_score": 0.6207210421562195,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9785531759262085,
+          "semantic_score": 0.4495203495025635,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9726772904396057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9501741528511047,
+          "semantic_score": 0.5092085003852844,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.848959743976593,
+          "semantic_score": 0.6492941975593567,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Note: Video guides to show what each Skill Move looks like are at the top of this page!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Video guides",
+          "start": 6,
+          "end": 18,
+          "confidence": 0.5195328593254089
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Video guides",
+          "start": 6,
+          "end": 18,
+          "confidence": 0.9167478084564209
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Skill Move",
+          "start": 37,
+          "end": 47,
+          "confidence": 0.9202754497528076
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.980506420135498,
+          "semantic_score": 0.28577905893325806,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9743665456771851,
+          "semantic_score": 0.6380428671836853,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9698782563209534,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.8659706115722656,
+          "semantic_score": 0.6659305095672607,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9818882346153259,
+          "semantic_score": 0.4225979745388031,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9726772904396057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "\u2022",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9928547739982605,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9694613218307495,
+          "semantic_score": 0.15041127800941467,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9399645328521729,
+          "semantic_score": 0.1883978247642517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.8973154425621033,
+          "semantic_score": 0.17955011129379272,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Ball Juggle (while standing) \u2014 LT (hold) + RB (tap).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "LT",
+          "start": 31,
+          "end": 33,
+          "confidence": 0.7821578979492188
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "RB",
+          "start": 43,
+          "end": 45,
+          "confidence": 0.9711116552352905
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ball",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.7871207594871521
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "LT",
+          "start": 31,
+          "end": 33,
+          "confidence": 0.47933632135391235
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "RB",
+          "start": 43,
+          "end": 45,
+          "confidence": 0.5280489325523376
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9930391907691956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9928547739982605,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9893695116043091,
+          "semantic_score": 0.28835880756378174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9866668581962585,
+          "semantic_score": 0.2677365839481354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9893571734428406,
+          "semantic_score": 0.2677365839481354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9468162059783936,
+          "semantic_score": 0.2677365839481354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "FIFA 16",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9930391907691956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9891682863235474,
+          "semantic_score": 0.4495203495025635,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9863659143447876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9789848327636719,
+          "semantic_score": 0.43512171506881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9785531759262085,
+          "semantic_score": 0.4495203495025635,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.580111026763916,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Skill Moves Tutorials, How to Execute.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Skill Moves Tutorials",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.8586874604225159
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9893695116043091,
+          "semantic_score": 0.28835880756378174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9873653650283813,
+          "semantic_score": 0.5980006456375122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9863659143447876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B05",
+          "confidence": 0.9763619303703308,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9934275150299072,
+          "semantic_score": 0.5980006456375122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9891591668128967,
+          "semantic_score": 0.5955581665039062,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.580111026763916,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.5551271438598633,
+          "semantic_score": 0.5980006456375122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "A guide on commands and executions to help you perform all the skill moves in EA Sports FIFA 16.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "EA Sports FIFA 16",
+          "start": 78,
+          "end": 95,
+          "confidence": 0.9594346880912781
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9946311712265015,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9888896942138672,
+          "semantic_score": 0.3418400287628174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9791136384010315,
+          "semantic_score": 0.8144354820251465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.975098192691803,
+          "semantic_score": 0.6207210421562195,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9891591668128967,
+          "semantic_score": 0.5955581665039062,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9834495186805725,
+          "semantic_score": 0.3418400287628174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9826494455337524,
+          "semantic_score": 0.6207210421562195,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9818790555000305,
+          "semantic_score": 0.8144354820251465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9507095813751221,
+          "semantic_score": 0.8144354820251465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7342759370803833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6022499203681946,
+          "semantic_score": 0.3418400287628174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The skill moves are not new to any FIFA fan.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "not new",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.8936924934387207
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "FIFA",
+          "start": 35,
+          "end": 39,
+          "confidence": 0.8091744780540466
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9946459531784058,
+          "semantic_score": 0.6271687746047974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9946311712265015,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9929428100585938,
+          "semantic_score": 0.5092085003852844,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9853640198707581,
+          "semantic_score": 0.2381432056427002,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9921116828918457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9501741528511047,
+          "semantic_score": 0.5092085003852844,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8977202773094177,
+          "semantic_score": 0.6271687746047974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8654608130455017,
+          "semantic_score": 0.6271687746047974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7342759370803833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "These are the very same flashy moves that we often see our favorite stars pulling off in the field.",
+      "tags": [
+        "FREQUENCY"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "often",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.46079719066619873
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stars",
+          "start": 68,
+          "end": 73,
+          "confidence": 0.9504178166389465
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "field",
+          "start": 93,
+          "end": 98,
+          "confidence": 0.7524022459983826
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9866668581962585,
+          "semantic_score": 0.2677365839481354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9831812977790833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9515420198440552,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.995011568069458,
+          "semantic_score": 0.3202570974826813,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9921116828918457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9893571734428406,
+          "semantic_score": 0.2677365839481354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9818882346153259,
+          "semantic_score": 0.4225979745388031,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.959801971912384,
+          "semantic_score": 0.3202570974826813,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9468162059783936,
+          "semantic_score": 0.2677365839481354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Take a look at the complete FIFA 16 Skill Moves guide with a list and tutorial videos showing how to do all Skill Moves in FIFA 16.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "FIFA 16",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.6166512370109558
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "FIFA 16",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.943282425403595
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "FIFA 16 Skill Moves guide",
+          "start": 28,
+          "end": 53,
+          "confidence": 0.7832919359207153
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "tutorial videos",
+          "start": 70,
+          "end": 85,
+          "confidence": 0.5473576188087463
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9946459531784058,
+          "semantic_score": 0.6271687746047974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9906570911407471,
+          "semantic_score": 0.6492941975593567,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9873653650283813,
+          "semantic_score": 0.5980006456375122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9868900775909424,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.995011568069458,
+          "semantic_score": 0.3202570974826813,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9934275150299072,
+          "semantic_score": 0.5980006456375122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9920843839645386,
+          "semantic_score": 0.6492941975593567,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9899013042449951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9818790555000305,
+          "semantic_score": 0.8144354820251465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9785329699516296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.959801971912384,
+          "semantic_score": 0.3202570974826813,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9507095813751221,
+          "semantic_score": 0.8144354820251465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8977202773094177,
+          "semantic_score": 0.6271687746047974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8654608130455017,
+          "semantic_score": 0.6271687746047974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.848959743976593,
+          "semantic_score": 0.6492941975593567,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.5551271438598633,
+          "semantic_score": 0.5980006456375122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The all-new PS4, PS3, Xbox One, Xbox 360, PC & Mobile soccer sports game.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "PS4",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.595838189125061
+        },
+        {
+          "tag": "NEGATION",
+          "text": "PS3",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.5753805041313171
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Xbox One",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.5058087110519409
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Xbox 360",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.47769713401794434
+        },
+        {
+          "tag": "NEGATION",
+          "text": "PC",
+          "start": 42,
+          "end": 44,
+          "confidence": 0.5014672875404358
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Mobile",
+          "start": 47,
+          "end": 53,
+          "confidence": 0.45417147874832153
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PS4",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.9916250109672546
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PS3",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9882684946060181
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Xbox One",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.98478764295578
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Xbox 360",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.9907960891723633
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PC",
+          "start": 42,
+          "end": 44,
+          "confidence": 0.9770693182945251
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mobile",
+          "start": 47,
+          "end": 53,
+          "confidence": 0.8650590181350708
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soccer sports game",
+          "start": 54,
+          "end": 72,
+          "confidence": 0.8830782175064087
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9900243282318115,
+          "semantic_score": 0.43841496109962463,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9888896942138672,
+          "semantic_score": 0.3418400287628174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9868900775909424,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9789848327636719,
+          "semantic_score": 0.43512171506881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9899013042449951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9840864539146423,
+          "semantic_score": 0.43841496109962463,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9834495186805725,
+          "semantic_score": 0.3418400287628174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9785329699516296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.6022499203681946,
+          "semantic_score": 0.3418400287628174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Let\u2019s take a look at what\u2019s new this year\u2026.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "this year",
+          "start": 32,
+          "end": 41,
+          "confidence": 0.7574686408042908
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "this year",
+          "start": 32,
+          "end": 41,
+          "confidence": 0.7899808287620544
+        },
+        {
+          "tag": "NEGATION",
+          "text": "\u2026.",
+          "start": 41,
+          "end": 43,
+          "confidence": 0.4768998920917511
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9853640198707581,
+          "semantic_score": 0.2381432056427002,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9399645328521729,
+          "semantic_score": 0.1883978247642517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.6644291877746582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.5894458889961243,
+          "semantic_score": 0.1883978247642517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.91098939999938,
+      "neighbor_search": 11.447131000008085,
+      "relation_candidate_build": 0.00025939999613910913,
+      "relation_inference": 11.779689899994992
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 53,
+    "visible_relation_count": 47,
+    "internal_relation_count": 52
+  }
+}

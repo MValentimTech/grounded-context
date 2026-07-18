@@ -1,0 +1,1035 @@
+{
+  "case_id": "12269",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "479e5bed73022bf9",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Is your company keeping up with the evolution of technology in the workplace?",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "your company",
+          "start": 3,
+          "end": 15,
+          "confidence": 0.761871337890625
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technology",
+          "start": 49,
+          "end": 59,
+          "confidence": 0.8853923082351685
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "workplace",
+          "start": 67,
+          "end": 76,
+          "confidence": 0.9815477132797241
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9880407452583313,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9878838658332825,
+          "semantic_score": 0.767153263092041,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9870113134384155,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9857556223869324,
+          "semantic_score": 0.3977946639060974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8021667003631592,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Here are 4 ways technology has modified the modern workplace, for the better.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 9,
+          "end": 10,
+          "confidence": 0.9946063160896301
+        },
+        {
+          "tag": "CAUSE",
+          "text": "technology",
+          "start": 16,
+          "end": 26,
+          "confidence": 0.9875352382659912
+        },
+        {
+          "tag": "CONDITION",
+          "text": "modern workplace",
+          "start": 44,
+          "end": 60,
+          "confidence": 0.7257565855979919
+        },
+        {
+          "tag": "RESULT",
+          "text": "better",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.9588837027549744
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technology",
+          "start": 16,
+          "end": 26,
+          "confidence": 0.9112669825553894
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "workplace",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.9372504353523254
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B01",
+          "confidence": 0.9953626394271851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9923337697982788,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9892809987068176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B01",
+          "confidence": 0.9872540831565857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.8021667003631592,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9846002459526062,
+          "semantic_score": 0.2212591916322708,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9795159697532654,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9532711505889893,
+          "semantic_score": 0.12226878851652145,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.928017258644104,
+          "semantic_score": 0.15199100971221924,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Efficiency and Increased Productivity",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Increased Productivity",
+          "start": 15,
+          "end": 37,
+          "confidence": 0.5575422048568726
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Efficiency",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9487695097923279
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Productivity",
+          "start": 25,
+          "end": 37,
+          "confidence": 0.79901123046875
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9941206574440002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9857556223869324,
+          "semantic_score": 0.3977946639060974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9795159697532654,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B01",
+          "confidence": 0.9728331565856934,
+          "semantic_score": 0.3977946639060974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The modern workplace has experienced a complete shift in how we spend our time.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "modern workplace",
+          "start": 4,
+          "end": 20,
+          "confidence": 0.9110329151153564
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9953083395957947,
+          "semantic_score": 0.5881985425949097,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9941206574440002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9870386123657227,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9814592599868774,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6019724011421204,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "The continuous evolution of technology is changing the way do business, the dynamics of the workplace and what we perceive is possible.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "technology",
+          "start": 28,
+          "end": 38,
+          "confidence": 0.793319821357727
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technology",
+          "start": 28,
+          "end": 38,
+          "confidence": 0.9621021151542664
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 62,
+          "end": 70,
+          "confidence": 0.9846916794776917
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "workplace",
+          "start": 92,
+          "end": 101,
+          "confidence": 0.989081859588623
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B01",
+          "confidence": 0.9963994026184082,
+          "semantic_score": 0.767153263092041,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9931222796440125,
+          "semantic_score": 0.767153263092041,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9926934242248535,
+          "semantic_score": 0.15740768611431122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9911552667617798,
+          "semantic_score": 0.767153263092041,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6019724011421204,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Here are six ways in which technology is transforming that environment.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "six",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.8529050946235657
+        },
+        {
+          "tag": "CAUSE",
+          "text": "technology",
+          "start": 27,
+          "end": 37,
+          "confidence": 0.9427873492240906
+        },
+        {
+          "tag": "CONDITION",
+          "text": "environment",
+          "start": 59,
+          "end": 70,
+          "confidence": 0.6007569432258606
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technology",
+          "start": 27,
+          "end": 37,
+          "confidence": 0.9903649687767029
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "environment",
+          "start": 59,
+          "end": 70,
+          "confidence": 0.9947569370269775
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B01",
+          "confidence": 0.9949789643287659,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9924290776252747,
+          "semantic_score": 0.1652728170156479,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.990392804145813,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9883089065551758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Over the last 10 to 15 years, technology has drastically changed the attitude and processes of the workplace.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "10 to 15 years",
+          "start": 14,
+          "end": 28,
+          "confidence": 0.8289567828178406
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "10 to 15 years",
+          "start": 14,
+          "end": 28,
+          "confidence": 0.5626353025436401
+        },
+        {
+          "tag": "CAUSE",
+          "text": "technology",
+          "start": 30,
+          "end": 40,
+          "confidence": 0.987873375415802
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technology",
+          "start": 30,
+          "end": 40,
+          "confidence": 0.9900299310684204
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "workplace",
+          "start": 99,
+          "end": 108,
+          "confidence": 0.9980794191360474
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.989224374294281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9859192371368408,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9634847640991211,
+          "semantic_score": 0.732200562953949,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B01",
+          "confidence": 0.9626227021217346,
+          "semantic_score": 0.732200562953949,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.836592435836792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Tweet.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9934788942337036,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9926934242248535,
+          "semantic_score": 0.15740768611431122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9924290776252747,
+          "semantic_score": 0.1652728170156479,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.989224374294281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.836592435836792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Technology has dramatically reshaped the average workplace in America over the past couple of decades.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Technology",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9562035202980042
+        },
+        {
+          "tag": "CONDITION",
+          "text": "America",
+          "start": 62,
+          "end": 69,
+          "confidence": 0.5325909852981567
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "America",
+          "start": 62,
+          "end": 69,
+          "confidence": 0.4559462070465088
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "past couple of decades",
+          "start": 79,
+          "end": 101,
+          "confidence": 0.8544523119926453
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Technology",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.8493404984474182
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "workplace",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.8672337532043457
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "America",
+          "start": 62,
+          "end": 69,
+          "confidence": 0.9756774306297302
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9934788942337036,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9933580756187439,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9895596504211426,
+          "semantic_score": 0.4844415783882141,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9891709685325623,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The office environment of yesteryear is no longer, and has been taken over by rapid technological advancement, allowing employees to interact with a global market, and even take work out on the road.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "rapid technological advancement",
+          "start": 78,
+          "end": 109,
+          "confidence": 0.857600212097168
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "office environment",
+          "start": 4,
+          "end": 22,
+          "confidence": 0.9388109445571899
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "yesteryear",
+          "start": 26,
+          "end": 36,
+          "confidence": 0.6564025282859802
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technological advancement",
+          "start": 84,
+          "end": 109,
+          "confidence": 0.8675607442855835
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 120,
+          "end": 129,
+          "confidence": 0.9011552333831787
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "global market",
+          "start": 149,
+          "end": 162,
+          "confidence": 0.977218508720398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "road",
+          "start": 194,
+          "end": 198,
+          "confidence": 0.9205434918403625
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953083395957947,
+          "semantic_score": 0.5881985425949097,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9933580756187439,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9923667311668396,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9641773104667664,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 37
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.91794579999987,
+      "neighbor_search": 11.498454299988225,
+      "relation_candidate_build": 0.00033429999893996865,
+      "relation_inference": 12.367064000005485
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 57,
+    "visible_relation_count": 44,
+    "internal_relation_count": 6
+  }
+}

@@ -1,0 +1,1342 @@
+{
+  "case_id": "12423",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "1d8dabcb15fc8218",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Certain trunk and core muscles participate in the breathing process, as well.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "breathing process",
+          "start": 50,
+          "end": 67,
+          "confidence": 0.7342066764831543
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trunk and core muscles",
+          "start": 8,
+          "end": 30,
+          "confidence": 0.9079814553260803
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breathing process",
+          "start": 50,
+          "end": 67,
+          "confidence": 0.9060229063034058
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9480155110359192,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9405564665794373,
+          "semantic_score": 0.6301876306533813,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.820891797542572,
+          "semantic_score": 0.44953033328056335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.6901757121086121,
+          "semantic_score": 0.5988978147506714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9689187407493591,
+          "semantic_score": 0.5889559984207153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "You might say they do double-duty as both posture and breathing support.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "double-duty",
+          "start": 22,
+          "end": 33,
+          "confidence": 0.7292662262916565
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 14,
+          "end": 18,
+          "confidence": 0.7171395421028137
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "double-duty",
+          "start": 22,
+          "end": 33,
+          "confidence": 0.6702976822853088
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "posture",
+          "start": 42,
+          "end": 49,
+          "confidence": 0.8748607039451599
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breathing support",
+          "start": 54,
+          "end": 71,
+          "confidence": 0.8396987915039062
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9689523577690125,
+          "semantic_score": 0.4839118719100952,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9480155110359192,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.8880852460861206,
+          "semantic_score": 0.4843006730079651,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.7944175004959106,
+          "semantic_score": 0.4839118719100952,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "These most important of these muscles are: The diaphragm muscle, which is the principal muscle of breathing, contracts in order to take air into the lungs, and it relaxes in order to let it out again.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "diaphragm muscle",
+          "start": 47,
+          "end": 63,
+          "confidence": 0.47352761030197144
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lungs",
+          "start": 149,
+          "end": 154,
+          "confidence": 0.45455318689346313
+        },
+        {
+          "tag": "RESULT",
+          "text": "relaxes",
+          "start": 163,
+          "end": 170,
+          "confidence": 0.5896918177604675
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diaphragm muscle",
+          "start": 47,
+          "end": 63,
+          "confidence": 0.9707966446876526
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breathing",
+          "start": 98,
+          "end": 107,
+          "confidence": 0.6588746905326843
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air",
+          "start": 136,
+          "end": 139,
+          "confidence": 0.485708087682724
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 149,
+          "end": 154,
+          "confidence": 0.8810098171234131
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9840079545974731,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9832483530044556,
+          "semantic_score": 0.45996811985969543,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9809775948524475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9698881506919861,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9814887642860413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.959217369556427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "When the diaphragm contracts, it moves down from the bottom of your rib cage towards your abdominal region.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "diaphragm contracts",
+          "start": 9,
+          "end": 28,
+          "confidence": 0.7695310115814209
+        },
+        {
+          "tag": "CONDITION",
+          "text": "rib cage",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.5996965765953064
+        },
+        {
+          "tag": "CONDITION",
+          "text": "abdominal region",
+          "start": 90,
+          "end": 106,
+          "confidence": 0.7200861573219299
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diaphragm",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.9990923404693604
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rib cage",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.9988318085670471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "abdominal region",
+          "start": 90,
+          "end": 106,
+          "confidence": 0.9983834028244019
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9858207702636719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9832483530044556,
+          "semantic_score": 0.45996811985969543,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9818258285522461,
+          "semantic_score": 0.4382435083389282,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.820891797542572,
+          "semantic_score": 0.44953033328056335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9467133283615112,
+          "semantic_score": 0.4382435083389282,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The process of breathing involves the exchange of gases, namely, oxygen and carbon dioxide that occurs between you, in particular, the cells of your body, and the outside environment, which is the air.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oxygen",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.8433377146720886
+        },
+        {
+          "tag": "CAUSE",
+          "text": "carbon dioxide",
+          "start": 76,
+          "end": 90,
+          "confidence": 0.779589831829071
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breathing",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.5085045099258423
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gases",
+          "start": 50,
+          "end": 55,
+          "confidence": 0.6466891169548035
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.8792397975921631
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon dioxide",
+          "start": 76,
+          "end": 90,
+          "confidence": 0.8968852162361145
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cells",
+          "start": 135,
+          "end": 140,
+          "confidence": 0.7812091112136841
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 149,
+          "end": 153,
+          "confidence": 0.8591627478599548
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "environment",
+          "start": 171,
+          "end": 182,
+          "confidence": 0.5613637566566467
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air",
+          "start": 197,
+          "end": 200,
+          "confidence": 0.9341856837272644
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9858207702636719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9841236472129822,
+          "semantic_score": 0.5217128396034241,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9545820355415344,
+          "semantic_score": 0.5141211748123169,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9505612254142761,
+          "semantic_score": 0.5217128396034241,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9794415235519409,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 40
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "This exchange happens in the lungs.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "exchange",
+          "start": 5,
+          "end": 13,
+          "confidence": 0.8540170192718506
+        },
+        {
+          "tag": "RESULT",
+          "text": "exchange",
+          "start": 5,
+          "end": 13,
+          "confidence": 0.6284217238426208
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lungs",
+          "start": 29,
+          "end": 34,
+          "confidence": 0.9418797492980957
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 29,
+          "end": 34,
+          "confidence": 0.9959142804145813
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9907112717628479,
+          "semantic_score": 0.6026781797409058,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.983329713344574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9818258285522461,
+          "semantic_score": 0.4382435083389282,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9809775948524475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9706515073776245,
+          "semantic_score": 0.6026781797409058,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.959217369556427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9467133283615112,
+          "semantic_score": 0.4382435083389282,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "In all, breathing has two components: Ventilation, or movement of oxygen into, and carbon dioxide, out of your lungs.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Ventilation",
+          "start": 38,
+          "end": 49,
+          "confidence": 0.8766575455665588
+        },
+        {
+          "tag": "CAUSE",
+          "text": "oxygen",
+          "start": 66,
+          "end": 72,
+          "confidence": 0.6368274092674255
+        },
+        {
+          "tag": "CAUSE",
+          "text": "carbon dioxide",
+          "start": 83,
+          "end": 97,
+          "confidence": 0.721668541431427
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breathing",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.8181347250938416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ventilation",
+          "start": 38,
+          "end": 49,
+          "confidence": 0.6732996106147766
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 66,
+          "end": 72,
+          "confidence": 0.8029230833053589
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon dioxide",
+          "start": 83,
+          "end": 97,
+          "confidence": 0.7594135403633118
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 111,
+          "end": 116,
+          "confidence": 0.8778298497200012
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.983329713344574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9656283855438232,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9615958333015442,
+          "semantic_score": 0.6083568334579468,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9532145261764526,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Circulation, or transporting the oxygen taken into the body during ventilation to where it is needed in the body.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Circulation",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.7867651581764221
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 55,
+          "end": 59,
+          "confidence": 0.6346577405929565
+        },
+        {
+          "tag": "CAUSE",
+          "text": "ventilation",
+          "start": 67,
+          "end": 78,
+          "confidence": 0.6373202800750732
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Circulation",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.5124513506889343
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.9226607084274292
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 55,
+          "end": 59,
+          "confidence": 0.9748436808586121
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ventilation",
+          "start": 67,
+          "end": 78,
+          "confidence": 0.7974677085876465
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9887332916259766,
+          "semantic_score": 0.4831954836845398,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9615958333015442,
+          "semantic_score": 0.6083568334579468,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.7882310152053833,
+          "semantic_score": 0.4831954836845398,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.7779614925384521,
+          "semantic_score": 0.5405973196029663,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9797716736793518,
+          "semantic_score": 0.5438822507858276,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9250186085700989,
+          "semantic_score": 0.4831954836845398,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "In terms of how breathing can enhance your therapeutic back exercise program or your successful participation in a pro-active holistic therapy, it's the ventilation component that takes center stage.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "breathing",
+          "start": 16,
+          "end": 25,
+          "confidence": 0.8682178258895874
+        },
+        {
+          "tag": "CONDITION",
+          "text": "therapeutic back exercise program",
+          "start": 43,
+          "end": 76,
+          "confidence": 0.47560372948646545
+        },
+        {
+          "tag": "RESULT",
+          "text": "therapeutic back exercise program",
+          "start": 43,
+          "end": 76,
+          "confidence": 0.5700538754463196
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pro-active holistic therapy",
+          "start": 115,
+          "end": 142,
+          "confidence": 0.5274503231048584
+        },
+        {
+          "tag": "RESULT",
+          "text": "pro-active holistic therapy",
+          "start": 115,
+          "end": 142,
+          "confidence": 0.4829387962818146
+        },
+        {
+          "tag": "CAUSE",
+          "text": "ventilation component",
+          "start": 153,
+          "end": 174,
+          "confidence": 0.45533493161201477
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breathing",
+          "start": 16,
+          "end": 25,
+          "confidence": 0.7188829779624939
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "therapeutic back exercise program",
+          "start": 43,
+          "end": 76,
+          "confidence": 0.9749367237091064
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pro-active holistic therapy",
+          "start": 115,
+          "end": 142,
+          "confidence": 0.9808938503265381
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ventilation component",
+          "start": 153,
+          "end": 174,
+          "confidence": 0.8263788223266602
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9873079657554626,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9105263352394104,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8880852460861206,
+          "semantic_score": 0.4843006730079651,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.8536661863327026,
+          "semantic_score": 0.5438822507858276,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9916301369667053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9814887642860413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9797716736793518,
+          "semantic_score": 0.5438822507858276,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9794415235519409,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9689187407493591,
+          "semantic_score": 0.5889559984207153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Increasing the volume of the thoracic cavity drags along with it the lungs, which increases the volume of the lungs, which causes a decrease in the air pressure in the lungs below the atmospheric pressure, forcing air from the atmosphere into the lungs, causing you to inhale.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "thoracic cavity",
+          "start": 29,
+          "end": 44,
+          "confidence": 0.4538317024707794
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "volume",
+          "start": 96,
+          "end": 102,
+          "confidence": 0.8120211362838745
+        },
+        {
+          "tag": "CONDITION",
+          "text": "air pressure",
+          "start": 148,
+          "end": 160,
+          "confidence": 0.48386240005493164
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lungs",
+          "start": 168,
+          "end": 173,
+          "confidence": 0.6324067711830139
+        },
+        {
+          "tag": "CONDITION",
+          "text": "atmospheric pressure",
+          "start": 184,
+          "end": 204,
+          "confidence": 0.5205179452896118
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "atmospheric pressure",
+          "start": 184,
+          "end": 204,
+          "confidence": 0.4852909445762634
+        },
+        {
+          "tag": "RESULT",
+          "text": "inhale",
+          "start": 269,
+          "end": 275,
+          "confidence": 0.941277027130127
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "thoracic cavity",
+          "start": 29,
+          "end": 44,
+          "confidence": 0.9924060702323914
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 110,
+          "end": 115,
+          "confidence": 0.9992214441299438
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air pressure",
+          "start": 148,
+          "end": 160,
+          "confidence": 0.9331352710723877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atmospheric pressure",
+          "start": 184,
+          "end": 204,
+          "confidence": 0.9087703227996826
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atmosphere",
+          "start": 227,
+          "end": 237,
+          "confidence": 0.9064527153968811
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B06",
+          "confidence": 0.9939547181129456,
+          "semantic_score": 0.6026781797409058,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9939121007919312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9922760128974915,
+          "semantic_score": 0.6026781797409058,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9908855557441711,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9916301369667053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9706515073776245,
+          "semantic_score": 0.6026781797409058,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9250186085700989,
+          "semantic_score": 0.4831954836845398,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 52
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.421191400004318,
+      "neighbor_search": 11.571954099999857,
+      "relation_candidate_build": 0.00031370000215247273,
+      "relation_inference": 12.79361659999995
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 53,
+    "visible_relation_count": 40,
+    "internal_relation_count": 18
+  }
+}

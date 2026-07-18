@@ -1,0 +1,1575 @@
+{
+  "case_id": "14355",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "1e6a7c96bd93c9ee",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "What is that picture above you might ask yourself??",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9968196153640747,
+          "semantic_score": 0.2089526653289795,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9947255253791809,
+          "semantic_score": 0.06737399846315384,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9915510416030884,
+          "semantic_score": 0.10364966839551926,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B02",
+          "confidence": 0.9815689325332642,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9731703996658325,
+          "semantic_score": 0.06737399846315384,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Well, it is a water pik.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "water pik",
+          "start": 14,
+          "end": 23,
+          "confidence": 0.930133581161499
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971936941146851,
+          "semantic_score": 0.5875855088233948,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9968196153640747,
+          "semantic_score": 0.2089526653289795,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967286586761475,
+          "semantic_score": 0.6160544753074646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9960559606552124,
+          "semantic_score": 0.8008579015731812,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9838407635688782,
+          "semantic_score": 0.6160544753074646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9754507541656494,
+          "semantic_score": 0.5875855088233948,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8917539119720459,
+          "semantic_score": 0.6160544753074646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8855709433555603,
+          "semantic_score": 0.5875855088233948,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Most people are very unfamiliar with what a water pik is so I am here to educate you all on it.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "water pik",
+          "start": 44,
+          "end": 53,
+          "confidence": 0.6057315468788147
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water pik",
+          "start": 44,
+          "end": 53,
+          "confidence": 0.9967190623283386
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "I",
+          "start": 60,
+          "end": 61,
+          "confidence": 0.8365566730499268
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9960559606552124,
+          "semantic_score": 0.8008579015731812,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9915510416030884,
+          "semantic_score": 0.10364966839551926,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9878254532814026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9839163422584534,
+          "semantic_score": 0.10364966839551926,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.7084757685661316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Water pik's are a great oral care tool that can help you to keep your teeth, gums, mouth, and overall body healthier.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "teeth",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.8998315930366516
+        },
+        {
+          "tag": "CONDITION",
+          "text": "gums",
+          "start": 77,
+          "end": 81,
+          "confidence": 0.9198220372200012
+        },
+        {
+          "tag": "CONDITION",
+          "text": "mouth",
+          "start": 83,
+          "end": 88,
+          "confidence": 0.904230535030365
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 102,
+          "end": 106,
+          "confidence": 0.7300465703010559
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Water pik",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8131223917007446
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "teeth",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.5849867463111877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gums",
+          "start": 77,
+          "end": 81,
+          "confidence": 0.5866422653198242
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mouth",
+          "start": 83,
+          "end": 88,
+          "confidence": 0.6366732716560364
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 102,
+          "end": 106,
+          "confidence": 0.512627363204956
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972769618034363,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9967286586761475,
+          "semantic_score": 0.6160544753074646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964584708213806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B07",
+          "confidence": 0.9956586360931396,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9952536821365356,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9943806529045105,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9938107132911682,
+          "semantic_score": 0.8709312677383423,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9893865585327148,
+          "semantic_score": 0.8620600700378418,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.98919278383255,
+          "semantic_score": 0.8709312677383423,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9888548254966736,
+          "semantic_score": 0.6344262361526489,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9869204759597778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9838407635688782,
+          "semantic_score": 0.6160544753074646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9585940837860107,
+          "semantic_score": 0.6344262361526489,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8997316956520081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8917539119720459,
+          "semantic_score": 0.6160544753074646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7325695753097534,
+          "semantic_score": 0.8620600700378418,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "A water pik is designed to shoot a strong stream of water at your gum line to help eliminate those pesky germs and plaque that is tough to get rid of with a toothbrush.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "germs",
+          "start": 105,
+          "end": 110,
+          "confidence": 0.6233259439468384
+        },
+        {
+          "tag": "NEGATION",
+          "text": "plaque",
+          "start": 115,
+          "end": 121,
+          "confidence": 0.6684064865112305
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water pik",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.9818684458732605
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gum line",
+          "start": 66,
+          "end": 74,
+          "confidence": 0.9864138960838318
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "germs",
+          "start": 105,
+          "end": 110,
+          "confidence": 0.8170844316482544
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plaque",
+          "start": 115,
+          "end": 121,
+          "confidence": 0.8268841505050659
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toothbrush",
+          "start": 157,
+          "end": 167,
+          "confidence": 0.9729890823364258
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971936941146851,
+          "semantic_score": 0.5875855088233948,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969651103019714,
+          "semantic_score": 0.6061762571334839,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959867596626282,
+          "semantic_score": 0.4299579858779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9943082928657532,
+          "semantic_score": 0.8597336411476135,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9938107132911682,
+          "semantic_score": 0.8709312677383423,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.98919278383255,
+          "semantic_score": 0.8709312677383423,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9864702820777893,
+          "semantic_score": 0.6061762571334839,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9856348633766174,
+          "semantic_score": 0.4299579858779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9855212569236755,
+          "semantic_score": 0.7689425349235535,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9853310585021973,
+          "semantic_score": 0.6061762571334839,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9843118786811829,
+          "semantic_score": 0.7689425349235535,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9841392636299133,
+          "semantic_score": 0.8597336411476135,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9754507541656494,
+          "semantic_score": 0.5875855088233948,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9708718061447144,
+          "semantic_score": 0.4299579858779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8855709433555603,
+          "semantic_score": 0.5875855088233948,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7784680128097534,
+          "semantic_score": 0.8597336411476135,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "If you\u2019re sizing up Waterpik vs. Flossing and wondering which one your dentist would recommend, which one is easier, and which one leaves your mouth feeling cleaner, you probably think the Waterpik would win hands down.",
+      "tags": [
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "Waterpik",
+          "start": 20,
+          "end": 28,
+          "confidence": 0.9164738655090332
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Flossing",
+          "start": 33,
+          "end": 41,
+          "confidence": 0.8675586581230164
+        },
+        {
+          "tag": "RESULT",
+          "text": "cleaner",
+          "start": 157,
+          "end": 164,
+          "confidence": 0.5387675762176514
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Flossing",
+          "start": 33,
+          "end": 41,
+          "confidence": 0.5286538004875183
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dentist",
+          "start": 71,
+          "end": 78,
+          "confidence": 0.9621722102165222
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mouth",
+          "start": 143,
+          "end": 148,
+          "confidence": 0.6750313639640808
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Waterpik",
+          "start": 189,
+          "end": 197,
+          "confidence": 0.7797537446022034
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970114231109619,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969651103019714,
+          "semantic_score": 0.6061762571334839,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964584708213806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9954895377159119,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9888548254966736,
+          "semantic_score": 0.6344262361526489,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9864702820777893,
+          "semantic_score": 0.6061762571334839,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9853310585021973,
+          "semantic_score": 0.6061762571334839,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.984725296497345,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9780917763710022,
+          "semantic_score": 0.6643229722976685,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9757433533668518,
+          "semantic_score": 0.6643229722976685,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9585940837860107,
+          "semantic_score": 0.6344262361526489,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6288532614707947,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "But does the device really offer all of the benefits it claims it does, and can it beat out the old standby of flossing? A Water Pik is useful in helping to maintain good oral health.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oral health",
+          "start": 171,
+          "end": 182,
+          "confidence": 0.5500285625457764
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "device",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.6485801935195923
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flossing",
+          "start": 111,
+          "end": 119,
+          "confidence": 0.5808684229850769
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Pik",
+          "start": 123,
+          "end": 132,
+          "confidence": 0.9083023071289062
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oral health",
+          "start": 171,
+          "end": 182,
+          "confidence": 0.8932198286056519
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972769618034363,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9958898425102234,
+          "semantic_score": 0.49674201011657715,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9954895377159119,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B04",
+          "confidence": 0.9953504800796509,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9952536821365356,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9943806529045105,
+          "semantic_score": 0.811818540096283,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9891130924224854,
+          "semantic_score": 0.757210910320282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9868451356887817,
+          "semantic_score": 0.757210910320282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9855212569236755,
+          "semantic_score": 0.7689425349235535,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9843118786811829,
+          "semantic_score": 0.7689425349235535,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9780917763710022,
+          "semantic_score": 0.6643229722976685,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9757433533668518,
+          "semantic_score": 0.6643229722976685,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7458255887031555,
+          "semantic_score": 0.49674201011657715,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.7084757685661316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "It can massage and stimulate soft tissue in the mouth which helps to reduce the risk of gingivitis.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "reduce",
+          "start": 69,
+          "end": 75,
+          "confidence": 0.5040550827980042
+        },
+        {
+          "tag": "CONDITION",
+          "text": "gingivitis",
+          "start": 88,
+          "end": 98,
+          "confidence": 0.9722723960876465
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soft tissue",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.6149935722351074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mouth",
+          "start": 48,
+          "end": 53,
+          "confidence": 0.7869064211845398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gingivitis",
+          "start": 88,
+          "end": 98,
+          "confidence": 0.8879263401031494
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970114231109619,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959867596626282,
+          "semantic_score": 0.4299579858779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9958898425102234,
+          "semantic_score": 0.49674201011657715,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9956681728363037,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9869204759597778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9856348633766174,
+          "semantic_score": 0.4299579858779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.984725296497345,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9842222332954407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9708718061447144,
+          "semantic_score": 0.4299579858779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8997316956520081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7458255887031555,
+          "semantic_score": 0.49674201011657715,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6288532614707947,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Water Pik also helps to clean better around the teeth and gums, removing food from areas areas that brushing can not access.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Water Pik",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9532017111778259
+        },
+        {
+          "tag": "CONDITION",
+          "text": "gums",
+          "start": 58,
+          "end": 62,
+          "confidence": 0.5236997604370117
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Pik",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8735652565956116
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Water Pik",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.7201889157295227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "teeth",
+          "start": 48,
+          "end": 53,
+          "confidence": 0.8635093569755554
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gums",
+          "start": 58,
+          "end": 62,
+          "confidence": 0.8881863355636597
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food",
+          "start": 73,
+          "end": 77,
+          "confidence": 0.8537575006484985
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9956681728363037,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9951030015945435,
+          "semantic_score": 0.757210910320282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9947255253791809,
+          "semantic_score": 0.06737399846315384,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9943082928657532,
+          "semantic_score": 0.8597336411476135,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9893865585327148,
+          "semantic_score": 0.8620600700378418,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9891130924224854,
+          "semantic_score": 0.757210910320282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9868451356887817,
+          "semantic_score": 0.757210910320282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9842222332954407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9841392636299133,
+          "semantic_score": 0.8597336411476135,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9731703996658325,
+          "semantic_score": 0.06737399846315384,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7784680128097534,
+          "semantic_score": 0.8597336411476135,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7325695753097534,
+          "semantic_score": 0.8620600700378418,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.703581800000393,
+      "neighbor_search": 11.519549200005713,
+      "relation_candidate_build": 0.00023689999943599105,
+      "relation_inference": 11.92285339999944
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 9,
+    "relation_candidate_count": 43,
+    "visible_relation_count": 36,
+    "internal_relation_count": 64
+  }
+}

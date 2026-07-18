@@ -1,0 +1,940 @@
+{
+  "case_id": "12391",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "e09aeae718706927",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "And if you want a fitness plan that not only hits your chest, but builds lean muscle all over, start The Anarchy Workout.",
+      "tags": [
+        "CAUSE",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "fitness plan",
+          "start": 18,
+          "end": 30,
+          "confidence": 0.45955944061279297
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "chest",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.590647280216217
+        },
+        {
+          "tag": "RESULT",
+          "text": "lean muscle",
+          "start": 73,
+          "end": 84,
+          "confidence": 0.531147837638855
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Anarchy",
+          "start": 105,
+          "end": 112,
+          "confidence": 0.5251467823982239
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951663017272949,
+          "semantic_score": 0.4868444800376892,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.992572009563446,
+          "semantic_score": 0.3660370707511902,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.991715133190155,
+          "semantic_score": 0.5248838663101196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9845319390296936,
+          "semantic_score": 0.4868444800376892,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9831662178039551,
+          "semantic_score": 0.5248838663101196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9553540945053101,
+          "semantic_score": 0.3660370707511902,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8965510129928589,
+          "semantic_score": 0.5248838663101196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8597667813301086,
+          "semantic_score": 0.3660370707511902,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The DVD program is 6 weeks' worth of high-intensity interval training that will transform your body.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "6 weeks",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.9155086278915405
+        },
+        {
+          "tag": "CAUSE",
+          "text": "high-intensity interval training",
+          "start": 37,
+          "end": 69,
+          "confidence": 0.9227859973907471
+        },
+        {
+          "tag": "RESULT",
+          "text": "transform your body",
+          "start": 80,
+          "end": 99,
+          "confidence": 0.9714373350143433
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DVD program",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.8319377303123474
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "high-intensity interval training",
+          "start": 37,
+          "end": 69,
+          "confidence": 0.4581346809864044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 95,
+          "end": 99,
+          "confidence": 0.8654417395591736
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.992572009563446,
+          "semantic_score": 0.3660370707511902,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9918742775917053,
+          "semantic_score": 0.2957451343536377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9837445020675659,
+          "semantic_score": 0.34776735305786133,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9895846247673035,
+          "semantic_score": 0.34776735305786133,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.987720787525177,
+          "semantic_score": 0.34776735305786133,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9782227277755737,
+          "semantic_score": 0.2957451343536377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9553540945053101,
+          "semantic_score": 0.3660370707511902,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8597667813301086,
+          "semantic_score": 0.3660370707511902,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6900736093521118,
+          "semantic_score": 0.2957451343536377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The first workout starts with a modified tri-set for the chest, designed to pump your pecs and stretch the connective tissue that surrounds them, thereby allowing more room under your skin for the muscles to grow.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "tri-set",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.4872910976409912
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tri-set",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.8053078651428223
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest",
+          "start": 57,
+          "end": 62,
+          "confidence": 0.8710441589355469
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pecs",
+          "start": 86,
+          "end": 90,
+          "confidence": 0.9101711511611938
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "connective tissue",
+          "start": 107,
+          "end": 124,
+          "confidence": 0.8774632215499878
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 184,
+          "end": 188,
+          "confidence": 0.8617970943450928
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscles",
+          "start": 197,
+          "end": 204,
+          "confidence": 0.9270796775817871
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960081577301025,
+          "semantic_score": 0.42428019642829895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.992381751537323,
+          "semantic_score": 0.5678576827049255,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.991715133190155,
+          "semantic_score": 0.5248838663101196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9837445020675659,
+          "semantic_score": 0.34776735305786133,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9895846247673035,
+          "semantic_score": 0.34776735305786133,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.987720787525177,
+          "semantic_score": 0.34776735305786133,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9831662178039551,
+          "semantic_score": 0.5248838663101196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9827783703804016,
+          "semantic_score": 0.5678576827049255,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9731630682945251,
+          "semantic_score": 0.5678576827049255,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.8965510129928589,
+          "semantic_score": 0.5248838663101196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The second chest blast is done by pairing pushups with very heavy sets of dumbbell bench presses.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "dumbbell bench presses",
+          "start": 74,
+          "end": 96,
+          "confidence": 0.7188423275947571
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pushups",
+          "start": 42,
+          "end": 49,
+          "confidence": 0.8534125089645386
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dumbbell bench presses",
+          "start": 74,
+          "end": 96,
+          "confidence": 0.8890846371650696
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960696697235107,
+          "semantic_score": 0.4961327016353607,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9958265423774719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9956012964248657,
+          "semantic_score": 0.3009752035140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9951663017272949,
+          "semantic_score": 0.4868444800376892,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9827783703804016,
+          "semantic_score": 0.5678576827049255,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.980249285697937,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9731630682945251,
+          "semantic_score": 0.5678576827049255,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8258821964263916,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.7942367792129517,
+          "semantic_score": 0.3009752035140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "To do them: 1 Lay on your back with a dumbbell in each hand.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 12,
+          "end": 13,
+          "confidence": 0.9986580610275269
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dumbbell",
+          "start": 38,
+          "end": 46,
+          "confidence": 0.9804000854492188
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9966785907745361,
+          "semantic_score": 0.7123048901557922,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964348077774048,
+          "semantic_score": 0.4786476194858551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958265423774719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9918742775917053,
+          "semantic_score": 0.2957451343536377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.980249285697937,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9782227277755737,
+          "semantic_score": 0.2957451343536377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8258821964263916,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6900736093521118,
+          "semantic_score": 0.2957451343536377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "2 Extend your arms out to your side, as if your were forming a cross. 3 Slowly, with your arms still extended, curl your hands together until the dumbbells meet above the center of your chest.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8195177316665649
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 70,
+          "end": 71,
+          "confidence": 0.9230475425720215
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Slowly",
+          "start": 72,
+          "end": 78,
+          "confidence": 0.7295675873756409
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dumbbells",
+          "start": 146,
+          "end": 155,
+          "confidence": 0.8615140318870544
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9966785907745361,
+          "semantic_score": 0.7123048901557922,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9962829947471619,
+          "semantic_score": 0.4765339493751526,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9960696697235107,
+          "semantic_score": 0.4961327016353607,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9960081577301025,
+          "semantic_score": 0.42428019642829895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "4 Slowly return your arms back to your sides.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9875397682189941
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Slowly",
+          "start": 2,
+          "end": 8,
+          "confidence": 0.5640814304351807
+        },
+        {
+          "tag": "RESULT",
+          "text": "return your arms back to your sides",
+          "start": 9,
+          "end": 44,
+          "confidence": 0.4822179675102234
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8345510363578796
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964348077774048,
+          "semantic_score": 0.4786476194858551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9962829947471619,
+          "semantic_score": 0.4765339493751526,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9956012964248657,
+          "semantic_score": 0.3009752035140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B05",
+          "confidence": 0.9717786312103271,
+          "semantic_score": 0.4786476194858551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7942367792129517,
+          "semantic_score": 0.3009752035140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.164490700000897,
+      "neighbor_search": 11.536121099998127,
+      "relation_candidate_build": 0.0001942999952007085,
+      "relation_inference": 10.98341800000344
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 7,
+    "relation_candidate_count": 23,
+    "visible_relation_count": 27,
+    "internal_relation_count": 26
+  }
+}

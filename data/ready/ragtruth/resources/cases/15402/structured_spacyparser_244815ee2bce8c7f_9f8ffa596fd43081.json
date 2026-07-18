@@ -1,0 +1,2894 @@
+{
+  "case_id": "15402",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "9f8ffa596fd43081",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "There's no getting texts back after you delete them.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "texts",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.9747018814086914
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9973405003547668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963995218276978,
+          "semantic_score": 0.6288864612579346,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959090948104858,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9839310050010681,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Deleting an Entire Text Message Conversation.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9973405003547668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9963995218276978,
+          "semantic_score": 0.6288864612579346,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9947298765182495,
+          "semantic_score": 0.6071817874908447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9934819340705872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9934819340705872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9892114400863647,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9374055862426758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.8990974426269531,
+          "semantic_score": 0.7686638832092285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "To delete an entire iPhone SMS conversation, tap the Messages app (it's on your home screen, unless you re-arranged your icons).",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Messages app",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.5064830183982849
+        },
+        {
+          "tag": "NEGATION",
+          "text": "home screen",
+          "start": 80,
+          "end": 91,
+          "confidence": 0.5405447483062744
+        },
+        {
+          "tag": "CONDITION",
+          "text": "re-arranged your icons",
+          "start": 104,
+          "end": 126,
+          "confidence": 0.7141025066375732
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "re-arranged your icons",
+          "start": 104,
+          "end": 126,
+          "confidence": 0.6932924389839172
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.943433940410614
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Messages app",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.9553467035293579
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home screen",
+          "start": 80,
+          "end": 91,
+          "confidence": 0.6570227742195129
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9892114400863647,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9861735105514526,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.992455244064331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9882778525352478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9663935303688049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9660738110542297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "2 If you were in a conversation when you last used the app, you'll see it.3 Find the conversation you want to delete.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "last used the app",
+          "start": 41,
+          "end": 58,
+          "confidence": 0.5957654118537903
+        },
+        {
+          "tag": "RESULT",
+          "text": "see it",
+          "start": 67,
+          "end": 73,
+          "confidence": 0.5793604254722595
+        },
+        {
+          "tag": "CONDITION",
+          "text": "conversation",
+          "start": 85,
+          "end": 97,
+          "confidence": 0.5798192024230957
+        },
+        {
+          "tag": "RESULT",
+          "text": "delete",
+          "start": 110,
+          "end": 116,
+          "confidence": 0.5392693281173706
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "conversation",
+          "start": 19,
+          "end": 31,
+          "confidence": 0.8709637522697449
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "app",
+          "start": 55,
+          "end": 58,
+          "confidence": 0.9606143236160278
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9952048063278198,
+          "semantic_score": 0.612067699432373,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9889459013938904,
+          "semantic_score": 0.7522023916244507,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9883918166160583,
+          "semantic_score": 0.612067699432373,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.987664520740509,
+          "semantic_score": 0.6087764501571655,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9600837826728821,
+          "semantic_score": 0.612067699432373,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "4",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9957005381584167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9866552352905273,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9619573950767517,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9551532864570618,
+          "semantic_score": 0.3148726522922516,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "If you swiped across the conversation, a Delete button 5 ...",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Delete button",
+          "start": 41,
+          "end": 54,
+          "confidence": 0.6114023923873901
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 55,
+          "end": 56,
+          "confidence": 0.9315208792686462
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "conversation",
+          "start": 25,
+          "end": 37,
+          "confidence": 0.7612094283103943
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Delete button",
+          "start": 41,
+          "end": 54,
+          "confidence": 0.7727957367897034
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970190525054932,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9957005381584167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9952048063278198,
+          "semantic_score": 0.612067699432373,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9947298765182495,
+          "semantic_score": 0.6071817874908447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.991370677947998,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9703124165534973,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9600837826728821,
+          "semantic_score": 0.612067699432373,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "There's no getting texts back after you delete them.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "texts",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.9747018814086914
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9973405003547668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970190525054932,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9963995218276978,
+          "semantic_score": 0.6288864612579346,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9963311553001404,
+          "semantic_score": 0.35243678092956543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Deleting an Entire Text Message Conversation.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973405003547668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9963995218276978,
+          "semantic_score": 0.6288864612579346,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9947298765182495,
+          "semantic_score": 0.6071817874908447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9934819340705872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9934819340705872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9892114400863647,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B09",
+          "confidence": 0.9374055862426758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.8990974426269531,
+          "semantic_score": 0.7686638832092285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "To delete an entire iPhone SMS conversation, tap the Messages app (it's on your home screen, unless you re-arranged your icons).",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Messages app",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.5064830183982849
+        },
+        {
+          "tag": "NEGATION",
+          "text": "home screen",
+          "start": 80,
+          "end": 91,
+          "confidence": 0.5405447483062744
+        },
+        {
+          "tag": "CONDITION",
+          "text": "re-arranged your icons",
+          "start": 104,
+          "end": 126,
+          "confidence": 0.7141025066375732
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "re-arranged your icons",
+          "start": 104,
+          "end": 126,
+          "confidence": 0.6932924389839172
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.943433940410614
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Messages app",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.9553467035293579
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home screen",
+          "start": 80,
+          "end": 91,
+          "confidence": 0.6570227742195129
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9909369349479675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9892114400863647,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.992455244064331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9882778525352478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9663935303688049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9660738110542297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "2 If you were in a conversation when you last used the app, you'll see it.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "conversation",
+          "start": 19,
+          "end": 31,
+          "confidence": 0.4668332040309906
+        },
+        {
+          "tag": "CONDITION",
+          "text": "conversation",
+          "start": 19,
+          "end": 31,
+          "confidence": 0.5794944167137146
+        },
+        {
+          "tag": "CONDITION",
+          "text": "last used the app",
+          "start": 41,
+          "end": 58,
+          "confidence": 0.4845620393753052
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "last used the app",
+          "start": 41,
+          "end": 58,
+          "confidence": 0.6010106801986694
+        },
+        {
+          "tag": "RESULT",
+          "text": "see it",
+          "start": 67,
+          "end": 73,
+          "confidence": 0.8519781231880188
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "app",
+          "start": 55,
+          "end": 58,
+          "confidence": 0.9935395121574402
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9963311553001404,
+          "semantic_score": 0.35243678092956543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9946795105934143,
+          "semantic_score": 0.41179847717285156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9909369349479675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9889459013938904,
+          "semantic_score": 0.7522023916244507,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9899340271949768,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "There are 3 ways for you to recover deleted photos from your iPhone: Directly recover photos from your iPhone , scan and extract your iTunes backup file , or recover photos from iCloud to get iPhone photos back.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 10,
+          "end": 11,
+          "confidence": 0.7582803964614868
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iTunes",
+          "start": 134,
+          "end": 140,
+          "confidence": 0.9385950565338135
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iCloud",
+          "start": 178,
+          "end": 184,
+          "confidence": 0.9412210583686829
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 192,
+          "end": 198,
+          "confidence": 0.9953784942626953
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B15",
+          "confidence": 0.9827793836593628,
+          "semantic_score": 0.8664710521697998,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B21",
+          "confidence": 0.9709489941596985,
+          "semantic_score": 0.8558050394058228,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.970843493938446,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.970843493938446,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9940735697746277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9940735697746277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.992455244064331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.992455244064331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.990168571472168,
+          "semantic_score": 0.8558050394058228,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9899340271949768,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9894388318061829,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9892220497131348,
+          "semantic_score": 0.8664710521697998,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9888238310813904,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9864354729652405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9864354729652405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 40
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Next, let's check detailed steps below.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9881321787834167,
+          "semantic_score": 0.37758874893188477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9856991171836853,
+          "semantic_score": 0.4052221179008484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9856991171836853,
+          "semantic_score": 0.4052221179008484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B15",
+          "confidence": 0.9637980461120605,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9894388318061829,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.7980933785438538,
+          "semantic_score": 0.37758874893188477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Step 1.hoose the deleted iPhone photos and click \u201c Recover \u201d button to get them back to your computer.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Recover",
+          "start": 51,
+          "end": 58,
+          "confidence": 0.8105740547180176
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.8736395239830017
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "computer",
+          "start": 93,
+          "end": 101,
+          "confidence": 0.9570398926734924
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.9924631118774414,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B16",
+          "confidence": 0.9921492338180542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9907124638557434,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B17",
+          "confidence": 0.9862844944000244,
+          "semantic_score": 0.7107405066490173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9945178627967834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9898287653923035,
+          "semantic_score": 0.641991913318634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9896261692047119,
+          "semantic_score": 0.7107405066490173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9896261692047119,
+          "semantic_score": 0.7107405066490173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9892220497131348,
+          "semantic_score": 0.8664710521697998,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9843965172767639,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9663935303688049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9663935303688049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Step 1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9907124638557434,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9856991171836853,
+          "semantic_score": 0.4052221179008484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9800644516944885,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B15",
+          "confidence": 0.9688317179679871,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9843965172767639,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.7919020652770996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Run iPhone Data Recovery, choose \u201d Recover from iCloud Backup File \u201d mode.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9969446063041687
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iCloud",
+          "start": 48,
+          "end": 54,
+          "confidence": 0.6942125558853149
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.993618369102478,
+          "semantic_score": 0.549383282661438,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9896752238273621,
+          "semantic_score": 0.7157881259918213,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9896261692047119,
+          "semantic_score": 0.7107405066490173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9864354729652405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.7919020652770996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Then sign in your iCloud with your account and password as below.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iCloud",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.8481757044792175
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "account",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.5166507959365845
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.991757333278656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9881321787834167,
+          "semantic_score": 0.37758874893188477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9940735697746277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.993961751461029,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7980933785438538,
+          "semantic_score": 0.37758874893188477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Note: You can recover deleted photos, videos, messages, contacts, etc. from iPhone 4/3GS directly.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "photos",
+          "start": 30,
+          "end": 36,
+          "confidence": 0.939068615436554
+        },
+        {
+          "tag": "NEGATION",
+          "text": "videos",
+          "start": 38,
+          "end": 44,
+          "confidence": 0.9720577001571655
+        },
+        {
+          "tag": "NEGATION",
+          "text": "messages",
+          "start": 46,
+          "end": 54,
+          "confidence": 0.9772096276283264
+        },
+        {
+          "tag": "NEGATION",
+          "text": "contacts",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.9736018180847168
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone 4",
+          "start": 76,
+          "end": 84,
+          "confidence": 0.8680649995803833
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "3GS",
+          "start": 85,
+          "end": 88,
+          "confidence": 0.7101907134056091
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.991757333278656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9852006435394287,
+          "semantic_score": 0.6958802938461304,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.983623206615448,
+          "semantic_score": 0.6427140831947327,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9786258935928345,
+          "semantic_score": 0.641991913318634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.993961751461029,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.989850640296936,
+          "semantic_score": 0.6427140831947327,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9898287653923035,
+          "semantic_score": 0.641991913318634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9864778518676758,
+          "semantic_score": 0.6958802938461304,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.7984402179718018,
+          "semantic_score": 0.6958802938461304,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "If your iPhone is iPhone 6s/6s Plus/6/6 Plus/5s/5c/5/4S, it supports to recover Messages, Contacts, Call History, Calendar, Notes, Reminders, Safari Bookmark from iPhone directly.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "6s",
+          "start": 25,
+          "end": 27,
+          "confidence": 0.48661330342292786
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6",
+          "start": 36,
+          "end": 37,
+          "confidence": 0.5401216745376587
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5s",
+          "start": 45,
+          "end": 47,
+          "confidence": 0.50033038854599
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5c",
+          "start": 48,
+          "end": 50,
+          "confidence": 0.4901701807975769
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 51,
+          "end": 52,
+          "confidence": 0.6945917010307312
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "4S",
+          "start": 53,
+          "end": 55,
+          "confidence": 0.5406782031059265
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Messages",
+          "start": 80,
+          "end": 88,
+          "confidence": 0.8818075656890869
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Contacts",
+          "start": 90,
+          "end": 98,
+          "confidence": 0.9325147271156311
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Call History",
+          "start": 100,
+          "end": 112,
+          "confidence": 0.9208680391311646
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Calendar",
+          "start": 114,
+          "end": 122,
+          "confidence": 0.9396730661392212
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Notes",
+          "start": 124,
+          "end": 129,
+          "confidence": 0.9512995481491089
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Reminders",
+          "start": 131,
+          "end": 140,
+          "confidence": 0.9416552782058716
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Safari Bookmark",
+          "start": 142,
+          "end": 157,
+          "confidence": 0.8595922589302063
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.9939443469047546
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "iPhone",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.9159230589866638
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Messages",
+          "start": 80,
+          "end": 88,
+          "confidence": 0.7022464871406555
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Contacts",
+          "start": 90,
+          "end": 98,
+          "confidence": 0.8444573283195496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Call History",
+          "start": 100,
+          "end": 112,
+          "confidence": 0.8195515871047974
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Calendar",
+          "start": 114,
+          "end": 122,
+          "confidence": 0.9039422869682312
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Notes",
+          "start": 124,
+          "end": 129,
+          "confidence": 0.9619331359863281
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Reminders",
+          "start": 131,
+          "end": 140,
+          "confidence": 0.9704198241233826
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safari Bookmark",
+          "start": 142,
+          "end": 157,
+          "confidence": 0.8256736397743225
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9926837086677551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9870128035545349,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B21",
+          "confidence": 0.9859948754310608,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9852006435394287,
+          "semantic_score": 0.6958802938461304,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9945178627967834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9943031072616577,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.993618369102478,
+          "semantic_score": 0.549383282661438,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.993618369102478,
+          "semantic_score": 0.549383282661438,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.991370677947998,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9888238310813904,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9882778525352478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9882778525352478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9864778518676758,
+          "semantic_score": 0.6958802938461304,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9703124165534973,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.7984402179718018,
+          "semantic_score": 0.6958802938461304,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 46
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Step 2.hoose the deleted iPhone photos and click \u201c Recover \u201d button to get them back to your computer.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Recover",
+          "start": 51,
+          "end": 58,
+          "confidence": 0.8100440502166748
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.8836163282394409
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "computer",
+          "start": 93,
+          "end": 101,
+          "confidence": 0.9539670348167419
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B22",
+          "confidence": 0.9928603768348694,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B22",
+          "confidence": 0.9919294118881226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9898457527160645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B17",
+          "confidence": 0.9886642098426819,
+          "semantic_score": 0.7157881259918213,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9943031072616577,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.990168571472168,
+          "semantic_score": 0.8558050394058228,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.989850640296936,
+          "semantic_score": 0.6427140831947327,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9896752238273621,
+          "semantic_score": 0.7157881259918213,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9896752238273621,
+          "semantic_score": 0.7157881259918213,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9830870628356934,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9660738110542297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9660738110542297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Step 1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9898457527160645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9856991171836853,
+          "semantic_score": 0.4052221179008484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9800644516944885,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B21",
+          "confidence": 0.9748491644859314,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9830870628356934,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.7919020652770996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Run iPhone Data Recovery, choose \u201d Recover from iCloud Backup File \u201d mode.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9969446063041687
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iCloud",
+          "start": 48,
+          "end": 54,
+          "confidence": 0.6942125558853149
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9873530864715576,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.993618369102478,
+          "semantic_score": 0.549383282661438,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9896752238273621,
+          "semantic_score": 0.7157881259918213,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9896261692047119,
+          "semantic_score": 0.7107405066490173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9864354729652405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9635121822357178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.7919020652770996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Then sign in your iCloud with your account and password as below.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iCloud",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.8481757044792175
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "account",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.5166507959365845
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9874163269996643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9822893738746643,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B13",
+          "confidence": 0.9719922542572021,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9940735697746277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9940365552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.723459200002253,
+      "neighbor_search": 11.648651900002733,
+      "relation_candidate_build": 0.0007353000110015273,
+      "relation_inference": 16.500201100003324
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 24,
+    "relation_candidate_count": 155,
+    "visible_relation_count": 96,
+    "internal_relation_count": 92
+  }
+}

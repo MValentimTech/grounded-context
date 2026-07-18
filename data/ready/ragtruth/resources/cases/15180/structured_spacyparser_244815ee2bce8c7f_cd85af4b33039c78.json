@@ -1,0 +1,1426 @@
+{
+  "case_id": "15180",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "cd85af4b33039c78",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Preheat an outdoor grill for medium heat, and lightly oil the grate.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9756832122802734
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Preheat",
+          "start": 2,
+          "end": 9,
+          "confidence": 0.4756470322608948
+        },
+        {
+          "tag": "CONDITION",
+          "text": "medium heat",
+          "start": 31,
+          "end": 42,
+          "confidence": 0.5113555788993835
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9972033500671387,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971398115158081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968121647834778,
+          "semantic_score": 0.44698140025138855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967155456542969,
+          "semantic_score": 0.35662323236465454,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9723625779151917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9257229566574097,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.5788049697875977,
+          "semantic_score": 0.44698140025138855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "In a bowl, mix together the seasoned salt, black pepper, garlic powder, onion powder, paprika, Worcestershire sauce, and smoke flavoring until thoroughly combined.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "seasoned salt",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.8259556293487549
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "black pepper",
+          "start": 43,
+          "end": 55,
+          "confidence": 0.8720046281814575
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "garlic powder",
+          "start": 57,
+          "end": 70,
+          "confidence": 0.9099480509757996
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "onion powder",
+          "start": 72,
+          "end": 84,
+          "confidence": 0.8685768246650696
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paprika",
+          "start": 86,
+          "end": 93,
+          "confidence": 0.8658700585365295
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Worcestershire sauce",
+          "start": 95,
+          "end": 115,
+          "confidence": 0.8514066934585571
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "smoke flavoring",
+          "start": 121,
+          "end": 136,
+          "confidence": 0.8030170798301697
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972531199455261,
+          "semantic_score": 0.36593765020370483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9972153902053833,
+          "semantic_score": 0.542258620262146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9972033500671387,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9971983432769775,
+          "semantic_score": 0.4908655881881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.992801308631897,
+          "semantic_score": 0.36593765020370483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.991253674030304,
+          "semantic_score": 0.36593765020370483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9723625779151917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9257229566574097,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9014371037483215,
+          "semantic_score": 0.542258620262146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8856207132339478,
+          "semantic_score": 0.5393311977386475,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8770226240158081,
+          "semantic_score": 0.4908655881881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8018782734870911,
+          "semantic_score": 0.4908655881881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.7772573828697205,
+          "semantic_score": 0.5393311977386475,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7107742428779602,
+          "semantic_score": 0.542258620262146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Rinse pork chops, and sprinkle the wet chops on both sides with the spice mixture.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "pork chops",
+          "start": 6,
+          "end": 16,
+          "confidence": 0.5648655891418457
+        },
+        {
+          "tag": "CAUSE",
+          "text": "spice mixture",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.6850380897521973
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork chops",
+          "start": 6,
+          "end": 16,
+          "confidence": 0.9880656003952026
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spice mixture",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.9605994820594788
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972276091575623,
+          "semantic_score": 0.4134274125099182,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971672892570496,
+          "semantic_score": 0.5393311977386475,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971005320549011,
+          "semantic_score": 0.5881612300872803,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970500469207764,
+          "semantic_score": 0.5163918137550354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8856207132339478,
+          "semantic_score": 0.5393311977386475,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8189186453819275,
+          "semantic_score": 0.4134274125099182,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.7772573828697205,
+          "semantic_score": 0.5393311977386475,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "3) Oven-Fried Pork Chops.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.952000081539154
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Oven-Fried Pork Chops",
+          "start": 3,
+          "end": 24,
+          "confidence": 0.5185543298721313
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972276091575623,
+          "semantic_score": 0.4134274125099182,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970893263816833,
+          "semantic_score": 0.4382593631744385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9967118501663208,
+          "semantic_score": 0.5694440603256226,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959902167320251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9810460805892944,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8189186453819275,
+          "semantic_score": 0.4134274125099182,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.5874378085136414,
+          "semantic_score": 0.4382593631744385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The secret ingredient in this top-rated recipe is stuffing mix for the breading!",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "stuffing mix",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.6555269956588745
+        },
+        {
+          "tag": "NEGATION",
+          "text": "stuffing mix",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.6690227389335632
+        },
+        {
+          "tag": "CONDITION",
+          "text": "breading",
+          "start": 71,
+          "end": 79,
+          "confidence": 0.6274862289428711
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "recipe",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.679791271686554
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stuffing mix",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.9010037779808044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breading",
+          "start": 71,
+          "end": 79,
+          "confidence": 0.8831192851066589
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9972531199455261,
+          "semantic_score": 0.36593765020370483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9960116147994995,
+          "semantic_score": 0.27642470598220825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959902167320251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.995829164981842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.992801308631897,
+          "semantic_score": 0.36593765020370483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.991253674030304,
+          "semantic_score": 0.36593765020370483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9876854419708252,
+          "semantic_score": 0.27642470598220825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9862205982208252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9842426776885986,
+          "semantic_score": 0.27642470598220825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9810460805892944,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.5511356592178345,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "The pork chops come out tender and juicy.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "tender",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.8247748613357544
+        },
+        {
+          "tag": "RESULT",
+          "text": "juicy",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.7884968519210815
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971135854721069,
+          "semantic_score": 0.5831770300865173,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971005320549011,
+          "semantic_score": 0.5881612300872803,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970046877861023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967118501663208,
+          "semantic_score": 0.5694440603256226,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9862205982208252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.5511356592178345,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Perfect for a busy weeknight, these tasty chops are ready in just 30 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "weeknight",
+          "start": 19,
+          "end": 28,
+          "confidence": 0.5722883343696594
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "30 minutes",
+          "start": 66,
+          "end": 76,
+          "confidence": 0.623782753944397
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "30 minutes",
+          "start": 66,
+          "end": 76,
+          "confidence": 0.9738947153091431
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chops",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.5642043352127075
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972285628318787,
+          "semantic_score": 0.43152377009391785,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970046877861023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9969425797462463,
+          "semantic_score": 0.5991226434707642,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960116147994995,
+          "semantic_score": 0.27642470598220825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9876854419708252,
+          "semantic_score": 0.27642470598220825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9842426776885986,
+          "semantic_score": 0.27642470598220825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8856327533721924,
+          "semantic_score": 0.43152377009391785,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "It takes just 10 minutes to prep.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "10",
+          "start": 14,
+          "end": 16,
+          "confidence": 0.687380313873291
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "10 minutes",
+          "start": 14,
+          "end": 24,
+          "confidence": 0.9472929835319519
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9975137710571289,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972509741783142,
+          "semantic_score": 0.40955421328544617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972285628318787,
+          "semantic_score": 0.43152377009391785,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9969397783279419,
+          "semantic_score": 0.321723073720932,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8856327533721924,
+          "semantic_score": 0.43152377009391785,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.765981137752533,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "1 Rinse pork chops, and sprinkle the wet chops on both sides with the spice mixture.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9698659181594849
+        },
+        {
+          "tag": "CAUSE",
+          "text": "spice mixture",
+          "start": 70,
+          "end": 83,
+          "confidence": 0.4783798158168793
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork chops",
+          "start": 8,
+          "end": 18,
+          "confidence": 0.9849099516868591
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spice mixture",
+          "start": 70,
+          "end": 83,
+          "confidence": 0.9443784952163696
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9975137710571289,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972572922706604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9972153902053833,
+          "semantic_score": 0.542258620262146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9971398115158081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9014371037483215,
+          "semantic_score": 0.542258620262146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.7107742428779602,
+          "semantic_score": 0.542258620262146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.5874378085136414,
+          "semantic_score": 0.4382593631744385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "With your hands, massage the spice rub into the meat; allow to stand for 10 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "spice rub",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.975179135799408
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10 minutes",
+          "start": 73,
+          "end": 83,
+          "confidence": 0.7270058989524841
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "10 minutes",
+          "start": 73,
+          "end": 83,
+          "confidence": 0.9275731444358826
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "meat",
+          "start": 48,
+          "end": 52,
+          "confidence": 0.950434148311615
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9972572922706604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971983432769775,
+          "semantic_score": 0.4908655881881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970500469207764,
+          "semantic_score": 0.5163918137550354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8770226240158081,
+          "semantic_score": 0.4908655881881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8018782734870911,
+          "semantic_score": 0.4908655881881714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.765981137752533,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6423105597496033,
+          "semantic_score": 0.43766698241233826,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Grill the chops over indirect heat until no longer pink inside, about 12 minutes per side.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "indirect heat",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.8847925066947937
+        },
+        {
+          "tag": "NEGATION",
+          "text": "pink inside",
+          "start": 51,
+          "end": 62,
+          "confidence": 0.5120016932487488
+        },
+        {
+          "tag": "RESULT",
+          "text": "pink inside",
+          "start": 51,
+          "end": 62,
+          "confidence": 0.5452185273170471
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "12 minutes",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.7010924220085144
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "12 minutes per side",
+          "start": 70,
+          "end": 89,
+          "confidence": 0.7862460613250732
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chops",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.8223455548286438
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972509741783142,
+          "semantic_score": 0.40955421328544617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969425797462463,
+          "semantic_score": 0.5991226434707642,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9968121647834778,
+          "semantic_score": 0.44698140025138855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.6423105597496033,
+          "semantic_score": 0.43766698241233826,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.5788049697875977,
+          "semantic_score": 0.44698140025138855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.720268300006865,
+      "neighbor_search": 11.46138449999853,
+      "relation_candidate_build": 0.00025430000096093863,
+      "relation_inference": 11.482657899992773
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 47,
+    "visible_relation_count": 44,
+    "internal_relation_count": 42
+  }
+}

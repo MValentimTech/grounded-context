@@ -1,0 +1,1477 @@
+{
+  "case_id": "12422",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "df3e5120f29d46f9",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Tuesday:The Wellesley forecast for Aug 23 is 82 degrees and Sunny.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug 23",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.8319084644317627
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "82 degrees",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.9174882769584656
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sunny",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.6186306476593018
+        },
+        {
+          "tag": "RESULT",
+          "text": "Sunny",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.8526792526245117
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wellesley",
+          "start": 14,
+          "end": 23,
+          "confidence": 0.9593474268913269
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wellesley forecast",
+          "start": 14,
+          "end": 32,
+          "confidence": 0.6662722229957581
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9966894388198853,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9966791868209839,
+          "semantic_score": 0.8665081262588501,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9962959885597229,
+          "semantic_score": 0.9699957370758057,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9962792992591858,
+          "semantic_score": 0.9655645489692688,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "There is 39 percentage chance of rain and 10 mph winds from the North-Northwest.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "39",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.7885200381278992
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "chance",
+          "start": 23,
+          "end": 29,
+          "confidence": 0.4728836119174957
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.5203057527542114
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10 mph",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.9299494624137878
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "North-Northwest",
+          "start": 64,
+          "end": 79,
+          "confidence": 0.7559579014778137
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.6034444570541382
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "North-Northwest",
+          "start": 64,
+          "end": 79,
+          "confidence": 0.9150903820991516
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9966894388198853,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966717958450317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965888261795044,
+          "semantic_score": 0.8809570074081421,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965235590934753,
+          "semantic_score": 0.88779217004776,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Wednesday:The Wellesley forecast for Aug 24 is 79 degrees and Sunny.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Aug 24",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.4512407183647156
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug 24",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.7236195802688599
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "79 degrees",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.8757849335670471
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sunny",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.6129094362258911
+        },
+        {
+          "tag": "RESULT",
+          "text": "Sunny",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.8296567797660828
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wellesley",
+          "start": 14,
+          "end": 23,
+          "confidence": 0.9565536379814148
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wellesley forecast",
+          "start": 14,
+          "end": 32,
+          "confidence": 0.5292057991027832
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9966926574707031,
+          "semantic_score": 0.8587746024131775,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965393543243408,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9964889287948608,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9964452385902405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "There is 28 percentage chance of rain and 5 mph winds from the North-Northeast.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "28",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.8142009377479553
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.6224039793014526
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 mph",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.904815137386322
+        },
+        {
+          "tag": "CONDITION",
+          "text": "North-Northeast",
+          "start": 63,
+          "end": 78,
+          "confidence": 0.8119638562202454
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.6319760084152222
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "North-Northeast",
+          "start": 63,
+          "end": 78,
+          "confidence": 0.9120836853981018
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9967926144599915,
+          "semantic_score": 0.8719950914382935,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967350363731384,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967042803764343,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966358542442322,
+          "semantic_score": 0.8894574046134949,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9939017295837402,
+          "semantic_score": 0.03818956017494202,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9932984709739685,
+          "semantic_score": 0.04361417144536972,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9931220412254333,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9915978908538818,
+          "semantic_score": 0.03287835791707039,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Thursday:The Wellesley forecast for Aug 18 is 83 degrees and Sunny.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug 18",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.7630141973495483
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "83 degrees",
+          "start": 46,
+          "end": 56,
+          "confidence": 0.8776497840881348
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sunny",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.6236149072647095
+        },
+        {
+          "tag": "RESULT",
+          "text": "Sunny",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.834261953830719
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wellesley",
+          "start": 13,
+          "end": 22,
+          "confidence": 0.9581270217895508
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wellesley forecast",
+          "start": 13,
+          "end": 31,
+          "confidence": 0.5330968499183655
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967299699783325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9964555501937866,
+          "semantic_score": 0.9511995315551758,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964489936828613,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9959467053413391,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "There is 42 percentage chance of rain and 8 mph winds from the West-Southwest.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "42 percentage",
+          "start": 9,
+          "end": 22,
+          "confidence": 0.7050171494483948
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.6164876222610474
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "8 mph",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.9608031511306763
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "West-Southwest",
+          "start": 63,
+          "end": 77,
+          "confidence": 0.9035240411758423
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.784670352935791
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "West-Southwest",
+          "start": 63,
+          "end": 77,
+          "confidence": 0.6473545432090759
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9967436790466309,
+          "semantic_score": 0.9081616401672363,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.996711015701294,
+          "semantic_score": 0.8614252805709839,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967042803764343,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9966717958450317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6852531433105469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Friday:The Wellesley forecast for Aug 19 is 83 degrees and Sunny.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug 19",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.7505702972412109
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "83 degrees",
+          "start": 44,
+          "end": 54,
+          "confidence": 0.870051920413971
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sunny",
+          "start": 59,
+          "end": 64,
+          "confidence": 0.6235688924789429
+        },
+        {
+          "tag": "RESULT",
+          "text": "Sunny",
+          "start": 59,
+          "end": 64,
+          "confidence": 0.857190728187561
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wellesley",
+          "start": 11,
+          "end": 20,
+          "confidence": 0.9585998058319092
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wellesley forecast",
+          "start": 11,
+          "end": 29,
+          "confidence": 0.5185106992721558
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967929720878601,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966059923171997,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964978694915771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996407687664032,
+          "semantic_score": 0.9535704851150513,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7791556715965271,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.6852531433105469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "There is 42 percentage chance of rain and 5 mph winds from the Northwest.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "CONTRAST",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "42",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.7496789693832397
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "chance",
+          "start": 23,
+          "end": 29,
+          "confidence": 0.4526306688785553
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.6932207942008972
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 mph",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.9151343107223511
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 mph",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.4898312985897064
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Northwest",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.5979686379432678
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "Northwest",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.45675286650657654
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Northwest",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.5730311870574951
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7530487775802612
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Northwest",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.831111490726471
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9968972206115723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967233538627625,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9966999888420105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966358542442322,
+          "semantic_score": 0.8894574046134949,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.7791556715965271,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "1 Sunday:The Wellesley forecast for Aug 21 is 81 degrees and Sunny.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug 21",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.7716817855834961
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "81 degrees",
+          "start": 46,
+          "end": 56,
+          "confidence": 0.9115106463432312
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sunny",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.6390630602836609
+        },
+        {
+          "tag": "RESULT",
+          "text": "Sunny",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.8758814930915833
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wellesley",
+          "start": 13,
+          "end": 22,
+          "confidence": 0.9677010178565979
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wellesley forecast",
+          "start": 13,
+          "end": 31,
+          "confidence": 0.6313436031341553
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9968108534812927,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966999888420105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966827034950256,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964555501937866,
+          "semantic_score": 0.9511995315551758,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "There is 36 percentage chance of rain and 10 mph winds from the South.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "36",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.7691090703010559
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7230581045150757
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10 mph",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.8408070206642151
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "10 mph",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.6517578959465027
+        },
+        {
+          "tag": "CONDITION",
+          "text": "South",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.8858201503753662
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "South",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.5448793768882751
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7295740246772766
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "South",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.8467473983764648
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967350363731384,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967233538627625,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.996711015701294,
+          "semantic_score": 0.8614252805709839,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9966827034950256,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Monday:The Wellesley forecast for Aug 22 is 77 degrees and Moderate or heavy rain in area with thunder.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Aug 22",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.6988667845726013
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug 22",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.7882848978042603
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "77 degrees",
+          "start": 44,
+          "end": 54,
+          "confidence": 0.9695293307304382
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "Moderate or heavy rain",
+          "start": 59,
+          "end": 81,
+          "confidence": 0.5768157243728638
+        },
+        {
+          "tag": "CONDITION",
+          "text": "area with thunder",
+          "start": 85,
+          "end": 102,
+          "confidence": 0.684357225894928
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wellesley",
+          "start": 11,
+          "end": 20,
+          "confidence": 0.9456915855407715
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968108534812927,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9967929720878601,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9967299699783325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966926574707031,
+          "semantic_score": 0.8587746024131775,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "There is 52 percentage chance of rain and 8 mph winds from the South.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "52",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.8038665056228638
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7255983948707581
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "8 mph",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.7772942781448364
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "8 mph",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.6446041464805603
+        },
+        {
+          "tag": "CONDITION",
+          "text": "South",
+          "start": 63,
+          "end": 68,
+          "confidence": 0.8879032731056213
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "South",
+          "start": 63,
+          "end": 68,
+          "confidence": 0.5795493721961975
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7660210728645325
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "South",
+          "start": 63,
+          "end": 68,
+          "confidence": 0.8470708727836609
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9968972206115723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967926144599915,
+          "semantic_score": 0.8719950914382935,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967436790466309,
+          "semantic_score": 0.9081616401672363,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965380430221558,
+          "semantic_score": 0.9369348287582397,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.099158199998783,
+      "neighbor_search": 11.482784099993296,
+      "relation_candidate_build": 0.000582000007852912,
+      "relation_inference": 13.32900119999249
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 13,
+    "relation_candidate_count": 87,
+    "visible_relation_count": 52,
+    "internal_relation_count": 4
+  }
+}

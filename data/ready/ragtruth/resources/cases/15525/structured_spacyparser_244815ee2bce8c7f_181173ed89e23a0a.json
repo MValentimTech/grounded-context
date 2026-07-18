@@ -1,0 +1,2242 @@
+{
+  "case_id": "15525",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "181173ed89e23a0a",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "It can be pretty interesting and useful to see who is favoriting your tweets and which tweets that you and others are also favoriting.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "who",
+          "start": 47,
+          "end": 50,
+          "confidence": 0.606320321559906
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tweets",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.7126133441925049
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 99,
+          "end": 102,
+          "confidence": 0.9067302942276001
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 107,
+          "end": 113,
+          "confidence": 0.7889888882637024
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.989642322063446,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9850351810455322,
+          "semantic_score": 0.7674824595451355,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9752271175384521,
+          "semantic_score": 0.6912775635719299,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9735783338546753,
+          "semantic_score": 0.6434290409088135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9885741472244263,
+          "semantic_score": 0.6912775635719299,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9758022427558899,
+          "semantic_score": 0.7674824595451355,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9674843549728394,
+          "semantic_score": 0.6880607604980469,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9515661001205444,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9354588985443115,
+          "semantic_score": 0.6434290409088135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The two sites that I've come across and used to track favorited tweets are Favotter.net and Favstar.fm.y using these two sites, you should be able to get a good idea of who is favouriting your tweets or favored the same tweets as you.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tweets",
+          "start": 64,
+          "end": 70,
+          "confidence": 0.887860119342804
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Favotter.net",
+          "start": 75,
+          "end": 87,
+          "confidence": 0.6041063666343689
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Favotter.net",
+          "start": 75,
+          "end": 87,
+          "confidence": 0.6722888350486755
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Favstar.fm.y",
+          "start": 92,
+          "end": 104,
+          "confidence": 0.6184201240539551
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Favstar.fm.y",
+          "start": 92,
+          "end": 104,
+          "confidence": 0.740897536277771
+        }
+      ],
+      "relations": [
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.991455078125,
+          "semantic_score": 0.6325340270996094,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9886952042579651,
+          "semantic_score": 0.6325340270996094,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B04",
+          "confidence": 0.9757565259933472,
+          "semantic_score": 0.7915419936180115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9699781537055969,
+          "semantic_score": 0.7915419936180115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9901156425476074,
+          "semantic_score": 0.6930242776870728,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9869903922080994,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9836481809616089,
+          "semantic_score": 0.6325340270996094,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9750032424926758,
+          "semantic_score": 0.7915419936180115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9490788578987122,
+          "semantic_score": 0.4481375515460968,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8651419878005981,
+          "semantic_score": 0.6759390830993652,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 53
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "This can help you find other twitter users to follow or just see what tweets people like of yours!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "twitter users",
+          "start": 29,
+          "end": 42,
+          "confidence": 0.9859663844108582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tweets",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.7497807145118713
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "tweets",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.8775256276130676
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9914165139198303,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9859498143196106,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9849246144294739,
+          "semantic_score": 0.59577476978302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9808457493782043,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9920113682746887,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9886608123779297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9883778691291809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9836481809616089,
+          "semantic_score": 0.6325340270996094,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9809525609016418,
+          "semantic_score": 0.6039278507232666,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9760706424713135,
+          "semantic_score": 0.59577476978302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9686728119850159,
+          "semantic_score": 0.5859388113021851,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9674843549728394,
+          "semantic_score": 0.6880607604980469,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "How To: Track Who Favorited Your Tweets.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tweets",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.8260610699653625
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9917734265327454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9908209443092346,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9908113479614258,
+          "semantic_score": 0.7234919667243958,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9859498143196106,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.990023672580719,
+          "semantic_score": 0.7234919667243958,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9886608123779297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9850752353668213,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9758022427558899,
+          "semantic_score": 0.7674824595451355,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9750032424926758,
+          "semantic_score": 0.7915419936180115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9133599996566772,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7663774490356445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.7219008803367615,
+          "semantic_score": 0.48061347007751465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "by Aaron 21 Comments.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Aaron",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.9723325967788696
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Aaron",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.8302832245826721
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9960760474205017,
+          "semantic_score": 0.2379315197467804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9947638511657715,
+          "semantic_score": 0.2032211273908615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9932307004928589,
+          "semantic_score": 0.23939892649650574,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9917734265327454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9786943197250366,
+          "semantic_score": 0.2032211273908615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9549840688705444,
+          "semantic_score": 0.2379315197467804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8622015714645386,
+          "semantic_score": 0.2032211273908615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6413018107414246,
+          "semantic_score": 0.2379315197467804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "126 Flares Twitter 57",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "126",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8890664577484131
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "57",
+          "start": 19,
+          "end": 21,
+          "confidence": 0.8147197365760803
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "126 Flares",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.8197792768478394
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Twitter 57",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.6594482660293579
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9967898726463318,
+          "semantic_score": 0.6811043620109558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9947590231895447,
+          "semantic_score": 0.34736019372940063,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9944487810134888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9932307004928589,
+          "semantic_score": 0.23939892649650574,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9775838851928711,
+          "semantic_score": 0.6811043620109558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8331143260002136,
+          "semantic_score": 0.6811043620109558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Facebook 10 Google+ 57 LinkedIn 2 Buffer 0",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Facebook",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.47025489807128906
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.875097930431366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Google+ 57",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.7155841588973999
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Facebook",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9952567219734192
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Facebook",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.896709680557251
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Google+",
+          "start": 12,
+          "end": 19,
+          "confidence": 0.9490671157836914
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Google+",
+          "start": 12,
+          "end": 19,
+          "confidence": 0.5822296738624573
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "LinkedIn",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.9280874133110046
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "LinkedIn",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.9761285781860352
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962402582168579,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9944487810134888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.985052764415741,
+          "semantic_score": 0.22635473310947418,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9840837121009827,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9826378226280212,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9816017746925354,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Pin It Share 0 126 Flares \u00d7. One of my friend Nicky aka @rocksstar10 asked me the other day how to check or track who favorite her tweets.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "0 126",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.9381826519966125
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "the other day",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.5895906090736389
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Nicky",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.9828845262527466
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "@rocksstar10",
+          "start": 56,
+          "end": 68,
+          "confidence": 0.9272730350494385
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9967898726463318,
+          "semantic_score": 0.6811043620109558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9962402582168579,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960760474205017,
+          "semantic_score": 0.2379315197467804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9929601550102234,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9826378226280212,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9816017746925354,
+          "semantic_score": 0.22486433386802673,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9775838851928711,
+          "semantic_score": 0.6811043620109558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9736213088035583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9549840688705444,
+          "semantic_score": 0.2379315197467804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9490788578987122,
+          "semantic_score": 0.4481375515460968,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9417189955711365,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8331143260002136,
+          "semantic_score": 0.6811043620109558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7219008803367615,
+          "semantic_score": 0.48061347007751465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6413018107414246,
+          "semantic_score": 0.2379315197467804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "showed her how by using a website which is able to check twitterers who favorite tweets.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "website",
+          "start": 26,
+          "end": 33,
+          "confidence": 0.6646304726600647
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "twitterers",
+          "start": 57,
+          "end": 67,
+          "confidence": 0.9915282726287842
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tweets",
+          "start": 81,
+          "end": 87,
+          "confidence": 0.7975177764892578
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9947638511657715,
+          "semantic_score": 0.2032211273908615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9931585192680359,
+          "semantic_score": 0.5844792127609253,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9929601550102234,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9929314851760864,
+          "semantic_score": 0.5849677920341492,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9883778691291809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.988067626953125,
+          "semantic_score": 0.6305627822875977,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9869903922080994,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9850752353668213,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9829948544502258,
+          "semantic_score": 0.5844792127609253,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.979154646396637,
+          "semantic_score": 0.5849677920341492,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9786943197250366,
+          "semantic_score": 0.2032211273908615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9736213088035583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9515661001205444,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9417189955711365,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8827829360961914,
+          "semantic_score": 0.6159153580665588,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8622015714645386,
+          "semantic_score": 0.2032211273908615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7663774490356445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Its a simple web based website which is able to check the popular tweets which are favorite as well as people who favorite your tweets.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "tweets",
+          "start": 66,
+          "end": 72,
+          "confidence": 0.49357110261917114
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "favorite",
+          "start": 83,
+          "end": 91,
+          "confidence": 0.4703340530395508
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "favorite",
+          "start": 83,
+          "end": 91,
+          "confidence": 0.5140496492385864
+        },
+        {
+          "tag": "RESULT",
+          "text": "favorite",
+          "start": 114,
+          "end": 122,
+          "confidence": 0.6623465418815613
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "web based website",
+          "start": 13,
+          "end": 30,
+          "confidence": 0.5831466913223267
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 103,
+          "end": 109,
+          "confidence": 0.7132915258407593
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tweets",
+          "start": 128,
+          "end": 134,
+          "confidence": 0.9172051548957825
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.985628604888916,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9853739738464355,
+          "semantic_score": 0.3195255398750305,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9850073456764221,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9849563241004944,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9886022210121155,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9809525609016418,
+          "semantic_score": 0.6039278507232666,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9386292099952698,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9133599996566772,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8827829360961914,
+          "semantic_score": 0.6159153580665588,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8651419878005981,
+          "semantic_score": 0.6759390830993652,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "All you need to do is go to. Instructions.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": ". Instructions",
+          "start": 27,
+          "end": 41,
+          "confidence": 0.7073507308959961
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": ". Instructions",
+          "start": 27,
+          "end": 41,
+          "confidence": 0.5825698375701904
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9874346852302551,
+          "semantic_score": 0.2585131525993347,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9850073456764221,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9830854535102844,
+          "semantic_score": 0.20130233466625214,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9386292099952698,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Go to Twitter.com and log in with your Twitter username and password.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Twitter",
+          "start": 39,
+          "end": 46,
+          "confidence": 0.9558645486831665
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9929314851760864,
+          "semantic_score": 0.5849677920341492,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.991659939289093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9874346852302551,
+          "semantic_score": 0.2585131525993347,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9868754148483276,
+          "semantic_score": 0.8447011709213257,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9832571148872375,
+          "semantic_score": 0.8447011709213257,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.979154646396637,
+          "semantic_score": 0.5849677920341492,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9771823287010193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9686728119850159,
+          "semantic_score": 0.5859388113021851,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Click on your Twitter name, located on the upper right hand corner of your account's Home page.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Twitter name",
+          "start": 14,
+          "end": 26,
+          "confidence": 0.7836228609085083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "account",
+          "start": 75,
+          "end": 82,
+          "confidence": 0.5306605100631714
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9931585192680359,
+          "semantic_score": 0.5844792127609253,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9868754148483276,
+          "semantic_score": 0.8447011709213257,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9861454963684082,
+          "semantic_score": 0.6133177280426025,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9835608005523682,
+          "semantic_score": 0.3669512867927551,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9918196201324463,
+          "semantic_score": 0.6133177280426025,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9832571148872375,
+          "semantic_score": 0.8447011709213257,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9829948544502258,
+          "semantic_score": 0.5844792127609253,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8691670894622803,
+          "semantic_score": 0.3669512867927551,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Click on the Settings option that appears in the drop-down menu.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.985052764415741,
+          "semantic_score": 0.22635473310947418,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9835608005523682,
+          "semantic_score": 0.3669512867927551,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9694783091545105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9887372255325317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8691670894622803,
+          "semantic_score": 0.3669512867927551,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Click on the blue Notifications link at the top of the screen.ou can set up your account so that you're notified via email whenever someone marks one of your tweets as one of their favorites.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "notified via email",
+          "start": 104,
+          "end": 122,
+          "confidence": 0.47105076909065247
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "account",
+          "start": 81,
+          "end": 88,
+          "confidence": 0.6844027042388916
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "email",
+          "start": 117,
+          "end": 122,
+          "confidence": 0.4857807755470276
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tweets",
+          "start": 158,
+          "end": 164,
+          "confidence": 0.7140523791313171
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9925034046173096,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9908113479614258,
+          "semantic_score": 0.7234919667243958,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9861454963684082,
+          "semantic_score": 0.6133177280426025,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.985628604888916,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9920113682746887,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9918196201324463,
+          "semantic_score": 0.6133177280426025,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9901156425476074,
+          "semantic_score": 0.6930242776870728,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.990023672580719,
+          "semantic_score": 0.7234919667243958,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9887372255325317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9886022210121155,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9885741472244263,
+          "semantic_score": 0.6912775635719299,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.988067626953125,
+          "semantic_score": 0.6305627822875977,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9184868931770325,
+          "semantic_score": 0.6702727675437927,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 40
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Keep in mind, though, that if you're very popular on Twitter you could receive a lot of email notifications.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Twitter",
+          "start": 53,
+          "end": 60,
+          "confidence": 0.7496107220649719
+        },
+        {
+          "tag": "RESULT",
+          "text": "email notifications",
+          "start": 88,
+          "end": 107,
+          "confidence": 0.8609808683395386
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Twitter",
+          "start": 53,
+          "end": 60,
+          "confidence": 0.9991200566291809
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9947590231895447,
+          "semantic_score": 0.34736019372940063,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9925034046173096,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.991659939289093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9849246144294739,
+          "semantic_score": 0.59577476978302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9771823287010193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9760706424713135,
+          "semantic_score": 0.59577476978302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9354588985443115,
+          "semantic_score": 0.6434290409088135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9184868931770325,
+          "semantic_score": 0.6702727675437927,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.033581600000616,
+      "neighbor_search": 11.534446999998181,
+      "relation_candidate_build": 0.0003723999980138615,
+      "relation_inference": 13.445915200005402
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 16,
+    "relation_candidate_count": 86,
+    "visible_relation_count": 62,
+    "internal_relation_count": 88
+  }
+}

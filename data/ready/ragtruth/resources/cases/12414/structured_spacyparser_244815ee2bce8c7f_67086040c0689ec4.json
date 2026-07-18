@@ -1,0 +1,2670 @@
+{
+  "case_id": "12414",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "67086040c0689ec4",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The PoachPod\u00ae is a flexible silicone cooking tool for poaching eggs, baking and molding.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PoachPod\u00ae",
+          "start": 4,
+          "end": 13,
+          "confidence": 0.8987264037132263
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 63,
+          "end": 67,
+          "confidence": 0.5771586894989014
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9943844079971313,
+          "semantic_score": 0.8565493822097778,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9870293140411377,
+          "semantic_score": 0.584999680519104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9806481003761292,
+          "semantic_score": 0.738787829875946,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9806481003761292,
+          "semantic_score": 0.738787829875946,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7513463497161865,
+          "semantic_score": 0.738787829875946,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7513463497161865,
+          "semantic_score": 0.738787829875946,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The PoachPod\u00ae allows you to float and poach an egg in boiling water like a lily pad on a pond.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "boiling water",
+          "start": 54,
+          "end": 67,
+          "confidence": 0.6094534993171692
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PoachPod\u00ae",
+          "start": 4,
+          "end": 13,
+          "confidence": 0.6578976511955261
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 47,
+          "end": 50,
+          "confidence": 0.906810462474823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "boiling water",
+          "start": 54,
+          "end": 67,
+          "confidence": 0.6076545715332031
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lily pad",
+          "start": 75,
+          "end": 83,
+          "confidence": 0.5935684442520142
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pond",
+          "start": 89,
+          "end": 93,
+          "confidence": 0.4888266921043396
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970691800117493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969102740287781,
+          "semantic_score": 0.6464335918426514,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9966457486152649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9961004257202148,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7513463497161865,
+          "semantic_score": 0.738787829875946,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7031051516532898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "When the egg is ready, flip the nonstick pod inside out and gently push the perfectly domed shaped egg out.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "nonstick pod",
+          "start": 32,
+          "end": 44,
+          "confidence": 0.6801297664642334
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.9973341226577759
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nonstick pod",
+          "start": 32,
+          "end": 44,
+          "confidence": 0.8894593119621277
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.997376561164856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970691800117493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970691800117493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970499277114868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9811954498291016,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9811954498291016,
+          "semantic_score": 0.7105926275253296,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9806124567985535,
+          "semantic_score": 0.7109817266464233,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9806124567985535,
+          "semantic_score": 0.7109817266464233,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9205141067504883,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8448972702026367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.8448972702026367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7342258095741272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7031051516532898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7031051516532898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Place the pod in the dishwasher for easy clean up.he PoachPod\u00ae is a flexible silicone cooking tool for poaching eggs, baking and molding.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pod",
+          "start": 10,
+          "end": 13,
+          "confidence": 0.557426929473877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dishwasher",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.6173993945121765
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PoachPod\u00ae",
+          "start": 53,
+          "end": 62,
+          "confidence": 0.6669129133224487
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 112,
+          "end": 116,
+          "confidence": 0.7061988115310669
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969102740287781,
+          "semantic_score": 0.6464335918426514,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969102740287781,
+          "semantic_score": 0.6464335918426514,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964085221290588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963370561599731,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.7342258095741272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The PoachPod\u00ae allows you to float and poach an egg in boiling water like a lily pad on a pond.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "boiling water",
+          "start": 54,
+          "end": 67,
+          "confidence": 0.6094534993171692
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PoachPod\u00ae",
+          "start": 4,
+          "end": 13,
+          "confidence": 0.6578976511955261
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 47,
+          "end": 50,
+          "confidence": 0.906810462474823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "boiling water",
+          "start": 54,
+          "end": 67,
+          "confidence": 0.6076545715332031
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lily pad",
+          "start": 75,
+          "end": 83,
+          "confidence": 0.5935684442520142
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pond",
+          "start": 89,
+          "end": 93,
+          "confidence": 0.4888266921043396
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970691800117493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969102740287781,
+          "semantic_score": 0.6464335918426514,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9966457486152649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9961004257202148,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9681949019432068,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7513463497161865,
+          "semantic_score": 0.738787829875946,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7031051516532898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Instructions.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9961154460906982,
+          "semantic_score": 0.3358888626098633,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9961154460906982,
+          "semantic_score": 0.3358888626098633,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9957970380783081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.995470404624939,
+          "semantic_score": 0.3311608135700226,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9724065661430359,
+          "semantic_score": 0.3311608135700226,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9681949019432068,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Bring a large pot of water to a boil.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "water",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.6080859899520874
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972023963928223,
+          "semantic_score": 0.5210891962051392,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9969205856323242,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996396005153656,
+          "semantic_score": 0.5068804621696472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9961154460906982,
+          "semantic_score": 0.3358888626098633,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9695195555686951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Crack an egg and gently slide the egg into your silicone poaching pod, being careful not to break the egg's yolk.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "egg",
+          "start": 102,
+          "end": 105,
+          "confidence": 0.5675464272499084
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silicone poaching pod",
+          "start": 48,
+          "end": 69,
+          "confidence": 0.9536136984825134
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 102,
+          "end": 105,
+          "confidence": 0.9931309819221497
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972254037857056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970499277114868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969205856323242,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9961004257202148,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9811954498291016,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.7218342423439026,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9721524119377136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9695195555686951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8448972702026367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7044435143470764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.6980025172233582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Carefully float the poaching pod in the boiling water, making sure the pod stays upright and no water gets into the pod.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "boiling water",
+          "start": 40,
+          "end": 53,
+          "confidence": 0.8439829349517822
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "poaching pod",
+          "start": 20,
+          "end": 32,
+          "confidence": 0.9713805317878723
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "boiling water",
+          "start": 40,
+          "end": 53,
+          "confidence": 0.8487131595611572
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 96,
+          "end": 101,
+          "confidence": 0.7263500094413757
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pod",
+          "start": 116,
+          "end": 119,
+          "confidence": 0.653624415397644
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967910647392273,
+          "semantic_score": 0.829628050327301,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.996396005153656,
+          "semantic_score": 0.5068804621696472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.996396005153656,
+          "semantic_score": 0.5068804621696472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963490962982178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9721524119377136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6980025172233582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Cover the pot with the lid and let the egg cook for six minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "six minutes",
+          "start": 52,
+          "end": 63,
+          "confidence": 0.7713178396224976
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "six minutes",
+          "start": 52,
+          "end": 63,
+          "confidence": 0.8038336038589478
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pot",
+          "start": 10,
+          "end": 13,
+          "confidence": 0.9845696091651917
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lid",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.8076683878898621
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 39,
+          "end": 42,
+          "confidence": 0.9822707772254944
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.997376561164856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972254037857056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972254037857056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972023963928223,
+          "semantic_score": 0.5210891962051392,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9506092071533203,
+          "semantic_score": 0.6785781979560852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9205141067504883,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.8630874752998352,
+          "semantic_score": 0.6248194575309753,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7044435143470764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7044435143470764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6958605051040649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.5896433591842651,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.5896433591842651,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Remove the lid and use a large slotted spoon or tongs to lift the poaching pod out of the hot water.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "poaching pod",
+          "start": 66,
+          "end": 78,
+          "confidence": 0.9854483008384705
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9971924424171448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967910647392273,
+          "semantic_score": 0.829628050327301,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9953861832618713,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9947571754455566,
+          "semantic_score": 0.6244117617607117,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.6958605051040649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Flip the poaching pod upside down over a plate and gently press on the bottom to release your poached egg onto the plate.nstructions.",
+      "tags": [
+        "NEGATION",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "poached egg",
+          "start": 94,
+          "end": 105,
+          "confidence": 0.4733603298664093
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "nstructions",
+          "start": 121,
+          "end": 132,
+          "confidence": 0.8930187225341797
+        },
+        {
+          "tag": "NEGATION",
+          "text": "nstructions",
+          "start": 121,
+          "end": 132,
+          "confidence": 0.9606200456619263
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "poaching pod",
+          "start": 9,
+          "end": 21,
+          "confidence": 0.9781672954559326
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plate",
+          "start": 41,
+          "end": 46,
+          "confidence": 0.9920733571052551
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "poached egg",
+          "start": 94,
+          "end": 105,
+          "confidence": 0.7959832549095154
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9960303902626038,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9953861832618713,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949085116386414,
+          "semantic_score": 0.7346768975257874,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9939523339271545,
+          "semantic_score": 0.7703731060028076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Bring a large pot of water to a boil.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "water",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.6080859899520874
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972023963928223,
+          "semantic_score": 0.5210891962051392,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9969205856323242,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996396005153656,
+          "semantic_score": 0.5068804621696472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9963511228561401,
+          "semantic_score": 0.35554182529449463,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9695195555686951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.8969938158988953,
+          "semantic_score": 0.35554182529449463,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Crack an egg and gently slide the egg into your silicone poaching pod, being careful not to break the egg's yolk.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "egg",
+          "start": 102,
+          "end": 105,
+          "confidence": 0.5675464272499084
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silicone poaching pod",
+          "start": 48,
+          "end": 69,
+          "confidence": 0.9536136984825134
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 102,
+          "end": 105,
+          "confidence": 0.9931309819221497
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972254037857056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970499277114868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9969205856323242,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9961004257202148,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9835114479064941,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9811954498291016,
+          "semantic_score": 0.7105926275253296,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.7218342423439026,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9705260396003723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9695195555686951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9205930829048157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8448972702026367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7044435143470764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "What is it: a silicone cup that can be used for poaching, baking or moulding.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "poaching",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.8507864475250244
+        },
+        {
+          "tag": "CAUSE",
+          "text": "baking",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.8565354347229004
+        },
+        {
+          "tag": "CAUSE",
+          "text": "moulding",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.8659968376159668
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silicone cup",
+          "start": 14,
+          "end": 26,
+          "confidence": 0.9948018789291382
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "poaching",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.6724258065223694
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baking",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.7810265421867371
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "moulding",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.6918905973434448
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9951444268226624,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9950510859489441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9946415424346924,
+          "semantic_score": 0.5656737685203552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.992952287197113,
+          "semantic_score": 0.5188119411468506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9835114479064941,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9832540154457092,
+          "semantic_score": 0.5656737685203552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9810557961463928,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9784099459648132,
+          "semantic_score": 0.5656737685203552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Instructions say to lightly oil the pod before cracking an egg into it and floating it in a saucepan of simmering water.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "egg",
+          "start": 59,
+          "end": 62,
+          "confidence": 0.5541345477104187
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pod",
+          "start": 36,
+          "end": 39,
+          "confidence": 0.9757130146026611
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 59,
+          "end": 62,
+          "confidence": 0.9625082612037659
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saucepan",
+          "start": 92,
+          "end": 100,
+          "confidence": 0.8895529508590698
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 114,
+          "end": 119,
+          "confidence": 0.7691091895103455
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968748092651367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963823556900024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.996121346950531,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9958850741386414,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9810557961463928,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9806124567985535,
+          "semantic_score": 0.7109817266464233,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.7218342423439026,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.7218342423439026,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9724065661430359,
+          "semantic_score": 0.3311608135700226,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.969481885433197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.7795751094818115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.5896433591842651,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "You are then instructed to cover the pan with a tight-fitting lid and cook for about 4-6 minutes.hat is it: a silicone cup that can be used for poaching, baking or moulding.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4-6 minutes",
+          "start": 85,
+          "end": 96,
+          "confidence": 0.8371794819831848
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "4-6 minutes",
+          "start": 85,
+          "end": 96,
+          "confidence": 0.898816704750061
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pan",
+          "start": 37,
+          "end": 40,
+          "confidence": 0.4675455093383789
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hat",
+          "start": 97,
+          "end": 100,
+          "confidence": 0.5375217199325562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silicone cup",
+          "start": 110,
+          "end": 122,
+          "confidence": 0.7194583415985107
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.996121346950531,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.996121346950531,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9946415424346924,
+          "semantic_score": 0.5656737685203552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9942169189453125,
+          "semantic_score": 0.8349969387054443,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9832540154457092,
+          "semantic_score": 0.5656737685203552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9784099459648132,
+          "semantic_score": 0.5656737685203552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.969481885433197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.969481885433197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8630874752998352,
+          "semantic_score": 0.6248194575309753,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.7795751094818115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.7795751094818115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Instructions say to lightly oil the pod before cracking an egg into it and floating it in a saucepan of simmering water.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "egg",
+          "start": 59,
+          "end": 62,
+          "confidence": 0.5541345477104187
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pod",
+          "start": 36,
+          "end": 39,
+          "confidence": 0.9757130146026611
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 59,
+          "end": 62,
+          "confidence": 0.9625082612037659
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saucepan",
+          "start": 92,
+          "end": 100,
+          "confidence": 0.8895529508590698
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 114,
+          "end": 119,
+          "confidence": 0.7691090703010559
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968748092651367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963823556900024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9962902069091797,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.996121346950531,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9806124567985535,
+          "semantic_score": 0.7109817266464233,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9792520403862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.969481885433197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9279019832611084,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.7795751094818115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.721289336681366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.5896433591842651,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "You are then instructed to cover the pan with a tight-fitting lid and cook for about 4-6 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4-6 minutes",
+          "start": 85,
+          "end": 96,
+          "confidence": 0.8057045340538025
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "4-6 minutes",
+          "start": 85,
+          "end": 96,
+          "confidence": 0.9219099283218384
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963511228561401,
+          "semantic_score": 0.35554182529449463,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9962902069091797,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9962634444236755,
+          "semantic_score": 0.6785781979560852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9942169189453125,
+          "semantic_score": 0.8349969387054443,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9506092071533203,
+          "semantic_score": 0.6785781979560852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9279019832611084,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.8969938158988953,
+          "semantic_score": 0.35554182529449463,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.165754299989203,
+      "neighbor_search": 11.532878199999686,
+      "relation_candidate_build": 0.0005612999957520515,
+      "relation_inference": 15.72707100000116
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 19,
+    "relation_candidate_count": 139,
+    "visible_relation_count": 76,
+    "internal_relation_count": 102
+  }
+}

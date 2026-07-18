@@ -1,0 +1,2297 @@
+{
+  "case_id": "15381",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "9efef8a2dc1b585d",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "A brain natriuretic peptide (BNP) test measures the amount of the BNP hormone in the blood.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brain natriuretic peptide",
+          "start": 2,
+          "end": 27,
+          "confidence": 0.5022522211074829
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP hormone",
+          "start": 66,
+          "end": 77,
+          "confidence": 0.7217569351196289
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 85,
+          "end": 90,
+          "confidence": 0.8319903612136841
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9903490543365479,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9864553213119507,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9810609817504883,
+          "semantic_score": 0.6857067942619324,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.968589186668396,
+          "semantic_score": 0.998044490814209,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "BNP values tend to increase with age and are higher in women than men.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "BNP values",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9027650356292725
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "increase",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.5562694072723389
+        },
+        {
+          "tag": "RESULT",
+          "text": "increase",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.4886750280857086
+        },
+        {
+          "tag": "CAUSE",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.7038004994392395
+        },
+        {
+          "tag": "CONDITION",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.477024108171463
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.6861855983734131
+        },
+        {
+          "tag": "CONDITION",
+          "text": "women",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.7022294998168945
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP values",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.8576152920722961
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.8919012546539307
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "women",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.9963127970695496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "men",
+          "start": 66,
+          "end": 69,
+          "confidence": 0.9986304044723511
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9908012747764587,
+          "semantic_score": 0.5138934254646301,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9903490543365479,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9816509485244751,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9556517601013184,
+          "semantic_score": 0.5897929668426514,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The normal values listed here-called a reference range-are just a guide.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.99273282289505,
+          "semantic_score": 0.3099168837070465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.987667441368103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9857807755470276,
+          "semantic_score": 0.2864686846733093,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.983828067779541,
+          "semantic_score": 0.2646040916442871,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "brain natriuretic peptide (BNP) test measures the amount of the BNP hormone in the blood.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brain natriuretic peptide",
+          "start": 0,
+          "end": 25,
+          "confidence": 0.5436789989471436
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP",
+          "start": 27,
+          "end": 30,
+          "confidence": 0.4590471684932709
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP hormone",
+          "start": 64,
+          "end": 75,
+          "confidence": 0.7044507265090942
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 83,
+          "end": 88,
+          "confidence": 0.7726308107376099
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9920514822006226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9919484853744507,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9886820316314697,
+          "semantic_score": 0.6834534406661987,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9882005453109741,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "BNP values tend to increase with age and are higher in women than men.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "BNP values",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9027650356292725
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "increase",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.5562694072723389
+        },
+        {
+          "tag": "RESULT",
+          "text": "increase",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.4886750280857086
+        },
+        {
+          "tag": "CAUSE",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.7038004994392395
+        },
+        {
+          "tag": "CONDITION",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.477024108171463
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.6861855983734131
+        },
+        {
+          "tag": "CONDITION",
+          "text": "women",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.7022294998168945
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP values",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.8576152920722961
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "age",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.8919012546539307
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "women",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.9963127970695496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "men",
+          "start": 66,
+          "end": 69,
+          "confidence": 0.9986304044723511
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9919484853744507,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9908012747764587,
+          "semantic_score": 0.5138934254646301,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9901934266090393,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9556517601013184,
+          "semantic_score": 0.5897929668426514,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "The B-type Natriuretic Peptide (BNP) Test is a blood test for heart failure.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "BNP",
+          "start": 32,
+          "end": 35,
+          "confidence": 0.48458486795425415
+        },
+        {
+          "tag": "CAUSE",
+          "text": "heart failure",
+          "start": 62,
+          "end": 75,
+          "confidence": 0.4664013087749481
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 62,
+          "end": 75,
+          "confidence": 0.887344241142273
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "B-type Natriuretic Peptide",
+          "start": 4,
+          "end": 30,
+          "confidence": 0.4502561092376709
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 62,
+          "end": 75,
+          "confidence": 0.8785399794578552
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.994183361530304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9940699934959412,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9940699934959412,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9933990240097046,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.7357947826385498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "It measures the level of B-type natriuretic peptide in your blood.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "B-type natriuretic peptide",
+          "start": 25,
+          "end": 51,
+          "confidence": 0.5262472629547119
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.7919464707374573
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "B-type natriuretic peptide",
+          "start": 25,
+          "end": 51,
+          "confidence": 0.8506187200546265
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 60,
+          "end": 65,
+          "confidence": 0.6150572896003723
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945297837257385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9942134022712708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9886820316314697,
+          "semantic_score": 0.6834534406661987,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9879329800605774,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Your heart 's ventricles produce extra B-type natriuretic peptide when they can't pump enough blood to meet your body's needs.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "body's needs",
+          "start": 113,
+          "end": 125,
+          "confidence": 0.6541163325309753
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart 's ventricles",
+          "start": 5,
+          "end": 24,
+          "confidence": 0.9132403135299683
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "B-type natriuretic peptide",
+          "start": 39,
+          "end": 65,
+          "confidence": 0.8728311061859131
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 94,
+          "end": 99,
+          "confidence": 0.7270486950874329
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 113,
+          "end": 117,
+          "confidence": 0.6453477144241333
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9954320192337036,
+          "semantic_score": 0.8250783085823059,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9947309494018555,
+          "semantic_score": 0.8250783085823059,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9945172667503357,
+          "semantic_score": 0.7675219178199768,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9922587275505066,
+          "semantic_score": 0.8250783085823059,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "So if your B-type natriuretic peptide level is high, you probably have heart failure.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "B-type natriuretic peptide level",
+          "start": 11,
+          "end": 43,
+          "confidence": 0.46641653776168823
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "high",
+          "start": 47,
+          "end": 51,
+          "confidence": 0.8809598684310913
+        },
+        {
+          "tag": "RESULT",
+          "text": "heart failure",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.9932594895362854
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "B-type natriuretic peptide",
+          "start": 11,
+          "end": 37,
+          "confidence": 0.8356517553329468
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.9566776752471924
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9961382746696472,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9961382746696472,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9957621693611145,
+          "semantic_score": 0.9297731518745422,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9954320192337036,
+          "semantic_score": 0.8250783085823059,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.980757474899292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.980757474899292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9766653776168823,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9753360748291016,
+          "semantic_score": 0.9297731518745422,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9280328750610352,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.7488754987716675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The higher the levels are at diagnosis, the worse your heart failure is likely to be.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "levels",
+          "start": 15,
+          "end": 21,
+          "confidence": 0.5566877722740173
+        },
+        {
+          "tag": "CAUSE",
+          "text": "diagnosis",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.4709533154964447
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diagnosis",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.6266692876815796
+        },
+        {
+          "tag": "RESULT",
+          "text": "worse",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.6040865778923035
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.5518718957901001
+        },
+        {
+          "tag": "RESULT",
+          "text": "heart failure",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.8838511109352112
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diagnosis",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.9312160015106201
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.9819406270980835
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961382746696472,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9950360655784607,
+          "semantic_score": 0.5538658499717712,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9940699934959412,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9932485818862915,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.980757474899292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.7438596487045288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The finding of low levels tends to exclude heart failure.o if your B-type natriuretic peptide level is high, you probably have heart failure.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "low",
+          "start": 15,
+          "end": 18,
+          "confidence": 0.5401880145072937
+        },
+        {
+          "tag": "NEGATION",
+          "text": "exclude",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.4756371080875397
+        },
+        {
+          "tag": "RESULT",
+          "text": "heart failure",
+          "start": 43,
+          "end": 56,
+          "confidence": 0.7870886325836182
+        },
+        {
+          "tag": "CONDITION",
+          "text": "B-type natriuretic peptide level",
+          "start": 67,
+          "end": 99,
+          "confidence": 0.7524755597114563
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "high",
+          "start": 103,
+          "end": 107,
+          "confidence": 0.9062051773071289
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 127,
+          "end": 140,
+          "confidence": 0.9296820163726807
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "B-type natriuretic peptide",
+          "start": 67,
+          "end": 93,
+          "confidence": 0.8741225600242615
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 127,
+          "end": 140,
+          "confidence": 0.9052913784980774
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9957621693611145,
+          "semantic_score": 0.9297731518745422,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9945172667503357,
+          "semantic_score": 0.7675219178199768,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9942134022712708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9933990240097046,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9753360748291016,
+          "semantic_score": 0.9297731518745422,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "The higher the levels are at diagnosis, the worse your heart failure is likely to be.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "levels",
+          "start": 15,
+          "end": 21,
+          "confidence": 0.5566877722740173
+        },
+        {
+          "tag": "CAUSE",
+          "text": "diagnosis",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.4709533154964447
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diagnosis",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.6266692876815796
+        },
+        {
+          "tag": "RESULT",
+          "text": "worse",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.6040865778923035
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.5518718957901001
+        },
+        {
+          "tag": "RESULT",
+          "text": "heart failure",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.8838511109352112
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diagnosis",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.9312160015106201
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.9819406270980835
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961382746696472,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9950360655784607,
+          "semantic_score": 0.5538658499717712,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9940699934959412,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9932485818862915,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.980757474899292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.7438596487045288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The finding of low levels tends to exclude heart failure.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "low levels",
+          "start": 15,
+          "end": 25,
+          "confidence": 0.7484155893325806
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "exclude",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.5634272694587708
+        },
+        {
+          "tag": "NEGATION",
+          "text": "exclude",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.5163567662239075
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 43,
+          "end": 56,
+          "confidence": 0.7192450761795044
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 43,
+          "end": 56,
+          "confidence": 0.9652625322341919
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949108958244324,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.994183361530304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9928268194198608,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9919827580451965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Test Overview.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9930819869041443,
+          "semantic_score": 0.15999555587768555,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.99273282289505,
+          "semantic_score": 0.3099168837070465,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9897326827049255,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9868764877319336,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "A brain natriuretic peptide (BNP) test measures the amount of the BNP hormone in your blood.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brain natriuretic peptide",
+          "start": 2,
+          "end": 27,
+          "confidence": 0.4789734184741974
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP hormone",
+          "start": 66,
+          "end": 77,
+          "confidence": 0.6964353919029236
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 86,
+          "end": 91,
+          "confidence": 0.7839179039001465
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.988132655620575,
+          "semantic_score": 0.638839602470398,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9875389337539673,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9868764877319336,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.986607551574707,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "BNP is made by your heart and shows how well your heart is working.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "heart",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.642051100730896
+        },
+        {
+          "tag": "RESULT",
+          "text": "how well your heart is working",
+          "start": 36,
+          "end": 66,
+          "confidence": 0.6421965956687927
+        },
+        {
+          "tag": "CAUSE",
+          "text": "your heart",
+          "start": 45,
+          "end": 55,
+          "confidence": 0.5449572205543518
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "BNP",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9077043533325195
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.950613260269165
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "your heart",
+          "start": 45,
+          "end": 55,
+          "confidence": 0.9264316558837891
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9937572479248047,
+          "semantic_score": 0.7005214691162109,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9912670254707336,
+          "semantic_score": 0.06882864981889725,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B18",
+          "confidence": 0.9893508553504944,
+          "semantic_score": 0.06882864981889725,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9881880879402161,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9509154558181763,
+          "semantic_score": 0.06882864981889725,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Normally, only a low amount of BNP is found in your blood.hy",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "low",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.5798643231391907
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "BNP",
+          "start": 31,
+          "end": 34,
+          "confidence": 0.9487614631652832
+        },
+        {
+          "tag": "CONDITION",
+          "text": "blood",
+          "start": 52,
+          "end": 57,
+          "confidence": 0.5538975596427917
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BNP",
+          "start": 31,
+          "end": 34,
+          "confidence": 0.9500977993011475
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "hy.",
+          "start": 58,
+          "end": 61,
+          "confidence": 0.7406818270683289
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9955514073371887,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9937572479248047,
+          "semantic_score": 0.7005214691162109,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9920514822006226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.99187171459198,
+          "semantic_score": 0.046698279678821564,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "It Is Done.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9955514073371887,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9949235320091248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.994834303855896,
+          "semantic_score": 0.26046913862228394,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9930819869041443,
+          "semantic_score": 0.15999555587768555,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9509154558181763,
+          "semantic_score": 0.06882864981889725,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "The brain natriuretic peptide (BNP) test is used to: 1 Check for heart failure.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 53,
+          "end": 54,
+          "confidence": 0.995840847492218
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 65,
+          "end": 78,
+          "confidence": 0.9653338193893433
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 65,
+          "end": 78,
+          "confidence": 0.9176872968673706
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9949235320091248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9924466609954834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9919827580451965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9915785789489746,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7488754987716675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.6172916889190674,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.994834303855896,
+          "semantic_score": 0.26046913862228394,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.99187171459198,
+          "semantic_score": 0.046698279678821564,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.989604115486145,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9868687987327576,
+          "semantic_score": 0.11391722410917282,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8375417590141296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "A doctor may think you have heart failure if you are having problems such as trouble breathing and swelling (edema) in the arms or legs.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "heart failure",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.6665326952934265
+        },
+        {
+          "tag": "CONDITION",
+          "text": "trouble breathing",
+          "start": 77,
+          "end": 94,
+          "confidence": 0.933104932308197
+        },
+        {
+          "tag": "CONDITION",
+          "text": "swelling",
+          "start": 99,
+          "end": 107,
+          "confidence": 0.6064003109931946
+        },
+        {
+          "tag": "CONDITION",
+          "text": "edema",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.6179942488670349
+        },
+        {
+          "tag": "CONDITION",
+          "text": "arms",
+          "start": 123,
+          "end": 127,
+          "confidence": 0.6869441270828247
+        },
+        {
+          "tag": "CONDITION",
+          "text": "legs",
+          "start": 131,
+          "end": 135,
+          "confidence": 0.6892850995063782
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "doctor",
+          "start": 2,
+          "end": 8,
+          "confidence": 0.8764348030090332
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "doctor",
+          "start": 2,
+          "end": 8,
+          "confidence": 0.6777166128158569
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart failure",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.9307815432548523
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trouble breathing",
+          "start": 77,
+          "end": 94,
+          "confidence": 0.9398111701011658
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "swelling",
+          "start": 99,
+          "end": 107,
+          "confidence": 0.6223158836364746
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "edema",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.7488742470741272
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arms",
+          "start": 123,
+          "end": 127,
+          "confidence": 0.9097589254379272
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "legs",
+          "start": 131,
+          "end": 135,
+          "confidence": 0.902827799320221
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950360655784607,
+          "semantic_score": 0.5538658499717712,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9950360655784607,
+          "semantic_score": 0.5538658499717712,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9944666028022766,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9928268194198608,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9766653776168823,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9280328750610352,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.8375417590141296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7438596487045288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7438596487045288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7357947826385498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.6172916889190674,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.537594800000079,
+      "neighbor_search": 11.774570699999458,
+      "relation_candidate_build": 0.0011081999982707202,
+      "relation_inference": 16.015698000002885
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 21,
+    "relation_candidate_count": 147,
+    "visible_relation_count": 84,
+    "internal_relation_count": 24
+  }
+}

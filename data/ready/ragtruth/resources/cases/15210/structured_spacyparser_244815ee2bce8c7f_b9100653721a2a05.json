@@ -1,0 +1,1317 @@
+{
+  "case_id": "15210",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "b9100653721a2a05",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "MSM benefits the body by helping to get oxygen into the blood a lot more efficiently with the same amount of work.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "MSM",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8938836455345154
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "same amount of work",
+          "start": 94,
+          "end": 113,
+          "confidence": 0.7112030386924744
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9241868257522583
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MSM",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.6290238499641418
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 17,
+          "end": 21,
+          "confidence": 0.4778108596801758
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.9085978865623474
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 56,
+          "end": 61,
+          "confidence": 0.5146465301513672
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948620200157166,
+          "semantic_score": 0.12483879178762436,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9928633570671082,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9918190240859985,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9906891584396362,
+          "semantic_score": 0.7111504077911377,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9934991598129272,
+          "semantic_score": 0.5142821669578552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.985709547996521,
+          "semantic_score": 0.7111504077911377,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9844467043876648,
+          "semantic_score": 0.734541118144989,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7197369337081909,
+          "semantic_score": 0.7790322303771973,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "3. MSM powder helps increase energy.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.959260880947113
+        },
+        {
+          "tag": "RESULT",
+          "text": "increase energy",
+          "start": 20,
+          "end": 35,
+          "confidence": 0.8950483798980713
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.8559370040893555
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.45634913444519043
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "energy",
+          "start": 29,
+          "end": 35,
+          "confidence": 0.8294150233268738
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959520101547241,
+          "semantic_score": 0.6999823451042175,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9948886036872864,
+          "semantic_score": 0.7057443857192993,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9928633570671082,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.990731418132782,
+          "semantic_score": 0.7403228878974915,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9906815886497498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9890056252479553,
+          "semantic_score": 0.47044646739959717,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9787507057189941,
+          "semantic_score": 0.7412983179092407,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9194743037223816,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Another MSM benefit is that energy levels increase because MSM helps make the cell walls more permeable.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "MSM",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.4832215905189514
+        },
+        {
+          "tag": "RESULT",
+          "text": "energy levels increase",
+          "start": 28,
+          "end": 50,
+          "confidence": 0.9661842584609985
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cell walls",
+          "start": 78,
+          "end": 88,
+          "confidence": 0.6440607309341431
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MSM",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.9962051510810852
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "energy levels",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.9516633749008179
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM",
+          "start": 59,
+          "end": 62,
+          "confidence": 0.86234050989151
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cell walls",
+          "start": 78,
+          "end": 88,
+          "confidence": 0.990494966506958
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9944104552268982,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9937765598297119,
+          "semantic_score": 0.2282778024673462,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9926661849021912,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.992665708065033,
+          "semantic_score": 0.2282778024673462,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9922196865081787,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7197369337081909,
+          "semantic_score": 0.7790322303771973,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.6772519946098328,
+          "semantic_score": 0.6784763932228088,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "1. MSM powder benefits our bodies by helping absorb more nutrients (vitamins and minerals).",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.8673683404922485
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.7499657273292542
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.6130138039588928
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vitamins",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.753304123878479
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "minerals",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.7923736572265625
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9932501316070557,
+          "semantic_score": 0.7998088598251343,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9917168021202087,
+          "semantic_score": 0.6784763932228088,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9917003512382507,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.989900529384613,
+          "semantic_score": 0.7412983179092407,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9925078749656677,
+          "semantic_score": 0.49575313925743103,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9891424179077148,
+          "semantic_score": 0.8938336372375488,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.987806499004364,
+          "semantic_score": 0.7998088598251343,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9844467043876648,
+          "semantic_score": 0.734541118144989,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9787507057189941,
+          "semantic_score": 0.7412983179092407,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6772519946098328,
+          "semantic_score": 0.6784763932228088,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Co-enzyme Q10 locks with MSM, which means that in order for the body to fully utilize this nutrient, it must have MSM(sulfur) with it.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Q10",
+          "start": 10,
+          "end": 13,
+          "confidence": 0.6940102577209473
+        },
+        {
+          "tag": "CONDITION",
+          "text": "MSM",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.8250256180763245
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Co-enzyme Q10",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.953486442565918
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 64,
+          "end": 68,
+          "confidence": 0.7973423600196838
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nutrient",
+          "start": 91,
+          "end": 99,
+          "confidence": 0.5910710692405701
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM",
+          "start": 114,
+          "end": 117,
+          "confidence": 0.9666517972946167
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sulfur",
+          "start": 118,
+          "end": 124,
+          "confidence": 0.6308450698852539
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945825934410095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9927077889442444,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B07",
+          "confidence": 0.9925976991653442,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9923527836799622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9938070178031921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9934991598129272,
+          "semantic_score": 0.5142821669578552,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9926106333732605,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9925078749656677,
+          "semantic_score": 0.49575313925743103,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9922196865081787,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9890056252479553,
+          "semantic_score": 0.47044646739959717,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "MSM powder helps relieve muscular aches and pains.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "MSM powder",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9728541374206543
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscular aches and pains",
+          "start": 25,
+          "end": 49,
+          "confidence": 0.7408136129379272
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM powder",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.8876819014549255
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9959520101547241,
+          "semantic_score": 0.6999823451042175,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9952953457832336,
+          "semantic_score": 0.8536865711212158,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9945825934410095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9932501316070557,
+          "semantic_score": 0.7998088598251343,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9938070178031921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.989449679851532,
+          "semantic_score": 0.8536865711212158,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.987806499004364,
+          "semantic_score": 0.7998088598251343,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9194743037223816,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.637036919593811,
+          "semantic_score": 0.8536865711212158,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "7. MSM powder benefits the body by reducing inflammation due to injury or inflammatory diseases such as arthritis.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "7",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9094062447547913
+        },
+        {
+          "tag": "RESULT",
+          "text": "benefits",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.5339008569717407
+        },
+        {
+          "tag": "CAUSE",
+          "text": "inflammation",
+          "start": 44,
+          "end": 56,
+          "confidence": 0.5890201926231384
+        },
+        {
+          "tag": "CONDITION",
+          "text": "inflammation",
+          "start": 44,
+          "end": 56,
+          "confidence": 0.48087915778160095
+        },
+        {
+          "tag": "CAUSE",
+          "text": "injury",
+          "start": 64,
+          "end": 70,
+          "confidence": 0.6113815903663635
+        },
+        {
+          "tag": "CONDITION",
+          "text": "injury",
+          "start": 64,
+          "end": 70,
+          "confidence": 0.7603234052658081
+        },
+        {
+          "tag": "CONDITION",
+          "text": "inflammatory diseases",
+          "start": 74,
+          "end": 95,
+          "confidence": 0.6634398698806763
+        },
+        {
+          "tag": "CONDITION",
+          "text": "arthritis",
+          "start": 104,
+          "end": 113,
+          "confidence": 0.9738658666610718
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.6434028744697571
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MSM powder",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.47456467151641846
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 27,
+          "end": 31,
+          "confidence": 0.5923028588294983
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "inflammation",
+          "start": 44,
+          "end": 56,
+          "confidence": 0.6983757019042969
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "injury",
+          "start": 64,
+          "end": 70,
+          "confidence": 0.7764831781387329
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "inflammatory diseases",
+          "start": 74,
+          "end": 95,
+          "confidence": 0.638820469379425
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arthritis",
+          "start": 104,
+          "end": 113,
+          "confidence": 0.8723470568656921
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955054521560669,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9952953457832336,
+          "semantic_score": 0.8536865711212158,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9948886036872864,
+          "semantic_score": 0.7057443857192993,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B05",
+          "confidence": 0.9930597543716431,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9926106333732605,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9906815886497498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.989449679851532,
+          "semantic_score": 0.8536865711212158,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9891424179077148,
+          "semantic_score": 0.8938336372375488,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.985709547996521,
+          "semantic_score": 0.7111504077911377,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.637036919593811,
+          "semantic_score": 0.8536865711212158,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "When the water pressure inside a cell is greater than the water pressure on the outside of the cell, there is inflammation and swelling.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "cell",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.5173308849334717
+        },
+        {
+          "tag": "CAUSE",
+          "text": "water pressure",
+          "start": 58,
+          "end": 72,
+          "confidence": 0.8242946863174438
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "water pressure",
+          "start": 58,
+          "end": 72,
+          "confidence": 0.5134624242782593
+        },
+        {
+          "tag": "RESULT",
+          "text": "inflammation",
+          "start": 110,
+          "end": 122,
+          "confidence": 0.9120553135871887
+        },
+        {
+          "tag": "RESULT",
+          "text": "swelling",
+          "start": 127,
+          "end": 135,
+          "confidence": 0.9454209804534912
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water pressure",
+          "start": 9,
+          "end": 23,
+          "confidence": 0.8538914918899536
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cell",
+          "start": 95,
+          "end": 99,
+          "confidence": 0.9980048537254333
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "inflammation",
+          "start": 110,
+          "end": 122,
+          "confidence": 0.8240814208984375
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "swelling",
+          "start": 127,
+          "end": 135,
+          "confidence": 0.8043765425682068
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9955054521560669,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9948620200157166,
+          "semantic_score": 0.12483879178762436,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937765598297119,
+          "semantic_score": 0.2282778024673462,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9863981604576111,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.028501199994935,
+      "neighbor_search": 11.465183799999068,
+      "relation_candidate_build": 0.00022280000848695636,
+      "relation_inference": 11.251014499997837
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 8,
+    "relation_candidate_count": 38,
+    "visible_relation_count": 32,
+    "internal_relation_count": 34
+  }
+}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import socket
+from threading import local
 from time import perf_counter, sleep
 from typing import Any
 from urllib import error, request
@@ -27,6 +28,7 @@ _AZURE_NO_REASONING_MODEL_PREFIXES = ("gpt-5.1",)
 _AZURE_MINIMAL_REASONING_MODEL_PREFIXES = ("gpt-5",)
 _AZURE_DEFAULT_REASONING_EFFORT_NONE = "none"
 _AZURE_DEFAULT_REASONING_EFFORT_MINIMAL = "minimal"
+_AZURE_THREAD_CONTEXT = local()
 
 
 class AzureOpenAIClient:
@@ -38,20 +40,37 @@ class AzureOpenAIClient:
         base_url: str,
         api_key: str,
         timeout_s: int = 120,
+        tokens_per_minute_limit: int | None = None,
+        requests_per_minute_limit: int | None = None,
+        rate_limit_scope: str | None = None,
     ) -> None:
         self._base_url = base_url.rstrip("/")
         self._api_key = api_key
         self._timeout_s = timeout_s
-        self._tokens_per_minute_limit = _read_optional_positive_int_env(
+        configured_tokens_per_minute_limit = _read_optional_positive_int_env(
             "AZURE_OPENAI_TPM_LIMIT"
+        )
+        self._tokens_per_minute_limit = (
+            tokens_per_minute_limit
+            if tokens_per_minute_limit is not None
+            else configured_tokens_per_minute_limit
         )
         configured_requests_per_minute_limit = _read_optional_positive_int_env(
             "AZURE_OPENAI_RPM_LIMIT"
         )
         rpm_safety_ratio = _read_ratio_env("AZURE_OPENAI_RPM_SAFETY_RATIO", 0.95)
         self._requests_per_minute_limit = (
-            max(1, int(configured_requests_per_minute_limit * rpm_safety_ratio))
-            if configured_requests_per_minute_limit is not None
+            requests_per_minute_limit
+            if requests_per_minute_limit is not None
+            else (
+                max(1, int(configured_requests_per_minute_limit * rpm_safety_ratio))
+                if configured_requests_per_minute_limit is not None
+                else None
+            )
+        )
+        self._rate_limit_scope = (
+            rate_limit_scope.strip()
+            if rate_limit_scope is not None and rate_limit_scope.strip()
             else None
         )
         self._rate_limit_verbose = os.getenv(
@@ -121,7 +140,10 @@ class AzureOpenAIClient:
         try:
             raw_response = self._post_json("/chat/completions", payload)
         except InferenceError as exc:
-            if not used_response_format:
+            if (
+                not used_response_format
+                or _is_retryable_capacity_error(exc)
+            ):
                 raise
             retry_payload = dict(payload)
             retry_payload.pop("response_format", None)
@@ -159,6 +181,10 @@ class AzureOpenAIClient:
         """POST one JSON payload with retry/backoff for transient failures."""
 
         model_name = str(payload.get("model") or "")
+        rate_limit_model_name = _build_rate_limit_model_name(
+            model_name=model_name,
+            rate_limit_scope=self._rate_limit_scope,
+        )
         body = json.dumps(payload).encode("utf-8")
         api_request = request.Request(
             f"{self._base_url}{endpoint}",
@@ -188,7 +214,7 @@ class AzureOpenAIClient:
         while True:
             attempt += 1
             target, token_reservation, request_timestamp = self._rate_limiter.reserve(
-                model=model_name,
+                model=rate_limit_model_name,
                 estimated_tokens=estimated_tokens,
             )
             try:
@@ -219,7 +245,8 @@ class AzureOpenAIClient:
                         max_backoff_s,
                     )
                     print(
-                        f"[azure] retryable HTTP {exc.code} on attempt {attempt}/{max_retries + 1}; "
+                        f"{_azure_retry_log_prefix(model_name)} "
+                        f"retryable HTTP {exc.code} on attempt {attempt}/{max_retries + 1}; "
                         f"sleeping {sleep_s:.1f}s",
                         flush=True,
                     )
@@ -236,7 +263,8 @@ class AzureOpenAIClient:
                 if attempt <= max_retries:
                     sleep_s = min(backoff_s, max_backoff_s)
                     print(
-                        f"[azure] read timeout on attempt {attempt}/{max_retries + 1}; "
+                        f"{_azure_retry_log_prefix(model_name)} "
+                        f"read timeout on attempt {attempt}/{max_retries + 1}; "
                         f"sleeping {sleep_s:.1f}s",
                         flush=True,
                     )
@@ -255,7 +283,8 @@ class AzureOpenAIClient:
                 if attempt <= max_retries:
                     sleep_s = min(backoff_s, max_backoff_s)
                     print(
-                        f"[azure] transient connection error on attempt {attempt}/{max_retries + 1}: "
+                        f"{_azure_retry_log_prefix(model_name)} "
+                        f"transient connection error on attempt {attempt}/{max_retries + 1}: "
                         f"{exc.reason}; sleeping {sleep_s:.1f}s",
                         flush=True,
                     )
@@ -277,6 +306,31 @@ def _read_optional_positive_int_env(name: str) -> int | None:
     if parsed <= 0:
         raise ValueError(f"{name} must be a positive integer when set.")
     return parsed
+
+
+def set_azure_request_label(label: str | None) -> None:
+    """Attach one optional logical caller label to the current thread."""
+
+    if label is None or not label.strip():
+        clear_azure_request_label()
+        return
+    _AZURE_THREAD_CONTEXT.judge_name = label.strip()
+
+
+def clear_azure_request_label() -> None:
+    """Remove any previously attached logical caller label from the current thread."""
+
+    if hasattr(_AZURE_THREAD_CONTEXT, "judge_name"):
+        delattr(_AZURE_THREAD_CONTEXT, "judge_name")
+
+
+def _azure_retry_log_prefix(model_name: str) -> str:
+    """Build the retry-log prefix including any thread-local judge label."""
+
+    judge_name = getattr(_AZURE_THREAD_CONTEXT, "judge_name", None)
+    if judge_name:
+        return f"[azure][judge={judge_name}][model={model_name or '<unknown>'}]"
+    return f"[azure][model={model_name or '<unknown>'}]"
 
 
 def _read_ratio_env(name: str, default: float) -> float:
@@ -313,6 +367,18 @@ def _estimate_request_tokens(payload: dict[str, object]) -> int:
     except (TypeError, ValueError):
         estimated_output_tokens = 0
     return max(1, estimated_prompt_tokens + estimated_output_tokens)
+
+
+def _build_rate_limit_model_name(
+    *,
+    model_name: str,
+    rate_limit_scope: str | None,
+) -> str:
+    """Build the local rate-limit partition key suffix for one logical caller."""
+
+    if rate_limit_scope is None:
+        return model_name
+    return f"{model_name}#scope={rate_limit_scope}"
 
 
 def _requires_max_completion_tokens(model: str) -> bool:
@@ -404,6 +470,26 @@ def _parse_retry_after_seconds(exc: error.HTTPError) -> float | None:
             continue
 
     return None
+
+
+def _is_retryable_capacity_error(exc: InferenceError) -> bool:
+    """Return whether one inference error reflects retryable provider capacity pressure."""
+
+    message = str(exc).lower()
+    return any(
+        marker in message
+        for marker in (
+            "http 408",
+            "http 429",
+            "http 500",
+            "http 502",
+            "http 503",
+            "http 504",
+            "ratelimitreached",
+            "too many requests",
+            "high demand",
+        )
+    )
 
 
 def _extract_usage_count(payload: dict[str, Any], field_name: str) -> int | None:

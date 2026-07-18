@@ -1,0 +1,1098 @@
+{
+  "case_id": "12264",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "459ab98ff9aa6c8d",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "In summary, if you use the Print Manager or Printers folder to remove a printer or printer port, then close Print Manager or the Printers folder, stop and restart the Spooler Service.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Print Manager",
+          "start": 108,
+          "end": 121,
+          "confidence": 0.5685058832168579
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Printers folder",
+          "start": 129,
+          "end": 144,
+          "confidence": 0.5812007188796997
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "printer",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.9951294660568237
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Print Manager",
+          "start": 108,
+          "end": 121,
+          "confidence": 0.9975478053092957
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Printers folder",
+          "start": 129,
+          "end": 144,
+          "confidence": 0.9970763921737671
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Spooler Service",
+          "start": 167,
+          "end": 182,
+          "confidence": 0.9490066766738892
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9949724674224854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9929162263870239,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9885330200195312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9881097078323364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9869328141212463,
+          "semantic_score": 0.6992214322090149,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9774158596992493,
+          "semantic_score": 0.7082977294921875,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9648339748382568,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9626902937889099,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8167083263397217,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Step 2: Then click on Control Panel.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9868240356445312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.982581615447998,
+          "semantic_score": 0.4420420825481415,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9627710580825806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9060474038124084,
+          "semantic_score": 0.6098546385765076,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8167083263397217,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Step 3: Then click on Hardware and Sound.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Step 3",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7628856897354126
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hardware",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.864052414894104
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sound",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.8710458278656006
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9931057095527649,
+          "semantic_score": 0.40867161750793457,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9883403778076172,
+          "semantic_score": 0.5222742557525635,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B07",
+          "confidence": 0.9264793395996094,
+          "semantic_score": 0.40867161750793457,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.911811351776123,
+          "semantic_score": 0.5222742557525635,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8221956491470337,
+          "semantic_score": 0.5222742557525635,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6497776508331299,
+          "semantic_score": 0.40867161750793457,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Step 4: T hen clicking Printers.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9943491816520691,
+          "semantic_score": 0.5862798690795898,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9935594797134399,
+          "semantic_score": 0.5161845684051514,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9883403778076172,
+          "semantic_score": 0.5222742557525635,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9772142171859741,
+          "semantic_score": 0.5161845684051514,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8221956491470337,
+          "semantic_score": 0.5222742557525635,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Step 5: Right-click the printer that you want to remove, and then click Delete.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Delete",
+          "start": 72,
+          "end": 78,
+          "confidence": 0.6029637455940247
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "printer",
+          "start": 24,
+          "end": 31,
+          "confidence": 0.9835739135742188
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945490956306458,
+          "semantic_score": 0.8489713668823242,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9935888051986694,
+          "semantic_score": 0.7097095847129822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9935594797134399,
+          "semantic_score": 0.5161845684051514,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9929162263870239,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9903144240379333,
+          "semantic_score": 0.7097095847129822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9648339748382568,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "If you can't delete the printer, right-click it again, click Run as administrator, and then click Delete.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "delete",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.8844724297523499
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "printer",
+          "start": 24,
+          "end": 31,
+          "confidence": 0.9847907423973083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "administrator",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.9151340126991272
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955940842628479,
+          "semantic_score": 0.7377444505691528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9952360987663269,
+          "semantic_score": 0.7775567770004272,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949724674224854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945584535598755,
+          "semantic_score": 0.7210954427719116,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9846599698066711,
+          "semantic_score": 0.7377444505691528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9808720350265503,
+          "semantic_score": 0.7210954427719116,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9626902937889099,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.960954487323761,
+          "semantic_score": 0.7775567770004272,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Step 2: Remove the printer from the devices list.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "printer",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.735880970954895
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9952360987663269,
+          "semantic_score": 0.7775567770004272,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945642948150635,
+          "semantic_score": 0.7521886229515076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9944108128547668,
+          "semantic_score": 0.6920960545539856,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9943491816520691,
+          "semantic_score": 0.5862798690795898,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9850975275039673,
+          "semantic_score": 0.7521886229515076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9810037016868591,
+          "semantic_score": 0.8107376098632812,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.960954487323761,
+          "semantic_score": 0.7775567770004272,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6497776508331299,
+          "semantic_score": 0.40867161750793457,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Remove printers and uninstall any Windows print drivers using Windows Devices and Printers.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "printers",
+          "start": 7,
+          "end": 15,
+          "confidence": 0.9077519774436951
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windows print drivers",
+          "start": 34,
+          "end": 55,
+          "confidence": 0.7760722041130066
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windows Devices",
+          "start": 62,
+          "end": 77,
+          "confidence": 0.9251116514205933
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9955940842628479,
+          "semantic_score": 0.7377444505691528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9934607744216919,
+          "semantic_score": 0.6891451478004456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9932584762573242,
+          "semantic_score": 0.7133956551551819,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.992167055606842,
+          "semantic_score": 0.8107376098632812,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9925830364227295,
+          "semantic_score": 0.7133956551551819,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9847301840782166,
+          "semantic_score": 0.6891451478004456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9846599698066711,
+          "semantic_score": 0.7377444505691528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9810037016868591,
+          "semantic_score": 0.8107376098632812,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9774158596992493,
+          "semantic_score": 0.7082977294921875,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "If your printer connects to the computer with a USB cable, disconnect the cable from the printer.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "disconnect",
+          "start": 59,
+          "end": 69,
+          "confidence": 0.5194714665412903
+        },
+        {
+          "tag": "RESULT",
+          "text": "disconnect",
+          "start": 59,
+          "end": 69,
+          "confidence": 0.46967700123786926
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9945642948150635,
+          "semantic_score": 0.7521886229515076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945584535598755,
+          "semantic_score": 0.7210954427719116,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.993693470954895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9935888051986694,
+          "semantic_score": 0.7097095847129822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9925830364227295,
+          "semantic_score": 0.7133956551551819,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9924854636192322,
+          "semantic_score": 0.703096866607666,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9903144240379333,
+          "semantic_score": 0.7097095847129822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9869328141212463,
+          "semantic_score": 0.6992214322090149,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9850975275039673,
+          "semantic_score": 0.7521886229515076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9808720350265503,
+          "semantic_score": 0.7210954427719116,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Turn the printer off and on again, and make sure that it is in a ready state.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "ready state",
+          "start": 65,
+          "end": 76,
+          "confidence": 0.739180862903595
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9944108128547668,
+          "semantic_score": 0.6920960545539856,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.993693470954895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9934607744216919,
+          "semantic_score": 0.6891451478004456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.985721230506897,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9924854636192322,
+          "semantic_score": 0.703096866607666,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9847301840782166,
+          "semantic_score": 0.6891451478004456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.69155309999769,
+      "neighbor_search": 11.494807900002343,
+      "relation_candidate_build": 0.00019540000357665122,
+      "relation_inference": 11.124473899995792
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 37,
+    "visible_relation_count": 40,
+    "internal_relation_count": 32
+  }
+}

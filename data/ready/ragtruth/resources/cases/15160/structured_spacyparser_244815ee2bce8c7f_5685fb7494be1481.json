@@ -1,0 +1,1680 @@
+{
+  "case_id": "15160",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "5685fb7494be1481",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "If you have oil stains from your car on a concrete driveway, there are a few different ways to remove them.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oil stains",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.48212340474128723
+        },
+        {
+          "tag": "CONDITION",
+          "text": "concrete driveway",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.8791732788085938
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "car",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.9946452379226685
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "concrete driveway",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.9977015852928162
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9957823753356934,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.99553382396698,
+          "semantic_score": 0.8353297710418701,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9920593500137329,
+          "semantic_score": 0.7539104223251343,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9913365840911865,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6021775007247925,
+          "semantic_score": 0.8353297710418701,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "In this video I compare using oven cleaner, goop hand cleaner, and carburetor cleaner.lease try again later.",
+      "tags": [
+        "NEGATION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "oven cleaner",
+          "start": 30,
+          "end": 42,
+          "confidence": 0.9988679885864258
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "goop hand cleaner",
+          "start": 44,
+          "end": 61,
+          "confidence": 0.9933144450187683
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "carburetor cleaner",
+          "start": 67,
+          "end": 85,
+          "confidence": 0.9955944418907166
+        },
+        {
+          "tag": "NEGATION",
+          "text": "lease",
+          "start": 86,
+          "end": 91,
+          "confidence": 0.45748910307884216
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "video",
+          "start": 8,
+          "end": 13,
+          "confidence": 0.9174798130989075
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven cleaner",
+          "start": 30,
+          "end": 42,
+          "confidence": 0.9433616995811462
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goop hand cleaner",
+          "start": 44,
+          "end": 61,
+          "confidence": 0.923376739025116
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carburetor cleaner",
+          "start": 67,
+          "end": 85,
+          "confidence": 0.9553362727165222
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966262578964233,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963288903236389,
+          "semantic_score": 0.4451413154602051,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957823753356934,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.995662271976471,
+          "semantic_score": 0.023760320618748665,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9825975298881531,
+          "semantic_score": 0.45211517810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9673786163330078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Here's how to remove oil stains from concrete.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oil stains",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.8619077205657959
+        },
+        {
+          "tag": "CAUSE",
+          "text": "concrete",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.5132399201393127
+        },
+        {
+          "tag": "CONDITION",
+          "text": "concrete",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.7608614563941956
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "concrete",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.9919541478157043
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9977426528930664,
+          "semantic_score": 0.7365719676017761,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9966262578964233,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9963549375534058,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941495656967163,
+          "semantic_score": 0.6332634687423706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9928174018859863,
+          "semantic_score": 0.7365719676017761,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.982585072517395,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9673786163330078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "If you have oil stains from your car on a concrete driveway, there are a few different ways to remove them.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oil stains",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.48212340474128723
+        },
+        {
+          "tag": "CONDITION",
+          "text": "concrete driveway",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.8791732788085938
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "car",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.9946452379226685
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "concrete driveway",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.9977015852928162
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9963772892951965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.99553382396698,
+          "semantic_score": 0.8353297710418701,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9920593500137329,
+          "semantic_score": 0.7539104223251343,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9913365840911865,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6021775007247925,
+          "semantic_score": 0.8353297710418701,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "In this video I compare using oven cleaner, goop hand cleaner, and carburetor cleaner.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "oven cleaner",
+          "start": 30,
+          "end": 42,
+          "confidence": 0.9994958639144897
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "goop hand cleaner",
+          "start": 44,
+          "end": 61,
+          "confidence": 0.9990324974060059
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "carburetor cleaner",
+          "start": 67,
+          "end": 85,
+          "confidence": 0.9993377327919006
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "video",
+          "start": 8,
+          "end": 13,
+          "confidence": 0.48139646649360657
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "video",
+          "start": 8,
+          "end": 13,
+          "confidence": 0.9447108507156372
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven cleaner",
+          "start": 30,
+          "end": 42,
+          "confidence": 0.9770529270172119
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goop hand cleaner",
+          "start": 44,
+          "end": 61,
+          "confidence": 0.9669108390808105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carburetor cleaner",
+          "start": 67,
+          "end": 85,
+          "confidence": 0.9801472425460815
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9965163469314575,
+          "semantic_score": 0.39651942253112793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9963772892951965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9960498213768005,
+          "semantic_score": 0.38849014043807983,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9877825379371643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9751220345497131,
+          "semantic_score": 0.38849014043807983,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "5. Clean the area with oil stains with water from a hose or bucket.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "water",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.6408534646034241
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "area",
+          "start": 13,
+          "end": 17,
+          "confidence": 0.563079833984375
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.6466506123542786
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hose",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.7500720620155334
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bucket",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.771996796131134
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974091649055481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970186948776245,
+          "semantic_score": 0.466377854347229,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968229532241821,
+          "semantic_score": 0.5674740076065063,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966008067131042,
+          "semantic_score": 0.20401614904403687,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9647490978240967,
+          "semantic_score": 0.466377854347229,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Prior to cleaning the pavement wash off any dirt and debris that is in the way of the oil stain on your driveway.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Prior to cleaning",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.7249691486358643
+        },
+        {
+          "tag": "RESULT",
+          "text": "wash off",
+          "start": 31,
+          "end": 39,
+          "confidence": 0.49001815915107727
+        },
+        {
+          "tag": "CONDITION",
+          "text": "oil stain",
+          "start": 86,
+          "end": 95,
+          "confidence": 0.47242793440818787
+        },
+        {
+          "tag": "CONDITION",
+          "text": "driveway",
+          "start": 104,
+          "end": 112,
+          "confidence": 0.6408323049545288
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pavement",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.8685520887374878
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "driveway",
+          "start": 104,
+          "end": 112,
+          "confidence": 0.969248354434967
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9974091649055481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.997317373752594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.997139573097229,
+          "semantic_score": 0.7010375261306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9969906806945801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9914014935493469,
+          "semantic_score": 0.7010375261306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9221101999282837,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7784086465835571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "However, do not use a high pressure hose to clean off the affected area, because you could end up pushing the oil deeper into the pavement.epending on what kind of stain you have you will use different methods for cleaning the oil off your driveway.",
+      "tags": [
+        "CONDITION",
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "pushing the oil deeper into the pavement",
+          "start": 98,
+          "end": 138,
+          "confidence": 0.7443271279335022
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stain",
+          "start": 164,
+          "end": 169,
+          "confidence": 0.6777601838111877
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "different methods",
+          "start": 192,
+          "end": 209,
+          "confidence": 0.6531246900558472
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oil",
+          "start": 110,
+          "end": 113,
+          "confidence": 0.48025140166282654
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pavement",
+          "start": 130,
+          "end": 138,
+          "confidence": 0.8703083395957947
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "driveway",
+          "start": 240,
+          "end": 248,
+          "confidence": 0.9550768136978149
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997317373752594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.997262716293335,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9937537312507629,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B07",
+          "confidence": 0.993291974067688,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9221101999282837,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 50
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.997262716293335,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9966008067131042,
+          "semantic_score": 0.20401614904403687,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963054656982422,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.995662271976471,
+          "semantic_score": 0.023760320618748665,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "If you have an oil stain that is still fresh or if you have a small and stubborn stain, you may want to use the poultice method to get out your stain.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oil stain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.9393348693847656
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "fresh",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.8299846053123474
+        },
+        {
+          "tag": "CONDITION",
+          "text": "small and stubborn stain",
+          "start": 62,
+          "end": 86,
+          "confidence": 0.7790229320526123
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "small",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.4582163095474243
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "stubborn",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.4940948486328125
+        },
+        {
+          "tag": "CAUSE",
+          "text": "poultice method",
+          "start": 112,
+          "end": 127,
+          "confidence": 0.46705180406570435
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9978352189064026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969906806945801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9968229532241821,
+          "semantic_score": 0.5674740076065063,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963054656982422,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9957334399223328,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9654428958892822,
+          "semantic_score": 0.7021421790122986,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.7784086465835571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "No matter how hard you try, oil stains on your concrete driveway are nearly impossible to avoid.",
+      "tags": [
+        "NEGATION",
+        "FREQUENCY",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oil stains",
+          "start": 28,
+          "end": 38,
+          "confidence": 0.9395302534103394
+        },
+        {
+          "tag": "CONDITION",
+          "text": "concrete driveway",
+          "start": 47,
+          "end": 64,
+          "confidence": 0.919754683971405
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "nearly impossible",
+          "start": 69,
+          "end": 86,
+          "confidence": 0.8957771062850952
+        },
+        {
+          "tag": "NEGATION",
+          "text": "nearly impossible",
+          "start": 69,
+          "end": 86,
+          "confidence": 0.729668140411377
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oil stains",
+          "start": 28,
+          "end": 38,
+          "confidence": 0.47960829734802246
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "concrete driveway",
+          "start": 47,
+          "end": 64,
+          "confidence": 0.9977450370788574
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9978352189064026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9977426528930664,
+          "semantic_score": 0.7365719676017761,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997139573097229,
+          "semantic_score": 0.7010375261306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971187114715576,
+          "semantic_score": 0.3599857687950134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9957334399223328,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9941184520721436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9937143921852112,
+          "semantic_score": 0.3599857687950134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9928174018859863,
+          "semantic_score": 0.7365719676017761,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9914014935493469,
+          "semantic_score": 0.7010375261306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.6021775007247925,
+          "semantic_score": 0.8353297710418701,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6021775007247925,
+          "semantic_score": 0.8353297710418701,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "There are several methods for cleaning these stains, though the size of the oil spill and length of time the stain has had to set will determine the process for removal.irst, apply a commercial-grade cleaner to the oil stain and scrub with a brush or broom.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "length of time",
+          "start": 90,
+          "end": 104,
+          "confidence": 0.4626176953315735
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "length of time",
+          "start": 90,
+          "end": 104,
+          "confidence": 0.6361883878707886
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oil spill",
+          "start": 76,
+          "end": 85,
+          "confidence": 0.5724186301231384
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970154762268066,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9954448938369751,
+          "semantic_score": 0.7021421790122986,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.995317816734314,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9949561953544617,
+          "semantic_score": 0.5584444403648376,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9941184520721436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9763170480728149,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9654428958892822,
+          "semantic_score": 0.7021421790122986,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 53
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Then add detergent to your pressure washer and begin spraying.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "detergent",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.8794217705726624
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970186948776245,
+          "semantic_score": 0.466377854347229,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9969472289085388,
+          "semantic_score": 0.4726830720901489,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960498213768005,
+          "semantic_score": 0.38849014043807983,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9954019784927368,
+          "semantic_score": 0.45211517810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9825975298881531,
+          "semantic_score": 0.45211517810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9763170480728149,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9751220345497131,
+          "semantic_score": 0.38849014043807983,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9697950482368469,
+          "semantic_score": 0.4726830720901489,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9647490978240967,
+          "semantic_score": 0.466377854347229,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Move at an even pace and keep the nozzle at the same distance from the surface of the concrete at all times to ensure that no streaking occurs.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "even pace",
+          "start": 11,
+          "end": 20,
+          "confidence": 0.8592762351036072
+        },
+        {
+          "tag": "CONDITION",
+          "text": "same distance from the surface of the concrete",
+          "start": 48,
+          "end": 94,
+          "confidence": 0.5567548274993896
+        },
+        {
+          "tag": "RESULT",
+          "text": "streaking",
+          "start": 126,
+          "end": 135,
+          "confidence": 0.8236616849899292
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nozzle",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.5260964035987854
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "concrete",
+          "start": 86,
+          "end": 94,
+          "confidence": 0.9540949463844299
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971187114715576,
+          "semantic_score": 0.3599857687950134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9969472289085388,
+          "semantic_score": 0.4726830720901489,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9963549375534058,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9950280785560608,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9937143921852112,
+          "semantic_score": 0.3599857687950134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.982585072517395,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9697950482368469,
+          "semantic_score": 0.4726830720901489,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 13.598573700000998,
+      "neighbor_search": 12.176834400001098,
+      "relation_candidate_build": 0.00045340000360738486,
+      "relation_inference": 14.56513270000869
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 65,
+    "visible_relation_count": 56,
+    "internal_relation_count": 34
+  }
+}

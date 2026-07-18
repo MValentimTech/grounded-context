@@ -1,0 +1,1537 @@
+{
+  "case_id": "15529",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "59d8570952b00107",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Launch Calculator.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9946039319038391,
+          "semantic_score": 0.22814780473709106,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9924081563949585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9889497756958008,
+          "semantic_score": 0.17332153022289276,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9831016659736633,
+          "semantic_score": 0.17818984389305115,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9696210026741028,
+          "semantic_score": 0.17332153022289276,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7413959503173828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6229004859924316,
+          "semantic_score": 0.17332153022289276,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Salary exchange is a way of making pension contributions that could allow both employers and employees to save money.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Salary exchange",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.7487974166870117
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pension contributions",
+          "start": 35,
+          "end": 56,
+          "confidence": 0.782304584980011
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "pension contributions",
+          "start": 35,
+          "end": 56,
+          "confidence": 0.7142302393913269
+        },
+        {
+          "tag": "RESULT",
+          "text": "save money",
+          "start": 106,
+          "end": 116,
+          "confidence": 0.9637391567230225
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "money",
+          "start": 111,
+          "end": 116,
+          "confidence": 0.9142518639564514
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Salary exchange",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.9960581064224243
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension contributions",
+          "start": 35,
+          "end": 56,
+          "confidence": 0.9884037375450134
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employers",
+          "start": 79,
+          "end": 88,
+          "confidence": 0.9976625442504883
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 93,
+          "end": 102,
+          "confidence": 0.9996135830879211
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9924081563949585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9868555665016174,
+          "semantic_score": 0.7188249826431274,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.985499918460846,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9854530692100525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.764114499092102,
+          "semantic_score": 0.04596499353647232,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7413959503173828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9959147572517395,
+          "semantic_score": 0.12437860667705536,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9933638572692871,
+          "semantic_score": 0.21021537482738495,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9831016659736633,
+          "semantic_score": 0.17818984389305115,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9782857894897461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "An employee agrees to give up part of their salary or bonus in exchange for a pension payment paid by their employer.2 Employers pay lower NICs as a result of paying their employees a reduced salary.alary exchange offers a way to set up pension payments that can allow both employers and their employees to make a saving.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "salary",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.8410633206367493
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "bonus",
+          "start": 54,
+          "end": 59,
+          "confidence": 0.7104462385177612
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pension payment",
+          "start": 78,
+          "end": 93,
+          "confidence": 0.5472395420074463
+        },
+        {
+          "tag": "RESULT",
+          "text": "lower NICs",
+          "start": 133,
+          "end": 143,
+          "confidence": 0.6777501702308655
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "NICs",
+          "start": 139,
+          "end": 143,
+          "confidence": 0.8987830281257629
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employee",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.9713805317878723
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bonus",
+          "start": 54,
+          "end": 59,
+          "confidence": 0.9830537438392639
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension payment",
+          "start": 78,
+          "end": 93,
+          "confidence": 0.9304361939430237
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employer",
+          "start": 108,
+          "end": 116,
+          "confidence": 0.9591473937034607
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "NICs",
+          "start": 139,
+          "end": 143,
+          "confidence": 0.8177163004875183
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 172,
+          "end": 181,
+          "confidence": 0.5669893622398376
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salary",
+          "start": 192,
+          "end": 198,
+          "confidence": 0.9845337867736816
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "alary exchange",
+          "start": 199,
+          "end": 213,
+          "confidence": 0.6161653399467468
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "alary exchange",
+          "start": 199,
+          "end": 213,
+          "confidence": 0.5065551996231079
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension payments",
+          "start": 237,
+          "end": 253,
+          "confidence": 0.5709251761436462
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employers",
+          "start": 274,
+          "end": 283,
+          "confidence": 0.487722247838974
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saving",
+          "start": 314,
+          "end": 320,
+          "confidence": 0.8764273524284363
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9935584664344788,
+          "semantic_score": 0.5825221538543701,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9932308197021484,
+          "semantic_score": 0.7188249826431274,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9926436543464661,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.986203670501709,
+          "semantic_score": 0.6390925645828247,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9778280854225159,
+          "semantic_score": 0.054779957979917526,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 62
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Throughout these pages you\u2019ll find a series of tools designed to help you introduce the concept to your clients, along with all the information you need to help them make an informed decision.",
+      "tags": [
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "information",
+          "start": 132,
+          "end": 143,
+          "confidence": 0.6748760938644409
+        },
+        {
+          "tag": "RESULT",
+          "text": "informed decision",
+          "start": 174,
+          "end": 191,
+          "confidence": 0.6412107944488525
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "clients",
+          "start": 104,
+          "end": 111,
+          "confidence": 0.9803196787834167
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9889497756958008,
+          "semantic_score": 0.17332153022289276,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9868543148040771,
+          "semantic_score": 0.054779957979917526,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9816046953201294,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9715536832809448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9778280854225159,
+          "semantic_score": 0.054779957979917526,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9696210026741028,
+          "semantic_score": 0.17332153022289276,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.764114499092102,
+          "semantic_score": 0.04596499353647232,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.6229004859924316,
+          "semantic_score": 0.17332153022289276,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Back to Top.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9963634610176086,
+          "semantic_score": 0.008199887350201607,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9946039319038391,
+          "semantic_score": 0.22814780473709106,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9933638572692871,
+          "semantic_score": 0.21021537482738495,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9820812344551086,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Salary exchange (also referred to as salary sacrifice), is where someone gives up part of their salary in return for a non-cash benefit, often a pension contribution.alary Exchange Calculator.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Salary exchange",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.888704240322113
+        },
+        {
+          "tag": "CAUSE",
+          "text": "salary sacrifice",
+          "start": 37,
+          "end": 53,
+          "confidence": 0.5581406354904175
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "salary",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.9942907094955444
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "pension contribution",
+          "start": 145,
+          "end": 165,
+          "confidence": 0.5828332304954529
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Salary exchange",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.9749548435211182
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salary sacrifice",
+          "start": 37,
+          "end": 53,
+          "confidence": 0.9413862228393555
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salary",
+          "start": 96,
+          "end": 102,
+          "confidence": 0.6530513763427734
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "non-cash benefit",
+          "start": 119,
+          "end": 135,
+          "confidence": 0.6640164852142334
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension contribution",
+          "start": 145,
+          "end": 165,
+          "confidence": 0.954095184803009
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "alary Exchange Calculator",
+          "start": 166,
+          "end": 191,
+          "confidence": 0.7330207824707031
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9829410910606384,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9820812344551086,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9788599014282227,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9633105993270874,
+          "semantic_score": 0.5062408447265625,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Salary exchange (also referred to as salary sacrifice), is where someone gives up part of their salary in return for a non-cash benefit, often a pension contribution.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Salary exchange",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.5788396000862122
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "salary sacrifice",
+          "start": 37,
+          "end": 53,
+          "confidence": 0.6717498302459717
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "salary",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.9952552914619446
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "pension contribution",
+          "start": 145,
+          "end": 165,
+          "confidence": 0.5866563320159912
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salary",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.9901188611984253
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "non-cash benefit",
+          "start": 119,
+          "end": 135,
+          "confidence": 0.7481615543365479
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension contribution",
+          "start": 145,
+          "end": 165,
+          "confidence": 0.9732736945152283
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9805309772491455,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9741841554641724,
+          "semantic_score": 0.7927994728088379,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9439789056777954,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B09",
+          "confidence": 0.8323732018470764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The salary you waive under the Salary Exchange is equal to the value of your regular pension contribution to USS, USPAS or SGSS (as appropriate) - excluding additional contributions (\u201cAVCs\u201d).",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION",
+        "EXCEPTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "Salary Exchange",
+          "start": 31,
+          "end": 46,
+          "confidence": 0.9142677783966064
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Salary",
+          "start": 31,
+          "end": 37,
+          "confidence": 0.9893254041671753
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "pension contribution",
+          "start": 85,
+          "end": 105,
+          "confidence": 0.6217033863067627
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "USS",
+          "start": 109,
+          "end": 112,
+          "confidence": 0.7932932376861572
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "USPAS",
+          "start": 114,
+          "end": 119,
+          "confidence": 0.861807107925415
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "SGSS",
+          "start": 123,
+          "end": 127,
+          "confidence": 0.8558433055877686
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "additional contributions",
+          "start": 157,
+          "end": 181,
+          "confidence": 0.6341099739074707
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "AVCs",
+          "start": 184,
+          "end": 188,
+          "confidence": 0.578900158405304
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "AVCs",
+          "start": 184,
+          "end": 188,
+          "confidence": 0.7831880450248718
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Salary",
+          "start": 31,
+          "end": 37,
+          "confidence": 0.8242202401161194
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Salary Exchange",
+          "start": 31,
+          "end": 46,
+          "confidence": 0.4642166197299957
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension contribution",
+          "start": 85,
+          "end": 105,
+          "confidence": 0.7784768342971802
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USS",
+          "start": 109,
+          "end": 112,
+          "confidence": 0.9659192562103271
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USPAS",
+          "start": 114,
+          "end": 119,
+          "confidence": 0.9762136936187744
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SGSS",
+          "start": 123,
+          "end": 127,
+          "confidence": 0.9718153476715088
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "additional contributions",
+          "start": 157,
+          "end": 181,
+          "confidence": 0.46302545070648193
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "AVCs",
+          "start": 184,
+          "end": 188,
+          "confidence": 0.8428704738616943
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9969362020492554,
+          "semantic_score": 0.511660099029541,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9964806437492371,
+          "semantic_score": 0.633636474609375,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9875199794769287,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9871516227722168,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9793703556060791,
+          "semantic_score": 0.633636474609375,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9506043195724487,
+          "semantic_score": 0.511660099029541,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "In exchange, the University would then pay a corresponding amount into the relevant pension scheme.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "amount",
+          "start": 59,
+          "end": 65,
+          "confidence": 0.791713297367096
+        },
+        {
+          "tag": "NEGATION",
+          "text": "pension scheme",
+          "start": 84,
+          "end": 98,
+          "confidence": 0.8172540068626404
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "University",
+          "start": 17,
+          "end": 27,
+          "confidence": 0.9913349747657776
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension scheme",
+          "start": 84,
+          "end": 98,
+          "confidence": 0.996345579624176
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9972176551818848,
+          "semantic_score": 0.24508517980575562,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9956427812576294,
+          "semantic_score": 0.6026135087013245,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.9828161597251892,
+          "semantic_score": 0.24508517980575562,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9749382734298706,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "For example, for members of USS, your regular contribution with effect from 1 October 2011 will be 7.5% of your pay; for members of USPAS, your regular contribution with effect from 1 August 2011 is 9%.n exchange, the University would then pay a corresponding amount into the relevant pension scheme.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "USS",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.6485193967819214
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 October 2011",
+          "start": 76,
+          "end": 90,
+          "confidence": 0.8907238841056824
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "7.5%",
+          "start": 99,
+          "end": 103,
+          "confidence": 0.9787541031837463
+        },
+        {
+          "tag": "CONDITION",
+          "text": "USPAS",
+          "start": 132,
+          "end": 137,
+          "confidence": 0.49703460931777954
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 August 2011",
+          "start": 182,
+          "end": 195,
+          "confidence": 0.8865670561790466
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "9%",
+          "start": 199,
+          "end": 201,
+          "confidence": 0.9894037246704102
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USS",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.992948055267334
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USPAS",
+          "start": 132,
+          "end": 137,
+          "confidence": 0.9870397448539734
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "University",
+          "start": 218,
+          "end": 228,
+          "confidence": 0.9368722438812256
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pension scheme",
+          "start": 285,
+          "end": 299,
+          "confidence": 0.8452612161636353
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964806437492371,
+          "semantic_score": 0.633636474609375,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9962497353553772,
+          "semantic_score": 0.8809733390808105,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956427812576294,
+          "semantic_score": 0.6026135087013245,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9888694286346436,
+          "semantic_score": 0.6026135087013245,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9846227765083313,
+          "semantic_score": 0.8809733390808105,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9793703556060791,
+          "semantic_score": 0.633636474609375,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 61
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "For example, for members of USS, your regular contribution with effect from 1 October 2011 will be 7.5% of your pay; for members of USPAS, your regular contribution with effect from 1 August 2011 is 9%.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "USS",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.6446740031242371
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 October 2011",
+          "start": 76,
+          "end": 90,
+          "confidence": 0.878933310508728
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "7.5%",
+          "start": 99,
+          "end": 103,
+          "confidence": 0.9714222550392151
+        },
+        {
+          "tag": "CONDITION",
+          "text": "USPAS",
+          "start": 132,
+          "end": 137,
+          "confidence": 0.647902250289917
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 August 2011",
+          "start": 182,
+          "end": 195,
+          "confidence": 0.8783615827560425
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "9%",
+          "start": 199,
+          "end": 201,
+          "confidence": 0.9901172518730164
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USS",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.998204231262207
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USPAS",
+          "start": 132,
+          "end": 137,
+          "confidence": 0.9985567927360535
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972176551818848,
+          "semantic_score": 0.24508517980575562,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9969362020492554,
+          "semantic_score": 0.511660099029541,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963634610176086,
+          "semantic_score": 0.008199887350201607,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9962497353553772,
+          "semantic_score": 0.8809733390808105,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9846227765083313,
+          "semantic_score": 0.8809733390808105,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9506043195724487,
+          "semantic_score": 0.511660099029541,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 44
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.366404800006421,
+      "neighbor_search": 11.539370300000883,
+      "relation_candidate_build": 0.00036440000985749066,
+      "relation_inference": 12.76356510000187
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 56,
+    "visible_relation_count": 48,
+    "internal_relation_count": 16
+  }
+}

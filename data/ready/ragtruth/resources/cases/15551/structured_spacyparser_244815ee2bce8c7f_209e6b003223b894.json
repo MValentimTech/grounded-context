@@ -1,0 +1,2279 @@
+{
+  "case_id": "15551",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "209e6b003223b894",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "In 1963, the Greenbriar Boys recorded He Was a Friend of Mine with singer Dian James on their Elektra Records album Dian & the Greenbriar Boys.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1963",
+          "start": 3,
+          "end": 7,
+          "confidence": 0.9917981624603271
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Dian James",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.9882674813270569
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Elektra Records",
+          "start": 94,
+          "end": 109,
+          "confidence": 0.8803495764732361
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "the Greenbriar Boys",
+          "start": 123,
+          "end": 142,
+          "confidence": 0.9618908762931824
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "the Greenbriar Boys",
+          "start": 123,
+          "end": 142,
+          "confidence": 0.7023189067840576
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9922911524772644,
+          "semantic_score": 0.41532135009765625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9910129904747009,
+          "semantic_score": 0.2906935214996338,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9908541440963745,
+          "semantic_score": 0.2906935214996338,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9892783761024475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9896805882453918,
+          "semantic_score": 0.2906935214996338,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7931908369064331,
+          "semantic_score": 0.41532135009765625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.6097912788391113,
+          "semantic_score": 0.4115884602069855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.6097912788391113,
+          "semantic_score": 0.4115884602069855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The Briarwood Singers, a five-piece folk group, released a version of the song that reached #126 on the Billboard charts in December 1963.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "#126",
+          "start": 92,
+          "end": 96,
+          "confidence": 0.9815744757652283
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "December 1963",
+          "start": 124,
+          "end": 137,
+          "confidence": 0.6703571081161499
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "The Briarwood Singers",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9697027802467346
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Billboard charts",
+          "start": 104,
+          "end": 120,
+          "confidence": 0.5328107476234436
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Billboard charts",
+          "start": 104,
+          "end": 120,
+          "confidence": 0.9083415865898132
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9953300952911377,
+          "semantic_score": 0.23776979744434357,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B01",
+          "confidence": 0.9928702712059021,
+          "semantic_score": 0.2906935214996338,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.99103844165802,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9909414649009705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9897226095199585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9896805882453918,
+          "semantic_score": 0.2906935214996338,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9846774339675903,
+          "semantic_score": 0.23776979744434357,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9791472554206848,
+          "semantic_score": 0.16912789642810822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6323406100273132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Bobby Bare also recorded He Was a Friend of Mine in 1964, in memory of air crash victim Jim Reeves.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Bobby Bare",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.5173681378364563
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1964",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.9558886289596558
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1964",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.6726725101470947
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bobby Bare",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9682343602180481
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Bobby Bare",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9988872408866882
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jim Reeves",
+          "start": 88,
+          "end": 98,
+          "confidence": 0.9996423721313477
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9925957322120667,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9895573258399963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9884648323059082,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9861358404159546,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9897226095199585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.887094259262085,
+          "semantic_score": 0.4232276976108551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.887094259262085,
+          "semantic_score": 0.4232276976108551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8377107977867126,
+          "semantic_score": 0.39363300800323486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7679066061973572,
+          "semantic_score": 0.3220454156398773,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6758528351783752,
+          "semantic_score": 0.3220454156398773,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6323406100273132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6277323961257935,
+          "semantic_score": 0.39363300800323486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "That same year, Petula Clark released a French version of the song under the title Toi qui m'as fait pleurer (=You, who have made me cry), with Bobby Bare credited as writer.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "That same year",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.6769539713859558
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "French",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.6601558327674866
+        },
+        {
+          "tag": "CAUSE",
+          "text": "You, who have made me cry",
+          "start": 111,
+          "end": 136,
+          "confidence": 0.48367980122566223
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "writer",
+          "start": 167,
+          "end": 173,
+          "confidence": 0.7246450185775757
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Petula Clark",
+          "start": 16,
+          "end": 28,
+          "confidence": 0.8558620810508728
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Petula Clark",
+          "start": 16,
+          "end": 28,
+          "confidence": 0.9261846542358398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Toi qui m'as fait pleurer",
+          "start": 83,
+          "end": 108,
+          "confidence": 0.7669289112091064
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bobby Bare",
+          "start": 144,
+          "end": 154,
+          "confidence": 0.9963449835777283
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9965183734893799,
+          "semantic_score": 0.31559765338897705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9946329593658447,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9925957322120667,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B18",
+          "confidence": 0.9894754886627197,
+          "semantic_score": 0.31559765338897705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9650375247001648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.8964014649391174,
+          "semantic_score": 0.31559765338897705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7679066061973572,
+          "semantic_score": 0.3220454156398773,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6758528351783752,
+          "semantic_score": 0.3220454156398773,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "He was a friend of mine he was a friend of mine.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9797326326370239
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend of mine",
+          "start": 9,
+          "end": 23,
+          "confidence": 0.9596121311187744
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970992803573608,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970302581787109,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970302581787109,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967261552810669,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9650375247001648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8377107977867126,
+          "semantic_score": 0.39363300800323486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8125590682029724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.7931908369064331,
+          "semantic_score": 0.41532135009765625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6277323961257935,
+          "semantic_score": 0.39363300800323486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "He died without a penny he didn't have a dime he was a friend of mine.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "penny",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.8806074261665344
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "dime",
+          "start": 41,
+          "end": 45,
+          "confidence": 0.9229996204376221
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "he",
+          "start": 24,
+          "end": 26,
+          "confidence": 0.9916496276855469
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend",
+          "start": 55,
+          "end": 61,
+          "confidence": 0.7544702887535095
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968224763870239,
+          "semantic_score": 0.3657436966896057,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9966230392456055,
+          "semantic_score": 0.36267733573913574,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9964351654052734,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9964351654052734,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8870527148246765,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7580130696296692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7580130696296692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "He died neath the midnight sun he died neath the midnight sun.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "midnight sun",
+          "start": 18,
+          "end": 30,
+          "confidence": 0.9805002212524414
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9818945527076721
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "midnight sun",
+          "start": 18,
+          "end": 30,
+          "confidence": 0.9845888018608093
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973522424697876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972719550132751,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972639083862305,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972639083862305,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8125590682029724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "And I never been quite satisfied.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "satisfied",
+          "start": 23,
+          "end": 32,
+          "confidence": 0.5198763012886047
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 4,
+          "end": 5,
+          "confidence": 0.7791116833686829
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9974979758262634,
+          "semantic_score": 0.2196880429983139,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9973812699317932,
+          "semantic_score": 0.3294804096221924,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9973812699317932,
+          "semantic_score": 0.3294804096221924,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973522424697876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "And he was a friend of mine.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "he",
+          "start": 4,
+          "end": 6,
+          "confidence": 0.9396268725395203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.7723777890205383
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mine",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.791919469833374
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.997062623500824,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970507621765137,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970507621765137,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8123482465744019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7580130696296692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "He never done no wrong.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "no wrong",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.49427440762519836
+        },
+        {
+          "tag": "RESULT",
+          "text": "no wrong",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.7613738179206848
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9922145009040833
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9558490514755249
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973812699317932,
+          "semantic_score": 0.3294804096221924,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972639083862305,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971696734428406,
+          "semantic_score": 0.5129115581512451,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9970571994781494,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "He never done no wrong.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "no wrong",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.49427440762519836
+        },
+        {
+          "tag": "RESULT",
+          "text": "no wrong",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.7613738179206848
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9922145009040833
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9558490514755249
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973812699317932,
+          "semantic_score": 0.3294804096221924,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972639083862305,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971696734428406,
+          "semantic_score": 0.5129115581512451,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970753192901611,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "A thousand miles from home.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "thousand miles",
+          "start": 2,
+          "end": 16,
+          "confidence": 0.5877776741981506
+        },
+        {
+          "tag": "CONDITION",
+          "text": "home",
+          "start": 22,
+          "end": 26,
+          "confidence": 0.7026851177215576
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 22,
+          "end": 26,
+          "confidence": 0.9972364902496338
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970970153808594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970753192901611,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.996626615524292,
+          "semantic_score": 0.15688568353652954,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9957625269889832,
+          "semantic_score": 0.17222826182842255,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "And he never harmed no one.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "he",
+          "start": 4,
+          "end": 6,
+          "confidence": 0.9510745406150818
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "no one",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.7472402453422546
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972719550132751,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9971696734428406,
+          "semantic_score": 0.5129115581512451,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971696734428406,
+          "semantic_score": 0.5129115581512451,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9971031546592712,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "And he was a friend of mine.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "he",
+          "start": 4,
+          "end": 6,
+          "confidence": 0.9396268725395203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.7723777890205383
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mine",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.791919469833374
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970507621765137,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970507621765137,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8123482465744019,
+          "semantic_score": 0.7585988640785217,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7580130696296692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "He was a friend of mine.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9155468344688416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.8021003603935242
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mine",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.87026047706604
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970073103904724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9969032406806946,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.887094259262085,
+          "semantic_score": 0.4232276976108551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.6097912788391113,
+          "semantic_score": 0.4115884602069855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "He was a friend of mine.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9155468344688416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.8021003603935242
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mine",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.87026047706604
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.997011661529541,
+          "semantic_score": 0.9376646280288696,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970073103904724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9969032406806946,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.887094259262085,
+          "semantic_score": 0.4232276976108551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.6097912788391113,
+          "semantic_score": 0.4115884602069855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Every time I hear his name.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "Every time",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.5718993544578552
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Every time",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.829702615737915
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "his name",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.9925397038459778
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9968564510345459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9963079690933228,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9962347149848938,
+          "semantic_score": 0.31196942925453186,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9962347149848938,
+          "semantic_score": 0.31196942925453186,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Lord, I just can't keep from cryin'.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Lord",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.7799257636070251
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cryin'",
+          "start": 29,
+          "end": 35,
+          "confidence": 0.4769047796726227
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lord",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9920085668563843
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9974979758262634,
+          "semantic_score": 0.2196880429983139,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9971300959587097,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9968564510345459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965183734893799,
+          "semantic_score": 0.31559765338897705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8964014649391174,
+          "semantic_score": 0.31559765338897705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "'Cause he was a friend of mine.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "he was a friend of mine",
+          "start": 7,
+          "end": 30,
+          "confidence": 0.7508319616317749
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "he",
+          "start": 7,
+          "end": 9,
+          "confidence": 0.9233942031860352
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friend",
+          "start": 16,
+          "end": 22,
+          "confidence": 0.6609781980514526
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mine",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.6623389720916748
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9971300959587097,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971031546592712,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970571994781494,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970571994781494,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8870527148246765,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8123482465744019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8123482465744019,
+          "semantic_score": 0.7585988640785217,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Songwriters.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Songwriters",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9891588091850281
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9953591227531433,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9953300952911377,
+          "semantic_score": 0.23776979744434357,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9940760135650635,
+          "semantic_score": 0.4971688389778137,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9934875965118408,
+          "semantic_score": 0.32573771476745605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9846774339675903,
+          "semantic_score": 0.23776979744434357,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "DYLAN, BOB.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "BOB",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.49758368730545044
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DYLAN",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.732646644115448
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DYLAN",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.5513466596603394
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BOB",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.8364903330802917
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.995389461517334,
+          "semantic_score": 0.28538647294044495,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9949310421943665,
+          "semantic_score": 0.27867788076400757,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9947315454483032,
+          "semantic_score": 0.20989802479743958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9940760135650635,
+          "semantic_score": 0.4971688389778137,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9791472554206848,
+          "semantic_score": 0.16912789642810822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Published by.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9942824840545654,
+          "semantic_score": 0.2156582474708557,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9942824840545654,
+          "semantic_score": 0.2156582474708557,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9934875965118408,
+          "semantic_score": 0.32573771476745605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9908244609832764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.609584699996049,
+      "neighbor_search": 11.686616599996341,
+      "relation_candidate_build": 0.0006181999924592674,
+      "relation_inference": 16.068208500000765
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 22,
+    "relation_candidate_count": 167,
+    "visible_relation_count": 88,
+    "internal_relation_count": 44
+  }
+}

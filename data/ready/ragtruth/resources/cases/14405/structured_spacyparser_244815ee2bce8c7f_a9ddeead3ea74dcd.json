@@ -1,0 +1,926 @@
+{
+  "case_id": "14405",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "a9ddeead3ea74dcd",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "They\u2019re called the Windward Islands because they\u2019re exposed to the wind (\u201cwindward\u201d) of the northeast trade winds (northeasterlies).",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Windward Islands",
+          "start": 19,
+          "end": 35,
+          "confidence": 0.8935094475746155
+        },
+        {
+          "tag": "CAUSE",
+          "text": "northeast trade winds",
+          "start": 92,
+          "end": 113,
+          "confidence": 0.8409566283226013
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windward Islands",
+          "start": 19,
+          "end": 35,
+          "confidence": 0.9993995428085327
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977167844772339,
+          "semantic_score": 0.470964640378952,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9973301887512207,
+          "semantic_score": 0.38622134923934937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964708089828491,
+          "semantic_score": 0.7711389064788818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943411350250244,
+          "semantic_score": 0.7029542922973633,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Windward and Leeward Islands of the Lesser Antilles The Windward Islands include.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Windward Islands",
+          "start": 56,
+          "end": 72,
+          "confidence": 0.49153414368629456
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windward and Leeward Islands",
+          "start": 0,
+          "end": 28,
+          "confidence": 0.890640139579773
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lesser Antilles",
+          "start": 36,
+          "end": 51,
+          "confidence": 0.9171468019485474
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windward Islands",
+          "start": 56,
+          "end": 72,
+          "confidence": 0.6732610464096069
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9928561449050903,
+          "semantic_score": 0.6614261865615845,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9910688400268555,
+          "semantic_score": 0.2824586033821106,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.984618604183197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.984618604183197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The Leeward Islands are the northwestern islands of the Lesser Antilles.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Leeward Islands",
+          "start": 4,
+          "end": 19,
+          "confidence": 0.8250169157981873
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leeward Islands",
+          "start": 4,
+          "end": 19,
+          "confidence": 0.9950813055038452
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lesser Antilles",
+          "start": 56,
+          "end": 71,
+          "confidence": 0.9902777075767517
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9953239560127258,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9927709698677063,
+          "semantic_score": 0.6435896158218384,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9889792203903198,
+          "semantic_score": 0.8615305423736572,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9840828776359558,
+          "semantic_score": 0.8582541942596436,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "They\u2019re called the Leeward Islands because they\u2019re away from the wind (\u201clee\u201d). exists and is an alternate of .",
+      "tags": [
+        "NEGATION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Leeward Islands",
+          "start": 19,
+          "end": 34,
+          "confidence": 0.5746780633926392
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "alternate",
+          "start": 96,
+          "end": 105,
+          "confidence": 0.6562064290046692
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leeward Islands",
+          "start": 19,
+          "end": 34,
+          "confidence": 0.9971863627433777
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977194666862488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969857335090637,
+          "semantic_score": 0.5103740096092224,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964708089828491,
+          "semantic_score": 0.7711389064788818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964708089828491,
+          "semantic_score": 0.7711389064788818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The difference is that windward gets more rain, is wetter, and is the side of the mountain that is closest to the ocean.",
+      "tags": [
+        "CONDITION",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "windward",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.5274288654327393
+        },
+        {
+          "tag": "RESULT",
+          "text": "more rain",
+          "start": 37,
+          "end": 46,
+          "confidence": 0.6965469121932983
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "wetter",
+          "start": 51,
+          "end": 57,
+          "confidence": 0.7652651071548462
+        },
+        {
+          "tag": "CONDITION",
+          "text": "closest to the ocean",
+          "start": 99,
+          "end": 119,
+          "confidence": 0.6490110754966736
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "windward",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.9747894406318665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 42,
+          "end": 46,
+          "confidence": 0.832732617855072
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mountain",
+          "start": 82,
+          "end": 90,
+          "confidence": 0.9356842041015625
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ocean",
+          "start": 114,
+          "end": 119,
+          "confidence": 0.9720783233642578
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9980923533439636,
+          "semantic_score": 0.6511911153793335,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9977194666862488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9977167844772339,
+          "semantic_score": 0.470964640378952,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977167844772339,
+          "semantic_score": 0.470964640378952,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "On the other hand the leeward is the farthest from shore and is drier but still gets rain.",
+      "tags": [
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "leeward",
+          "start": 22,
+          "end": 29,
+          "confidence": 0.7772743701934814
+        },
+        {
+          "tag": "RESULT",
+          "text": "drier",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.6761627793312073
+        },
+        {
+          "tag": "RESULT",
+          "text": "rain",
+          "start": 85,
+          "end": 89,
+          "confidence": 0.8652610182762146
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leeward",
+          "start": 22,
+          "end": 29,
+          "confidence": 0.9378889203071594
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shore",
+          "start": 51,
+          "end": 56,
+          "confidence": 0.9479533433914185
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 85,
+          "end": 89,
+          "confidence": 0.8203339576721191
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9980923533439636,
+          "semantic_score": 0.6511911153793335,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974621534347534,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9973301887512207,
+          "semantic_score": 0.38622134923934937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969857335090637,
+          "semantic_score": 0.5103740096092224,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The Windward Islands and the Leeward Islands are part of the Lesser Antilles of the Caribbean Sea.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Windward Islands",
+          "start": 4,
+          "end": 20,
+          "confidence": 0.9042099714279175
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Leeward Islands",
+          "start": 29,
+          "end": 44,
+          "confidence": 0.9277743101119995
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windward Islands",
+          "start": 4,
+          "end": 20,
+          "confidence": 0.999117910861969
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leeward Islands",
+          "start": 29,
+          "end": 44,
+          "confidence": 0.9983264803886414
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Caribbean Sea",
+          "start": 84,
+          "end": 97,
+          "confidence": 0.9591659307479858
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9974621534347534,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9949014186859131,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.993459165096283,
+          "semantic_score": 0.3159599006175995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9903175830841064,
+          "semantic_score": 0.8120574355125427,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The Windward Islands are southeastern islands of the Caribbean.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Windward Islands",
+          "start": 4,
+          "end": 20,
+          "confidence": 0.6711035370826721
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windward Islands",
+          "start": 4,
+          "end": 20,
+          "confidence": 0.9847514033317566
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Caribbean",
+          "start": 53,
+          "end": 62,
+          "confidence": 0.9587041735649109
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9943411350250244,
+          "semantic_score": 0.7029542922973633,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9943411350250244,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9938376545906067,
+          "semantic_score": 0.2804306745529175,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9927709698677063,
+          "semantic_score": 0.6435896158218384,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "They\u2019re called the Windward Islands because they\u2019re exposed to the wind (\u201cwindward\u201d) of the northeast trade winds (northeasterlies).",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Windward Islands",
+          "start": 19,
+          "end": 35,
+          "confidence": 0.8935088515281677
+        },
+        {
+          "tag": "CAUSE",
+          "text": "northeast trade winds",
+          "start": 92,
+          "end": 113,
+          "confidence": 0.8409574627876282
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windward Islands",
+          "start": 19,
+          "end": 35,
+          "confidence": 0.9993995428085327
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977167844772339,
+          "semantic_score": 0.470964640378952,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964708089828491,
+          "semantic_score": 0.7711389064788818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9943488240242004,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943411350250244,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Martinique.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Martinique",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.5073642134666443
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Martinique",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9896596074104309
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9943488240242004,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9938376545906067,
+          "semantic_score": 0.2804306745529175,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.993459165096283,
+          "semantic_score": 0.3159599006175995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9910688400268555,
+          "semantic_score": 0.2824586033821106,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.740783700006432,
+      "neighbor_search": 11.637425099994289,
+      "relation_candidate_build": 0.00029520000680349767,
+      "relation_inference": 11.759579099991242
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 49,
+    "visible_relation_count": 40,
+    "internal_relation_count": 0
+  }
+}

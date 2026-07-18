@@ -1,0 +1,1659 @@
+{
+  "case_id": "15338",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "3a4e2954eb8aa12b",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "There are many reasons why goodwill is important in business.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "goodwill",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.9963178634643555
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goodwill",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.9988443851470947
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.9980095028877258
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9899875521659851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9899875521659851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9865032434463501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9834549427032471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Goodwill will increase your customer base and retain old clients, attract investors and attract future buyers\u2026.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Goodwill",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9600226879119873
+        },
+        {
+          "tag": "RESULT",
+          "text": "increase",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.6484318971633911
+        },
+        {
+          "tag": "CONDITION",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.5038130283355713
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.5971822142601013
+        },
+        {
+          "tag": "RESULT",
+          "text": "retain old clients",
+          "start": 46,
+          "end": 64,
+          "confidence": 0.6434066891670227
+        },
+        {
+          "tag": "CONDITION",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.5161134600639343
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.7616392374038696
+        },
+        {
+          "tag": "RESULT",
+          "text": "attract investors",
+          "start": 66,
+          "end": 83,
+          "confidence": 0.7455259561538696
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "investors",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.7079094648361206
+        },
+        {
+          "tag": "RESULT",
+          "text": "attract future buyers",
+          "start": 88,
+          "end": 109,
+          "confidence": 0.8496551513671875
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "future buyers",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.818584144115448
+        },
+        {
+          "tag": "NEGATION",
+          "text": "\u2026.",
+          "start": 109,
+          "end": 111,
+          "confidence": 0.5967575907707214
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Goodwill",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9865641593933105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.9979660511016846
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.9912931323051453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "investors",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.9996739625930786
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "future buyers",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.9976123571395874
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9916855096817017,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9895427227020264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9890784621238708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9890784621238708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9821529984474182,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6391979455947876,
+          "semantic_score": 0.768430233001709,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "There are many reasons why goodwill is important in business.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "goodwill",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.9963178634643555
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goodwill",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.9988443851470947
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.9980095028877258
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9899875521659851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9899875521659851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.986984372138977,
+          "semantic_score": 0.07600119709968567,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9865032434463501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Goodwill will increase your customer base and retain old clients, attract investors and attract future buyers.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Goodwill",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9615801572799683
+        },
+        {
+          "tag": "RESULT",
+          "text": "increase",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.6198249459266663
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.48860061168670654
+        },
+        {
+          "tag": "RESULT",
+          "text": "retain old clients",
+          "start": 46,
+          "end": 64,
+          "confidence": 0.5989828109741211
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.6669434309005737
+        },
+        {
+          "tag": "RESULT",
+          "text": "attract investors",
+          "start": 66,
+          "end": 83,
+          "confidence": 0.7366964221000671
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "investors",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.6205843091011047
+        },
+        {
+          "tag": "RESULT",
+          "text": "attract future buyers",
+          "start": 88,
+          "end": 109,
+          "confidence": 0.8680070638656616
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "future buyers",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.7539204955101013
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Goodwill",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.975957989692688
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.9982213377952576
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.9922469854354858
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "investors",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.9997212290763855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "future buyers",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.9984654188156128
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9936421513557434,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.992816686630249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.992148756980896,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.992148756980896,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9866525530815125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "There are many reasons why goodwill is important in business.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "goodwill",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.9963178634643555
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goodwill",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.9988443851470947
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.9980095028877258
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9899875521659851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9899875521659851,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.986984372138977,
+          "semantic_score": 0.07600119709968567,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9865032434463501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Goodwill will increase your customer base and retain old clients, attract investors and attract future buyers.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Goodwill",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9615801572799683
+        },
+        {
+          "tag": "RESULT",
+          "text": "increase",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.6198249459266663
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.48860061168670654
+        },
+        {
+          "tag": "RESULT",
+          "text": "retain old clients",
+          "start": 46,
+          "end": 64,
+          "confidence": 0.5989828109741211
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.6669434309005737
+        },
+        {
+          "tag": "RESULT",
+          "text": "attract investors",
+          "start": 66,
+          "end": 83,
+          "confidence": 0.7366964221000671
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "investors",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.6205843091011047
+        },
+        {
+          "tag": "RESULT",
+          "text": "attract future buyers",
+          "start": 88,
+          "end": 109,
+          "confidence": 0.8680070638656616
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "future buyers",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.7539204955101013
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Goodwill",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.975957989692688
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customer base",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.9982213377952576
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "old clients",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.9922469854354858
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "investors",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.9997212290763855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "future buyers",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.9984654188156128
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9936421513557434,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.992816686630249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.992148756980896,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.992148756980896,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9866525530815125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "When a business has provided good service or product to their customers, the customers develop a trust for the business.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "trust",
+          "start": 97,
+          "end": 102,
+          "confidence": 0.9237732887268066
+        },
+        {
+          "tag": "CONDITION",
+          "text": "business",
+          "start": 111,
+          "end": 119,
+          "confidence": 0.4612119197845459
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 7,
+          "end": 15,
+          "confidence": 0.9809690713882446
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.9994751811027527
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9925025701522827,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9882521033287048,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9833480715751648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9831536412239075,
+          "semantic_score": 0.5446699857711792,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9897464513778687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9806721806526184,
+          "semantic_score": 0.5787501335144043,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "They become repeat customers and they tell others what \u2026 a good experience they had.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "repeat customers",
+          "start": 12,
+          "end": 28,
+          "confidence": 0.5762463808059692
+        },
+        {
+          "tag": "RESULT",
+          "text": "good experience",
+          "start": 59,
+          "end": 74,
+          "confidence": 0.7031290531158447
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 19,
+          "end": 28,
+          "confidence": 0.8307263255119324
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7959177494049072
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "they",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.6911115646362305
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 43,
+          "end": 49,
+          "confidence": 0.9008424282073975
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "experience",
+          "start": 64,
+          "end": 74,
+          "confidence": 0.500828206539154
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.987547755241394,
+          "semantic_score": 0.4198373556137085,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9858635067939758,
+          "semantic_score": 0.46473798155784607,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9835050702095032,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9827513098716736,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9888191819190979,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9751532077789307,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.749142587184906,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "That creates a business asset called goodwill, in other words the good will of the customers toward the business.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "goodwill",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.5423690676689148
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 15,
+          "end": 23,
+          "confidence": 0.9651408791542053
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goodwill",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.8806203603744507
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "will",
+          "start": 71,
+          "end": 75,
+          "confidence": 0.7331915497779846
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.9893792271614075
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.992816686630249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.992816686630249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9900437593460083,
+          "semantic_score": 0.5155954957008362,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9895427227020264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9580673575401306,
+          "semantic_score": 0.5155954957008362,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.908255398273468,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.749142587184906,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6391979455947876,
+          "semantic_score": 0.768430233001709,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Answer 2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9870268702507019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9839674830436707,
+          "semantic_score": 0.08139567077159882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9712164402008057,
+          "semantic_score": 0.07600119709968567,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9712164402008057,
+          "semantic_score": 0.07600119709968567,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9835139513015747,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The goodwill of a business is the whole advantage of the reputation and connection with customers together with the circumstances whether of habit or otherwise, which tend to make that connection permanent.",
+      "tags": [
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "goodwill",
+          "start": 4,
+          "end": 12,
+          "confidence": 0.5463108420372009
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "reputation",
+          "start": 57,
+          "end": 67,
+          "confidence": 0.813447892665863
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "connection",
+          "start": 72,
+          "end": 82,
+          "confidence": 0.45412304997444153
+        },
+        {
+          "tag": "CONDITION",
+          "text": "circumstances",
+          "start": 116,
+          "end": 129,
+          "confidence": 0.5887062549591064
+        },
+        {
+          "tag": "CONDITION",
+          "text": "habit",
+          "start": 141,
+          "end": 146,
+          "confidence": 0.840207040309906
+        },
+        {
+          "tag": "RESULT",
+          "text": "permanent",
+          "start": 196,
+          "end": 205,
+          "confidence": 0.9190516471862793
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "goodwill",
+          "start": 4,
+          "end": 12,
+          "confidence": 0.4778185784816742
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.954658031463623
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "reputation",
+          "start": 57,
+          "end": 67,
+          "confidence": 0.7958531379699707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 88,
+          "end": 97,
+          "confidence": 0.9894441962242126
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circumstances",
+          "start": 116,
+          "end": 129,
+          "confidence": 0.8097004294395447
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "habit",
+          "start": 141,
+          "end": 146,
+          "confidence": 0.5975288152694702
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "connection",
+          "start": 185,
+          "end": 195,
+          "confidence": 0.526724636554718
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9942792654037476,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9942792654037476,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9916781187057495,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9902889728546143,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9897464513778687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9888191819190979,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9866525530815125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9866525530815125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9835139513015747,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9821529984474182,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9618054032325745,
+          "semantic_score": 0.5307654142379761,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.908255398273468,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "It represents in connection with any business or business product the value of the attraction to the customers which the name and reputation possesses.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "attraction",
+          "start": 83,
+          "end": 93,
+          "confidence": 0.5551364421844482
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 49,
+          "end": 57,
+          "confidence": 0.911637544631958
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 101,
+          "end": 110,
+          "confidence": 0.9115557074546814
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "name",
+          "start": 121,
+          "end": 125,
+          "confidence": 0.9177625179290771
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "reputation",
+          "start": 130,
+          "end": 140,
+          "confidence": 0.905051589012146
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9900437593460083,
+          "semantic_score": 0.5155954957008362,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9868978261947632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9839674830436707,
+          "semantic_score": 0.08139567077159882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9834549427032471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9806721806526184,
+          "semantic_score": 0.5787501335144043,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9751532077789307,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9618054032325745,
+          "semantic_score": 0.5307654142379761,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9580673575401306,
+          "semantic_score": 0.5155954957008362,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.89893869998923,
+      "neighbor_search": 11.509386599995196,
+      "relation_candidate_build": 0.0005277000018395483,
+      "relation_inference": 13.755716999992728
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 96,
+    "visible_relation_count": 48,
+    "internal_relation_count": 26
+  }
+}

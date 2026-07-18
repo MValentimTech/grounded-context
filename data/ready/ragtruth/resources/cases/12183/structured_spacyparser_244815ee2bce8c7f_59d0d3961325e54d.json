@@ -1,0 +1,773 @@
+{
+  "case_id": "12183",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "59d0d3961325e54d",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Some states award delegates to candidates on a winner-take-all basis, meaning that the candidate with the most votes in a state is awarded all of that state's delegates.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "winner-take-all",
+          "start": 47,
+          "end": 62,
+          "confidence": 0.5611492991447449
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "votes",
+          "start": 111,
+          "end": 116,
+          "confidence": 0.7189044952392578
+        },
+        {
+          "tag": "CONDITION",
+          "text": "state",
+          "start": 122,
+          "end": 127,
+          "confidence": 0.4756982624530792
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "states",
+          "start": 5,
+          "end": 11,
+          "confidence": 0.8544537425041199
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "delegates",
+          "start": 18,
+          "end": 27,
+          "confidence": 0.9400345683097839
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "candidates",
+          "start": 31,
+          "end": 41,
+          "confidence": 0.9616478681564331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "candidate",
+          "start": 87,
+          "end": 96,
+          "confidence": 0.8189298510551453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "votes",
+          "start": 111,
+          "end": 116,
+          "confidence": 0.4813271462917328
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "state",
+          "start": 122,
+          "end": 127,
+          "confidence": 0.6782318949699402
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953712821006775,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9932025074958801,
+          "semantic_score": 0.8074768781661987,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9886943697929382,
+          "semantic_score": 0.595009446144104,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9886943697929382,
+          "semantic_score": 0.595009446144104,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Other states award delegates in proportion to each candidate's share of the primary vote.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "primary vote",
+          "start": 76,
+          "end": 88,
+          "confidence": 0.7477131485939026
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Other states",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.453510046005249
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "delegates",
+          "start": 19,
+          "end": 28,
+          "confidence": 0.9584880471229553
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "candidate",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.9820755124092102
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "primary vote",
+          "start": 76,
+          "end": 88,
+          "confidence": 0.9583057761192322
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9932025074958801,
+          "semantic_score": 0.8074768781661987,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925472140312195,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9775289297103882,
+          "semantic_score": 0.6154443025588989,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9775289297103882,
+          "semantic_score": 0.6154443025588989,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "To win the nomination, a candidate must win the votes of at least 1,191 delegates at the convention.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "win",
+          "start": 3,
+          "end": 6,
+          "confidence": 0.5055301785469055
+        },
+        {
+          "tag": "RESULT",
+          "text": "nomination",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.560337483882904
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1,191 delegates",
+          "start": 66,
+          "end": 81,
+          "confidence": 0.9227495193481445
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nomination",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.976189911365509
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "candidate",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.9945313334465027
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "delegates",
+          "start": 72,
+          "end": 81,
+          "confidence": 0.9372990131378174
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "convention",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9404952526092529
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9892904162406921,
+          "semantic_score": 0.5125765204429626,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9886943697929382,
+          "semantic_score": 0.595009446144104,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Sen. John McCain (R-AZ) reached that benchmark in March 2008, becoming the Republican Party's presumptive nominee.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "March 2008",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.8025973439216614
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "March 2008",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.8809483647346497
+        },
+        {
+          "tag": "RESULT",
+          "text": "presumptive nominee",
+          "start": 94,
+          "end": 113,
+          "confidence": 0.5400073528289795
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "John McCain",
+          "start": 5,
+          "end": 16,
+          "confidence": 0.7579445242881775
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Republican Party",
+          "start": 75,
+          "end": 91,
+          "confidence": 0.8640137314796448
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9929174184799194,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9678374528884888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Most will have already pledged to whichever candidate won their state.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Most",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8681921362876892
+        },
+        {
+          "tag": "RESULT",
+          "text": "won",
+          "start": 54,
+          "end": 57,
+          "confidence": 0.856993556022644
+        },
+        {
+          "tag": "CONDITION",
+          "text": "state",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.8672612905502319
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "candidate",
+          "start": 44,
+          "end": 53,
+          "confidence": 0.9893893599510193
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "state",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.9706218242645264
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9953712821006775,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9929174184799194,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9925472140312195,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9892904162406921,
+          "semantic_score": 0.5125765204429626,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "To win the nomination, a candidate must win the votes of at least 1,191 delegates at the convention.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "win",
+          "start": 3,
+          "end": 6,
+          "confidence": 0.5055301785469055
+        },
+        {
+          "tag": "RESULT",
+          "text": "nomination",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.560337483882904
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1,191 delegates",
+          "start": 66,
+          "end": 81,
+          "confidence": 0.9227495193481445
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nomination",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.976189911365509
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "candidate",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.9945313334465027
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "delegates",
+          "start": 72,
+          "end": 81,
+          "confidence": 0.9372990131378174
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "convention",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9404952526092529
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9892904162406921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9886943697929382,
+          "semantic_score": 0.595009446144104,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Sen. John McCain (R-AZ) reached that benchmark in March 2008, becoming the Republican Party's presumptive nominee.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "March 2008",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.8025973439216614
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "March 2008",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.8809483647346497
+        },
+        {
+          "tag": "RESULT",
+          "text": "presumptive nominee",
+          "start": 94,
+          "end": 113,
+          "confidence": 0.5400073528289795
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "John McCain",
+          "start": 5,
+          "end": 16,
+          "confidence": 0.7579445242881775
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Republican Party",
+          "start": 75,
+          "end": 91,
+          "confidence": 0.8640137314796448
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9831543564796448,
+          "semantic_score": 0.2855095863342285,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9510312080383301,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.598322100006044,
+      "neighbor_search": 11.620098400002462,
+      "relation_candidate_build": 0.0002043999993475154,
+      "relation_inference": 11.075153700003284
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 7,
+    "relation_candidate_count": 30,
+    "visible_relation_count": 27,
+    "internal_relation_count": 0
+  }
+}

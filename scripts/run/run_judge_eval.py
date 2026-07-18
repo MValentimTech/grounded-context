@@ -16,7 +16,40 @@ from grounded_context.config.judges import (
     resolve_default_judge_models,
     resolve_judge_model_override,
 )
-from grounded_context.execution.judges import run_parallel_judges
+from grounded_context.execution.judges import (
+    JudgeEvaluationOutcome,
+    run_parallel_judges,
+)
+
+
+def _remove_if_exists(path: Path) -> None:
+    if path.exists():
+        path.unlink()
+
+
+def _resolve_selected_judges(mode: str) -> tuple[str, ...]:
+    if mode == "both":
+        return ("a", "b")
+    if mode == "a":
+        return ("a",)
+    if mode == "b":
+        return ("b",)
+    raise SystemExit(f"Unsupported judge selection mode: {mode!r}")
+
+
+def _write_consensus_artifacts(
+    *,
+    result: JudgeEvaluationOutcome,
+    consensus_path: Path,
+    summary_path: Path,
+) -> bool:
+    if result.merged_rows is None or result.summary is None:
+        _remove_if_exists(consensus_path)
+        _remove_if_exists(summary_path)
+        return False
+    write_jsonl(result.merged_rows, consensus_path)
+    write_json(result.summary, summary_path)
+    return True
 
 
 def main() -> None:
@@ -54,6 +87,15 @@ def main() -> None:
         default="judge_b",
         help="Logical name used for judge B in the output files.",
     )
+    parser.add_argument(
+        "--judges",
+        choices=("both", "a", "b"),
+        default="both",
+        help=(
+            "Run both judges or only one side. "
+            "When only one side is executed, consensus is rebuilt only if the other judge output already exists and is complete."
+        ),
+    )
     args = parser.parse_args()
     runtime_config = apply_backend_profile(args)
     default_judge_a_model, default_judge_b_model = resolve_default_judge_models(
@@ -86,6 +128,7 @@ def main() -> None:
     summary_path = output_dir / "judge_summary.json"
 
     run_rows = load_jsonl(input_path)
+    selected_judges = _resolve_selected_judges(args.judges)
     judge_a_config = JudgeConfig(
         judge_name=args.judge_a_name,
         model=judge_a_model,
@@ -97,17 +140,18 @@ def main() -> None:
 
     print(f"Provider: {runtime_config.llm_provider}", flush=True)
     print(
-        f"Juez A: {judge_a_config.judge_name} -> {judge_a_config.model}",
+        f"Judge A: {judge_a_config.judge_name} -> {judge_a_config.model}",
         flush=True,
     )
     print(
-        f"Juez B: {judge_b_config.judge_name} -> {judge_b_config.model}",
+        f"Judge B: {judge_b_config.judge_name} -> {judge_b_config.model}",
         flush=True,
     )
+    print(f"Selected judges: {args.judges}", flush=True)
     print(f"Input rows: {len(run_rows)}", flush=True)
     print(f"Output dir: {output_dir}", flush=True)
 
-    judge_a_rows, judge_b_rows, merged_rows, summary = run_parallel_judges(
+    result = run_parallel_judges(
         run_rows=run_rows,
         input_path=input_path,
         judge_a_output_path=judge_a_path,
@@ -116,18 +160,51 @@ def main() -> None:
         judge_b_checkpoint_path=judge_b_checkpoint_path,
         judge_a_config=judge_a_config,
         judge_b_config=judge_b_config,
+        selected_judges=selected_judges,
     )
-    write_jsonl(merged_rows, consensus_path)
-    write_json(summary, summary_path)
+    consensus_written = _write_consensus_artifacts(
+        result=result,
+        consensus_path=consensus_path,
+        summary_path=summary_path,
+    )
     experiment_summary_path = summarize_experiment_directory(input_path.parent)
 
-    print(f"Juez A rows: {len(judge_a_rows)}")
-    print(f"Juez B rows: {len(judge_b_rows)}")
-    print(f"Juez A model: {judge_a_model}")
-    print(f"Juez B model: {judge_b_model}")
-    print(f"Juez A checkpoint: {judge_a_checkpoint_path}")
-    print(f"Juez B checkpoint: {judge_b_checkpoint_path}")
+    print(
+        f"Judge A rows: {result.judge_a.completed_rows}/{result.judge_a.total_rows}",
+        flush=True,
+    )
+    print(
+        f"Judge B rows: {result.judge_b.completed_rows}/{result.judge_b.total_rows}",
+        flush=True,
+    )
+    print(f"Judge A model: {judge_a_model}")
+    print(f"Judge B model: {judge_b_model}")
+    print(f"Judge A checkpoint: {judge_a_checkpoint_path}")
+    print(f"Judge B checkpoint: {judge_b_checkpoint_path}")
+    if consensus_written:
+        print(f"Consensus file: {consensus_path}", flush=True)
+        print(f"Judge summary: {summary_path}", flush=True)
+    else:
+        print(
+            "Consensus skipped because both judge outputs are not yet complete.",
+            flush=True,
+        )
     print(f"Experiment summary: {experiment_summary_path}")
+
+    failed_requested_judges: list[str] = []
+    if "a" in selected_judges and result.judge_a.error_message is not None:
+        failed_requested_judges.append(
+            f"{result.judge_a.judge_name} ({result.judge_a.error_message})"
+        )
+    if "b" in selected_judges and result.judge_b.error_message is not None:
+        failed_requested_judges.append(
+            f"{result.judge_b.judge_name} ({result.judge_b.error_message})"
+        )
+    if failed_requested_judges:
+        raise SystemExit(
+            "One or more selected judges failed after preserving partial progress: "
+            + "; ".join(failed_requested_judges)
+        )
 
 
 if __name__ == "__main__":

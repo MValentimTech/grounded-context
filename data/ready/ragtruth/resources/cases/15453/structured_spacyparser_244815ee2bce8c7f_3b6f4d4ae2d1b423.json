@@ -1,0 +1,1544 @@
+{
+  "case_id": "15453",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "3b6f4d4ae2d1b423",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "If I Have a Judgment Aganist Me",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Judgment",
+          "start": 12,
+          "end": 20,
+          "confidence": 0.9190459847450256
+        },
+        {
+          "tag": "RESULT",
+          "text": "Aganist Me",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.5144438743591309
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Judgment",
+          "start": 12,
+          "end": 20,
+          "confidence": 0.8735098838806152
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Me",
+          "start": 29,
+          "end": 31,
+          "confidence": 0.6273072361946106
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9957116842269897,
+          "semantic_score": 0.2313796728849411,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9954190254211426,
+          "semantic_score": 0.31530702114105225,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.990864098072052,
+          "semantic_score": 0.1627953201532364,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9897153973579407,
+          "semantic_score": 0.2313796728849411,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9840342998504639,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9450262784957886,
+          "semantic_score": 0.2313796728849411,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Can the Creditor Attach Property I Transfer to My Spouse?",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Creditor",
+          "start": 8,
+          "end": 16,
+          "confidence": 0.94463711977005
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Property",
+          "start": 24,
+          "end": 32,
+          "confidence": 0.6532019972801208
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Spouse",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.99666827917099
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964048862457275,
+          "semantic_score": 0.40410810708999634,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9963145852088928,
+          "semantic_score": 0.5631347298622131,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9936800003051758,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9903478622436523,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9898000359535217,
+          "semantic_score": 0.5631347298622131,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9845578074455261,
+          "semantic_score": 0.40410810708999634,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9840342998504639,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9807603359222412,
+          "semantic_score": 0.40410810708999634,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9555069804191589,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9426498413085938,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "A judgment creditor recently placed a lien on the home I reside in.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "judgment creditor",
+          "start": 2,
+          "end": 19,
+          "confidence": 0.5044156908988953
+        },
+        {
+          "tag": "CAUSE",
+          "text": "lien",
+          "start": 38,
+          "end": 42,
+          "confidence": 0.49361205101013184
+        },
+        {
+          "tag": "CONDITION",
+          "text": "home",
+          "start": 50,
+          "end": 54,
+          "confidence": 0.5610944628715515
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "judgment creditor",
+          "start": 2,
+          "end": 19,
+          "confidence": 0.48207613825798035
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "judgment creditor",
+          "start": 2,
+          "end": 19,
+          "confidence": 0.6656548976898193
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 50,
+          "end": 54,
+          "confidence": 0.9586790800094604
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 55,
+          "end": 56,
+          "confidence": 0.7588170170783997
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970579147338867,
+          "semantic_score": 0.7300322651863098,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9966630339622498,
+          "semantic_score": 0.6747046709060669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9964048862457275,
+          "semantic_score": 0.40410810708999634,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9961265921592712,
+          "semantic_score": 0.3930494785308838,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9845578074455261,
+          "semantic_score": 0.40410810708999634,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9807603359222412,
+          "semantic_score": 0.40410810708999634,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.963878870010376,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8773166537284851,
+          "semantic_score": 0.7300322651863098,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6109386682510376,
+          "semantic_score": 0.6747046709060669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "About 2 1/2 years ago I signed a quit claim on the property so my husband could get a reversed mortgage as I was under 62 at the time.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2 1/2 years ago",
+          "start": 6,
+          "end": 21,
+          "confidence": 0.4931391179561615
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2 1/2 years ago",
+          "start": 6,
+          "end": 21,
+          "confidence": 0.8207029104232788
+        },
+        {
+          "tag": "CAUSE",
+          "text": "quit claim",
+          "start": 33,
+          "end": 43,
+          "confidence": 0.84529048204422
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "quit claim",
+          "start": 33,
+          "end": 43,
+          "confidence": 0.5357890725135803
+        },
+        {
+          "tag": "RESULT",
+          "text": "reversed mortgage",
+          "start": 86,
+          "end": 103,
+          "confidence": 0.9805585741996765
+        },
+        {
+          "tag": "CONDITION",
+          "text": "under 62",
+          "start": 113,
+          "end": 121,
+          "confidence": 0.7922965288162231
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "62",
+          "start": 119,
+          "end": 121,
+          "confidence": 0.8489700555801392
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "property",
+          "start": 51,
+          "end": 59,
+          "confidence": 0.756619930267334
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "husband",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.9523118138313293
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 107,
+          "end": 108,
+          "confidence": 0.9478592872619629
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "under 62",
+          "start": 113,
+          "end": 121,
+          "confidence": 0.5306625962257385
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9966040849685669,
+          "semantic_score": 0.3805992603302002,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9961265921592712,
+          "semantic_score": 0.3930494785308838,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9940420985221863,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9936800003051758,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9778646230697632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.963878870010376,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9555069804191589,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9426498413085938,
+          "semantic_score": 0.4385865330696106,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Can this creditor legally put this lien on the home even if my name is nowhere on the deed or title? Court Filing.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "home",
+          "start": 47,
+          "end": 51,
+          "confidence": 0.531378984451294
+        },
+        {
+          "tag": "NEGATION",
+          "text": "name is nowhere",
+          "start": 63,
+          "end": 78,
+          "confidence": 0.5535531640052795
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 47,
+          "end": 51,
+          "confidence": 0.9235901236534119
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "deed",
+          "start": 86,
+          "end": 90,
+          "confidence": 0.78307044506073
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "title",
+          "start": 94,
+          "end": 99,
+          "confidence": 0.8729527592658997
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Court Filing",
+          "start": 101,
+          "end": 113,
+          "confidence": 0.7555774450302124
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970579147338867,
+          "semantic_score": 0.7300322651863098,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966040849685669,
+          "semantic_score": 0.3805992603302002,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963740706443787,
+          "semantic_score": 0.6145195364952087,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9963145852088928,
+          "semantic_score": 0.5631347298622131,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9898000359535217,
+          "semantic_score": 0.5631347298622131,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9778646230697632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9703280329704285,
+          "semantic_score": 0.6145195364952087,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8773166537284851,
+          "semantic_score": 0.7300322651863098,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Before you can place a lien on business property, you must first have a court order -- a judgment -- directing the debtor to pay what is owed.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "court order",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.5452066659927368
+        },
+        {
+          "tag": "CONDITION",
+          "text": "court order",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.8301851749420166
+        },
+        {
+          "tag": "CAUSE",
+          "text": "judgment",
+          "start": 89,
+          "end": 97,
+          "confidence": 0.45641353726387024
+        },
+        {
+          "tag": "RESULT",
+          "text": "judgment",
+          "start": 89,
+          "end": 97,
+          "confidence": 0.4537889361381531
+        },
+        {
+          "tag": "RESULT",
+          "text": "pay what is owed",
+          "start": 125,
+          "end": 141,
+          "confidence": 0.5800570845603943
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lien",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.5075184106826782
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business property",
+          "start": 31,
+          "end": 48,
+          "confidence": 0.8799972534179688
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "court order",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.4985652267932892
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "court order",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.8417299389839172
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "judgment",
+          "start": 89,
+          "end": 97,
+          "confidence": 0.645368754863739
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "debtor",
+          "start": 115,
+          "end": 121,
+          "confidence": 0.9489557147026062
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966630339622498,
+          "semantic_score": 0.6747046709060669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9963740706443787,
+          "semantic_score": 0.6145195364952087,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957116842269897,
+          "semantic_score": 0.2313796728849411,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9940336346626282,
+          "semantic_score": 0.5272876024246216,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9773526191711426,
+          "semantic_score": 0.5272876024246216,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9703280329704285,
+          "semantic_score": 0.6145195364952087,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9690292477607727,
+          "semantic_score": 0.49139073491096497,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9450262784957886,
+          "semantic_score": 0.2313796728849411,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6109386682510376,
+          "semantic_score": 0.6747046709060669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "After filing a claim with the court and submitting proof of the amounts owed to you, the business must answer and explain why the debt is not owed.",
+      "tags": [
+        "NUMERIC",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "proof",
+          "start": 51,
+          "end": 56,
+          "confidence": 0.880636990070343
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "amounts",
+          "start": 64,
+          "end": 71,
+          "confidence": 0.8902872800827026
+        },
+        {
+          "tag": "RESULT",
+          "text": "answer",
+          "start": 103,
+          "end": 109,
+          "confidence": 0.5118341445922852
+        },
+        {
+          "tag": "RESULT",
+          "text": "explain",
+          "start": 114,
+          "end": 121,
+          "confidence": 0.6017334461212158
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "court",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.7747024297714233
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "court",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.8476930260658264
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 89,
+          "end": 97,
+          "confidence": 0.9962399005889893
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9940336346626282,
+          "semantic_score": 0.5272876024246216,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9914781451225281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9914022088050842,
+          "semantic_score": 0.5272876024246216,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9868367910385132,
+          "semantic_score": 0.327656626701355,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9773526191711426,
+          "semantic_score": 0.5272876024246216,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9115987420082092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "After processing, one (1) copy will be attached to the titling documentation along with a copy of the lien fee receipt.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 23,
+          "end": 24,
+          "confidence": 0.9627196788787842
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "lien fee receipt",
+          "start": 102,
+          "end": 118,
+          "confidence": 0.9126229286193848
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "titling documentation",
+          "start": 55,
+          "end": 76,
+          "confidence": 0.9138610363006592
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lien fee receipt",
+          "start": 102,
+          "end": 118,
+          "confidence": 0.9089142084121704
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9914781451225281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.990864098072052,
+          "semantic_score": 0.1627953201532364,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9905219078063965,
+          "semantic_score": 0.4705306887626648,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9858060479164124,
+          "semantic_score": 0.6766334772109985,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9115987420082092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "One (1) copy, along with a copy of the lien fee receipt, will be sent to OTC in the agents semi-monthly report.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 5,
+          "end": 6,
+          "confidence": 0.9523205757141113
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "lien fee receipt",
+          "start": 39,
+          "end": 55,
+          "confidence": 0.8841036558151245
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "semi-monthly",
+          "start": 91,
+          "end": 103,
+          "confidence": 0.7927377820014954
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "semi-monthly",
+          "start": 91,
+          "end": 103,
+          "confidence": 0.6690251231193542
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "OTC",
+          "start": 73,
+          "end": 76,
+          "confidence": 0.9990798234939575
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "agents semi-monthly report",
+          "start": 84,
+          "end": 110,
+          "confidence": 0.9946520328521729
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9914603233337402,
+          "semantic_score": 0.48335444927215576,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9868367910385132,
+          "semantic_score": 0.327656626701355,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9805960655212402,
+          "semantic_score": 0.3618599772453308,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9758917093276978,
+          "semantic_score": 0.327656626701355,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "One (1) will be filed at the MLA\u2019s office.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 5,
+          "end": 6,
+          "confidence": 0.997111439704895
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MLA\u2019s office",
+          "start": 29,
+          "end": 41,
+          "confidence": 0.6123756170272827
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9905219078063965,
+          "semantic_score": 0.4705306887626648,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9876722693443298,
+          "semantic_score": 0.3546103239059448,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9844862818717957,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9805960655212402,
+          "semantic_score": 0.3618599772453308,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "One (1) copy of the lien entry form, one (1) copy of the lien fee receipt and the four (4) part lien release form will be returned to the lien holder.",
+      "tags": [
+        "NUMERIC",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "One",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.46739253401756287
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "lien entry form",
+          "start": 20,
+          "end": 35,
+          "confidence": 0.6031558513641357
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 42,
+          "end": 43,
+          "confidence": 0.876792311668396
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "lien fee receipt",
+          "start": 57,
+          "end": 73,
+          "confidence": 0.5139678120613098
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "four",
+          "start": 82,
+          "end": 86,
+          "confidence": 0.45000267028808594
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 88,
+          "end": 89,
+          "confidence": 0.8304224610328674
+        },
+        {
+          "tag": "RESULT",
+          "text": "returned",
+          "start": 122,
+          "end": 130,
+          "confidence": 0.5733251571655273
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lien entry form",
+          "start": 20,
+          "end": 35,
+          "confidence": 0.895391047000885
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lien fee receipt",
+          "start": 57,
+          "end": 73,
+          "confidence": 0.8889799118041992
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lien holder",
+          "start": 138,
+          "end": 149,
+          "confidence": 0.9857390522956848
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9949527978897095,
+          "semantic_score": 0.45062118768692017,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9934086799621582,
+          "semantic_score": 0.49139073491096497,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9929798245429993,
+          "semantic_score": 0.45062118768692017,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9919885993003845,
+          "semantic_score": 0.45062118768692017,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9690292477607727,
+          "semantic_score": 0.49139073491096497,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.123685499987914,
+      "neighbor_search": 11.463760700004059,
+      "relation_candidate_build": 0.00018400000408291817,
+      "relation_inference": 11.528883799997857
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 42,
+    "visible_relation_count": 44,
+    "internal_relation_count": 30
+  }
+}

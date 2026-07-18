@@ -1,0 +1,2349 @@
+{
+  "case_id": "15550",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "d5f4955b489d9223",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Trackbacks/Pingbacks.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9922131896018982,
+          "semantic_score": 0.21863794326782227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9901893734931946,
+          "semantic_score": 0.21752424538135529,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.985304057598114,
+          "semantic_score": 0.21731695532798767,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9590438604354858,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8359049558639526,
+          "semantic_score": 0.21752424538135529,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8056586980819702,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "- 1 April 18, 2012 [\u2026] Why Safety Pins Should Be in Your Survival Kit 2 [\u2026] - October 18, 2012 [\u2026] kit.",
+      "tags": [
+        "NUMERIC",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 April 18, 2012",
+          "start": 2,
+          "end": 18,
+          "confidence": 0.9728432893753052
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "October 18, 2012",
+          "start": 78,
+          "end": 94,
+          "confidence": 0.9766182899475098
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "[\u2026]",
+          "start": 95,
+          "end": 98,
+          "confidence": 0.563917338848114
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1 April 18, 2012",
+          "start": 2,
+          "end": 18,
+          "confidence": 0.5887677073478699
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safety Pins",
+          "start": 27,
+          "end": 38,
+          "confidence": 0.4816340208053589
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Survival Kit 2",
+          "start": 57,
+          "end": 71,
+          "confidence": 0.8394119739532471
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "October 18, 2012",
+          "start": 78,
+          "end": 94,
+          "confidence": 0.6616761088371277
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kit",
+          "start": 99,
+          "end": 102,
+          "confidence": 0.5860447883605957
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9928487539291382,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.98616623878479,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9847077131271362,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9625926613807678,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9346440434455872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.8056586980819702,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "You can pack quite a bit inside the can,",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "can",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.49083203077316284
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "can",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.9713122248649597
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9976859092712402,
+          "semantic_score": 0.22354340553283691,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971290230751038,
+          "semantic_score": 0.39044463634490967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966331124305725,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9949917197227478,
+          "semantic_score": 0.3017544150352478,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9788441061973572,
+          "semantic_score": 0.3017544150352478,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9692513942718506,
+          "semantic_score": 0.22354340553283691,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "including a multi-tool,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "multi-tool",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.9511752128601074
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.997443675994873,
+          "semantic_score": 0.2714000344276428,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9967103004455566,
+          "semantic_score": 0.22226949036121368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966331124305725,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9964428544044495,
+          "semantic_score": 0.23402249813079834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.978702187538147,
+          "semantic_score": 0.2714000344276428,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9666140079498291,
+          "semantic_score": 0.23402249813079834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "a trash bag,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971290230751038,
+          "semantic_score": 0.39044463634490967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960615038871765,
+          "semantic_score": 0.3743145763874054,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9958140254020691,
+          "semantic_score": 0.1754692792892456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9957268238067627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8996767997741699,
+          "semantic_score": 0.1821177750825882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "a fire steel,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fire steel",
+          "start": 2,
+          "end": 12,
+          "confidence": 0.9158431887626648
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960615038871765,
+          "semantic_score": 0.3743145763874054,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9957411289215088,
+          "semantic_score": 0.36212483048439026,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9946690201759338,
+          "semantic_score": 0.30627337098121643,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B07",
+          "confidence": 0.9711478352546692,
+          "semantic_score": 0.36212483048439026,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "safety pins,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "safety pins",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9406753778457642
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968407154083252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9963505268096924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959368705749512,
+          "semantic_score": 0.6735140085220337,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9957411289215088,
+          "semantic_score": 0.36212483048439026,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8871634602546692,
+          "semantic_score": 0.22819381952285767,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "some packages of oatmeal,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9958140254020691,
+          "semantic_score": 0.1754692792892456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9953387975692749,
+          "semantic_score": 0.1884685754776001,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9948613047599792,
+          "semantic_score": 0.26446589827537537,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9947391152381897,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "cotton pads,",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "cotton pads",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.5771741271018982
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cotton pads",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9691363573074341
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948613047599792,
+          "semantic_score": 0.26446589827537537,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9945435523986816,
+          "semantic_score": 0.38733363151550293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9940401315689087,
+          "semantic_score": 0.4714813232421875,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9922134280204773,
+          "semantic_score": 0.3937894403934479,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "a handkerchief,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "handkerchief",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.9450908303260803
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.996802568435669,
+          "semantic_score": 0.3065465986728668,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9956327080726624,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953600764274597,
+          "semantic_score": 0.39792412519454956,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9946690201759338,
+          "semantic_score": 0.30627337098121643,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9908925294876099,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "and some paracord to list but a [\u2026] Or maybe in the rush to find the trail that must be just around the next bend,",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "\u2026",
+          "start": 33,
+          "end": 34,
+          "confidence": 0.5527392029762268
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "rush",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.6028645038604736
+        },
+        {
+          "tag": "CONDITION",
+          "text": "next bend",
+          "start": 104,
+          "end": 113,
+          "confidence": 0.5297937989234924
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "next bend",
+          "start": 104,
+          "end": 113,
+          "confidence": 0.8211866617202759
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paracord",
+          "start": 9,
+          "end": 17,
+          "confidence": 0.902209460735321
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trail",
+          "start": 69,
+          "end": 74,
+          "confidence": 0.9773035645484924
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9969377517700195,
+          "semantic_score": 0.28339603543281555,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9952476620674133,
+          "semantic_score": 0.22603079676628113,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9922131896018982,
+          "semantic_score": 0.21863794326782227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.9904622435569763,
+          "semantic_score": 0.28339603543281555,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9676613807678223,
+          "semantic_score": 0.28339603543281555,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "their footing is lost and they take a tumble down the side of a steep hill.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "steep hill",
+          "start": 64,
+          "end": 74,
+          "confidence": 0.6465568542480469
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.7315694093704224
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hill",
+          "start": 70,
+          "end": 74,
+          "confidence": 0.6943556666374207
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971067309379578,
+          "semantic_score": 0.19855396449565887,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9969377517700195,
+          "semantic_score": 0.28339603543281555,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9954729676246643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B13",
+          "confidence": 0.9952933192253113,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9740608334541321,
+          "semantic_score": 0.19855396449565887,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9676613807678223,
+          "semantic_score": 0.28339603543281555,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Whatever the cause, an injury has been incurred and survival has just been made that much more difficult.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "injury",
+          "start": 23,
+          "end": 29,
+          "confidence": 0.9223062992095947
+        },
+        {
+          "tag": "CONDITION",
+          "text": "survival",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.7252919673919678
+        },
+        {
+          "tag": "RESULT",
+          "text": "survival",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.7905596494674683
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "injury",
+          "start": 23,
+          "end": 29,
+          "confidence": 0.9664309620857239
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "survival",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.9318069815635681
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9971067309379578,
+          "semantic_score": 0.19855396449565887,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9961557984352112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.9949357509613037,
+          "semantic_score": 0.19855396449565887,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.994411051273346,
+          "semantic_score": 0.19855396449565887,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9740608334541321,
+          "semantic_score": 0.19855396449565887,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8376398682594299,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "A safety pin has a number of uses in first aid.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "number",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.5302529335021973
+        },
+        {
+          "tag": "CAUSE",
+          "text": "first aid",
+          "start": 37,
+          "end": 46,
+          "confidence": 0.5821296572685242
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9961557984352112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9959368705749512,
+          "semantic_score": 0.6735140085220337,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9946404099464417,
+          "semantic_score": 0.6780160665512085,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9942114949226379,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9548516869544983,
+          "semantic_score": 0.5682791471481323,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8376398682594299,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "It can be used to immobilize an arm by pinning the cuff of a long sleeve shirt to its chest to fashion a makeshift arm sling.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "arm sling",
+          "start": 115,
+          "end": 124,
+          "confidence": 0.5445629358291626
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "long sleeve shirt",
+          "start": 61,
+          "end": 78,
+          "confidence": 0.6299863457679749
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arm",
+          "start": 115,
+          "end": 118,
+          "confidence": 0.7513334155082703
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9958915710449219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9942114949226379,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9901492595672607,
+          "semantic_score": 0.42823100090026855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9895992279052734,
+          "semantic_score": 0.42823100090026855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.5815764665603638,
+          "semantic_score": 0.42823100090026855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.5642914772033691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Safety pins can be used to secure a bandana over a wounded and bleeding arm or leg.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "wounded and bleeding arm or leg",
+          "start": 51,
+          "end": 82,
+          "confidence": 0.7334741353988647
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safety pins",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9555922150611877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bandana",
+          "start": 36,
+          "end": 43,
+          "confidence": 0.9720840454101562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arm",
+          "start": 72,
+          "end": 75,
+          "confidence": 0.8743902444839478
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leg",
+          "start": 79,
+          "end": 82,
+          "confidence": 0.9068335294723511
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9971123933792114,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968407154083252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996802568435669,
+          "semantic_score": 0.3065465986728668,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9958915710449219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9346440434455872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.5642914772033691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "They can even be used to help keep a severe wound closed in place of stitches in dire circumstances.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "severe wound",
+          "start": 37,
+          "end": 49,
+          "confidence": 0.9139224290847778
+        },
+        {
+          "tag": "NEGATION",
+          "text": "stitches",
+          "start": 69,
+          "end": 77,
+          "confidence": 0.7089326977729797
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dire circumstances",
+          "start": 81,
+          "end": 99,
+          "confidence": 0.8833762407302856
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stitches",
+          "start": 69,
+          "end": 77,
+          "confidence": 0.8435569405555725
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9962146878242493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9953106045722961,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9924187660217285,
+          "semantic_score": 0.3186815679073334,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B18",
+          "confidence": 0.9921314120292664,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9805205464363098,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.5815764665603638,
+          "semantic_score": 0.42823100090026855,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "And I\u2019ve removed more than one splinter in the wilderness using a trusty safety pin.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "one",
+          "start": 27,
+          "end": 30,
+          "confidence": 0.9345200657844543
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wilderness",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.9309287071228027
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "safety pin",
+          "start": 73,
+          "end": 83,
+          "confidence": 0.6954649090766907
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9976859092712402,
+          "semantic_score": 0.22354340553283691,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.997020423412323,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964428544044495,
+          "semantic_score": 0.23402249813079834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9962146878242493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9934950470924377,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9805205464363098,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9692513942718506,
+          "semantic_score": 0.22354340553283691,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9666140079498291,
+          "semantic_score": 0.23402249813079834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.6306605935096741,
+          "semantic_score": 0.5231062769889832,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "In my kit, safety pins are well worth their weight and the space they take up.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "weight",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.6316820979118347
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "space",
+          "start": 59,
+          "end": 64,
+          "confidence": 0.5211719274520874
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kit",
+          "start": 6,
+          "end": 9,
+          "confidence": 0.6992473006248474
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "safety pins",
+          "start": 11,
+          "end": 22,
+          "confidence": 0.9886882901191711
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971123933792114,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.997020423412323,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9963505268096924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.995491087436676,
+          "semantic_score": 0.599012017250061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9820806980133057,
+          "semantic_score": 0.5774958729743958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "What other uses have you found for safety pins?",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9953387975692749,
+          "semantic_score": 0.1884685754776001,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9953307509422302,
+          "semantic_score": 0.5616710186004639,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B18",
+          "confidence": 0.9949593544006348,
+          "semantic_score": 0.5231062769889832,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9945525527000427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9571746587753296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.95197993516922,
+          "semantic_score": 0.5616710186004639,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.6306605935096741,
+          "semantic_score": 0.5231062769889832,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Related Posts.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9918085932731628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9901893734931946,
+          "semantic_score": 0.21752424538135529,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.988448441028595,
+          "semantic_score": 0.1821177750825882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9862572550773621,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9673826098442078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9571746587753296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8996767997741699,
+          "semantic_score": 0.1821177750825882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8871634602546692,
+          "semantic_score": 0.22819381952285767,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8359049558639526,
+          "semantic_score": 0.21752424538135529,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Why Garbage Bags Should be in Your Survival Kit; Why Parachute Cord Should be in Your Survival Kit; Why a Handkerchief Should be in Your Survival Kit; The Traveler\u2019s Dilemma Quite simply, the safety pin is an awesome gadget that is both inexpensive, and very versatile.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Garbage Bags",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.9811814427375793
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Survival Kit",
+          "start": 35,
+          "end": 47,
+          "confidence": 0.511732816696167
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Parachute Cord",
+          "start": 53,
+          "end": 67,
+          "confidence": 0.9718244671821594
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Handkerchief",
+          "start": 106,
+          "end": 118,
+          "confidence": 0.9610474109649658
+        },
+        {
+          "tag": "NEGATION",
+          "text": "safety pin",
+          "start": 192,
+          "end": 202,
+          "confidence": 0.7394328117370605
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Garbage Bags",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.9795446991920471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Parachute Cord",
+          "start": 53,
+          "end": 67,
+          "confidence": 0.9876455664634705
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Survival Kit",
+          "start": 86,
+          "end": 98,
+          "confidence": 0.9985237717628479
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Handkerchief",
+          "start": 106,
+          "end": 118,
+          "confidence": 0.9796133041381836
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "safety pin",
+          "start": 192,
+          "end": 202,
+          "confidence": 0.9880896210670471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gadget",
+          "start": 217,
+          "end": 223,
+          "confidence": 0.5727895498275757
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956327080726624,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9951134324073792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9949917197227478,
+          "semantic_score": 0.3017544150352478,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9907626509666443,
+          "semantic_score": 0.5774958729743958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9934950470924377,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9923612475395203,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9908925294876099,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9820806980133057,
+          "semantic_score": 0.5774958729743958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9788441061973572,
+          "semantic_score": 0.3017544150352478,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9673826098442078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9548516869544983,
+          "semantic_score": 0.5682791471481323,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 54
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "You might only be using safety pins to fasten two pieces of fabric or clothing together, but they can do a whole lot more than that.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "safety pins",
+          "start": 24,
+          "end": 35,
+          "confidence": 0.49490949511528015
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997443675994873,
+          "semantic_score": 0.2714000344276428,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9964244961738586,
+          "semantic_score": 0.5782705545425415,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9953307509422302,
+          "semantic_score": 0.5616710186004639,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9951134324073792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9923612475395203,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.978702187538147,
+          "semantic_score": 0.2714000344276428,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.95197993516922,
+          "semantic_score": 0.5616710186004639,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Here are 12 uses for safety pins that you may never have thought of.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "12",
+          "start": 9,
+          "end": 11,
+          "confidence": 0.9989030361175537
+        },
+        {
+          "tag": "NEGATION",
+          "text": "may never have thought of",
+          "start": 42,
+          "end": 67,
+          "confidence": 0.5276700854301453
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "safety pins",
+          "start": 21,
+          "end": 32,
+          "confidence": 0.8494700193405151
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967103004455566,
+          "semantic_score": 0.22226949036121368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9964244961738586,
+          "semantic_score": 0.5782705545425415,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9955143332481384,
+          "semantic_score": 0.7301125526428223,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.995491087436676,
+          "semantic_score": 0.599012017250061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.006118299992522,
+      "neighbor_search": 11.503031500003999,
+      "relation_candidate_build": 0.0004981999954907224,
+      "relation_inference": 14.155614100003731
+    },
+    "long_sentence_split_count": 1,
+    "block_count": 24,
+    "relation_candidate_count": 120,
+    "visible_relation_count": 96,
+    "internal_relation_count": 48
+  }
+}

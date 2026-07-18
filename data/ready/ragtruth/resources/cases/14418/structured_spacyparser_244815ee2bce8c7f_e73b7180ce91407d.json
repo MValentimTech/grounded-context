@@ -1,0 +1,2199 @@
+{
+  "case_id": "14418",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "e73b7180ce91407d",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Greek Meaning: The name Teresa is a Greek baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Greek",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.7824139595031738
+        },
+        {
+          "tag": "RESULT",
+          "text": "Teresa",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.6648956537246704
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 36,
+          "end": 41,
+          "confidence": 0.9759531021118164
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Greek",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.46376821398735046
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.9983521699905396
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Greek",
+          "start": 36,
+          "end": 41,
+          "confidence": 0.570146381855011
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967740178108215,
+          "semantic_score": 0.8816015720367432,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9967740178108215,
+          "semantic_score": 0.8816015720367432,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967357516288757,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967080354690552,
+          "semantic_score": 0.8835364580154419,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "In Greek the meaning of the name Teresa is: Reap; from Therasia.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.7308950424194336
+        },
+        {
+          "tag": "RESULT",
+          "text": "Reap",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.9728244543075562
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Therasia",
+          "start": 55,
+          "end": 63,
+          "confidence": 0.6945352554321289
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Therasia",
+          "start": 55,
+          "end": 63,
+          "confidence": 0.7553502321243286
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.9997895359992981
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Therasia",
+          "start": 55,
+          "end": 63,
+          "confidence": 0.999937891960144
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995402455329895,
+          "semantic_score": 0.7902202010154724,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9952642917633057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9952642917633057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9952099919319153,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "American Meaning: The name Teresa is an American baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "American",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9408833384513855
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "American",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.4580080509185791
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 27,
+          "end": 33,
+          "confidence": 0.9982707500457764
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968710541725159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968710541725159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967729449272156,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967357516288757,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "In American the meaning of the name Teresa is: Reap; from Therasia.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "American",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.6378664970397949
+        },
+        {
+          "tag": "RESULT",
+          "text": "Reap",
+          "start": 47,
+          "end": 51,
+          "confidence": 0.9742587208747864
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.6831570267677307
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.6018174886703491
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.9991992115974426
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.9995129108428955
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9950226545333862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950226545333862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948574304580688,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9946064352989197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Italian Meaning: The name Teresa is an Italian baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Italian",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.5981987714767456
+        },
+        {
+          "tag": "RESULT",
+          "text": "Teresa",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.5937298536300659
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Italian",
+          "start": 39,
+          "end": 46,
+          "confidence": 0.9275829792022705
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.9951654672622681
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Italian",
+          "start": 39,
+          "end": 46,
+          "confidence": 0.8592294454574585
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967729449272156,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.996752917766571,
+          "semantic_score": 0.8724011182785034,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996752917766571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967080354690552,
+          "semantic_score": 0.8835364580154419,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "In Italian the meaning of the name Teresa is: Harvester.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Italian",
+          "start": 3,
+          "end": 10,
+          "confidence": 0.6564082503318787
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 35,
+          "end": 41,
+          "confidence": 0.9989562034606934
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9961389899253845,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9958314299583435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9958314299583435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9955441355705261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Spanish Meaning: The name Teresa is a Spanish baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Teresa",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.5213797092437744
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Spanish",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.9608264565467834
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.9966133236885071
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Spanish",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.6940833330154419
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968710541725159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967740178108215,
+          "semantic_score": 0.8816015720367432,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996752917766571,
+          "semantic_score": 0.8724011182785034,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9958314299583435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "In Spanish the meaning of the name Teresa is: Name of two popular saints 'Teresa of Avila' and 'Therese of Lisieux'.he name Teresa is an Italian baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Spanish",
+          "start": 3,
+          "end": 10,
+          "confidence": 0.5097213387489319
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "Spanish",
+          "start": 3,
+          "end": 10,
+          "confidence": 0.6543047428131104
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Italian",
+          "start": 137,
+          "end": 144,
+          "confidence": 0.5227276682853699
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa of Avila",
+          "start": 74,
+          "end": 89,
+          "confidence": 0.9909815192222595
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Therese of Lisieux",
+          "start": 96,
+          "end": 114,
+          "confidence": 0.9815406799316406
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 124,
+          "end": 130,
+          "confidence": 0.9686459898948669
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9955287575721741,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9951229691505432,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9949730634689331,
+          "semantic_score": 0.8020764589309692,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949730634689331,
+          "semantic_score": 0.8020764589309692,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "In Italian the meaning of the name Teresa is: Harvester.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Italian",
+          "start": 3,
+          "end": 10,
+          "confidence": 0.6564081907272339
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 35,
+          "end": 41,
+          "confidence": 0.9989562034606934
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9961389899253845,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9958314299583435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9958314299583435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9955441355705261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Spanish Meaning: The name Teresa is a Spanish baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Teresa",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.5213797092437744
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Spanish",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.9608264565467834
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.9966133236885071
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Spanish",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.6940814256668091
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968710541725159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967740178108215,
+          "semantic_score": 0.8816015720367432,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996752917766571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9958314299583435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "In Spanish the meaning of the name Teresa is: Name of two popular saints 'Teresa of Avila' and 'Therese of Lisieux'.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Spanish",
+          "start": 3,
+          "end": 10,
+          "confidence": 0.7565850615501404
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa of Avila",
+          "start": 74,
+          "end": 89,
+          "confidence": 0.9980406165122986
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Therese of Lisieux",
+          "start": 96,
+          "end": 114,
+          "confidence": 0.9965002536773682
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9936296343803406,
+          "semantic_score": 0.8607610464096069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9936296343803406,
+          "semantic_score": 0.8607610464096069,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9917192459106445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9879969954490662,
+          "semantic_score": 0.965976893901825,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "The name Theresa is a Greek baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.9001625776290894
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Theresa",
+          "start": 9,
+          "end": 16,
+          "confidence": 0.9986251592636108
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959826469421387,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.993553876876831,
+          "semantic_score": 0.8358415961265564,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9930946826934814,
+          "semantic_score": 0.8351618051528931,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9924302697181702,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "In Greek the meaning of the name Theresa is: Reaper; from Therasia.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.7129927277565002
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "Greek",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.5529977679252625
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Theresa",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.49629849195480347
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Theresa",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.46560138463974
+        },
+        {
+          "tag": "RESULT",
+          "text": "Reaper",
+          "start": 45,
+          "end": 51,
+          "confidence": 0.9085593819618225
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.6659265756607056
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.6810594797134399
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Theresa",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.9978812336921692
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.9942784309387207
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.994886577129364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.989537239074707,
+          "semantic_score": 0.9453796148300171,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9884189963340759,
+          "semantic_score": 0.8096683621406555,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9869660139083862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "American Meaning: The name Theresa is an American baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "American",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9310416579246521
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Theresa",
+          "start": 27,
+          "end": 34,
+          "confidence": 0.46510180830955505
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Theresa",
+          "start": 27,
+          "end": 34,
+          "confidence": 0.9990469813346863
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9959826469421387,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9958296418190002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9953719973564148,
+          "semantic_score": 0.8809815645217896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.994886577129364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "In American the meaning of the name Theresa is: Reaper; from Therasia.he name Theresa is a Greek baby name.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "American",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.553435206413269
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Theresa",
+          "start": 36,
+          "end": 43,
+          "confidence": 0.5182787179946899
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Therasia",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.472494512796402
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 91,
+          "end": 96,
+          "confidence": 0.7141093015670776
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "American",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.8092039823532104
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Theresa",
+          "start": 36,
+          "end": 43,
+          "confidence": 0.9895217418670654
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Reaper",
+          "start": 48,
+          "end": 54,
+          "confidence": 0.8359296917915344
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Therasia",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.591159462928772
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Greek",
+          "start": 91,
+          "end": 96,
+          "confidence": 0.7067262530326843
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9948244094848633,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9940555095672607,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9930946826934814,
+          "semantic_score": 0.8351618051528931,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.992598295211792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "In Greek the meaning of the name Theresa is: Reaper; from Therasia.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.7129927277565002
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "Greek",
+          "start": 3,
+          "end": 8,
+          "confidence": 0.5529977679252625
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Theresa",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.49629849195480347
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Theresa",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.46560138463974
+        },
+        {
+          "tag": "RESULT",
+          "text": "Reaper",
+          "start": 45,
+          "end": 51,
+          "confidence": 0.9085593819618225
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.6659265756607056
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.6810594797134399
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Theresa",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.9978812336921692
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Therasia",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.9942784309387207
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.994886577129364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.989537239074707,
+          "semantic_score": 0.9453796148300171,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9884189963340759,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9869660139083862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Etymology & Historical Origin-Teresa.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9756296277046204,
+          "semantic_score": 0.7434114813804626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9684631824493408,
+          "semantic_score": 0.7782964706420898,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9636529088020325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B23",
+          "confidence": 0.7413439750671387,
+          "semantic_score": 0.739904522895813,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Teresa is the Spanish, Portuguese and Italian form of Theresa, a name of uncertain etymology.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Spanish",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.7718765735626221
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Portuguese",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.4752764403820038
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Portuguese",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.725922703742981
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Italian",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.6917517781257629
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "uncertain",
+          "start": 73,
+          "end": 82,
+          "confidence": 0.8001888990402222
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9520997405052185
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Spanish",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.9499631524085999
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Portuguese",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.9764840006828308
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Italian",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.9655790328979492
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Theresa",
+          "start": 54,
+          "end": 61,
+          "confidence": 0.9326853156089783
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.99600750207901,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9958296418190002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9957551956176758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9956503510475159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "It is thought to come from the Greek \u201ctherizein\u201d meaning \u201cto harvest, harvester\u201d or from the Greek \u201ctheros\u201d meaning \u201csummer\u201d.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "therizein",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.7936217188835144
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 93,
+          "end": 98,
+          "confidence": 0.6909968852996826
+        },
+        {
+          "tag": "CAUSE",
+          "text": "theros",
+          "start": 100,
+          "end": 106,
+          "confidence": 0.4501074254512787
+        },
+        {
+          "tag": "CONDITION",
+          "text": "summer",
+          "start": 117,
+          "end": 123,
+          "confidence": 0.4919404983520508
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "therizein",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.5954439043998718
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "therizein",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.7138230204582214
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "theros",
+          "start": 100,
+          "end": 106,
+          "confidence": 0.5334692597389221
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "theros",
+          "start": 100,
+          "end": 106,
+          "confidence": 0.814855694770813
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.982063889503479,
+          "semantic_score": 0.4102725684642792,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.982063889503479,
+          "semantic_score": 0.4102725684642792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9724660515785217,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Therasia is also the name of a Greek island.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Therasia",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9869871139526367
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Greek island",
+          "start": 31,
+          "end": 43,
+          "confidence": 0.8982591032981873
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.992598295211792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9921703934669495,
+          "semantic_score": 0.39138486981391907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9831227660179138,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9830990433692932,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Usage of Teresa as a female given name can find its roots in Spain and Portugal pre-Middle Ages.t is thought to come from the Greek \u201ctherizein\u201d meaning \u201cto harvest, harvester\u201d or from the Greek \u201ctheros\u201d meaning \u201csummer\u201d.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "pre-Middle Ages",
+          "start": 80,
+          "end": 95,
+          "confidence": 0.6999663710594177
+        },
+        {
+          "tag": "CAUSE",
+          "text": "therizein",
+          "start": 133,
+          "end": 142,
+          "confidence": 0.5871073603630066
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek",
+          "start": 188,
+          "end": 193,
+          "confidence": 0.7817122936248779
+        },
+        {
+          "tag": "CAUSE",
+          "text": "theros",
+          "start": 195,
+          "end": 201,
+          "confidence": 0.49622222781181335
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.9948238134384155
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Spain",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.7667794227600098
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Portugal",
+          "start": 71,
+          "end": 79,
+          "confidence": 0.8961642980575562
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Greek",
+          "start": 126,
+          "end": 131,
+          "confidence": 0.7864348292350769
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "therizein",
+          "start": 133,
+          "end": 142,
+          "confidence": 0.5402686595916748
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "theros",
+          "start": 195,
+          "end": 201,
+          "confidence": 0.5975738763809204
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9902545809745789,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9892087578773499,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.987514317035675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.987514317035675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 50
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Therasia is also the name of a Greek island.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Therasia",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9869871139526367
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Greek island",
+          "start": 31,
+          "end": 43,
+          "confidence": 0.8982591032981873
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.992598295211792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9921703934669495,
+          "semantic_score": 0.39138486981391907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9874199032783508,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9831227660179138,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Usage of Teresa as a female given name can find its roots in Spain and Portugal pre-Middle Ages.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Teresa",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.5917044281959534
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "pre-Middle Ages",
+          "start": 80,
+          "end": 95,
+          "confidence": 0.9073153138160706
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Teresa",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.9998281002044678
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Spain",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.999137282371521
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Portugal",
+          "start": 71,
+          "end": 79,
+          "confidence": 0.9987982511520386
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9943147301673889,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9940487146377563,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9938989877700806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9928365349769592,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.389911099991878,
+      "neighbor_search": 11.493830899999011,
+      "relation_candidate_build": 0.0008348999981535599,
+      "relation_inference": 19.965546899999026
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 23,
+    "relation_candidate_count": 260,
+    "visible_relation_count": 91,
+    "internal_relation_count": 0
+  }
+}

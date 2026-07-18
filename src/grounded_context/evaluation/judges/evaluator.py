@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from typing import Callable
 
 from grounded_context.evaluation.judges.rubric import (
@@ -23,9 +24,87 @@ from grounded_context.evaluation.judges.prompt import (
 )
 from grounded_context.inference.shared import ChatClient, InferenceError
 from grounded_context.inference.backend_selection import build_chat_client
+from grounded_context.inference.azure import AzureOpenAIClient
 from grounded_context.prompts.instructions import build_instruction_metadata
 from grounded_context.config.judges import JudgeConfig
 from grounded_context.config.runtime import load_runtime_config
+
+
+def _judge_env_prefix(judge_name: str) -> str:
+    return judge_name.strip().upper()
+
+
+def _read_optional_positive_int_env(name: str) -> int | None:
+    raw_value = os.getenv(name)
+    if raw_value is None or not raw_value.strip():
+        return None
+    parsed = int(raw_value)
+    if parsed <= 0:
+        raise ValueError(f"{name} must be a positive integer when set.")
+    return parsed
+
+
+def _read_optional_ratio_env(name: str) -> float | None:
+    raw_value = os.getenv(name)
+    if raw_value is None or not raw_value.strip():
+        return None
+    parsed = float(raw_value)
+    if not 0.0 < parsed <= 1.0:
+        raise ValueError(f"{name} must be within (0, 1].")
+    return parsed
+
+
+def _apply_rate_limit_ratio(limit: int | None, ratio: float | None) -> int | None:
+    if limit is None or ratio is None:
+        return limit
+    return max(1, int(limit * ratio))
+
+
+def _resolve_judge_azure_rate_limits(
+    judge_name: str,
+) -> tuple[int | None, int | None, str | None]:
+    env_prefix = _judge_env_prefix(judge_name)
+    flow_limit_ratio = _read_optional_ratio_env(
+        f"{env_prefix}_AZURE_FLOW_LIMIT_RATIO"
+    )
+    tokens_per_minute_limit = _read_optional_positive_int_env(
+        f"{env_prefix}_AZURE_TPM_LIMIT"
+    )
+    requests_per_minute_limit = _read_optional_positive_int_env(
+        f"{env_prefix}_AZURE_RPM_LIMIT"
+    )
+
+    if flow_limit_ratio is not None:
+        if tokens_per_minute_limit is None:
+            tokens_per_minute_limit = _read_optional_positive_int_env(
+                "AZURE_OPENAI_TPM_LIMIT"
+            )
+        if requests_per_minute_limit is None:
+            requests_per_minute_limit = _read_optional_positive_int_env(
+                "AZURE_OPENAI_RPM_LIMIT"
+            )
+
+    tokens_per_minute_limit = _apply_rate_limit_ratio(
+        tokens_per_minute_limit,
+        flow_limit_ratio,
+    )
+    requests_per_minute_limit = _apply_rate_limit_ratio(
+        requests_per_minute_limit,
+        flow_limit_ratio,
+    )
+
+    if (
+        tokens_per_minute_limit is None
+        and requests_per_minute_limit is None
+        and flow_limit_ratio is None
+    ):
+        return None, None, None
+    return (
+        tokens_per_minute_limit,
+        requests_per_minute_limit,
+        judge_name,
+    )
+
 
 def _resolve_instruction_profile(run_row: dict[str, object]) -> dict[str, object]:
     profile = run_row.get("instruction_profile")
@@ -139,9 +218,48 @@ def _is_provider_content_filter_error(exc: InferenceError) -> bool:
         or "responsibleai result indicated block action" in message
     )
 
-def _build_default_client(timeout_s: int | None = None) -> ChatClient:
+def _build_default_client(
+    timeout_s: int | None = None,
+    *,
+    judge_name: str | None = None,
+) -> ChatClient:
     config = load_runtime_config()
-    return build_chat_client(config, timeout_s=timeout_s or config.request_timeout_s)
+    if config.llm_provider != "azure" or judge_name is None:
+        return build_chat_client(
+            config,
+            timeout_s=timeout_s or config.request_timeout_s,
+        )
+
+    if not config.azure_openai_api_key:
+        raise InferenceError("AZURE_OPENAI_API_KEY must be set when using Azure AI.")
+    if not config.azure_openai_base_url:
+        raise InferenceError(
+            "AZURE_OPENAI_BASE_URL or AZURE_OPENAI_PROJECT_ENDPOINT must be set when using Azure AI."
+        )
+
+    (
+        tokens_per_minute_limit,
+        requests_per_minute_limit,
+        rate_limit_scope,
+    ) = _resolve_judge_azure_rate_limits(judge_name)
+    if (
+        tokens_per_minute_limit is None
+        and requests_per_minute_limit is None
+        and rate_limit_scope is None
+    ):
+        return build_chat_client(
+            config,
+            timeout_s=timeout_s or config.request_timeout_s,
+        )
+
+    return AzureOpenAIClient(
+        base_url=config.azure_openai_base_url,
+        api_key=config.azure_openai_api_key,
+        timeout_s=timeout_s or config.request_timeout_s,
+        tokens_per_minute_limit=tokens_per_minute_limit,
+        requests_per_minute_limit=requests_per_minute_limit,
+        rate_limit_scope=rate_limit_scope,
+    )
 
 def _ensure_model_available(client: ChatClient, model_name: str) -> None:
     try:
@@ -188,7 +306,10 @@ def evaluate_rows_with_judge(
     progress_callback: Callable[[str, int, int], None] | None = None,
     on_row: Callable[[dict[str, object]], None] | None = None,
 ) -> list[dict[str, object]]:
-    client = client or _build_default_client(timeout_s=judge_config.timeout_s)
+    client = client or _build_default_client(
+        timeout_s=judge_config.timeout_s,
+        judge_name=judge_config.judge_name,
+    )
     evaluated_rows: list[dict[str, object]] = []
     _ensure_model_available(client, judge_config.model)
     runtime_config = load_runtime_config()

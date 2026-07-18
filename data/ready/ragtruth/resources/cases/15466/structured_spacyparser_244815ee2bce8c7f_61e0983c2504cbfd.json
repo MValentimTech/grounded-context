@@ -1,0 +1,1020 @@
+{
+  "case_id": "15466",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "61e0983c2504cbfd",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Relatively unknown to most people, cupping therapy has many health benefits similar to acupuncture.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CAUSE",
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "Relatively unknown",
+          "start": 0,
+          "end": 18,
+          "confidence": 0.7241901159286499
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cupping therapy",
+          "start": 35,
+          "end": 50,
+          "confidence": 0.6304672956466675
+        },
+        {
+          "tag": "RESULT",
+          "text": "health benefits",
+          "start": 60,
+          "end": 75,
+          "confidence": 0.5289150476455688
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "acupuncture",
+          "start": 87,
+          "end": 98,
+          "confidence": 0.8694769144058228
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping therapy",
+          "start": 35,
+          "end": 50,
+          "confidence": 0.9707272052764893
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "health benefits",
+          "start": 60,
+          "end": 75,
+          "confidence": 0.49224817752838135
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "acupuncture",
+          "start": 87,
+          "end": 98,
+          "confidence": 0.9548451900482178
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9579461812973022,
+          "semantic_score": 0.737230658531189,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Check out the five biggest cupping benefits.",
+      "tags": [
+        "NUMERIC",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "five",
+          "start": 14,
+          "end": 18,
+          "confidence": 0.9645980000495911
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "cupping benefits",
+          "start": 27,
+          "end": 43,
+          "confidence": 0.5594106912612915
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping benefits",
+          "start": 27,
+          "end": 43,
+          "confidence": 0.8357831835746765
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9754462838172913,
+          "semantic_score": 0.5064656734466553,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9579461812973022,
+          "semantic_score": 0.737230658531189,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.940422773361206,
+          "semantic_score": 0.5064656734466553,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9211740493774414,
+          "semantic_score": 0.7730625867843628,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Some of the cupping massage benefits include the following: 1 Eliminates toxins: A cupping massage is an effective way to get rid of toxins from the body.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "cupping massage",
+          "start": 12,
+          "end": 27,
+          "confidence": 0.8936633467674255
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 60,
+          "end": 61,
+          "confidence": 0.9958536624908447
+        },
+        {
+          "tag": "RESULT",
+          "text": "Eliminates toxins",
+          "start": 62,
+          "end": 79,
+          "confidence": 0.8138468861579895
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 149,
+          "end": 153,
+          "confidence": 0.4882616698741913
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping massage",
+          "start": 12,
+          "end": 27,
+          "confidence": 0.8405523300170898
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toxins",
+          "start": 73,
+          "end": 79,
+          "confidence": 0.9145815968513489
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 149,
+          "end": 153,
+          "confidence": 0.8782927393913269
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9866349101066589,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B04",
+          "confidence": 0.9860055446624756,
+          "semantic_score": 0.7090500593185425,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9837378263473511,
+          "semantic_score": 0.9987934231758118,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9763641357421875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9757176041603088,
+          "semantic_score": 0.9987934231758118,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "2 Improved circulation: Increased blood circulation can also be brought about by cupping.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Increased blood circulation",
+          "start": 24,
+          "end": 51,
+          "confidence": 0.9675617814064026
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cupping",
+          "start": 81,
+          "end": 88,
+          "confidence": 0.9966669678688049
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood circulation",
+          "start": 34,
+          "end": 51,
+          "confidence": 0.8986803889274597
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping",
+          "start": 81,
+          "end": 88,
+          "confidence": 0.8199658989906311
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9952443242073059,
+          "semantic_score": 0.1875775158405304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9914320707321167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9894348978996277,
+          "semantic_score": 0.7730625867843628,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9780659079551697,
+          "semantic_score": 0.1875775158405304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "3 Pain relief: A cupping massage helps reduce inflammation of tissues.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8351490497589111
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cupping massage",
+          "start": 17,
+          "end": 32,
+          "confidence": 0.9896228313446045
+        },
+        {
+          "tag": "CONDITION",
+          "text": "inflammation of tissues",
+          "start": 46,
+          "end": 69,
+          "confidence": 0.8429686427116394
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping massage",
+          "start": 17,
+          "end": 32,
+          "confidence": 0.8287161588668823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "inflammation",
+          "start": 46,
+          "end": 58,
+          "confidence": 0.4836084246635437
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tissues",
+          "start": 62,
+          "end": 69,
+          "confidence": 0.8589344620704651
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9930845499038696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9922816157341003,
+          "semantic_score": 0.6950908303260803,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9914320707321167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9874112010002136,
+          "semantic_score": 0.7405790090560913,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9876941442489624,
+          "semantic_score": 0.5335339307785034,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6632535457611084,
+          "semantic_score": 0.6950908303260803,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "This can help increase range of motion, improve flexibility, and control pain.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "range of motion",
+          "start": 23,
+          "end": 38,
+          "confidence": 0.5610187649726868
+        },
+        {
+          "tag": "RESULT",
+          "text": "flexibility",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.8912066221237183
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pain",
+          "start": 73,
+          "end": 77,
+          "confidence": 0.5899226665496826
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "range of motion",
+          "start": 23,
+          "end": 38,
+          "confidence": 0.9999452829360962
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flexibility",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.9999688863754272
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pain",
+          "start": 73,
+          "end": 77,
+          "confidence": 0.9996902942657471
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9930845499038696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9911072850227356,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9754462838172913,
+          "semantic_score": 0.5064656734466553,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9697022438049316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9876941442489624,
+          "semantic_score": 0.5335339307785034,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9281922578811646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Mental benefits: A cupping massage also has therapeutic benefits like decreasing anxiety and depression.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "cupping massage",
+          "start": 19,
+          "end": 34,
+          "confidence": 0.9831047654151917
+        },
+        {
+          "tag": "RESULT",
+          "text": "decreasing anxiety",
+          "start": 70,
+          "end": 88,
+          "confidence": 0.5134944319725037
+        },
+        {
+          "tag": "CONDITION",
+          "text": "anxiety",
+          "start": 81,
+          "end": 88,
+          "confidence": 0.9776866436004639
+        },
+        {
+          "tag": "CONDITION",
+          "text": "depression",
+          "start": 93,
+          "end": 103,
+          "confidence": 0.9104928374290466
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping massage",
+          "start": 19,
+          "end": 34,
+          "confidence": 0.4661432206630707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "anxiety",
+          "start": 81,
+          "end": 88,
+          "confidence": 0.9976578950881958
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "depression",
+          "start": 93,
+          "end": 103,
+          "confidence": 0.9979988932609558
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.993749737739563,
+          "semantic_score": 0.11898242682218552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9922816157341003,
+          "semantic_score": 0.6950908303260803,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9911072850227356,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9811933040618896,
+          "semantic_score": 0.11898242682218552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9281922578811646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6632535457611084,
+          "semantic_score": 0.6950908303260803,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6060131788253784,
+          "semantic_score": 0.8378591537475586,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Some of the cupping massage benefits include the following: Eliminates toxins: A cupping massage is an effective way to get rid of toxins from the body.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "cupping massage",
+          "start": 12,
+          "end": 27,
+          "confidence": 0.9329222440719604
+        },
+        {
+          "tag": "RESULT",
+          "text": "Eliminates toxins",
+          "start": 60,
+          "end": 77,
+          "confidence": 0.8952362537384033
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 147,
+          "end": 151,
+          "confidence": 0.49437659978866577
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cupping massage",
+          "start": 12,
+          "end": 27,
+          "confidence": 0.8036183714866638
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toxins",
+          "start": 71,
+          "end": 77,
+          "confidence": 0.9118627905845642
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 147,
+          "end": 151,
+          "confidence": 0.8694598078727722
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.992976725101471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9875519275665283,
+          "semantic_score": 0.1107744351029396,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B04",
+          "confidence": 0.9875240325927734,
+          "semantic_score": 0.7096465826034546,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9874112010002136,
+          "semantic_score": 0.7405790090560913,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9757176041603088,
+          "semantic_score": 0.9987934231758118,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6060131788253784,
+          "semantic_score": 0.8378591537475586,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "When a vacuum is created in the cup, a negative pressure is applied.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "vacuum",
+          "start": 7,
+          "end": 13,
+          "confidence": 0.9614995718002319
+        },
+        {
+          "tag": "RESULT",
+          "text": "negative pressure",
+          "start": 39,
+          "end": 56,
+          "confidence": 0.9752724766731262
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cup",
+          "start": 32,
+          "end": 35,
+          "confidence": 0.9813713431358337
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9952443242073059,
+          "semantic_score": 0.1875775158405304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.993749737739563,
+          "semantic_score": 0.11898242682218552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.992976725101471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9722480773925781,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.28244850000192,
+      "neighbor_search": 12.099088899994968,
+      "relation_candidate_build": 0.00017349999689031392,
+      "relation_inference": 11.471474500009208
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 9,
+    "relation_candidate_count": 39,
+    "visible_relation_count": 33,
+    "internal_relation_count": 10
+  }
+}

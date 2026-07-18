@@ -1,0 +1,136 @@
+{
+  "artifact_key": "pre_post_struct_comp_20",
+  "summary_provider": "azure",
+  "summary_model": "gpt-5-mini",
+  "summary_text": "Block B01\n---------\n[Tags: NUMERIC, CONDITION, CAUSE, RESULT]\n[Anchors: NUMERIC=\"$100\u2013$300\"; NUMERIC=\"S001\"; NUMERIC=\"$400\u2013$500\"; NUMERIC=\"S002\"; CAUSE=\"Quality of materials\"; CONDITION=\"local labor rates\"; RESULT=\"affect costs\"; NUMERIC=\"S003\"]\n[Entities: Second-floor addition, remodeling contractor, S001, S002, Quality of materials, local labor rates, S003]\n[Relations: CONTRASTS_WITH->B02; RESULTS_IN->B03; RESULTS_IN->B04; RESULTS_IN->B02]\n- Second-floor addition costs: - Hiring a remodeling contractor for a typical second-floor addition (2\u20133 bedrooms + bath + a flight of stairs) typically runs $100\u2013$300 per sq ft (S001). - Costs can reach $400\u2013$500 per sq ft depending on complexity (S002). - Quality of materials and local labor rates affect costs (S003).\n\nBlock B02\n---------\n[Tags: NUMERIC, CONDITION]\n[Anchors: NUMERIC=\"20%\"; CONDITION=\"lack land\"; NUMERIC=\"S006\"]\n[Entities: square footage, second floor, ground level, land, S006]\n[Relations: CONTRASTS_WITH->B03; CONTRASTS_WITH->B01; RESULTS_IN->B01; RESULTS_IN->B03]\n- Building the same square footage as a second floor costs at least 20% more than building at ground level (S004). - If you lack land to build out, going up can make sense (S006).\n\nBlock B03\n---------\n[Tags: NUMERIC, CONDITION, CAUSE, EVIDENCE_ATTRIBUTION]\n[Anchors: CAUSE=\"build as close to the ground as possible\"; CONDITION=\"no more than three or four stairs\"; NUMERIC=\"$30 per sq ft\"; NUMERIC=\"$9,539\"; EVIDENCE_ATTRIBUTION=\"2014 Remodeling magazine report\"]\n[Entities: 2014 Remodeling magazine report]\n[Relations: CONTRASTS_WITH->B02; RESULTS_IN->B01; RESULTS_IN->B02; CONTRASTS_WITH->B01]\n- Decks and small-project estimates: - To cut deck costs significantly, build as close to the ground as possible (S012, S014). - A 16\u00d720 ft pressure-treated deck with no more than three or four stairs cost about $30 per sq ft, or $9,539, per a 2014 Remodeling magazine report (S013/S015). -\n\nBlock B04\n---------\n[Tags: NUMERIC, CONDITION, EVIDENCE_ATTRIBUTION, COMPARISON]\n[Anchors: EVIDENCE_ATTRIBUTION=\"recent, trusted data\"; CONDITION=\"project zip code\"; COMPARISON=\"benchmark\"; NUMERIC=\"250 sq ft\"; CONDITION=\"zip 47474\"; NUMERIC=\"$3.74\"; NUMERIC=\"$4.83\"]\n[Entities: calculator, calculator, zip code, labor, materials, zip 47474]\n[Relations: CONTRASTS_WITH->B02; RESULTS_IN->B01; SUPPORTS->B01; SUPPORTS->B02]\nFor carpet-install estimates a free calculator uses recent, trusted data and requires the project zip code (where labor is hired and materials purchased) (S007, S009). - Example benchmark: basic 250 sq ft carpet install in zip 47474 estimated $3.74\u2013$4.83 per sq ft (S008/S010).\n\nBlock B05\n---------\n[Tags: EXCEPTION, COMPARISON]\n[Anchors: COMPARISON=\"bar graphs\"; COMPARISON=\"line graphs\"; EXCEPTION=\"S020\u2013S022\"]\n[Entities: science, science-fair projects, graphs, S020\u2013S022]\n[Relations: CONTRASTS_WITH->B06; CONTRASTS_WITH->B08; CONTRASTS_WITH->B04; CONTRASTS_WITH->B07]\n- Graphing and data-collection guidance (science comparisons): - In science, graphs normally show comparisons of two or more things; common types for science-fair projects are bar graphs and line graphs (S020\u2013S022).\n\nBlock B06\n---------\n[Tags: COMPARISON]\n[Anchors: COMPARISON=\"Bar graphs\"]\n[Entities: Bar graphs, groups, types]\n[Relations: CONTRASTS_WITH->B10; CONTRASTS_WITH->B05; CONTRASTS_WITH->B07]\n- Bar graphs are normally used to compare groups or types;\n\nBlock B07\n---------\n[Tags: ABSOLUTE_SCOPE, NUMERIC, RESULT]\n[Anchors: ABSOLUTE_SCOPE=\"bar graph\"; RESULT=\"visual representation\"; RESULT=\"color\"; NUMERIC=\"S026\"; NUMERIC=\"S029\"]\n[Entities: bar graph, visual representation, color, display, S026, S029]\n[Relations: CONTRASTS_WITH->B08; CONTRASTS_WITH->B06; CONTRASTS_WITH->B05; CONTRASTS_WITH->B10]\na well-made bar graph gives a visual representation and adds color to a display (S026, S029). - Graph construction steps/layout: title the graph;\n\nBlock B08\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"high\"]\n[Entities: graph]\n[Relations: CONTRASTS_WITH->B09; CONTRASTS_WITH->B05; CONTRASTS_WITH->B07]\ndetermine how high the graph needs to go;\n\nBlock B09\n---------\n[Tags: ASSERTION]\n[Anchors: none]\n[Entities: y-axis, scale]\n[Relations: CONTRASTS_WITH->B10; CONTRASTS_WITH->B11; CONTRASTS_WITH->B08]\nthe y-axis should have a scale;\n\nBlock B10\n---------\n[Tags: NUMERIC, CONDITION]\n[Anchors: CONDITION=\"category size\"; NUMERIC=\"S028\"; NUMERIC=\"S031\"; NUMERIC=\"S033\"]\n[Entities: S028, S031, S033]\n[Relations: CONTRASTS_WITH->B09; CONTRASTS_WITH->B06; CONTRASTS_WITH->B11; CONDITIONS->B06]\neach bar\u2019s height should be proportionate to the category size (S028, S031, S033).\n\nBlock B11\n---------\n[Tags: MODAL_UNCERTAINTY, CONDITION, EVIDENCE_ATTRIBUTION, COMPARISON]\n[Anchors: COMPARISON=\"pie charts\"; EVIDENCE_ATTRIBUTION=\"story of the data\"; CONDITION=\"unclear\"; MODAL_UNCERTAINTY=\"unclear\"]\n[Entities: data]\n[Relations: CONTRASTS_WITH->B10; CONTRASTS_WITH->B09]\n- Use pie charts as a backup if the story of the data is unclear;\n\nBlock B12\n---------\n[Tags: NUMERIC, TEMPORAL, RESULT, COMPARISON]\n[Anchors: RESULT=\"formatting problems\"; NUMERIC=\"inches\"; TEMPORAL=\"Feb 2005 and Feb 2006\"; COMPARISON=\"comparative dataset\"]\n[Entities: city rainfall]\n[Relations: CONDITIONS->B11]\nthey work best with only a few data points and when each is substantially different in scale (S032/S033). - Caution: very disproportionate responses can impact the scale and create formatting problems (S034). - Data-collection/presentation tips: collect all your data and use graph paper to help make a neat graph (S017, S023). - Example application: organizing inches of city rainfall between Feb 2005 and Feb 2006 as a comparative dataset (S019).",
+  "diagnostics": {
+    "mode": "global_corpus_summary",
+    "summary_provider": "azure",
+    "summary_model": "gpt-5-mini",
+    "summary_target_ratio": 0.2,
+    "summary_input_mode": "post_structured_summary_artifact",
+    "timings_s": {
+      "summary": 21.097806400008267,
+      "total": 56.910913100029575,
+      "post_structuring": 14.715300300013041
+    },
+    "selected_strategy": "recursive_global_summary",
+    "summary_status": "completed",
+    "summary_stop_reason": "target_reached",
+    "effective_summary_depth": 3,
+    "summary_input_token_estimate": 2514,
+    "summary_output_token_estimate": 478,
+    "summary_target_token_estimate": 503,
+    "summary_achieved_ratio": 0.19013524264120923,
+    "summary_generation": {
+      "summary_status": "completed",
+      "summary_stop_reason": "target_reached",
+      "effective_summary_depth": 3,
+      "summary_input_token_estimate": 2514,
+      "summary_output_token_estimate": 478,
+      "summary_target_ratio": 0.2,
+      "summary_target_token_estimate": 503,
+      "summary_achieved_ratio": 0.19013524264120923,
+      "summary_provider": "azure",
+      "summary_model": "gpt-5-mini",
+      "depths": [
+        {
+          "depth": 1,
+          "input_unit_count": 34,
+          "input_token_estimate": 2514,
+          "batch_count": 2,
+          "batch_target_tokens": 252,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 554,
+          "batch_timings_s": [
+            4.957506000006106,
+            5.108345999993617
+          ]
+        },
+        {
+          "depth": 2,
+          "input_unit_count": 2,
+          "input_token_estimate": 554,
+          "batch_count": 1,
+          "batch_target_tokens": 503,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 519,
+          "batch_timings_s": [
+            5.679875200003153
+          ]
+        },
+        {
+          "depth": 3,
+          "input_unit_count": 1,
+          "input_token_estimate": 519,
+          "batch_count": 1,
+          "batch_target_tokens": 503,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 478,
+          "batch_timings_s": [
+            5.349183000012999
+          ]
+        }
+      ]
+    },
+    "summary_variant": "pre_post_struct",
+    "summary_artifact_key": "pre_post_struct_comp_20",
+    "source_case_count": 2,
+    "source_case_ids": [
+      "15300",
+      "15103"
+    ],
+    "source_token_estimate": 2514,
+    "prepared_resource_store": {
+      "reused": false,
+      "path": "C:\\Users\\ALVES\\projects\\uem-datascience-tfm-project\\grounded-context\\data\\ready\\ragtruth\\resources\\corpora\\summaries\\pre_struct\\corpus_b25641300ae8fe97\\comp_20__azure__gpt-5-mini__cfg_3835578fc08d3d18.json"
+    },
+    "reused_from_frozen_artifact": false,
+    "source_summary_artifact_key": "pre_struct_comp_20",
+    "post_structuring": {
+      "runtime": {
+        "accelerator": {
+          "torch_available": true,
+          "requested_device": "cuda",
+          "preferred_device": "cuda",
+          "cuda_available": true,
+          "cuda_device_count": 1,
+          "cuda_devices": [
+            "NVIDIA GeForce RTX 3060 Laptop GPU"
+          ]
+        },
+        "annotation": {
+          "model": "fastino/gliner2-base-v1",
+          "device": "cuda:0",
+          "batch_size": 8
+        },
+        "semantic_neighbors": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "device": "cuda:0"
+        },
+        "relations": {
+          "model": "cross-encoder/nli-deberta-v3-base",
+          "device": "cuda:0"
+        },
+        "sentence_parser": {
+          "backend": "spacyparser",
+          "model": "en_core_web_sm",
+          "mode": "dependency_parser"
+        }
+      },
+      "timings_s": {
+        "local_annotation": 5.643819599994458,
+        "neighbor_search": 2.8868225000042003,
+        "relation_candidate_build": 0.0003074000123888254,
+        "relation_inference": 6.184166999999434,
+        "render": 0.0001838000025600195,
+        "total": 14.715300300013041
+      },
+      "long_sentence_split_count": 2,
+      "block_count": 12,
+      "relation_candidate_count": 40,
+      "visible_relation_count": 40,
+      "internal_relation_count": 0
+    }
+  }
+}

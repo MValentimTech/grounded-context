@@ -1,0 +1,1871 @@
+{
+  "case_id": "15320",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "4c87e84ac5623ae7",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Weight Loss and Calories.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Weight Loss",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.8200809359550476
+        },
+        {
+          "tag": "RESULT",
+          "text": "Weight Loss",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.8534936308860779
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Calories",
+          "start": 16,
+          "end": 24,
+          "confidence": 0.9102843403816223
+        },
+        {
+          "tag": "RESULT",
+          "text": "Calories",
+          "start": 16,
+          "end": 24,
+          "confidence": 0.5931069254875183
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Weight Loss",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.994678258895874
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Calories",
+          "start": 16,
+          "end": 24,
+          "confidence": 0.9733520746231079
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9930294156074524,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9927980303764343,
+          "semantic_score": 0.4232981503009796,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9913488030433655,
+          "semantic_score": 0.06781050562858582,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9887081384658813,
+          "semantic_score": 0.48560023307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9906294941902161,
+          "semantic_score": 0.5342682600021362,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9719448089599609,
+          "semantic_score": 0.48560023307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.5671438574790955,
+          "semantic_score": 0.4232981503009796,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Your caloric intake and expenditure, rather than your bowel movements, are tied to healthy weight loss.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "caloric intake",
+          "start": 5,
+          "end": 19,
+          "confidence": 0.45275574922561646
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "caloric intake",
+          "start": 5,
+          "end": 19,
+          "confidence": 0.9237228631973267
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "expenditure",
+          "start": 24,
+          "end": 35,
+          "confidence": 0.9042828679084778
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "bowel movements",
+          "start": 54,
+          "end": 69,
+          "confidence": 0.6800631880760193
+        },
+        {
+          "tag": "CONDITION",
+          "text": "healthy weight loss",
+          "start": 83,
+          "end": 102,
+          "confidence": 0.9173164963722229
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "caloric intake",
+          "start": 5,
+          "end": 19,
+          "confidence": 0.9979923963546753
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "expenditure",
+          "start": 24,
+          "end": 35,
+          "confidence": 0.9954778552055359
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bowel movements",
+          "start": 54,
+          "end": 69,
+          "confidence": 0.9877243041992188
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "healthy weight loss",
+          "start": 83,
+          "end": 102,
+          "confidence": 0.9709113240242004
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9962425231933594,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962425231933594,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9954639077186584,
+          "semantic_score": 0.7582782506942749,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9910449981689453,
+          "semantic_score": 0.02299296297132969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9938949942588806,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9938949942588806,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9906294941902161,
+          "semantic_score": 0.5342682600021362,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9906131029129028,
+          "semantic_score": 0.43850311636924744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9900537729263306,
+          "semantic_score": 0.02299296297132969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9899582266807556,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9881886839866638,
+          "semantic_score": 0.5578700304031372,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9861412048339844,
+          "semantic_score": 0.7582782506942749,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.981910765171051,
+          "semantic_score": 0.5366212725639343,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Throughout the day, you consume calories in the form of food and drinks, which your body uses for energy.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "day",
+          "start": 15,
+          "end": 18,
+          "confidence": 0.8842316269874573
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "calories",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.9919805526733398
+        },
+        {
+          "tag": "CAUSE",
+          "text": "energy",
+          "start": 98,
+          "end": 104,
+          "confidence": 0.9160358905792236
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calories",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.7628016471862793
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.8848280310630798
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "drinks",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.8339803218841553
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 84,
+          "end": 88,
+          "confidence": 0.784494161605835
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "energy",
+          "start": 98,
+          "end": 104,
+          "confidence": 0.8757392168045044
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9930294156074524,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9919852018356323,
+          "semantic_score": 0.5032159090042114,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9894697666168213,
+          "semantic_score": 0.394300639629364,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9873724579811096,
+          "semantic_score": 0.39883720874786377,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9899582266807556,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "At the same time, your body burns calories at various rates, depending on the activities you perform.hoto Credit AVAVA/iStock/Getty Images.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "At the same time",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.5321020483970642
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "calories",
+          "start": 34,
+          "end": 42,
+          "confidence": 0.9537613987922668
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "various rates",
+          "start": 46,
+          "end": 59,
+          "confidence": 0.7866268754005432
+        },
+        {
+          "tag": "CONDITION",
+          "text": "activities you perform",
+          "start": 78,
+          "end": 100,
+          "confidence": 0.5559666156768799
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "AVAVA/iStock/Getty Images",
+          "start": 113,
+          "end": 138,
+          "confidence": 0.9359045624732971
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.6483160257339478
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hoto",
+          "start": 101,
+          "end": 105,
+          "confidence": 0.8762732744216919
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "AVAVA/iStock/Getty Images",
+          "start": 113,
+          "end": 138,
+          "confidence": 0.8176372051239014
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969682097434998,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9962205290794373,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9938459992408752,
+          "semantic_score": 0.14045679569244385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9927980303764343,
+          "semantic_score": 0.4232981503009796,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9906131029129028,
+          "semantic_score": 0.43850311636924744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9108880758285522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7955154180526733,
+          "semantic_score": 0.14045679569244385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.6991075277328491,
+          "semantic_score": 0.4254634380340576,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.5671438574790955,
+          "semantic_score": 0.4232981503009796,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Hopping on the bathroom scale to weigh yourself before and after you have a bowel movement might be tempting, but unless your scale is highly accurate, you won't likely notice a difference in your body weight.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "bathroom scale",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.6410751342773438
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "before and after",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.7269333004951477
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "tempting",
+          "start": 100,
+          "end": 108,
+          "confidence": 0.866959273815155
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "highly accurate",
+          "start": 135,
+          "end": 150,
+          "confidence": 0.5976803302764893
+        },
+        {
+          "tag": "RESULT",
+          "text": "difference",
+          "start": 178,
+          "end": 188,
+          "confidence": 0.743608832359314
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "body weight",
+          "start": 197,
+          "end": 208,
+          "confidence": 0.5985332727432251
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bathroom scale",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.9837197065353394
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bowel movement",
+          "start": 76,
+          "end": 90,
+          "confidence": 0.48776519298553467
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body weight",
+          "start": 197,
+          "end": 208,
+          "confidence": 0.8494877219200134
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977776408195496,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971619844436646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969682097434998,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9962425231933594,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9938949942588806,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9108880758285522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Photo Credit AVAVA/iStock/Getty Images.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "AVAVA/iStock/Getty Images",
+          "start": 13,
+          "end": 38,
+          "confidence": 0.7338994145393372
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "AVAVA",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.752341091632843
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "AVAVA",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.8246172070503235
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "iStock",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.912846565246582
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Getty Images",
+          "start": 26,
+          "end": 38,
+          "confidence": 0.9054691791534424
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971619844436646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966489672660828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9938459992408752,
+          "semantic_score": 0.14045679569244385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.992434024810791,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9900537729263306,
+          "semantic_score": 0.02299296297132969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7955154180526733,
+          "semantic_score": 0.14045679569244385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Hopping on the bathroom scale to weigh yourself before and after you have a bowel movement might be tempting, but unless your scale is highly accurate, you won't likely notice a difference in your body weight.hoto Credit AVAVA/iStock/Getty Images.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "before and after",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.6956472396850586
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "tempting",
+          "start": 100,
+          "end": 108,
+          "confidence": 0.8842442631721497
+        },
+        {
+          "tag": "CONDITION",
+          "text": "highly accurate",
+          "start": 135,
+          "end": 150,
+          "confidence": 0.6816868782043457
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "highly accurate",
+          "start": 135,
+          "end": 150,
+          "confidence": 0.5554376840591431
+        },
+        {
+          "tag": "RESULT",
+          "text": "difference",
+          "start": 178,
+          "end": 188,
+          "confidence": 0.7146000266075134
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "body weight",
+          "start": 197,
+          "end": 208,
+          "confidence": 0.4661313593387604
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "AVAVA/iStock/Getty Images",
+          "start": 221,
+          "end": 246,
+          "confidence": 0.8096826672554016
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bathroom scale",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.9482391476631165
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body weight",
+          "start": 197,
+          "end": 208,
+          "confidence": 0.5334601402282715
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hoto",
+          "start": 209,
+          "end": 213,
+          "confidence": 0.8426424860954285
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "AVAVA/iStock/Getty Images",
+          "start": 221,
+          "end": 246,
+          "confidence": 0.8982043266296387
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9972805976867676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9966489672660828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9962205290794373,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9928616881370544,
+          "semantic_score": 0.992201030254364,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 50
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Hopping on the bathroom scale to weigh yourself before and after you have a bowel movement might be tempting, but unless your scale is highly accurate, you won't likely notice a difference in your body weight.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "bathroom scale",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.6410751342773438
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "before and after",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.7269333004951477
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "tempting",
+          "start": 100,
+          "end": 108,
+          "confidence": 0.866959273815155
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "highly accurate",
+          "start": 135,
+          "end": 150,
+          "confidence": 0.5976803302764893
+        },
+        {
+          "tag": "RESULT",
+          "text": "difference",
+          "start": 178,
+          "end": 188,
+          "confidence": 0.743608832359314
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "body weight",
+          "start": 197,
+          "end": 208,
+          "confidence": 0.5985332727432251
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bathroom scale",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.9837197065353394
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bowel movement",
+          "start": 76,
+          "end": 90,
+          "confidence": 0.48776519298553467
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body weight",
+          "start": 197,
+          "end": 208,
+          "confidence": 0.8494877219200134
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977776408195496,
+          "semantic_score": 0.6663939356803894,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9962425231933594,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9939621090888977,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.992879331111908,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9938949942588806,
+          "semantic_score": 0.559913158416748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "A decrease in body weight after having a bowel movement does not come from a loss of body fat in stools.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "decrease in body weight",
+          "start": 2,
+          "end": 25,
+          "confidence": 0.9364123940467834
+        },
+        {
+          "tag": "CONDITION",
+          "text": "bowel movement",
+          "start": 41,
+          "end": 55,
+          "confidence": 0.9236931204795837
+        },
+        {
+          "tag": "NEGATION",
+          "text": "loss of body fat",
+          "start": 77,
+          "end": 93,
+          "confidence": 0.6006962060928345
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body weight",
+          "start": 14,
+          "end": 25,
+          "confidence": 0.976586103439331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bowel movement",
+          "start": 41,
+          "end": 55,
+          "confidence": 0.9528992176055908
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body fat",
+          "start": 85,
+          "end": 93,
+          "confidence": 0.9685564041137695
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stools",
+          "start": 97,
+          "end": 103,
+          "confidence": 0.8817379474639893
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977776408195496,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9977776408195496,
+          "semantic_score": 0.6663939356803894,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9975050091743469,
+          "semantic_score": 0.7380999326705933,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9973148703575134,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9861412048339844,
+          "semantic_score": 0.7582782506942749,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6647391319274902,
+          "semantic_score": 0.7380999326705933,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Body fat loss comes from creating a calorie deficit, which forces your body to burn stored fat for energy.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Body fat loss",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.9646683931350708
+        },
+        {
+          "tag": "CAUSE",
+          "text": "calorie deficit",
+          "start": 36,
+          "end": 51,
+          "confidence": 0.8167887330055237
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "calorie",
+          "start": 36,
+          "end": 43,
+          "confidence": 0.7976016402244568
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fat",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.6167051196098328
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calorie deficit",
+          "start": 36,
+          "end": 51,
+          "confidence": 0.8318564295768738
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 71,
+          "end": 75,
+          "confidence": 0.877861738204956
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stored fat",
+          "start": 84,
+          "end": 94,
+          "confidence": 0.5530009865760803
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "energy",
+          "start": 99,
+          "end": 105,
+          "confidence": 0.9199090003967285
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9973148703575134,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.995000422000885,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.9904577732086182,
+          "semantic_score": 0.5111978054046631,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.990285336971283,
+          "semantic_score": 0.4254634380340576,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9881886839866638,
+          "semantic_score": 0.5578700304031372,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9719448089599609,
+          "semantic_score": 0.48560023307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9707655906677246,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8775351047515869,
+          "semantic_score": 0.5111978054046631,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.6991075277328491,
+          "semantic_score": 0.4254634380340576,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "A small amount of certain forms of fat, such as cholesterol, is normal in your feces.he fat in stools does not come from a loss of body fat, but rather from dietary fat intake that is not properly absorbed.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "small amount",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.5682804584503174
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "normal",
+          "start": 64,
+          "end": 70,
+          "confidence": 0.5035644769668579
+        },
+        {
+          "tag": "CONDITION",
+          "text": "feces",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.824667751789093
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stools",
+          "start": 95,
+          "end": 101,
+          "confidence": 0.7351425290107727
+        },
+        {
+          "tag": "RESULT",
+          "text": "loss of body fat",
+          "start": 123,
+          "end": 139,
+          "confidence": 0.5587942600250244
+        },
+        {
+          "tag": "CAUSE",
+          "text": "dietary fat intake",
+          "start": 157,
+          "end": 175,
+          "confidence": 0.9671260714530945
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fat",
+          "start": 35,
+          "end": 38,
+          "confidence": 0.4922601878643036
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cholesterol",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.8158352971076965
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "feces",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.7705131769180298
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stools",
+          "start": 95,
+          "end": 101,
+          "confidence": 0.6712943315505981
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body fat",
+          "start": 131,
+          "end": 139,
+          "confidence": 0.834281861782074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dietary fat intake",
+          "start": 157,
+          "end": 175,
+          "confidence": 0.8305078744888306
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9975050091743469,
+          "semantic_score": 0.7380999326705933,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995000422000885,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9924739003181458,
+          "semantic_score": 0.6309213638305664,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9870206713676453,
+          "semantic_score": 0.5366212725639343,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.981910765171051,
+          "semantic_score": 0.5366212725639343,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9707655906677246,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6647391319274902,
+          "semantic_score": 0.7380999326705933,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 45
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Malabsorption of dietary fats may be caused by digestive conditions, such as celiac disease and Crohn's disease, pancreatitis, liver disease or cystic fibrosis.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Malabsorption of dietary fats",
+          "start": 0,
+          "end": 29,
+          "confidence": 0.4507746696472168
+        },
+        {
+          "tag": "RESULT",
+          "text": "Malabsorption of dietary fats",
+          "start": 0,
+          "end": 29,
+          "confidence": 0.8322652578353882
+        },
+        {
+          "tag": "CAUSE",
+          "text": "digestive conditions",
+          "start": 47,
+          "end": 67,
+          "confidence": 0.8066113591194153
+        },
+        {
+          "tag": "CONDITION",
+          "text": "celiac disease",
+          "start": 77,
+          "end": 91,
+          "confidence": 0.969582736492157
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Crohn's disease",
+          "start": 96,
+          "end": 111,
+          "confidence": 0.9438023567199707
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pancreatitis",
+          "start": 113,
+          "end": 125,
+          "confidence": 0.9740392565727234
+        },
+        {
+          "tag": "CONDITION",
+          "text": "liver disease",
+          "start": 127,
+          "end": 140,
+          "confidence": 0.9789897799491882
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cystic fibrosis",
+          "start": 144,
+          "end": 159,
+          "confidence": 0.9422229528427124
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "celiac disease",
+          "start": 77,
+          "end": 91,
+          "confidence": 0.9942334294319153
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Crohn's disease",
+          "start": 96,
+          "end": 111,
+          "confidence": 0.9908009171485901
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pancreatitis",
+          "start": 113,
+          "end": 125,
+          "confidence": 0.9943740367889404
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "liver disease",
+          "start": 127,
+          "end": 140,
+          "confidence": 0.995170533657074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cystic fibrosis",
+          "start": 144,
+          "end": 159,
+          "confidence": 0.9862043857574463
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9959365129470825,
+          "semantic_score": 0.5474629402160645,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9925750494003296,
+          "semantic_score": 0.5111978054046631,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9924739003181458,
+          "semantic_score": 0.6309213638305664,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9901395440101624,
+          "semantic_score": 0.5111978054046631,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8775351047515869,
+          "semantic_score": 0.5111978054046631,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.050732900010189,
+      "neighbor_search": 11.870998900005361,
+      "relation_candidate_build": 0.0006600000051548705,
+      "relation_inference": 12.513999499991769
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 56,
+    "visible_relation_count": 48,
+    "internal_relation_count": 34
+  }
+}

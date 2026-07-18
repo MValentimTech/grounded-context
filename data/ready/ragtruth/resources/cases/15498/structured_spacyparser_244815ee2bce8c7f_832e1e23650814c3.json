@@ -1,0 +1,1486 @@
+{
+  "case_id": "15498",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "832e1e23650814c3",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Change your postal service address in 1 minute or less.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 38,
+          "end": 39,
+          "confidence": 0.7965005040168762
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 minute",
+          "start": 38,
+          "end": 46,
+          "confidence": 0.8155589699745178
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "postal service address",
+          "start": 12,
+          "end": 34,
+          "confidence": 0.9993496537208557
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9949519634246826,
+          "semantic_score": 0.6364336609840393,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9937480688095093,
+          "semantic_score": 0.3949381411075592,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9917314648628235,
+          "semantic_score": 0.6975696086883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9907934069633484,
+          "semantic_score": 0.7136954069137573,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.6403670310974121,
+          "semantic_score": 0.6975696086883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Postal Change of Address Features.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Postal Change",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.5354639887809753
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950205087661743,
+          "semantic_score": 0.6635581254959106,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949519634246826,
+          "semantic_score": 0.6364336609840393,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9944555163383484,
+          "semantic_score": 0.7499726414680481,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9852718114852905,
+          "semantic_score": 0.4545321464538574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9932066202163696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9856980443000793,
+          "semantic_score": 0.150389164686203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9761155247688293,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.8516325354576111,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Fast: Change of US postal address service in as little as 1 minute.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "US postal address service",
+          "start": 16,
+          "end": 41,
+          "confidence": 0.46486759185791016
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 minute",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.7836415767669678
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 minute",
+          "start": 58,
+          "end": 66,
+          "confidence": 0.9643861651420593
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US postal address service",
+          "start": 16,
+          "end": 41,
+          "confidence": 0.9650194048881531
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9950205087661743,
+          "semantic_score": 0.6635581254959106,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9937777519226074,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9932066202163696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9925878643989563,
+          "semantic_score": 0.7036430835723877,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9937777519226074,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.93964022397995,
+          "semantic_score": 0.2568425238132477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.8470374941825867,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.8204940557479858,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Versatile: Notify up to 100 organizations in addition to the Postal Service \u2122 (USPS \u00ae)",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "100",
+          "start": 24,
+          "end": 27,
+          "confidence": 0.7844132781028748
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Postal Service \u2122",
+          "start": 61,
+          "end": 77,
+          "confidence": 0.6134427189826965
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Postal Service \u2122",
+          "start": 61,
+          "end": 77,
+          "confidence": 0.5039977431297302
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USPS \u00ae",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.45698875188827515
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "USPS \u00ae",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.5367390513420105
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9901313781738281,
+          "semantic_score": 0.4861694574356079,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9887366890907288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.8204940557479858,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.7356833815574646,
+          "semantic_score": 0.48030298948287964,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Secure: Latest encryption technologies ensures your data is safe.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Secure",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.4578249752521515
+        },
+        {
+          "tag": "CAUSE",
+          "text": "encryption technologies",
+          "start": 15,
+          "end": 38,
+          "confidence": 0.6289989948272705
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "data",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.5804893970489502
+        },
+        {
+          "tag": "CONDITION",
+          "text": "safe",
+          "start": 60,
+          "end": 64,
+          "confidence": 0.4545031487941742
+        },
+        {
+          "tag": "RESULT",
+          "text": "safe",
+          "start": 60,
+          "end": 64,
+          "confidence": 0.6133934259414673
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "encryption technologies",
+          "start": 15,
+          "end": 38,
+          "confidence": 0.7641461491584778
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "data",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.9590604305267334
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9929365515708923,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9903889298439026,
+          "semantic_score": 0.1691344678401947,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9887366890907288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.984127938747406,
+          "semantic_score": 0.15191379189491272,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7617360949516296,
+          "semantic_score": 0.15191379189491272,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "We\u2019ve categorized our forms so you can find what you need quickly and easily.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "quickly and easily",
+          "start": 58,
+          "end": 76,
+          "confidence": 0.7367806434631348
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9931764006614685,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9929365515708923,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9856980443000793,
+          "semantic_score": 0.150389164686203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B09",
+          "confidence": 0.6267170310020447,
+          "semantic_score": 0.22643877565860748,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Now you can complete the U.S. Postal Service Official Change of Address form online.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "U.S. Postal Service",
+          "start": 25,
+          "end": 44,
+          "confidence": 0.8949107527732849
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9944555163383484,
+          "semantic_score": 0.7499726414680481,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9931764006614685,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9925878643989563,
+          "semantic_score": 0.7036430835723877,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9925087094306946,
+          "semantic_score": 0.35582786798477173,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.975781261920929,
+          "semantic_score": 0.35582786798477173,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9598263502120972,
+          "semantic_score": 0.7100214958190918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Passport instructions, forms, and fee information from the State Department.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "forms",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.5158384442329407
+        },
+        {
+          "tag": "NEGATION",
+          "text": "fee information",
+          "start": 34,
+          "end": 49,
+          "confidence": 0.45669397711753845
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Passport",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.560943603515625
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "State Department",
+          "start": 59,
+          "end": 75,
+          "confidence": 0.7563690543174744
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "State Department",
+          "start": 59,
+          "end": 75,
+          "confidence": 0.9062443375587463
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9940431714057922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9925087094306946,
+          "semantic_score": 0.35582786798477173,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9901740550994873,
+          "semantic_score": 0.5097740292549133,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9864539504051208,
+          "semantic_score": 0.3892398476600647,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.975781261920929,
+          "semantic_score": 0.35582786798477173,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8996409177780151,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.8743427395820618,
+          "semantic_score": 0.5097740292549133,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7617360949516296,
+          "semantic_score": 0.15191379189491272,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "You can use this feature if you need to have your business mail forwarded to a new address as a result of a permanent move or temporary relocation.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "permanent move",
+          "start": 108,
+          "end": 122,
+          "confidence": 0.606173574924469
+        },
+        {
+          "tag": "CONDITION",
+          "text": "permanent move",
+          "start": 108,
+          "end": 122,
+          "confidence": 0.7964894771575928
+        },
+        {
+          "tag": "CONDITION",
+          "text": "temporary relocation",
+          "start": 126,
+          "end": 146,
+          "confidence": 0.8990383148193359
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business mail",
+          "start": 50,
+          "end": 63,
+          "confidence": 0.857824981212616
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "new address",
+          "start": 79,
+          "end": 90,
+          "confidence": 0.917851448059082
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "permanent move",
+          "start": 108,
+          "end": 122,
+          "confidence": 0.784872829914093
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "temporary relocation",
+          "start": 126,
+          "end": 146,
+          "confidence": 0.8471128940582275
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9940431714057922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9530936479568481,
+          "semantic_score": 0.5198877453804016,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9472398161888123,
+          "semantic_score": 0.7100332975387573,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8317797780036926,
+          "semantic_score": 0.5423276424407959,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9627504348754883,
+          "semantic_score": 0.5198877453804016,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8996409177780151,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "It is especially important to remember to have your mail forwarded if your business has been subjected to a disaster that requires relocation.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "disaster",
+          "start": 108,
+          "end": 116,
+          "confidence": 0.946192741394043
+        },
+        {
+          "tag": "CONDITION",
+          "text": "relocation",
+          "start": 131,
+          "end": 141,
+          "confidence": 0.9798872470855713
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mail",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.6354362368583679
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 75,
+          "end": 83,
+          "confidence": 0.9817602038383484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disaster",
+          "start": 108,
+          "end": 116,
+          "confidence": 0.6737809777259827
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "relocation",
+          "start": 131,
+          "end": 141,
+          "confidence": 0.531834602355957
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9937480688095093,
+          "semantic_score": 0.3949381411075592,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9881235957145691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9878308176994324,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9852718114852905,
+          "semantic_score": 0.4545321464538574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9798243045806885,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "There are three ways you can change your address: 1.Visit https://moversguide.usps.com/. Safeguard your personal information with identity validation by a simple $1 charge to your credit or debit card.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "identity validation",
+          "start": 130,
+          "end": 149,
+          "confidence": 0.5912110805511475
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$1",
+          "start": 162,
+          "end": 164,
+          "confidence": 0.9930382370948792
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "address",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.7068653106689453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "personal information",
+          "start": 104,
+          "end": 124,
+          "confidence": 0.7683364152908325
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "debit card",
+          "start": 190,
+          "end": 200,
+          "confidence": 0.7475854754447937
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9917314648628235,
+          "semantic_score": 0.6975696086883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9878308176994324,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9873491525650024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9863131046295166,
+          "semantic_score": 0.7100214958190918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.984306812286377,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9798243045806885,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9627504348754883,
+          "semantic_score": 0.5198877453804016,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9598263502120972,
+          "semantic_score": 0.7100214958190918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.6403670310974121,
+          "semantic_score": 0.6975696086883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "2.Call the USPS Call Center at 1-800-ASK-USPS (1-800-275-8777).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1-800-ASK-USPS",
+          "start": 31,
+          "end": 45,
+          "confidence": 0.6507293581962585
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1-800-275-8777",
+          "start": 47,
+          "end": 61,
+          "confidence": 0.9321109652519226
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "USPS Call Center",
+          "start": 11,
+          "end": 27,
+          "confidence": 0.948505699634552
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9873491525650024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9836874008178711,
+          "semantic_score": 0.5571392774581909,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9727010726928711,
+          "semantic_score": 0.5378056764602661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B09",
+          "confidence": 0.8991137146949768,
+          "semantic_score": 0.5378056764602661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.984306812286377,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "3.Fill out and submit PS Form 3575, which you can pick up at any U.S. Post Office, and submit it at the Post Office.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3575",
+          "start": 30,
+          "end": 34,
+          "confidence": 0.7131285667419434
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PS Form 3575",
+          "start": 22,
+          "end": 34,
+          "confidence": 0.6630392074584961
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Post Office",
+          "start": 70,
+          "end": 81,
+          "confidence": 0.992895781993866
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9903889298439026,
+          "semantic_score": 0.1691344678401947,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9864539504051208,
+          "semantic_score": 0.3892398476600647,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9626476764678955,
+          "semantic_score": 0.1691344678401947,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.93964022397995,
+          "semantic_score": 0.2568425238132477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "The form may be submitted at any U.S. Post Office, mailed to any Post Office, or provided to any Postal Mail Carrier.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Post Office",
+          "start": 38,
+          "end": 49,
+          "confidence": 0.9995824694633484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Postal Mail Carrier",
+          "start": 97,
+          "end": 116,
+          "confidence": 0.9931098222732544
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9901740550994873,
+          "semantic_score": 0.5097740292549133,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.7356833815574646,
+          "semantic_score": 0.48030298948287964,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8743427395820618,
+          "semantic_score": 0.5097740292549133,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.74040400001104,
+      "neighbor_search": 11.575756100006402,
+      "relation_candidate_build": 0.00032720000308472663,
+      "relation_inference": 12.65195150001091
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 16,
+    "relation_candidate_count": 69,
+    "visible_relation_count": 62,
+    "internal_relation_count": 18
+  }
+}

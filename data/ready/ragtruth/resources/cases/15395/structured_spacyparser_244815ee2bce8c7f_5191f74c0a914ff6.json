@@ -1,0 +1,2733 @@
+{
+  "case_id": "15395",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "5191f74c0a914ff6",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Preheat an oven to 300 degrees F (150 degrees C).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "300 degrees F",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.6944117546081543
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "150 degrees C",
+          "start": 36,
+          "end": 49,
+          "confidence": 0.9325296878814697
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 13,
+          "end": 17,
+          "confidence": 0.9871039986610413
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975172281265259,
+          "semantic_score": 0.5088624358177185,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9974708557128906,
+          "semantic_score": 0.5145654678344727,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9973602890968323,
+          "semantic_score": 0.6449137330055237,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970990419387817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9859659075737,
+          "semantic_score": 0.6449137330055237,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "2 Push torn pieces of bread through the shredding disk of a food processor to make coarse crumbs.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9688993096351624
+        },
+        {
+          "tag": "CAUSE",
+          "text": "bread",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.7694334387779236
+        },
+        {
+          "tag": "RESULT",
+          "text": "coarse crumbs",
+          "start": 83,
+          "end": 96,
+          "confidence": 0.9779205322265625
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bread",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.9674592614173889
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food processor",
+          "start": 60,
+          "end": 74,
+          "confidence": 0.9654470086097717
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9971700310707092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970990419387817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9970012307167053,
+          "semantic_score": 0.5660322904586792,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9969798922538757,
+          "semantic_score": 0.8731241226196289,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9922877550125122,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9823480844497681,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8289251923561096,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8002872467041016,
+          "semantic_score": 0.8731241226196289,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.7036879062652588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.693145215511322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "3 Spread the crumbs on a baking sheet.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9960660338401794
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crumbs",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.8157734870910645
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baking sheet",
+          "start": 25,
+          "end": 37,
+          "confidence": 0.9311861395835876
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973469972610474,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973422884941101,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972571730613708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9972549080848694,
+          "semantic_score": 0.7243360280990601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9897122383117676,
+          "semantic_score": 0.7243360280990601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9708341360092163,
+          "semantic_score": 0.6937867403030396,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9544103145599365,
+          "semantic_score": 0.7333824634552002,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9278044104576111,
+          "semantic_score": 0.43375977873802185,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.921667754650116,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9145826697349548,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9139904379844666,
+          "semantic_score": 0.7243360280990601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.6435113549232483,
+          "semantic_score": 0.43375977873802185,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "4 Bake in preheated oven until crumbs are dry but not toasted, 6 to 8 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9832220673561096
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 to 8 minutes",
+          "start": 63,
+          "end": 77,
+          "confidence": 0.6550340056419373
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 to 8 minutes",
+          "start": 63,
+          "end": 77,
+          "confidence": 0.9685654640197754
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 20,
+          "end": 24,
+          "confidence": 0.8379054069519043
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9975172281265259,
+          "semantic_score": 0.5088624358177185,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973469972610474,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9969720840454102,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9964280724525452,
+          "semantic_score": 0.7728696465492249,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9783533215522766,
+          "semantic_score": 0.7728696465492249,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9479966163635254,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.921667754650116,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.5612404346466064,
+          "semantic_score": 0.8738757967948914,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Bake in preheated oven until crumbs are dry but not toasted, 6 to 8 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "6 to 8 minutes",
+          "start": 61,
+          "end": 75,
+          "confidence": 0.7212735414505005
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 to 8 minutes",
+          "start": 61,
+          "end": 75,
+          "confidence": 0.929980993270874
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9974708557128906,
+          "semantic_score": 0.5145654678344727,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970576763153076,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9969086050987244,
+          "semantic_score": 0.7034334540367126,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961889386177063,
+          "semantic_score": 0.8805084824562073,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.7234681844711304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "2 Shake the sheet twice during baking in order to evenly dry crumbs.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.7746356129646301
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "twice",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.6393489837646484
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "during baking",
+          "start": 24,
+          "end": 37,
+          "confidence": 0.5349723100662231
+        },
+        {
+          "tag": "RESULT",
+          "text": "evenly dry crumbs",
+          "start": 50,
+          "end": 67,
+          "confidence": 0.4786553978919983
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sheet",
+          "start": 12,
+          "end": 17,
+          "confidence": 0.895994246006012
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crumbs",
+          "start": 61,
+          "end": 67,
+          "confidence": 0.885599672794342
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970595240592957,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970576763153076,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970523118972778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969730377197266,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9838894605636597,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9770830869674683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9544103145599365,
+          "semantic_score": 0.7333824634552002,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9454585909843445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8753477334976196,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8289251923561096,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.8110139966011047,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7234681844711304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.6610651016235352,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6403141617774963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "3 Remove from the oven and cool completely.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9928715825080872
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973422884941101,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970263838768005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969730377197266,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968992471694946,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9783148765563965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6610651016235352,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6403141617774963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Directions. 1 Push chunks of white bread through the shredding disk of a food processor to make coarse crumbs.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Directions",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.6468974947929382
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 12,
+          "end": 13,
+          "confidence": 0.7615129351615906
+        },
+        {
+          "tag": "CAUSE",
+          "text": "white bread",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.9332275390625
+        },
+        {
+          "tag": "RESULT",
+          "text": "coarse crumbs",
+          "start": 96,
+          "end": 109,
+          "confidence": 0.9766542315483093
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white bread",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.9692044258117676
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food processor",
+          "start": 73,
+          "end": 87,
+          "confidence": 0.9668562412261963
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971761703491211,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971079230308533,
+          "semantic_score": 0.6937867403030396,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969798922538757,
+          "semantic_score": 0.8731241226196289,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9969371557235718,
+          "semantic_score": 0.6334156394004822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9830775856971741,
+          "semantic_score": 0.6334156394004822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9783148765563965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9708341360092163,
+          "semantic_score": 0.6937867403030396,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9691395163536072,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.952263355255127,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.951137125492096,
+          "semantic_score": 0.6334156394004822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8002872467041016,
+          "semantic_score": 0.8731241226196289,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "2 Spread the crumbs on a baking sheet and bake at 300 F degrees until the crumbs are dry but not toasted, about 6 to 8 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "300 F degrees",
+          "start": 50,
+          "end": 63,
+          "confidence": 0.8103036880493164
+        },
+        {
+          "tag": "RESULT",
+          "text": "toasted",
+          "start": 97,
+          "end": 104,
+          "confidence": 0.48472756147384644
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 to 8 minutes",
+          "start": 112,
+          "end": 126,
+          "confidence": 0.9207310080528259
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crumbs",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.8142818808555603
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baking sheet",
+          "start": 25,
+          "end": 37,
+          "confidence": 0.7556378245353699
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9971761703491211,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970523118972778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996982991695404,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9968864321708679,
+          "semantic_score": 0.7219351530075073,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9691395163536072,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.952263355255127,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9145826697349548,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.8753477334976196,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.8034073710441589,
+          "semantic_score": 0.7727339863777161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.6623893976211548,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.5612404346466064,
+          "semantic_score": 0.8738757967948914,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "3 Shake the sheet twice during baking.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.7179860472679138
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "twice",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.7084071636199951
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971693158149719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970263838768005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996982991695404,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968794584274292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.6623893976211548,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Spread the crumbs on a baking sheet and bake at 300 F degrees until the crumbs are dry but not toasted, about 6 to 8 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "300 F degrees",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.8137115836143494
+        },
+        {
+          "tag": "RESULT",
+          "text": "toasted",
+          "start": 95,
+          "end": 102,
+          "confidence": 0.5037542581558228
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 to 8 minutes",
+          "start": 110,
+          "end": 124,
+          "confidence": 0.9302964806556702
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crumbs",
+          "start": 11,
+          "end": 17,
+          "confidence": 0.8779909014701843
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baking sheet",
+          "start": 23,
+          "end": 35,
+          "confidence": 0.8037830591201782
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9971693158149719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9971522092819214,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970595240592957,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9970033764839172,
+          "semantic_score": 0.7334662079811096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9454585909843445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "2 Shake the sheet twice during baking.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.7206076383590698
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "twice",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.7341209053993225
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971522092819214,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9970344305038452,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.996955394744873,
+          "semantic_score": 0.5594966411590576,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9969204664230347,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9798911213874817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9736538529396057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.693145215511322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "3 Be careful not to let the crumbs brown!",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9835789799690247
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "brown",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.6203374266624451
+        },
+        {
+          "tag": "NEGATION",
+          "text": "brown",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.9496055245399475
+        },
+        {
+          "tag": "RESULT",
+          "text": "brown",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.8427326679229736
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9973504543304443,
+          "semantic_score": 0.5063140392303467,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9973161816596985,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972571730613708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9971991777420044,
+          "semantic_score": 0.5350947380065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9777841567993164,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9125034809112549,
+          "semantic_score": 0.5350947380065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9106245636940002,
+          "semantic_score": 0.5350947380065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Preheat the oven to 300 degrees F. Place all of the ingredients into a blender carafe, cover and pulse until coarse crumbs form, about 2 minutes.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "300 degrees F",
+          "start": 20,
+          "end": 33,
+          "confidence": 0.774105966091156
+        },
+        {
+          "tag": "RESULT",
+          "text": "coarse crumbs",
+          "start": 109,
+          "end": 122,
+          "confidence": 0.8031770586967468
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "2 minutes",
+          "start": 135,
+          "end": 144,
+          "confidence": 0.759316086769104
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 minutes",
+          "start": 135,
+          "end": 144,
+          "confidence": 0.8507877588272095
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2 minutes",
+          "start": 135,
+          "end": 144,
+          "confidence": 0.9390325546264648
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 12,
+          "end": 16,
+          "confidence": 0.9558582305908203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ingredients",
+          "start": 52,
+          "end": 63,
+          "confidence": 0.48261114954948425
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blender carafe",
+          "start": 71,
+          "end": 85,
+          "confidence": 0.7562050223350525
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.997369647026062,
+          "semantic_score": 0.4897218644618988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9973602890968323,
+          "semantic_score": 0.6449137330055237,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973161816596985,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970033764839172,
+          "semantic_score": 0.7334662079811096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9871048927307129,
+          "semantic_score": 0.4897218644618988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9859659075737,
+          "semantic_score": 0.6449137330055237,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9777841567993164,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.9509996175765991,
+          "semantic_score": 0.4897218644618988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9479966163635254,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Spread the crumbs evenly on 2 half sheet pans and bake until the crumbs just begin to brown and are crisp, about 5 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 28,
+          "end": 29,
+          "confidence": 0.9870936274528503
+        },
+        {
+          "tag": "RESULT",
+          "text": "brown",
+          "start": 86,
+          "end": 91,
+          "confidence": 0.7986621856689453
+        },
+        {
+          "tag": "RESULT",
+          "text": "crisp",
+          "start": 100,
+          "end": 105,
+          "confidence": 0.9019551873207092
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 minutes",
+          "start": 113,
+          "end": 122,
+          "confidence": 0.6535090208053589
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 minutes",
+          "start": 113,
+          "end": 122,
+          "confidence": 0.9906711578369141
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crumbs",
+          "start": 11,
+          "end": 17,
+          "confidence": 0.8860523700714111
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "half sheet pans",
+          "start": 30,
+          "end": 45,
+          "confidence": 0.6180375814437866
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973504543304443,
+          "semantic_score": 0.5063140392303467,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971725940704346,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970344305038452,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970012307167053,
+          "semantic_score": 0.5660322904586792,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9830775856971741,
+          "semantic_score": 0.6334156394004822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.951137125492096,
+          "semantic_score": 0.6334156394004822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.8110139966011047,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.7036879062652588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Cool the crumbs on the pans for 15 to 20 minutes, and then transfer to an airtight container and store at room temperature for up to 2 weeks.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "15 to 20 minutes",
+          "start": 32,
+          "end": 48,
+          "confidence": 0.9905767440795898
+        },
+        {
+          "tag": "CONDITION",
+          "text": "room temperature",
+          "start": 106,
+          "end": 122,
+          "confidence": 0.629006028175354
+        },
+        {
+          "tag": "RESULT",
+          "text": "room temperature",
+          "start": 106,
+          "end": 122,
+          "confidence": 0.4988148808479309
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 weeks",
+          "start": 133,
+          "end": 140,
+          "confidence": 0.8352433443069458
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2 weeks",
+          "start": 133,
+          "end": 140,
+          "confidence": 0.5210787653923035
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pans",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.5969833135604858
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "airtight container",
+          "start": 74,
+          "end": 92,
+          "confidence": 0.6193202137947083
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9971725940704346,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.996860146522522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968357682228088,
+          "semantic_score": 0.7000468969345093,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B15",
+          "confidence": 0.9940428137779236,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9904066920280457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9823827743530273,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Recipe courtesy of Alton Brown, 2011.pread the crumbs evenly on 2 half sheet pans and bake until the crumbs just begin to brown and are crisp, about 5 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2011",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.8218511939048767
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 64,
+          "end": 65,
+          "confidence": 0.7176674008369446
+        },
+        {
+          "tag": "RESULT",
+          "text": "crisp",
+          "start": 136,
+          "end": 141,
+          "confidence": 0.7760413289070129
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 minutes",
+          "start": 149,
+          "end": 158,
+          "confidence": 0.7117992043495178
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 minutes",
+          "start": 149,
+          "end": 158,
+          "confidence": 0.9849655628204346
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Alton Brown",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.8585190773010254
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Alton Brown",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.7190575003623962
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972549080848694,
+          "semantic_score": 0.7243360280990601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971991777420044,
+          "semantic_score": 0.5350947380065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971700310707092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9970013499259949,
+          "semantic_score": 0.45792117714881897,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9922877550125122,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.9915297031402588,
+          "semantic_score": 0.45792117714881897,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9904066920280457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.9904066920280457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9897122383117676,
+          "semantic_score": 0.7243360280990601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9838894605636597,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9823827743530273,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9823827743530273,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9823480844497681,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9798911213874817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9783533215522766,
+          "semantic_score": 0.7728696465492249,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9770830869674683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9736538529396057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9669978618621826,
+          "semantic_score": 0.45792117714881897,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9139904379844666,
+          "semantic_score": 0.7243360280990601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9125034809112549,
+          "semantic_score": 0.5350947380065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9106245636940002,
+          "semantic_score": 0.5350947380065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8034073710441589,
+          "semantic_score": 0.7727339863777161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Cool the crumbs on the pans for 15 to 20 minutes, and then transfer to an airtight container and store at room temperature for up to 2 weeks.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "15 to 20 minutes",
+          "start": 32,
+          "end": 48,
+          "confidence": 0.9905767440795898
+        },
+        {
+          "tag": "CONDITION",
+          "text": "room temperature",
+          "start": 106,
+          "end": 122,
+          "confidence": 0.6290061473846436
+        },
+        {
+          "tag": "RESULT",
+          "text": "room temperature",
+          "start": 106,
+          "end": 122,
+          "confidence": 0.498814195394516
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 weeks",
+          "start": 133,
+          "end": 140,
+          "confidence": 0.8352435827255249
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2 weeks",
+          "start": 133,
+          "end": 140,
+          "confidence": 0.5210803747177124
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pans",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.5969827175140381
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "airtight container",
+          "start": 74,
+          "end": 92,
+          "confidence": 0.6193196773529053
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.996860146522522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968357682228088,
+          "semantic_score": 0.7000468969345093,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9966239929199219,
+          "semantic_score": 0.708389937877655,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9963943362236023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9904066920280457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9823827743530273,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9784680604934692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Recipe courtesy of Alton Brown, 2011.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Recipe",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.46998950839042664
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2011",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.9867972135543823
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Recipe",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.49375593662261963
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Alton Brown",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.9432134032249451
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Alton Brown",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.5897595882415771
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.997369647026062,
+          "semantic_score": 0.4897218644618988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9970013499259949,
+          "semantic_score": 0.45792117714881897,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9965399503707886,
+          "semantic_score": 0.43375977873802185,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9963943362236023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9915297031402588,
+          "semantic_score": 0.45792117714881897,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9871048927307129,
+          "semantic_score": 0.4897218644618988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9784680604934692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9669978618621826,
+          "semantic_score": 0.45792117714881897,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9509996175765991,
+          "semantic_score": 0.4897218644618988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9278044104576111,
+          "semantic_score": 0.43375977873802185,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6435113549232483,
+          "semantic_score": 0.43375977873802185,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.953391500006546,
+      "neighbor_search": 11.553801899994141,
+      "relation_candidate_build": 0.0005588999920291826,
+      "relation_inference": 14.9901780999935
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 19,
+    "relation_candidate_count": 128,
+    "visible_relation_count": 76,
+    "internal_relation_count": 94
+  }
+}

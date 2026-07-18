@@ -1,0 +1,2981 @@
+{
+  "case_id": "15135",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "81a7b37eeef9a889",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Necrotizing Fasciitis Causes.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Necrotizing Fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.8141529560089111
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Causes",
+          "start": 22,
+          "end": 28,
+          "confidence": 0.4623560309410095
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing Fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9699380397796631
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9937792420387268,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9934514760971069,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9917683601379395,
+          "semantic_score": 0.6910009384155273,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9889817833900452,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8764182925224304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8318614363670349,
+          "semantic_score": 0.8868706226348877,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Necrotizing fasciitis is caused by bacteria in the vast majority of cases, though fungi can also rarely lead to this condition as well.",
+      "tags": [
+        "NEGATION",
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.7834890484809875
+        },
+        {
+          "tag": "RESULT",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.8042730093002319
+        },
+        {
+          "tag": "CAUSE",
+          "text": "bacteria",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.9926002621650696
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "vast majority",
+          "start": 51,
+          "end": 64,
+          "confidence": 0.5734402537345886
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "vast majority",
+          "start": 51,
+          "end": 64,
+          "confidence": 0.5068380832672119
+        },
+        {
+          "tag": "NEGATION",
+          "text": "fungi",
+          "start": 82,
+          "end": 87,
+          "confidence": 0.7828373312950134
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "rarely",
+          "start": 97,
+          "end": 103,
+          "confidence": 0.5052815079689026
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "rarely",
+          "start": 97,
+          "end": 103,
+          "confidence": 0.7642697691917419
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9776238203048706
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.9741962552070618
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fungi",
+          "start": 82,
+          "end": 87,
+          "confidence": 0.9714806079864502
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9973395466804504,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9969869256019592,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9948950409889221,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B01",
+          "confidence": 0.9938805103302002,
+          "semantic_score": 0.8868706226348877,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9887740612030029,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9877668619155884,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.976049542427063,
+          "semantic_score": 0.8503572344779968,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9684306383132935,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9659953713417053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.89423668384552,
+          "semantic_score": 0.8863001465797424,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8318614363670349,
+          "semantic_score": 0.8868706226348877,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6193963885307312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.5737704038619995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Many cases of necrotizing fasciitis are caused by group A beta-hemolytic streptococci (Streptococcus pyogenes), either individually or along with other bacterial pathogens.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "necrotizing fasciitis",
+          "start": 14,
+          "end": 35,
+          "confidence": 0.9697046875953674
+        },
+        {
+          "tag": "CAUSE",
+          "text": "beta-hemolytic streptococci",
+          "start": 58,
+          "end": 85,
+          "confidence": 0.8317987322807312
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "necrotizing fasciitis",
+          "start": 14,
+          "end": 35,
+          "confidence": 0.8876307010650635
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beta-hemolytic streptococci",
+          "start": 58,
+          "end": 85,
+          "confidence": 0.9068945646286011
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Streptococcus pyogenes",
+          "start": 87,
+          "end": 109,
+          "confidence": 0.8794563412666321
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacterial pathogens",
+          "start": 152,
+          "end": 171,
+          "confidence": 0.845743715763092
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.9966930150985718,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B08",
+          "confidence": 0.9965537786483765,
+          "semantic_score": 0.8914386034011841,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B20",
+          "confidence": 0.9963648915290833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B01",
+          "confidence": 0.9963434338569641,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9892471432685852,
+          "semantic_score": 0.7478692531585693,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9817088842391968,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6113329529762268,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.6012175679206848,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.5737704038619995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Group A streptococcus is the same bacteria responsible for strep throat , impetigo (skin infection), and rheumatic fever.n many cases of necrotizing fasciitis, there is a history of prior trauma, such as a cut, scrape, insect bite, burn, or needle puncture wound.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "strep throat",
+          "start": 59,
+          "end": 71,
+          "confidence": 0.6217244267463684
+        },
+        {
+          "tag": "CONDITION",
+          "text": "skin infection",
+          "start": 84,
+          "end": 98,
+          "confidence": 0.5966232419013977
+        },
+        {
+          "tag": "CONDITION",
+          "text": "rheumatic fever",
+          "start": 105,
+          "end": 120,
+          "confidence": 0.7867497205734253
+        },
+        {
+          "tag": "RESULT",
+          "text": "necrotizing fasciitis",
+          "start": 137,
+          "end": 158,
+          "confidence": 0.9568209648132324
+        },
+        {
+          "tag": "CAUSE",
+          "text": "prior trauma",
+          "start": 182,
+          "end": 194,
+          "confidence": 0.5843254923820496
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cut",
+          "start": 206,
+          "end": 209,
+          "confidence": 0.9879204034805298
+        },
+        {
+          "tag": "CONDITION",
+          "text": "scrape",
+          "start": 211,
+          "end": 217,
+          "confidence": 0.9910051822662354
+        },
+        {
+          "tag": "CONDITION",
+          "text": "insect bite",
+          "start": 219,
+          "end": 230,
+          "confidence": 0.9791108965873718
+        },
+        {
+          "tag": "CONDITION",
+          "text": "burn",
+          "start": 232,
+          "end": 236,
+          "confidence": 0.9879466891288757
+        },
+        {
+          "tag": "CONDITION",
+          "text": "needle puncture wound",
+          "start": 241,
+          "end": 262,
+          "confidence": 0.9794574975967407
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Group A streptococcus",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9291189312934875
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "strep throat",
+          "start": 59,
+          "end": 71,
+          "confidence": 0.976335346698761
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "impetigo",
+          "start": 74,
+          "end": 82,
+          "confidence": 0.9740878939628601
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin infection",
+          "start": 84,
+          "end": 98,
+          "confidence": 0.741523265838623
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rheumatic fever",
+          "start": 105,
+          "end": 120,
+          "confidence": 0.9889811277389526
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "necrotizing fasciitis",
+          "start": 137,
+          "end": 158,
+          "confidence": 0.9819992780685425
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trauma",
+          "start": 188,
+          "end": 194,
+          "confidence": 0.5081568956375122
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cut",
+          "start": 206,
+          "end": 209,
+          "confidence": 0.9649748206138611
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "scrape",
+          "start": 211,
+          "end": 217,
+          "confidence": 0.9780204892158508
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "insect bite",
+          "start": 219,
+          "end": 230,
+          "confidence": 0.9653815031051636
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "burn",
+          "start": 232,
+          "end": 236,
+          "confidence": 0.9789547920227051
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "needle puncture wound",
+          "start": 241,
+          "end": 262,
+          "confidence": 0.9742437601089478
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9960350394248962,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9944169521331787,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9927752017974854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9924030303955078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9892471432685852,
+          "semantic_score": 0.7478692531585693,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9839435815811157,
+          "semantic_score": 0.6550557613372803,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9684306383132935,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9479713439941406,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.93443363904953,
+          "semantic_score": 0.765342116355896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.7926065325737,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 53
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "These lesions may initially appear trivial or minor.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "trivial",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.926486074924469
+        },
+        {
+          "tag": "RESULT",
+          "text": "minor",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.46593862771987915
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9974494576454163,
+          "semantic_score": 0.37909066677093506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9958317875862122,
+          "semantic_score": 0.4044075310230255,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9947448968887329,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9944169521331787,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9479713439941406,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Surgical incision sites and various surgical procedures may also serve as a source of infection.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Surgical incision sites",
+          "start": 0,
+          "end": 23,
+          "confidence": 0.49638426303863525
+        },
+        {
+          "tag": "CAUSE",
+          "text": "surgical procedures",
+          "start": 36,
+          "end": 55,
+          "confidence": 0.5620577931404114
+        },
+        {
+          "tag": "CAUSE",
+          "text": "source of infection",
+          "start": 76,
+          "end": 95,
+          "confidence": 0.8763468861579895
+        },
+        {
+          "tag": "CONDITION",
+          "text": "source of infection",
+          "start": 76,
+          "end": 95,
+          "confidence": 0.5011060237884521
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Surgical incision sites",
+          "start": 0,
+          "end": 23,
+          "confidence": 0.9988042116165161
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "surgical procedures",
+          "start": 36,
+          "end": 55,
+          "confidence": 0.9589843153953552
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "source of infection",
+          "start": 76,
+          "end": 95,
+          "confidence": 0.9897985458374023
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9947448968887329,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9865988492965698,
+          "semantic_score": 0.5311180949211121,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9851697087287903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9785227179527283,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.588191568851471,
+          "semantic_score": 0.5400806665420532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Causes of Necrotizing Fasciitis.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing Fasciitis",
+          "start": 10,
+          "end": 31,
+          "confidence": 0.981406569480896
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.989193856716156,
+          "semantic_score": 0.8183695077896118,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.988854169845581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9866167306900024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9851697087287903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.89423668384552,
+          "semantic_score": 0.8863001465797424,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.7638542056083679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Necrotizing fasciitis is commonly caused by group A Streptococcus (GAS) bacteria.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9728296399116516
+        },
+        {
+          "tag": "CAUSE",
+          "text": "group A Streptococcus",
+          "start": 44,
+          "end": 65,
+          "confidence": 0.8540204167366028
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.8679657578468323
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "group A Streptococcus",
+          "start": 44,
+          "end": 65,
+          "confidence": 0.6974946856498718
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "GAS",
+          "start": 67,
+          "end": 70,
+          "confidence": 0.46475210785865784
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9963524341583252,
+          "semantic_score": 0.8914386034011841,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.993608832359314,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9926422238349915,
+          "semantic_score": 0.8374662399291992,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9922041893005371,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.93443363904953,
+          "semantic_score": 0.765342116355896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9310964345932007,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6252228617668152,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "That's the same type of bacteria that causes strep throat.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "bacteria",
+          "start": 24,
+          "end": 32,
+          "confidence": 0.9715762734413147
+        },
+        {
+          "tag": "RESULT",
+          "text": "strep throat",
+          "start": 45,
+          "end": 57,
+          "confidence": 0.9870517253875732
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 24,
+          "end": 32,
+          "confidence": 0.9556757211685181
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "strep throat",
+          "start": 45,
+          "end": 57,
+          "confidence": 0.9590331315994263
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9962820410728455,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9935004115104675,
+          "semantic_score": 0.5902090072631836,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9899775981903076,
+          "semantic_score": 0.6235767602920532,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.9877291917800903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9887740612030029,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9866399168968201,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9839435815811157,
+          "semantic_score": 0.6550557613372803,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9757437109947205,
+          "semantic_score": 0.6235767602920532,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9310964345932007,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9036732316017151,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.8808803558349609,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.851506769657135,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8438304662704468,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7992373108863831,
+          "semantic_score": 0.6235767602920532,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6193963885307312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "However, several types of bacteria, such as staphylococcus and others, have also been associated with the disease.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "disease",
+          "start": 106,
+          "end": 113,
+          "confidence": 0.8415828943252563
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 26,
+          "end": 34,
+          "confidence": 0.7642561793327332
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "staphylococcus",
+          "start": 44,
+          "end": 58,
+          "confidence": 0.8651161193847656
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disease",
+          "start": 106,
+          "end": 113,
+          "confidence": 0.9177773594856262
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9950215816497803,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9948681592941284,
+          "semantic_score": 0.6298176646232605,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.994641900062561,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9945000410079956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9877668619155884,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9757437109947205,
+          "semantic_score": 0.6235767602920532,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9644528031349182,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9303666353225708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9125102162361145,
+          "semantic_score": 0.6298176646232605,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8458834886550903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7992373108863831,
+          "semantic_score": 0.6235767602920532,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.6153354048728943,
+          "semantic_score": 0.5804142951965332,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Necrotizing fasciitis occurs when such bacteria infect the superficial fascia, a layer of connective tissue below the skin.owever, several types of bacteria, such as staphylococcus and others, have also been associated with the disease.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.6877542734146118
+        },
+        {
+          "tag": "CONDITION",
+          "text": "superficial fascia",
+          "start": 59,
+          "end": 77,
+          "confidence": 0.8430912494659424
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9094415307044983
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.7712827920913696
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "superficial fascia",
+          "start": 59,
+          "end": 77,
+          "confidence": 0.7827979922294617
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "connective tissue",
+          "start": 90,
+          "end": 107,
+          "confidence": 0.5112003087997437
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 118,
+          "end": 122,
+          "confidence": 0.6088007092475891
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "owever",
+          "start": 123,
+          "end": 129,
+          "confidence": 0.5671080350875854
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "owever",
+          "start": 123,
+          "end": 129,
+          "confidence": 0.5616195797920227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "staphylococcus",
+          "start": 166,
+          "end": 180,
+          "confidence": 0.834229052066803
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disease",
+          "start": 228,
+          "end": 235,
+          "confidence": 0.5571816563606262
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9969275593757629,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968620538711548,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9946548938751221,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.994641900062561,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9817088842391968,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.976049542427063,
+          "semantic_score": 0.8503572344779968,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9730945229530334,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9270970821380615,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8764182925224304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.8553069233894348,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8438304662704468,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8095088005065918,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.7735915184020996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7638542056083679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.6471794247627258,
+          "semantic_score": 0.39128392934799194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6252228617668152,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6113329529762268,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.588191568851471,
+          "semantic_score": 0.5400806665420532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Necrotizing fasciitis occurs when such bacteria infect the superficial fascia, a layer of connective tissue below the skin.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.8077037930488586
+        },
+        {
+          "tag": "CONDITION",
+          "text": "superficial fascia",
+          "start": 59,
+          "end": 77,
+          "confidence": 0.676910400390625
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9608122706413269
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.830681562423706
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "superficial fascia",
+          "start": 59,
+          "end": 77,
+          "confidence": 0.945166289806366
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "connective tissue",
+          "start": 90,
+          "end": 107,
+          "confidence": 0.6809755563735962
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 118,
+          "end": 122,
+          "confidence": 0.8721960186958313
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971306920051575,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9968522191047668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9953848719596863,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9951322674751282,
+          "semantic_score": 0.3882324695587158,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9169936180114746,
+          "semantic_score": 0.31285470724105835,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9036732316017151,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8458834886550903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7926065325737,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6012175679206848,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Necrotizing fasciitis is caused by several kinds of bacteria.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9924967288970947
+        },
+        {
+          "tag": "CAUSE",
+          "text": "several kinds of bacteria",
+          "start": 35,
+          "end": 60,
+          "confidence": 0.9783027768135071
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9699339866638184
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.8166480660438538
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971543550491333,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9951909780502319,
+          "semantic_score": 0.8448044061660767,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9950043559074402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9945000410079956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9303666353225708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8808803558349609,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8095088005065918,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Some of these bacteria also cause infections such as strep throat and impetigo.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "bacteria",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.9605176448822021
+        },
+        {
+          "tag": "CAUSE",
+          "text": "strep throat",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.7510831952095032
+        },
+        {
+          "tag": "RESULT",
+          "text": "strep throat",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.5100259184837341
+        },
+        {
+          "tag": "CAUSE",
+          "text": "impetigo",
+          "start": 70,
+          "end": 78,
+          "confidence": 0.7690327167510986
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.8784604668617249
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "strep throat",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.947634756565094
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "impetigo",
+          "start": 70,
+          "end": 78,
+          "confidence": 0.9410338401794434
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9964593052864075,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9952499866485596,
+          "semantic_score": 0.6633298993110657,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9938980937004089,
+          "semantic_score": 0.5453376770019531,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9919306635856628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9659953713417053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9270970821380615,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Usually the infections caused by these bacteria are mild.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "infections",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.8789529204368591
+        },
+        {
+          "tag": "CAUSE",
+          "text": "bacteria",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.9683976173400879
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "infections",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.5305871367454529
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.92831951379776
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.997413694858551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9953848719596863,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9952499866485596,
+          "semantic_score": 0.6633298993110657,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9950043559074402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9125102162361145,
+          "semantic_score": 0.6298176646232605,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.851506769657135,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "But in rare cases they can cause a more dangerous infection.ecrotizing fasciitis is an infection caused by bacteria.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "rare",
+          "start": 7,
+          "end": 11,
+          "confidence": 0.6920654773712158
+        },
+        {
+          "tag": "RESULT",
+          "text": "dangerous infection",
+          "start": 40,
+          "end": 59,
+          "confidence": 0.8629130125045776
+        },
+        {
+          "tag": "CONDITION",
+          "text": "infection",
+          "start": 87,
+          "end": 96,
+          "confidence": 0.6496601104736328
+        },
+        {
+          "tag": "CAUSE",
+          "text": "bacteria",
+          "start": 107,
+          "end": 115,
+          "confidence": 0.9376451969146729
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ecrotizing fasciitis",
+          "start": 60,
+          "end": 80,
+          "confidence": 0.9275092482566833
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bacteria",
+          "start": 107,
+          "end": 115,
+          "confidence": 0.8853334784507751
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9975827932357788,
+          "semantic_score": 0.3834400773048401,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9974494576454163,
+          "semantic_score": 0.37909066677093506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.997413694858551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971543550491333,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9866399168968201,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9644528031349182,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.7735915184020996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "It can destroy skin, fat, and the tissue covering the muscles within a very short time.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.7379184365272522
+        },
+        {
+          "tag": "RESULT",
+          "text": "destroy",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.6667134165763855
+        },
+        {
+          "tag": "NEGATION",
+          "text": "skin",
+          "start": 15,
+          "end": 19,
+          "confidence": 0.5951542854309082
+        },
+        {
+          "tag": "NEGATION",
+          "text": "fat",
+          "start": 21,
+          "end": 24,
+          "confidence": 0.6667699813842773
+        },
+        {
+          "tag": "NEGATION",
+          "text": "tissue",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.5465564131736755
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "very short time",
+          "start": 71,
+          "end": 86,
+          "confidence": 0.9733890295028687
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 15,
+          "end": 19,
+          "confidence": 0.9761704802513123
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fat",
+          "start": 21,
+          "end": 24,
+          "confidence": 0.987911581993103
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tissue",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.9625705480575562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscles",
+          "start": 54,
+          "end": 61,
+          "confidence": 0.9539667367935181
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9975827932357788,
+          "semantic_score": 0.3834400773048401,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9952190518379211,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9934576153755188,
+          "semantic_score": 0.31285470724105835,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.992668628692627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9730945229530334,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9169936180114746,
+          "semantic_score": 0.31285470724105835,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "The disease sometimes is called flesh-eating bacteria.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "disease",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.558613121509552
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "flesh-eating bacteria",
+          "start": 32,
+          "end": 53,
+          "confidence": 0.4674379229545593
+        },
+        {
+          "tag": "NEGATION",
+          "text": "flesh-eating bacteria",
+          "start": 32,
+          "end": 53,
+          "confidence": 0.860785961151123
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disease",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.9689991474151611
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flesh-eating bacteria",
+          "start": 32,
+          "end": 53,
+          "confidence": 0.9583544731140137
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9952190518379211,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9949144124984741,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9943681359291077,
+          "semantic_score": 0.5487198829650879,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9942402839660645,
+          "semantic_score": 0.5804142951965332,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.6153354048728943,
+          "semantic_score": 0.5804142951965332,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "When it occurs on the genitals, it is called Fournier gangrene.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "genitals",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.996113657951355
+        },
+        {
+          "tag": "RESULT",
+          "text": "Fournier gangrene",
+          "start": 45,
+          "end": 62,
+          "confidence": 0.9911752939224243
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genitals",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.9735118746757507
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Fournier gangrene",
+          "start": 45,
+          "end": 62,
+          "confidence": 0.9243072867393494
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9958317875862122,
+          "semantic_score": 0.4044075310230255,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9951322674751282,
+          "semantic_score": 0.3882324695587158,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9949144124984741,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9946000576019287,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6471794247627258,
+          "semantic_score": 0.39128392934799194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Necrotizing fasciitis is very rare but serious.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9382640719413757
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "very rare",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.9494060277938843
+        },
+        {
+          "tag": "RESULT",
+          "text": "serious",
+          "start": 39,
+          "end": 46,
+          "confidence": 0.9612206220626831
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Necrotizing fasciitis",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.962853729724884
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9953864216804504,
+          "semantic_score": 0.6955773830413818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9946000576019287,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.993608832359314,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9934514760971069,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8553069233894348,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.522951000006287,
+      "neighbor_search": 12.274270299996715,
+      "relation_candidate_build": 0.0007582000107504427,
+      "relation_inference": 19.254279900007532
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 20,
+    "relation_candidate_count": 191,
+    "visible_relation_count": 80,
+    "internal_relation_count": 82
+  }
+}

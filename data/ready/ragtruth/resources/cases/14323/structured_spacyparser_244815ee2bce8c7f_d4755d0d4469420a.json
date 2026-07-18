@@ -1,0 +1,1473 @@
+{
+  "case_id": "14323",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "d4755d0d4469420a",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Dump a chimney of lit coals into the grill.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9642643332481384
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chimney",
+          "start": 9,
+          "end": 16,
+          "confidence": 0.9775822758674622
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coals",
+          "start": 24,
+          "end": 29,
+          "confidence": 0.9173431992530823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grill",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.9728761315345764
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9975489974021912,
+          "semantic_score": 0.5671709775924683,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973410964012146,
+          "semantic_score": 0.5429101586341858,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969755411148071,
+          "semantic_score": 0.7182245254516602,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969471096992493,
+          "semantic_score": 0.5586214065551758,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "2 With a grill hoe or garden hoe, spread the coals into a double layer at the far side and a single layer in the center.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8820105195045471
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "grill hoe",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.7794674038887024
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "garden hoe",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.6261938810348511
+        },
+        {
+          "tag": "CAUSE",
+          "text": "coals",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.48256638646125793
+        },
+        {
+          "tag": "NEGATION",
+          "text": "double layer",
+          "start": 58,
+          "end": 70,
+          "confidence": 0.5229523777961731
+        },
+        {
+          "tag": "RESULT",
+          "text": "double layer",
+          "start": 58,
+          "end": 70,
+          "confidence": 0.5173782706260681
+        },
+        {
+          "tag": "NEGATION",
+          "text": "single layer",
+          "start": 93,
+          "end": 105,
+          "confidence": 0.5729541778564453
+        },
+        {
+          "tag": "RESULT",
+          "text": "single layer",
+          "start": 93,
+          "end": 105,
+          "confidence": 0.6512373685836792
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grill hoe",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.9881976246833801
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "garden hoe",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.9947829842567444
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coals",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.8766058683395386
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974036812782288,
+          "semantic_score": 0.554931640625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971611499786377,
+          "semantic_score": 0.5356600284576416,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970876574516296,
+          "semantic_score": 0.538733184337616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970876574516296,
+          "semantic_score": 0.538733184337616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9231793880462646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "3 Leave the section closest to you coal-free.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9224603176116943
+        },
+        {
+          "tag": "CONDITION",
+          "text": "closest to you",
+          "start": 20,
+          "end": 34,
+          "confidence": 0.6862536668777466
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "coal-free",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.8203021287918091
+        },
+        {
+          "tag": "NEGATION",
+          "text": "coal-free",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.7550477981567383
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9973410964012146,
+          "semantic_score": 0.5429101586341858,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997235119342804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971611499786377,
+          "semantic_score": 0.5356600284576416,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966452717781067,
+          "semantic_score": 0.9325709939002991,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "4 Replace the grill grate.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9919630289077759
+        },
+        {
+          "tag": "RESULT",
+          "text": "Replace",
+          "start": 2,
+          "end": 9,
+          "confidence": 0.6242315173149109
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.997235119342804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969471096992493,
+          "semantic_score": 0.5586214065551758,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967496395111084,
+          "semantic_score": 0.6843007802963257,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9966006875038147,
+          "semantic_score": 0.950725793838501,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.981148898601532,
+          "semantic_score": 0.6843007802963257,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "5",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.82823646068573
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959089756011963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9949259757995605,
+          "semantic_score": 0.2989702820777893,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9838692545890808,
+          "semantic_score": 0.7565672397613525,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9817403554916382,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "If using a gas grill, set it up for three-zone grilling.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "three-zone grilling",
+          "start": 36,
+          "end": 55,
+          "confidence": 0.8774122595787048
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three-zone",
+          "start": 36,
+          "end": 46,
+          "confidence": 0.5546804666519165
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970876574516296,
+          "semantic_score": 0.538733184337616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969494938850403,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9965834021568298,
+          "semantic_score": 0.519559919834137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959089756011963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "1 Leave the section closest to you coal-free.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8634985089302063
+        },
+        {
+          "tag": "CONDITION",
+          "text": "closest to you",
+          "start": 20,
+          "end": 34,
+          "confidence": 0.7065540552139282
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "coal-free",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.8307778835296631
+        },
+        {
+          "tag": "NEGATION",
+          "text": "coal-free",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.7957636713981628
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9975489974021912,
+          "semantic_score": 0.5671709775924683,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9974036812782288,
+          "semantic_score": 0.554931640625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972309470176697,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969494938850403,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "2 Replace the grill grate.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8192594647407532
+        },
+        {
+          "tag": "NEGATION",
+          "text": "grill grate",
+          "start": 14,
+          "end": 25,
+          "confidence": 0.5632331967353821
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972309470176697,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971484541893005,
+          "semantic_score": 0.22014008462429047,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967846870422363,
+          "semantic_score": 0.546904981136322,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9966492056846619,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9825134873390198,
+          "semantic_score": 0.707643985748291,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9815704226493835,
+          "semantic_score": 0.22014008462429047,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9231793880462646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "3",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9960164427757263,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.995394766330719,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9952660799026489,
+          "semantic_score": 0.31101885437965393,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9838692545890808,
+          "semantic_score": 0.7565672397613525,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "If using a gas grill, set it up for three-zone grilling.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "three-zone grilling",
+          "start": 36,
+          "end": 55,
+          "confidence": 0.8774125576019287
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three-zone",
+          "start": 36,
+          "end": 46,
+          "confidence": 0.5546789765357971
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970876574516296,
+          "semantic_score": 0.538733184337616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9965834021568298,
+          "semantic_score": 0.519559919834137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9960164427757263,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9958217144012451,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9846886396408081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "4 Keep it hot, keep it clean, keep it lubricated: When the grill grate is hot, clean it with a grill brush, then lubricate it with a grill oiler or a folded paper towel dipped in vegetable oil.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9119828343391418
+        },
+        {
+          "tag": "CONDITION",
+          "text": "clean",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.7382094860076904
+        },
+        {
+          "tag": "RESULT",
+          "text": "lubricated",
+          "start": 38,
+          "end": 48,
+          "confidence": 0.4701964855194092
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "grill grate",
+          "start": 59,
+          "end": 70,
+          "confidence": 0.5236905217170715
+        },
+        {
+          "tag": "CONDITION",
+          "text": "hot",
+          "start": 74,
+          "end": 77,
+          "confidence": 0.7538442611694336
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "hot",
+          "start": 74,
+          "end": 77,
+          "confidence": 0.4599287807941437
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grill grate",
+          "start": 59,
+          "end": 70,
+          "confidence": 0.9661288857460022
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grill brush",
+          "start": 95,
+          "end": 106,
+          "confidence": 0.9635461568832397
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grill oiler",
+          "start": 133,
+          "end": 144,
+          "confidence": 0.9677300453186035
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "folded paper towel",
+          "start": 150,
+          "end": 168,
+          "confidence": 0.6403062343597412
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vegetable oil",
+          "start": 179,
+          "end": 192,
+          "confidence": 0.9166437983512878
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967496395111084,
+          "semantic_score": 0.6843007802963257,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9965304732322693,
+          "semantic_score": 0.707643985748291,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9958217144012451,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B04",
+          "confidence": 0.9955335855484009,
+          "semantic_score": 0.6843007802963257,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9846886396408081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9825134873390198,
+          "semantic_score": 0.707643985748291,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.981148898601532,
+          "semantic_score": 0.6843007802963257,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9428676962852478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 44
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "# 4.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9957916736602783,
+          "semantic_score": 0.32533976435661316,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9941626191139221,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9930691719055176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9785172343254089,
+          "semantic_score": 0.49946266412734985,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9428676962852478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The Porterhouse is a man\u2019s steak if there ever was one.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "man\u2019s steak",
+          "start": 21,
+          "end": 32,
+          "confidence": 0.632695198059082
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.9945412278175354
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "man\u2019s steak",
+          "start": 21,
+          "end": 32,
+          "confidence": 0.45181018114089966
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972622394561768,
+          "semantic_score": 0.42089253664016724,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9968959093093872,
+          "semantic_score": 0.4457572400569916,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955470561981201,
+          "semantic_score": 0.2652101218700409,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9941626191139221,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9701078534126282,
+          "semantic_score": 0.42089253664016724,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "It\u2019s basically two steaks in one the NY Strip on one side of the bone and the filet on the other.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 15,
+          "end": 18,
+          "confidence": 0.5735473036766052
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "NY Strip",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.8245397806167603
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "filet",
+          "start": 78,
+          "end": 83,
+          "confidence": 0.5344756245613098
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9978645443916321,
+          "semantic_score": 0.6460170149803162,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972622394561768,
+          "semantic_score": 0.42089253664016724,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9971484541893005,
+          "semantic_score": 0.22014008462429047,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B15",
+          "confidence": 0.9770464301109314,
+          "semantic_score": 0.6460170149803162,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9868898391723633,
+          "semantic_score": 0.6460170149803162,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9815704226493835,
+          "semantic_score": 0.22014008462429047,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9701078534126282,
+          "semantic_score": 0.42089253664016724,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "The bone gives both cuts tremendous flavor and when cooked just right, you won\u2019t find a better steak.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "The bone",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.6575000882148743
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "flavor",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.7055810689926147
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cooked just right",
+          "start": 52,
+          "end": 69,
+          "confidence": 0.8900238275527954
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "The bone",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8723494410514832
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cuts",
+          "start": 20,
+          "end": 24,
+          "confidence": 0.6970502734184265
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flavor",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.5726882815361023
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "steak",
+          "start": 95,
+          "end": 100,
+          "confidence": 0.9518811702728271
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9978645443916321,
+          "semantic_score": 0.6460170149803162,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9968959093093872,
+          "semantic_score": 0.4457572400569916,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.996029257774353,
+          "semantic_score": 0.24606382846832275,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B13",
+          "confidence": 0.9926544427871704,
+          "semantic_score": 0.4457572400569916,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9868898391723633,
+          "semantic_score": 0.6460170149803162,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.834386400005314,
+      "neighbor_search": 11.516048800011049,
+      "relation_candidate_build": 0.00031400000443682075,
+      "relation_inference": 12.33616069999698
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 15,
+    "relation_candidate_count": 66,
+    "visible_relation_count": 60,
+    "internal_relation_count": 16
+  }
+}

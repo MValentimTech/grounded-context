@@ -1,0 +1,917 @@
+{
+  "case_id": "15497",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "65e08ab260543dde",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "\u2022 Refined coconut oil is made from the dried coconut fruit while unrefined coconut oil, also called pure or virgin coconut oil is made from the flesh of the fresh coconuts.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "dried coconut fruit",
+          "start": 39,
+          "end": 58,
+          "confidence": 0.6853349208831787
+        },
+        {
+          "tag": "NEGATION",
+          "text": "pure",
+          "start": 100,
+          "end": 104,
+          "confidence": 0.49792829155921936
+        },
+        {
+          "tag": "NEGATION",
+          "text": "virgin coconut oil",
+          "start": 108,
+          "end": 126,
+          "confidence": 0.4781118333339691
+        },
+        {
+          "tag": "CAUSE",
+          "text": "flesh of the fresh coconuts",
+          "start": 144,
+          "end": 171,
+          "confidence": 0.5212121605873108
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Refined coconut oil",
+          "start": 2,
+          "end": 21,
+          "confidence": 0.8422827124595642
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dried coconut fruit",
+          "start": 39,
+          "end": 58,
+          "confidence": 0.7538420557975769
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "unrefined coconut oil",
+          "start": 65,
+          "end": 86,
+          "confidence": 0.8521413207054138
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "virgin coconut oil",
+          "start": 108,
+          "end": 126,
+          "confidence": 0.7432029247283936
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fresh coconuts",
+          "start": 157,
+          "end": 171,
+          "confidence": 0.7240564227104187
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9982004165649414,
+          "semantic_score": 0.7535203099250793,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9979467988014221,
+          "semantic_score": 0.7589750289916992,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9978106617927551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9975332021713257,
+          "semantic_score": 0.7333524823188782,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9843558669090271,
+          "semantic_score": 0.7535203099250793,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8406580686569214,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "\u2022",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9975269436836243,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9965245127677917,
+          "semantic_score": 0.06773519515991211,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9962504506111145,
+          "semantic_score": 0.02226877026259899,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9957795143127441,
+          "semantic_score": 0.009290054440498352,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8406580686569214,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Unrefined coconut oil has a distinct aroma and flavor that is lost during refining.",
+      "tags": [
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "aroma",
+          "start": 37,
+          "end": 42,
+          "confidence": 0.8025381565093994
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "flavor",
+          "start": 47,
+          "end": 53,
+          "confidence": 0.8237260580062866
+        },
+        {
+          "tag": "CONDITION",
+          "text": "refining",
+          "start": 74,
+          "end": 82,
+          "confidence": 0.7369236350059509
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coconut oil",
+          "start": 10,
+          "end": 21,
+          "confidence": 0.9703032374382019
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "aroma",
+          "start": 37,
+          "end": 42,
+          "confidence": 0.5548837780952454
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flavor",
+          "start": 47,
+          "end": 53,
+          "confidence": 0.7073563933372498
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9979467988014221,
+          "semantic_score": 0.7589750289916992,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9979423880577087,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9978972673416138,
+          "semantic_score": 0.8502646684646606,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972587823867798,
+          "semantic_score": 0.8696262836456299,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "However, refined coconut oil has a smoking point of 450 degrees F, whereas the smoking point of unrefined coconut oil is 350 degrees F.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "450 degrees F",
+          "start": 52,
+          "end": 65,
+          "confidence": 0.8933809995651245
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "450 degrees F",
+          "start": 52,
+          "end": 65,
+          "confidence": 0.6651910543441772
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "smoking point",
+          "start": 79,
+          "end": 92,
+          "confidence": 0.523756742477417
+        },
+        {
+          "tag": "RESULT",
+          "text": "smoking point",
+          "start": 79,
+          "end": 92,
+          "confidence": 0.5619015693664551
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "350 degrees F",
+          "start": 121,
+          "end": 134,
+          "confidence": 0.917008638381958
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "350 degrees F",
+          "start": 121,
+          "end": 134,
+          "confidence": 0.5659744739532471
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "refined coconut oil",
+          "start": 9,
+          "end": 28,
+          "confidence": 0.9520803689956665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "smoking point",
+          "start": 79,
+          "end": 92,
+          "confidence": 0.9112899303436279
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "unrefined coconut oil",
+          "start": 96,
+          "end": 117,
+          "confidence": 0.9581376314163208
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "350 degrees F",
+          "start": 121,
+          "end": 134,
+          "confidence": 0.6198699474334717
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9981988072395325,
+          "semantic_score": 0.6999912858009338,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.998008668422699,
+          "semantic_score": 0.7724933624267578,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9979423880577087,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9978106617927551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9825347065925598,
+          "semantic_score": 0.7724933624267578,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Because of its greater heat tolerance, refined coconut oil can be a better option for high-temperature cooking methods such as frying.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "heat tolerance",
+          "start": 23,
+          "end": 37,
+          "confidence": 0.8050479888916016
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "high-temperature",
+          "start": 86,
+          "end": 102,
+          "confidence": 0.9935270547866821
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.998008668422699,
+          "semantic_score": 0.7724933624267578,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9978216886520386,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9977935552597046,
+          "semantic_score": 0.7398847341537476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9975332021713257,
+          "semantic_score": 0.7333524823188782,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9887547492980957,
+          "semantic_score": 0.7398847341537476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9825347065925598,
+          "semantic_score": 0.7724933624267578,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7036569714546204,
+          "semantic_score": 0.7398847341537476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "One of the distinguishing differences between refined and unrefined coconut oil is the taste.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "taste",
+          "start": 87,
+          "end": 92,
+          "confidence": 0.9446722269058228
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "taste",
+          "start": 87,
+          "end": 92,
+          "confidence": 0.6194576025009155
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coconut oil",
+          "start": 68,
+          "end": 79,
+          "confidence": 0.855501651763916
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "taste",
+          "start": 87,
+          "end": 92,
+          "confidence": 0.7784611582756042
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9978972673416138,
+          "semantic_score": 0.8502646684646606,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9978216886520386,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9978025555610657,
+          "semantic_score": 0.8471748232841492,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9976467490196228,
+          "semantic_score": 0.8589141368865967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Because refined coconut oil is deodorized, it loses its signature coconut flavor and has no discernible taste or smell.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "refined coconut oil",
+          "start": 8,
+          "end": 27,
+          "confidence": 0.8135803937911987
+        },
+        {
+          "tag": "NEGATION",
+          "text": "deodorized",
+          "start": 31,
+          "end": 41,
+          "confidence": 0.8732509016990662
+        },
+        {
+          "tag": "RESULT",
+          "text": "no discernible taste or smell",
+          "start": 89,
+          "end": 118,
+          "confidence": 0.763738214969635
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "refined coconut oil",
+          "start": 8,
+          "end": 27,
+          "confidence": 0.9172994494438171
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coconut flavor",
+          "start": 66,
+          "end": 80,
+          "confidence": 0.9433576464653015
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "taste",
+          "start": 104,
+          "end": 109,
+          "confidence": 0.5798227787017822
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "smell",
+          "start": 113,
+          "end": 118,
+          "confidence": 0.5427560210227966
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9982004165649414,
+          "semantic_score": 0.7535203099250793,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9981988072395325,
+          "semantic_score": 0.6999912858009338,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9978025555610657,
+          "semantic_score": 0.8471748232841492,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977935552597046,
+          "semantic_score": 0.7398847341537476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9887547492980957,
+          "semantic_score": 0.7398847341537476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9843558669090271,
+          "semantic_score": 0.7535203099250793,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7036569714546204,
+          "semantic_score": 0.7398847341537476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "However, unrefined oil carries a mild coconut flavor and aroma.",
+      "tags": [
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "coconut flavor",
+          "start": 38,
+          "end": 52,
+          "confidence": 0.589378833770752
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "aroma",
+          "start": 57,
+          "end": 62,
+          "confidence": 0.5072745084762573
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coconut",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.842581033706665
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997766375541687,
+          "semantic_score": 0.7705554962158203,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9976467490196228,
+          "semantic_score": 0.8589141368865967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972587823867798,
+          "semantic_score": 0.8696262836456299,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9965245127677917,
+          "semantic_score": 0.06773519515991211,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.706297700002324,
+      "neighbor_search": 11.42357020000054,
+      "relation_candidate_build": 0.00021520000882446766,
+      "relation_inference": 11.080765799997607
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 8,
+    "relation_candidate_count": 35,
+    "visible_relation_count": 32,
+    "internal_relation_count": 10
+  }
+}

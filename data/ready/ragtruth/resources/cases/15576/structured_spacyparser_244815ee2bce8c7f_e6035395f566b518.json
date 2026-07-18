@@ -1,0 +1,1197 @@
+{
+  "case_id": "15576",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "e6035395f566b518",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Oracle\u2019s founder Larry Ellison has stepped down as CEO and has been replaced in the position by former HP CEO Mark Hurd and Safra Catz.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Oracle",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.6243559122085571
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "HP",
+          "start": 103,
+          "end": 105,
+          "confidence": 0.4913427233695984
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oracle",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.8542037606239319
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Larry Ellison",
+          "start": 17,
+          "end": 30,
+          "confidence": 0.9876589179039001
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "HP",
+          "start": 103,
+          "end": 105,
+          "confidence": 0.9115755558013916
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mark Hurd",
+          "start": 110,
+          "end": 119,
+          "confidence": 0.983782947063446
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safra Catz",
+          "start": 124,
+          "end": 134,
+          "confidence": 0.9822176098823547
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9927284717559814,
+          "semantic_score": 0.7147858738899231,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9919943809509277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9916453957557678,
+          "semantic_score": 0.7147858738899231,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9893934726715088,
+          "semantic_score": 0.7070568203926086,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9877262711524963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9593510627746582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9583579897880554,
+          "semantic_score": 0.7147858738899231,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Ellison\u2019s new titles are Executive Chairman and Chief Technology Officer.Newslook.arry Ellison, center, smiles with now Oracle co-CEO Safra Catz, left, during the Oracle Open World conference on Oct. 25, 2006, in San Francisco.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Oct. 25, 2006",
+          "start": 195,
+          "end": 208,
+          "confidence": 0.9692371487617493
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ellison",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9575940370559692
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Executive Chairman",
+          "start": 25,
+          "end": 43,
+          "confidence": 0.7949029803276062
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chief Technology Officer",
+          "start": 48,
+          "end": 72,
+          "confidence": 0.7663813829421997
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safra Catz",
+          "start": 134,
+          "end": 144,
+          "confidence": 0.872176468372345
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oracle",
+          "start": 163,
+          "end": 169,
+          "confidence": 0.8465464115142822
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "San Francisco",
+          "start": 213,
+          "end": 226,
+          "confidence": 0.4564022719860077
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9953662157058716,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B03",
+          "confidence": 0.9943011999130249,
+          "semantic_score": 0.6753650307655334,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9925014972686768,
+          "semantic_score": 0.6753650307655334,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9919989705085754,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9877262711524963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9838533401489258,
+          "semantic_score": 0.6753650307655334,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9733651876449585,
+          "semantic_score": 0.6334575414657593,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9593510627746582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9456465244293213,
+          "semantic_score": 0.657361626625061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.914158284664154,
+          "semantic_score": 0.6334575414657593,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6149107813835144,
+          "semantic_score": 0.657361626625061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 49
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "SAN FRANCISCO \u2014 Larry Ellison announced Thursday he has agreed to step down as CEO of Oracle, the software powerhouse he co-founded.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Thursday",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.9611920118331909
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Thursday",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.7587727904319763
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SAN FRANCISCO",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.4710575044155121
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Larry Ellison",
+          "start": 16,
+          "end": 29,
+          "confidence": 0.9743330478668213
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oracle",
+          "start": 86,
+          "end": 92,
+          "confidence": 0.9626485705375671
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9935738444328308,
+          "semantic_score": 0.6753650307655334,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9928559064865112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9925014972686768,
+          "semantic_score": 0.6753650307655334,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9921116828918457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9838533401489258,
+          "semantic_score": 0.6753650307655334,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Mark Hurd and Safra Catz, co-presidents of Oracle, will take the role as CEO.arry Ellison, center, smiles with now Oracle co-CEO Safra Catz, left, during the Oracle Open World conference on Oct. 25, 2006, in San Francisco.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Oct. 25, 2006",
+          "start": 190,
+          "end": 203,
+          "confidence": 0.9665851593017578
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mark Hurd",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9973573088645935
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safra Catz",
+          "start": 14,
+          "end": 24,
+          "confidence": 0.9971755743026733
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arry Ellison",
+          "start": 77,
+          "end": 89,
+          "confidence": 0.9280149936676025
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oracle",
+          "start": 158,
+          "end": 164,
+          "confidence": 0.9878004789352417
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "San Francisco",
+          "start": 208,
+          "end": 221,
+          "confidence": 0.5415554046630859
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9955463409423828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B03",
+          "confidence": 0.9930771589279175,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9928559064865112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9902893304824829,
+          "semantic_score": 0.7147858738899231,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9779722690582275,
+          "semantic_score": 0.5316450595855713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9583579897880554,
+          "semantic_score": 0.7147858738899231,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9353818297386169,
+          "semantic_score": 0.395280659198761,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 53
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "On Thursday, Oracle's Larry Ellison unexpectedly announced that he was stepping down from his CEO post and naming not one, but two CEOs to replace him.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Thursday",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.5041863918304443
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Thursday",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.7307121753692627
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 127,
+          "end": 130,
+          "confidence": 0.9567604660987854
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oracle",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.738741934299469
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Larry Ellison",
+          "start": 22,
+          "end": 35,
+          "confidence": 0.9587697982788086
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "CEO",
+          "start": 94,
+          "end": 97,
+          "confidence": 0.8092177510261536
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9940019249916077,
+          "semantic_score": 0.6334575414657593,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9931679964065552,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9927371144294739,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9917933344841003,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9733651876449585,
+          "semantic_score": 0.6334575414657593,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9661052823066711,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9633283019065857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.914158284664154,
+          "semantic_score": 0.6334575414657593,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8675356507301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Co-president and CFO Safra Catz and co-president Mark Hurd will share the role of CEO.Oracle isn't the first major company to tap more than one CEO at the same time.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safra Catz",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.9956496357917786
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mark Hurd",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.9969562292098999
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "CEO",
+          "start": 82,
+          "end": 85,
+          "confidence": 0.8998884558677673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oracle",
+          "start": 86,
+          "end": 92,
+          "confidence": 0.8359959125518799
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.98504638671875,
+          "semantic_score": 0.657361626625061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9816743731498718,
+          "semantic_score": 0.6033738851547241,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9772716760635376,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9667667746543884,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9456465244293213,
+          "semantic_score": 0.657361626625061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6149107813835144,
+          "semantic_score": 0.657361626625061,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Chipotle, Whole Foods, and Deutsche Bank are also run by two CEOs.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 57,
+          "end": 60,
+          "confidence": 0.8675994277000427
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chipotle",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9970545768737793
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Whole Foods",
+          "start": 10,
+          "end": 21,
+          "confidence": 0.9982233643531799
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Deutsche Bank",
+          "start": 27,
+          "end": 40,
+          "confidence": 0.9977806210517883
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "CEOs",
+          "start": 61,
+          "end": 65,
+          "confidence": 0.6874611973762512
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9928944706916809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.980313241481781,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.963419497013092,
+          "semantic_score": 0.5650020837783813,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9532784223556519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9633283019065857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9353818297386169,
+          "semantic_score": 0.395280659198761,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8675356507301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.585834801197052,
+          "semantic_score": 0.5650020837783813,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Samsung even has three of them.erman companies Deutsche Bank and SAP both have two CEOs (though SAP co-CEO Jim Hagemann Snabe will step down to the supervisory board in May).",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Samsung",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.4766140878200531
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.9824328422546387
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 79,
+          "end": 82,
+          "confidence": 0.9591599702835083
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "May",
+          "start": 169,
+          "end": 172,
+          "confidence": 0.5944060683250427
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "May",
+          "start": 169,
+          "end": 172,
+          "confidence": 0.9598395824432373
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Samsung",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9662341475486755
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "erman companies",
+          "start": 31,
+          "end": 46,
+          "confidence": 0.6323493719100952
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Deutsche Bank",
+          "start": 47,
+          "end": 60,
+          "confidence": 0.8760200142860413
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SAP",
+          "start": 96,
+          "end": 99,
+          "confidence": 0.9930309653282166
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jim Hagemann Snabe",
+          "start": 107,
+          "end": 125,
+          "confidence": 0.9675573706626892
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "supervisory board",
+          "start": 148,
+          "end": 165,
+          "confidence": 0.45310381054878235
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9934526681900024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9894736409187317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9894631505012512,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9857111573219299,
+          "semantic_score": 0.5316450595855713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9779722690582275,
+          "semantic_score": 0.5316450595855713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9661052823066711,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.585834801197052,
+          "semantic_score": 0.5650020837783813,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.441265500005102,
+      "neighbor_search": 11.55568150000181,
+      "relation_candidate_build": 0.00032300000020768493,
+      "relation_inference": 12.660428199989838
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 8,
+    "relation_candidate_count": 42,
+    "visible_relation_count": 32,
+    "internal_relation_count": 28
+  }
+}

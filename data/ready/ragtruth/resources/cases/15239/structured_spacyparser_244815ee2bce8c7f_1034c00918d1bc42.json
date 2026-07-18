@@ -1,0 +1,1558 @@
+{
+  "case_id": "15239",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "1034c00918d1bc42",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Mood swings.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9966277480125427,
+          "semantic_score": 0.3809123635292053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.995031476020813,
+          "semantic_score": 0.29492032527923584,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948373436927795,
+          "semantic_score": 0.33030781149864197,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9946622252464294,
+          "semantic_score": 0.3500029146671295,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.995031476020813,
+          "semantic_score": 0.29492032527923584,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948491454124451,
+          "semantic_score": 0.2868533134460449,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9790951013565063,
+          "semantic_score": 0.6696946620941162,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.7518941760063171,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The flood of hormones in your body in early pregnancy can make you unusually emotional and weepy.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "flood of hormones",
+          "start": 4,
+          "end": 21,
+          "confidence": 0.8824633359909058
+        },
+        {
+          "tag": "CONDITION",
+          "text": "early pregnancy",
+          "start": 38,
+          "end": 53,
+          "confidence": 0.973985493183136
+        },
+        {
+          "tag": "RESULT",
+          "text": "emotional",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.882538914680481
+        },
+        {
+          "tag": "RESULT",
+          "text": "weepy",
+          "start": 91,
+          "end": 96,
+          "confidence": 0.8916017413139343
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hormones",
+          "start": 13,
+          "end": 21,
+          "confidence": 0.8737328052520752
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 30,
+          "end": 34,
+          "confidence": 0.8062088489532471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pregnancy",
+          "start": 44,
+          "end": 53,
+          "confidence": 0.7659216523170471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "emotional",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.76011723279953
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "weepy",
+          "start": 91,
+          "end": 96,
+          "confidence": 0.7987533211708069
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9946622252464294,
+          "semantic_score": 0.3500029146671295,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9930453896522522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9925837516784668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9908157587051392,
+          "semantic_score": 0.35300832986831665,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9807571172714233,
+          "semantic_score": 0.5204964280128479,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9057410955429077,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6781080961227417,
+          "semantic_score": 0.35300832986831665,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "3 Mood swings also are common.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9932214021682739
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "Mood swings",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.4654303789138794
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "common",
+          "start": 23,
+          "end": 29,
+          "confidence": 0.8086716532707214
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mood swings",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.9965343475341797
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9943821430206299,
+          "semantic_score": 0.3361988365650177,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9743368029594421,
+          "semantic_score": 0.8331573009490967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9613355398178101,
+          "semantic_score": 0.3440144658088684,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "4 Dizziness.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.984162449836731
+        },
+        {
+          "tag": "RESULT",
+          "text": "Dizziness",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.9379196763038635
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9966277480125427,
+          "semantic_score": 0.3809123635292053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9961244463920593,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9961053729057312,
+          "semantic_score": 0.5783758163452148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9959943294525146,
+          "semantic_score": 0.25282758474349976,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "5 Pregnancy causes your blood vessels to dilate and your blood pressure to drop.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9872822761535645
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Pregnancy",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.9715244174003601
+        },
+        {
+          "tag": "RESULT",
+          "text": "blood vessels to dilate",
+          "start": 24,
+          "end": 47,
+          "confidence": 0.9129730463027954
+        },
+        {
+          "tag": "RESULT",
+          "text": "blood pressure to drop",
+          "start": 57,
+          "end": 79,
+          "confidence": 0.9674997329711914
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Pregnancy",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.9777835011482239
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood vessels",
+          "start": 24,
+          "end": 37,
+          "confidence": 0.9783796072006226
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood pressure",
+          "start": 57,
+          "end": 71,
+          "confidence": 0.9705854654312134
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9961244463920593,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9945214986801147,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9940197467803955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9925837516784668,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9857266545295715,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9712864756584167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6781080961227417,
+          "semantic_score": 0.35300832986831665,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "6",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959943294525146,
+          "semantic_score": 0.25282758474349976,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9947563409805298,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9945195317268372,
+          "semantic_score": 0.2256535142660141,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9917095303535461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "As a result, you might find yourself feeling lightheaded or dizzy.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "lightheaded",
+          "start": 45,
+          "end": 56,
+          "confidence": 0.776584804058075
+        },
+        {
+          "tag": "RESULT",
+          "text": "lightheaded",
+          "start": 45,
+          "end": 56,
+          "confidence": 0.9836657643318176
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dizzy",
+          "start": 60,
+          "end": 65,
+          "confidence": 0.7430940270423889
+        },
+        {
+          "tag": "RESULT",
+          "text": "dizzy",
+          "start": 60,
+          "end": 65,
+          "confidence": 0.9869144558906555
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9961053729057312,
+          "semantic_score": 0.5783758163452148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9948373436927795,
+          "semantic_score": 0.33030781149864197,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9947563409805298,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9926677346229553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The earliest signs of pregnancy are often easily overlooked.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "earliest signs",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.7550800442695618
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pregnancy",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.8712942004203796
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9926677346229553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9903968572616577,
+          "semantic_score": 0.39991384744644165,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.989189624786377,
+          "semantic_score": 0.5318077802658081,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.987204372882843,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Many women know that a missed period may indicate pregnancy, but so can bloating, spotting, and cramping.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "missed period",
+          "start": 23,
+          "end": 36,
+          "confidence": 0.6455805897712708
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "missed period",
+          "start": 23,
+          "end": 36,
+          "confidence": 0.5339829325675964
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pregnancy",
+          "start": 50,
+          "end": 59,
+          "confidence": 0.8366065621376038
+        },
+        {
+          "tag": "RESULT",
+          "text": "pregnancy",
+          "start": 50,
+          "end": 59,
+          "confidence": 0.8130416870117188
+        },
+        {
+          "tag": "CONDITION",
+          "text": "bloating",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.7913883924484253
+        },
+        {
+          "tag": "RESULT",
+          "text": "bloating",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.5964140892028809
+        },
+        {
+          "tag": "CONDITION",
+          "text": "spotting",
+          "start": 82,
+          "end": 90,
+          "confidence": 0.7129755020141602
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cramping",
+          "start": 96,
+          "end": 104,
+          "confidence": 0.770318329334259
+        },
+        {
+          "tag": "RESULT",
+          "text": "cramping",
+          "start": 96,
+          "end": 104,
+          "confidence": 0.6867912411689758
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "women",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.850908100605011
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "missed period",
+          "start": 23,
+          "end": 36,
+          "confidence": 0.9100938439369202
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pregnancy",
+          "start": 50,
+          "end": 59,
+          "confidence": 0.9852555990219116
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bloating",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.9969646334648132
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spotting",
+          "start": 82,
+          "end": 90,
+          "confidence": 0.9988574981689453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cramping",
+          "start": 96,
+          "end": 104,
+          "confidence": 0.9987963438034058
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9969626069068909,
+          "semantic_score": 0.3470918536186218,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945214986801147,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9930453896522522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9929342269897461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9861146211624146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9712864756584167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9515143036842346,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9057410955429077,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7371385097503662,
+          "semantic_score": 0.3470918536186218,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Learn when and why symptoms occur in the first weeks of pregnancy.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "symptoms",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.49362024664878845
+        },
+        {
+          "tag": "RESULT",
+          "text": "symptoms",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.9604315757751465
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "first weeks",
+          "start": 41,
+          "end": 52,
+          "confidence": 0.6149248480796814
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pregnancy",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.7479498982429504
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "symptoms",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.8793089389801025
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pregnancy",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.7901756763458252
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9955087900161743,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B14",
+          "confidence": 0.9782105088233948,
+          "semantic_score": 0.5534349083900452,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B03",
+          "confidence": 0.9699655175209045,
+          "semantic_score": 0.5204964280128479,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9683960676193237,
+          "semantic_score": 0.6426658034324646,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9807571172714233,
+          "semantic_score": 0.5204964280128479,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9709237217903137,
+          "semantic_score": 0.5534349083900452,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.954643726348877,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9515143036842346,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Around half of all pregnant women experience nausea and vomiting, and around 3 in 10 women experience nausea without vomiting.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "half",
+          "start": 7,
+          "end": 11,
+          "confidence": 0.62959885597229
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3 in 10 women",
+          "start": 77,
+          "end": 90,
+          "confidence": 0.6910237073898315
+        },
+        {
+          "tag": "CONDITION",
+          "text": "nausea",
+          "start": 102,
+          "end": 108,
+          "confidence": 0.9442616701126099
+        },
+        {
+          "tag": "CONDITION",
+          "text": "vomiting",
+          "start": 117,
+          "end": 125,
+          "confidence": 0.9033923745155334
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pregnant women",
+          "start": 19,
+          "end": 33,
+          "confidence": 0.9884653091430664
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "women",
+          "start": 85,
+          "end": 90,
+          "confidence": 0.9149758815765381
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9969626069068909,
+          "semantic_score": 0.3470918536186218,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9964019060134888,
+          "semantic_score": 0.45572564005851746,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9960017800331116,
+          "semantic_score": 0.6706693172454834,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9955087900161743,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.954643726348877,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7371385097503662,
+          "semantic_score": 0.3470918536186218,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "For most women who have morning sickness, the symptoms start around six weeks after their last period.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "morning sickness",
+          "start": 24,
+          "end": 40,
+          "confidence": 0.9688567519187927
+        },
+        {
+          "tag": "RESULT",
+          "text": "symptoms",
+          "start": 46,
+          "end": 54,
+          "confidence": 0.49865204095840454
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "six weeks",
+          "start": 68,
+          "end": 77,
+          "confidence": 0.6508519053459167
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "six weeks",
+          "start": 68,
+          "end": 77,
+          "confidence": 0.6553972959518433
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "last period",
+          "start": 90,
+          "end": 101,
+          "confidence": 0.5011169910430908
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "last period",
+          "start": 90,
+          "end": 101,
+          "confidence": 0.5825244188308716
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "women",
+          "start": 9,
+          "end": 14,
+          "confidence": 0.9970552921295166
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "morning sickness",
+          "start": 24,
+          "end": 40,
+          "confidence": 0.6048717498779297
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9964019060134888,
+          "semantic_score": 0.45572564005851746,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9929342269897461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B12",
+          "confidence": 0.972216784954071,
+          "semantic_score": 0.45572564005851746,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B14",
+          "confidence": 0.9573912024497986,
+          "semantic_score": 0.5087677836418152,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Read more about coping with nausea and morning sickness in pregnancy.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "nausea",
+          "start": 28,
+          "end": 34,
+          "confidence": 0.9116593599319458
+        },
+        {
+          "tag": "CONDITION",
+          "text": "morning sickness",
+          "start": 39,
+          "end": 55,
+          "confidence": 0.848183274269104
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pregnancy",
+          "start": 59,
+          "end": 68,
+          "confidence": 0.9338597655296326
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nausea",
+          "start": 28,
+          "end": 34,
+          "confidence": 0.9706779718399048
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "morning sickness",
+          "start": 39,
+          "end": 55,
+          "confidence": 0.9594506025314331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pregnancy",
+          "start": 59,
+          "end": 68,
+          "confidence": 0.963161051273346
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9960017800331116,
+          "semantic_score": 0.6706693172454834,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9881404638290405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9873679280281067,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9871767163276672,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9861146211624146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9857266545295715,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9709237217903137,
+          "semantic_score": 0.5534349083900452,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.732561800003168,
+      "neighbor_search": 11.422528600000078,
+      "relation_candidate_build": 0.0003647999983513728,
+      "relation_inference": 12.209392499993555
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 72,
+    "visible_relation_count": 55,
+    "internal_relation_count": 20
+  }
+}

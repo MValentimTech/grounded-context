@@ -1,0 +1,1650 @@
+{
+  "case_id": "15097",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "b089526a121c7b98",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Prostate-specific antigen, or PSA, is a protein produced by cells of the prostate gland.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Prostate-specific antigen",
+          "start": 0,
+          "end": 25,
+          "confidence": 0.9400963187217712
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 30,
+          "end": 33,
+          "confidence": 0.8448069095611572
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate gland",
+          "start": 73,
+          "end": 87,
+          "confidence": 0.9315781593322754
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.993014931678772,
+          "semantic_score": 0.7459406852722168,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9916993379592896,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9912812113761902,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9852095246315002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The PSA test measures the level of PSA in a man\u2019s blood.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "PSA",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.6819398999214172
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "PSA",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.6858426332473755
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.7390288710594177
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "man",
+          "start": 44,
+          "end": 47,
+          "confidence": 0.9340478181838989
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9939887523651123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9933250546455383,
+          "semantic_score": 0.6377941966056824,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9929714798927307,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9865188002586365,
+          "semantic_score": 0.6477130651473999,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6214566230773926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "For this test, a blood sample is sent to a laboratory for analysis.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "laboratory",
+          "start": 43,
+          "end": 53,
+          "confidence": 0.9614637494087219
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9162455201148987,
+          "semantic_score": 0.5236039161682129,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9162455201148987,
+          "semantic_score": 0.5236039161682129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The results are usually reported as nanograms of PSA per milliliter (ng/mL) of blood.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "nanograms",
+          "start": 36,
+          "end": 45,
+          "confidence": 0.9450723528862
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "ng/mL",
+          "start": 69,
+          "end": 74,
+          "confidence": 0.9486644268035889
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.5528231859207153
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "PSA",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.5326471924781799
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.7347492575645447
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9903427362442017,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9899184107780457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9873017072677612,
+          "semantic_score": 0.6279839277267456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.975578248500824,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The blood level of PSA is often elevated in men with prostate cancer, and the PSA test was originally approved by the FDA in 1986 to monitor the progression of prostate cancer in men who had already been diagnosed with the disease.he PSA test measures the level of PSA in a man\u2019s blood.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1986",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.9364887475967407
+        },
+        {
+          "tag": "CONDITION",
+          "text": "prostate cancer",
+          "start": 160,
+          "end": 175,
+          "confidence": 0.937330961227417
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.5043776631355286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "men",
+          "start": 44,
+          "end": 47,
+          "confidence": 0.9531221389770508
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate cancer",
+          "start": 53,
+          "end": 68,
+          "confidence": 0.9837144017219543
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "FDA",
+          "start": 118,
+          "end": 121,
+          "confidence": 0.7884819507598877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disease",
+          "start": 223,
+          "end": 230,
+          "confidence": 0.5518024563789368
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 234,
+          "end": 237,
+          "confidence": 0.9916028380393982
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "man",
+          "start": 274,
+          "end": 277,
+          "confidence": 0.6480228304862976
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9951521158218384,
+          "semantic_score": 0.8105474710464478,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9922077059745789,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.988908588886261,
+          "semantic_score": 0.7795193195343018,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9885588884353638,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9132939577102661,
+          "semantic_score": 0.7795193195343018,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.7026755213737488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.6681438088417053,
+          "semantic_score": 0.7795193195343018,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 59
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "For this test, a blood sample is sent to a laboratory for analysis.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "laboratory",
+          "start": 43,
+          "end": 53,
+          "confidence": 0.9614637494087219
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9802536964416504,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9556206464767456,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9162455201148987,
+          "semantic_score": 0.5236039161682129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9162455201148987,
+          "semantic_score": 0.5236039161682129,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The results are usually reported as nanograms of PSA per milliliter (ng/mL) of blood.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "nanograms",
+          "start": 36,
+          "end": 45,
+          "confidence": 0.9450723528862
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "ng/mL",
+          "start": 69,
+          "end": 74,
+          "confidence": 0.9486644268035889
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.5528231859207153
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "PSA",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.5326471924781799
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.7347492575645447
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9903427362442017,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9899184107780457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9873017072677612,
+          "semantic_score": 0.6279839277267456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9851216077804565,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "A. A. A. Prostate-specific antigen (PSA) is a substance produced by the prostate gland.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate gland",
+          "start": 72,
+          "end": 86,
+          "confidence": 0.9468936920166016
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9935436248779297,
+          "semantic_score": 0.796178936958313,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9898513555526733,
+          "semantic_score": 0.019864842295646667,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9865188002586365,
+          "semantic_score": 0.6477130651473999,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9851216077804565,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Elevated PSA levels may indicate prostate cancer, a noncancerous condition such as prostatitis, or an enlarged prostate.. A. A. Prostate-specific antigen (PSA) is a substance produced by the prostate gland.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Elevated PSA levels",
+          "start": 0,
+          "end": 19,
+          "confidence": 0.5047556757926941
+        },
+        {
+          "tag": "CONDITION",
+          "text": "prostate cancer",
+          "start": 33,
+          "end": 48,
+          "confidence": 0.9806699752807617
+        },
+        {
+          "tag": "CONDITION",
+          "text": "noncancerous condition",
+          "start": 52,
+          "end": 74,
+          "confidence": 0.8803064227104187
+        },
+        {
+          "tag": "CONDITION",
+          "text": "prostatitis",
+          "start": 83,
+          "end": 94,
+          "confidence": 0.933234691619873
+        },
+        {
+          "tag": "CONDITION",
+          "text": "enlarged prostate",
+          "start": 102,
+          "end": 119,
+          "confidence": 0.9761666655540466
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate cancer",
+          "start": 33,
+          "end": 48,
+          "confidence": 0.9616454243659973
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "noncancerous condition",
+          "start": 52,
+          "end": 74,
+          "confidence": 0.7138650417327881
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostatitis",
+          "start": 83,
+          "end": 94,
+          "confidence": 0.9559900164604187
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "enlarged prostate",
+          "start": 102,
+          "end": 119,
+          "confidence": 0.8524549007415771
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Prostate-specific antigen",
+          "start": 128,
+          "end": 153,
+          "confidence": 0.5457732081413269
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 155,
+          "end": 158,
+          "confidence": 0.7509055733680725
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate gland",
+          "start": 191,
+          "end": 205,
+          "confidence": 0.8884769082069397
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.996896505355835,
+          "semantic_score": 0.8723502159118652,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9967317581176758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9935436248779297,
+          "semantic_score": 0.796178936958313,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9933250546455383,
+          "semantic_score": 0.6377941966056824,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9388719797134399,
+          "semantic_score": 0.8723502159118652,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8856327533721924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.817478597164154,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 40
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Elevated PSA levels may indicate prostate cancer, a noncancerous condition such as prostatitis, or an enlarged prostate.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Elevated PSA levels",
+          "start": 0,
+          "end": 19,
+          "confidence": 0.6256967186927795
+        },
+        {
+          "tag": "CONDITION",
+          "text": "prostate cancer",
+          "start": 33,
+          "end": 48,
+          "confidence": 0.9857320189476013
+        },
+        {
+          "tag": "CONDITION",
+          "text": "noncancerous condition",
+          "start": 52,
+          "end": 74,
+          "confidence": 0.8915677666664124
+        },
+        {
+          "tag": "CONDITION",
+          "text": "prostatitis",
+          "start": 83,
+          "end": 94,
+          "confidence": 0.9340304732322693
+        },
+        {
+          "tag": "CONDITION",
+          "text": "enlarged prostate",
+          "start": 102,
+          "end": 119,
+          "confidence": 0.9863329529762268
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA levels",
+          "start": 9,
+          "end": 19,
+          "confidence": 0.6102093458175659
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate cancer",
+          "start": 33,
+          "end": 48,
+          "confidence": 0.9792973399162292
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "noncancerous condition",
+          "start": 52,
+          "end": 74,
+          "confidence": 0.7903935313224792
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostatitis",
+          "start": 83,
+          "end": 94,
+          "confidence": 0.9642550349235535
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "enlarged prostate",
+          "start": 102,
+          "end": 119,
+          "confidence": 0.9565296173095703
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9975136518478394,
+          "semantic_score": 0.9161579608917236,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9933410286903381,
+          "semantic_score": 0.5503252744674683,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.992581844329834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B14",
+          "confidence": 0.9900181293487549,
+          "semantic_score": 0.9161579608917236,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9650192260742188,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.940178394317627,
+          "semantic_score": 0.9161579608917236,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9132939577102661,
+          "semantic_score": 0.7795193195343018,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6681438088417053,
+          "semantic_score": 0.7795193195343018,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "1 Total PSA levels between 4.0 ng/ml and 10.0 ng/ml may indicate prostate cancer (about a 25% chance, according to the ACS), benign prostate hyperplasia (BPH) , or inflammation of the prostate.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "PSA levels",
+          "start": 8,
+          "end": 18,
+          "confidence": 0.5711050629615784
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "4.0 ng/ml",
+          "start": 27,
+          "end": 36,
+          "confidence": 0.9549226760864258
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10.0 ng/ml",
+          "start": 41,
+          "end": 51,
+          "confidence": 0.9844787120819092
+        },
+        {
+          "tag": "CONDITION",
+          "text": "prostate cancer",
+          "start": 65,
+          "end": 80,
+          "confidence": 0.5153012871742249
+        },
+        {
+          "tag": "RESULT",
+          "text": "prostate cancer",
+          "start": 65,
+          "end": 80,
+          "confidence": 0.6570103764533997
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "25%",
+          "start": 90,
+          "end": 93,
+          "confidence": 0.9326092004776001
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "ACS",
+          "start": 119,
+          "end": 122,
+          "confidence": 0.5951371788978577
+        },
+        {
+          "tag": "CONDITION",
+          "text": "benign prostate hyperplasia",
+          "start": 125,
+          "end": 152,
+          "confidence": 0.5166937112808228
+        },
+        {
+          "tag": "CONDITION",
+          "text": "inflammation of the prostate",
+          "start": 164,
+          "end": 192,
+          "confidence": 0.8589918613433838
+        },
+        {
+          "tag": "RESULT",
+          "text": "inflammation of the prostate",
+          "start": 164,
+          "end": 192,
+          "confidence": 0.535987138748169
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.5005695223808289
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate cancer",
+          "start": 65,
+          "end": 80,
+          "confidence": 0.9215130805969238
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "ACS",
+          "start": 119,
+          "end": 122,
+          "confidence": 0.9679375886917114
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "benign prostate hyperplasia",
+          "start": 125,
+          "end": 152,
+          "confidence": 0.8248873949050903
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BPH",
+          "start": 154,
+          "end": 157,
+          "confidence": 0.5396912693977356
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "inflammation of the prostate",
+          "start": 164,
+          "end": 192,
+          "confidence": 0.8655509948730469
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9961536526679993,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9949363470077515,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9929714798927307,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.992581844329834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9650192260742188,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9114558100700378,
+          "semantic_score": 0.7085309028625488,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8856327533721924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6214566230773926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 47
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9934728741645813,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9898513555526733,
+          "semantic_score": 0.019864842295646667,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9792654514312744,
+          "semantic_score": 0.05015331506729126,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9631022214889526,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "These conditions are more common in the elderly, as is a general increase in PSA levels.f the DRE is normal but the PSA is moderately elevated, a free PSA test may be used to look at the ratio of free to total PSA.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION",
+        "CONTRAST",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "elderly",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.8403229713439941
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "increase",
+          "start": 65,
+          "end": 73,
+          "confidence": 0.47455036640167236
+        },
+        {
+          "tag": "CONDITION",
+          "text": "PSA levels",
+          "start": 77,
+          "end": 87,
+          "confidence": 0.6791068315505981
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "moderately elevated",
+          "start": 123,
+          "end": 142,
+          "confidence": 0.5216529369354248
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "free",
+          "start": 146,
+          "end": 150,
+          "confidence": 0.7507848739624023
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "ratio of free to total PSA",
+          "start": 187,
+          "end": 213,
+          "confidence": 0.9143962264060974
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "PSA",
+          "start": 210,
+          "end": 213,
+          "confidence": 0.9386991262435913
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elderly",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.8522412180900574
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DRE",
+          "start": 94,
+          "end": 97,
+          "confidence": 0.7852044701576233
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSA",
+          "start": 151,
+          "end": 154,
+          "confidence": 0.9873542189598083
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967317581176758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9965649247169495,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9949363470077515,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9939887523651123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.817478597164154,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7026755213737488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 48
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "This can help to distinguish between prostate cancer and other non-cancer causes of elevated PSA.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "prostate cancer",
+          "start": 37,
+          "end": 52,
+          "confidence": 0.9988252520561218
+        },
+        {
+          "tag": "CAUSE",
+          "text": "non-cancer causes",
+          "start": 63,
+          "end": 80,
+          "confidence": 0.9813623428344727
+        },
+        {
+          "tag": "RESULT",
+          "text": "elevated PSA",
+          "start": 84,
+          "end": 96,
+          "confidence": 0.8656753301620483
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prostate cancer",
+          "start": 37,
+          "end": 52,
+          "confidence": 0.9792063236236572
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "non-cancer causes",
+          "start": 63,
+          "end": 80,
+          "confidence": 0.8338994979858398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elevated PSA",
+          "start": 84,
+          "end": 96,
+          "confidence": 0.8112969994544983
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9975136518478394,
+          "semantic_score": 0.9161579608917236,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996896505355835,
+          "semantic_score": 0.8723502159118652,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9965649247169495,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9961536526679993,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.940178394317627,
+          "semantic_score": 0.9161579608917236,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9388719797134399,
+          "semantic_score": 0.8723502159118652,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9114558100700378,
+          "semantic_score": 0.7085309028625488,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.905668400009745,
+      "neighbor_search": 11.627743699995335,
+      "relation_candidate_build": 0.0004727000050479546,
+      "relation_inference": 14.616555600005086
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 100,
+    "visible_relation_count": 54,
+    "internal_relation_count": 20
+  }
+}

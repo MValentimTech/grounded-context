@@ -1,0 +1,1422 @@
+{
+  "case_id": "14470",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "3a5cf38170b6971a",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "It\u2019s called a \u201cwarming drawer,\u201d and it\u2019s where food is supposed to be placed to stay toasty until it\u2019s ready to be eaten!",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "warming drawer",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.523423433303833
+        },
+        {
+          "tag": "CONDITION",
+          "text": "toasty",
+          "start": 85,
+          "end": 91,
+          "confidence": 0.46259310841560364
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "warming drawer",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.9996992349624634
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food",
+          "start": 47,
+          "end": 51,
+          "confidence": 0.943365216255188
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977066516876221,
+          "semantic_score": 0.6770448684692383,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996590256690979,
+          "semantic_score": 0.6591988801956177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9963752627372742,
+          "semantic_score": 0.6237770915031433,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9957230091094971,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9867591261863708,
+          "semantic_score": 0.6237770915031433,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.98299640417099,
+          "semantic_score": 0.6591988801956177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9785731434822083,
+          "semantic_score": 0.6770448684692383,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9418646097183228,
+          "semantic_score": 0.23196399211883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.869764506816864,
+          "semantic_score": 0.08968938142061234,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Wikimedia Commons / Brown.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wikimedia Commons / Brown",
+          "start": 0,
+          "end": 25,
+          "confidence": 0.7407792806625366
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wikimedia Commons / Brown",
+          "start": 0,
+          "end": 25,
+          "confidence": 0.9616310596466064
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9958121180534363,
+          "semantic_score": 0.18329966068267822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957230091094971,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9942682981491089,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9894095659255981,
+          "semantic_score": 0.08379065990447998,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.869764506816864,
+          "semantic_score": 0.08968938142061234,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "As you can see, some models blatantly point this out on their packaging.",
+      "tags": [
+        "CONTRAST",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "blatantly point this out",
+          "start": 28,
+          "end": 52,
+          "confidence": 0.4733045697212219
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "packaging",
+          "start": 62,
+          "end": 71,
+          "confidence": 0.5676087737083435
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "models",
+          "start": 21,
+          "end": 27,
+          "confidence": 0.9424747824668884
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "models",
+          "start": 21,
+          "end": 27,
+          "confidence": 0.5312460064888
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "packaging",
+          "start": 62,
+          "end": 71,
+          "confidence": 0.9574841856956482
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967631101608276,
+          "semantic_score": 0.144910991191864,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951454997062683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9950645565986633,
+          "semantic_score": 0.23196399211883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9942682981491089,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9418646097183228,
+          "semantic_score": 0.23196399211883545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The stove pictured above has a special label on the drawer.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9975099563598633,
+          "semantic_score": 0.4537322223186493,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9965648055076599,
+          "semantic_score": 0.4787883460521698,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9958996176719666,
+          "semantic_score": 0.49307724833488464,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953717589378357,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.937217652797699,
+          "semantic_score": 0.49307724833488464,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Depending on the model.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959255456924438,
+          "semantic_score": 0.08555286377668381,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9953717589378357,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9947748184204102,
+          "semantic_score": 0.11481239646673203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9941605925559998,
+          "semantic_score": 0.302802175283432,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9699611067771912,
+          "semantic_score": 0.08555286377668381,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "January 12, 2017.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9957231283187866,
+          "semantic_score": 0.14393658936023712,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9943810105323792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9912527203559875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9894095659255981,
+          "semantic_score": 0.08379065990447998,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Perhaps, like me, you use that drawer located underneath your stove for storing pans, cookie sheets, and muffin tins.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "drawer",
+          "start": 31,
+          "end": 37,
+          "confidence": 0.940489649772644
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stove",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.9552959203720093
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pans",
+          "start": 80,
+          "end": 84,
+          "confidence": 0.9630511403083801
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cookie sheets",
+          "start": 86,
+          "end": 99,
+          "confidence": 0.9583069682121277
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muffin tins",
+          "start": 105,
+          "end": 116,
+          "confidence": 0.9663882851600647
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971897006034851,
+          "semantic_score": 0.6514762043952942,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9963752627372742,
+          "semantic_score": 0.6237770915031433,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963393211364746,
+          "semantic_score": 0.6359605193138123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958996176719666,
+          "semantic_score": 0.49307724833488464,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9873207807540894,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.987043559551239,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9867591261863708,
+          "semantic_score": 0.6237770915031433,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9828723073005676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.937217652797699,
+          "semantic_score": 0.49307724833488464,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.5733882188796997,
+          "semantic_score": 0.6514762043952942,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Unfortunately, many of us have been doing it wrong, according to the good people who manufacture stoves.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "good people who manufacture stoves",
+          "start": 69,
+          "end": 103,
+          "confidence": 0.5321047902107239
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "good people who manufacture stoves",
+          "start": 69,
+          "end": 103,
+          "confidence": 0.9060446619987488
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stoves",
+          "start": 97,
+          "end": 103,
+          "confidence": 0.5437085032463074
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9975097179412842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959255456924438,
+          "semantic_score": 0.08555286377668381,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9952046871185303,
+          "semantic_score": 0.3672950863838196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9949648380279541,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9873207807540894,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9828723073005676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9749974608421326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9699611067771912,
+          "semantic_score": 0.08555286377668381,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8496750593185425,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "While it does serve as a great spot for all of your back-up cooking tools, on some oven models it's actually meant to be a warming drawer.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oven models",
+          "start": 83,
+          "end": 94,
+          "confidence": 0.6164558529853821
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "warming drawer",
+          "start": 123,
+          "end": 137,
+          "confidence": 0.7671442031860352
+        },
+        {
+          "tag": "NEGATION",
+          "text": "warming drawer",
+          "start": 123,
+          "end": 137,
+          "confidence": 0.9650595188140869
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven models",
+          "start": 83,
+          "end": 94,
+          "confidence": 0.9663288593292236
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "warming drawer",
+          "start": 123,
+          "end": 137,
+          "confidence": 0.8609852194786072
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9977066516876221,
+          "semantic_score": 0.6770448684692383,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9976425766944885,
+          "semantic_score": 0.7268849015235901,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9976311922073364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9976050853729248,
+          "semantic_score": 0.6979275941848755,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9811106324195862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9785731434822083,
+          "semantic_score": 0.6770448684692383,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9749974608421326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8496750593185425,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.5733882188796997,
+          "semantic_score": 0.6514762043952942,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Check the inside of the drawer or owner's manual, and you may find it says something like this: \u201cThe warming drawer is designed to keep hot foods at serving temperature.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "drawer",
+          "start": 109,
+          "end": 115,
+          "confidence": 0.6660041213035583
+        },
+        {
+          "tag": "CONDITION",
+          "text": "serving temperature",
+          "start": 149,
+          "end": 168,
+          "confidence": 0.8913640379905701
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "drawer",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.4786449074745178
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "owner's manual",
+          "start": 34,
+          "end": 48,
+          "confidence": 0.8892120122909546
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "warming drawer",
+          "start": 101,
+          "end": 115,
+          "confidence": 0.9239771962165833
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hot foods",
+          "start": 136,
+          "end": 145,
+          "confidence": 0.8187513947486877
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9976311922073364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965923428535461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.996590256690979,
+          "semantic_score": 0.6591988801956177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9960541725158691,
+          "semantic_score": 0.6353631019592285,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.987043559551239,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.98299640417099,
+          "semantic_score": 0.6591988801956177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9811106324195862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9153182506561279,
+          "semantic_score": 0.6190829277038574,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The bottom drawer on some ovens can be used to broil or warm food.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "broil",
+          "start": 47,
+          "end": 52,
+          "confidence": 0.5497167110443115
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9976050853729248,
+          "semantic_score": 0.6979275941848755,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.99662184715271,
+          "semantic_score": 0.7310248613357544,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9966103434562683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9965923428535461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9153182506561279,
+          "semantic_score": 0.6190829277038574,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "WHAT'S FALSE.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972010850906372,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967631101608276,
+          "semantic_score": 0.144910991191864,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966103434562683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9958121180534363,
+          "semantic_score": 0.18329966068267822,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Not all ovens have warming drawers, and the bottom drawer on some ovens is used for storage purposes instead.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "warming drawers",
+          "start": 19,
+          "end": 34,
+          "confidence": 0.7827135920524597
+        },
+        {
+          "tag": "NEGATION",
+          "text": "bottom drawer",
+          "start": 44,
+          "end": 57,
+          "confidence": 0.7976856231689453
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "ovens",
+          "start": 66,
+          "end": 71,
+          "confidence": 0.8714343309402466
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ovens",
+          "start": 8,
+          "end": 13,
+          "confidence": 0.9962058067321777
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "warming drawers",
+          "start": 19,
+          "end": 34,
+          "confidence": 0.9426169991493225
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bottom drawer",
+          "start": 44,
+          "end": 57,
+          "confidence": 0.9543081521987915
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "storage purposes",
+          "start": 84,
+          "end": 100,
+          "confidence": 0.6620460152626038
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9976425766944885,
+          "semantic_score": 0.7268849015235901,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9972010850906372,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.99662184715271,
+          "semantic_score": 0.7310248613357544,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965648055076599,
+          "semantic_score": 0.4787883460521698,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "ORIGIN",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "ORIGIN",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.5923858284950256
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9955097436904907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9943208694458008,
+          "semantic_score": 0.1538294553756714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9939863681793213,
+          "semantic_score": 0.20154809951782227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.99134761095047,
+          "semantic_score": 0.218571737408638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.788665400003083,
+      "neighbor_search": 11.44933889999811,
+      "relation_candidate_build": 0.000265499998931773,
+      "relation_inference": 12.429662800001097
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 66,
+    "visible_relation_count": 56,
+    "internal_relation_count": 30
+  }
+}

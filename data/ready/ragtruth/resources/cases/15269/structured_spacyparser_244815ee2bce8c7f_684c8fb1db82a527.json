@@ -1,0 +1,1557 @@
+{
+  "case_id": "15269",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "684c8fb1db82a527",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Fertilize at the right time of year.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Fertilize",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9065977931022644
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "right time of year",
+          "start": 17,
+          "end": 35,
+          "confidence": 0.6428617835044861
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971511960029602,
+          "semantic_score": 0.495048463344574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9964643716812134,
+          "semantic_score": 0.5904257297515869,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9942600727081299,
+          "semantic_score": 0.495048463344574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.993958592414856,
+          "semantic_score": 0.7037566304206848,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.983274519443512,
+          "semantic_score": 0.7037566304206848,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "In order to your fertilizer to work best, you'll need to time it so that you fertilize at the beginning of the growing season.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "fertilizer",
+          "start": 17,
+          "end": 27,
+          "confidence": 0.7409175634384155
+        },
+        {
+          "tag": "RESULT",
+          "text": "work best",
+          "start": 31,
+          "end": 40,
+          "confidence": 0.8259766101837158
+        },
+        {
+          "tag": "CONDITION",
+          "text": "growing season",
+          "start": 111,
+          "end": 125,
+          "confidence": 0.799144446849823
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "growing season",
+          "start": 111,
+          "end": 125,
+          "confidence": 0.7800754308700562
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fertilizer",
+          "start": 17,
+          "end": 27,
+          "confidence": 0.9972144961357117
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "growing season",
+          "start": 111,
+          "end": 125,
+          "confidence": 0.9896904230117798
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9961406588554382,
+          "semantic_score": 0.5531075596809387,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9960609078407288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.995050847530365,
+          "semantic_score": 0.5737447142601013,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9944562315940857,
+          "semantic_score": 0.6485757231712341,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9939070343971252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9838681221008301,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.983274519443512,
+          "semantic_score": 0.7037566304206848,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9802132248878479,
+          "semantic_score": 0.6485757231712341,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "This is different for different types of grasses.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968037605285645,
+          "semantic_score": 0.5672876834869385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9966789484024048,
+          "semantic_score": 0.4666439890861511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9960609078407288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9957597851753235,
+          "semantic_score": 0.5931295156478882,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8870158195495605,
+          "semantic_score": 0.5672876834869385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Fertilize warm season grasses when the grass begins to turn green at the beginning of spring.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Fertilize warm season grasses",
+          "start": 0,
+          "end": 29,
+          "confidence": 0.5448822975158691
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "spring",
+          "start": 86,
+          "end": 92,
+          "confidence": 0.6258688569068909
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "warm season grasses",
+          "start": 10,
+          "end": 29,
+          "confidence": 0.7916113138198853
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grass",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.5852351784706116
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spring",
+          "start": 86,
+          "end": 92,
+          "confidence": 0.8301851749420166
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9957597851753235,
+          "semantic_score": 0.5931295156478882,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942077398300171,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9940151572227478,
+          "semantic_score": 0.5344421863555908,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9938633441925049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9788424968719482,
+          "semantic_score": 0.5344421863555908,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Picking Out Fertilizer.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9969900846481323,
+          "semantic_score": 0.7632507681846619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967895150184631,
+          "semantic_score": 0.6424891352653503,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9947487711906433,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9944562315940857,
+          "semantic_score": 0.6485757231712341,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9872112274169922,
+          "semantic_score": 0.5062216520309448,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9802132248878479,
+          "semantic_score": 0.6485757231712341,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7872146368026733,
+          "semantic_score": 0.4521292448043823,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "1 1. Know your grass.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9951028823852539
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grass",
+          "start": 15,
+          "end": 20,
+          "confidence": 0.988297164440155
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9958856701850891,
+          "semantic_score": 0.6502861976623535,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995029628276825,
+          "semantic_score": 0.414273202419281,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9947487711906433,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9942463040351868,
+          "semantic_score": 0.418310284614563,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9840510487556458,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.661916196346283,
+          "semantic_score": 0.6502861976623535,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The type of grass you have will determine what type of fertilizer you need to use, and how often you need to fertilize.",
+      "tags": [
+        "NEGATION",
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "type of fertilizer",
+          "start": 47,
+          "end": 65,
+          "confidence": 0.45363134145736694
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "how often",
+          "start": 87,
+          "end": 96,
+          "confidence": 0.7491409182548523
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "how often",
+          "start": 87,
+          "end": 96,
+          "confidence": 0.6832524538040161
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "how often",
+          "start": 87,
+          "end": 96,
+          "confidence": 0.5669689774513245
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "grass",
+          "start": 12,
+          "end": 17,
+          "confidence": 0.9769360423088074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fertilizer",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.9495368003845215
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968037605285645,
+          "semantic_score": 0.5672876834869385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942463040351868,
+          "semantic_score": 0.418310284614563,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9937179088592529,
+          "semantic_score": 0.4464157223701477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9928895235061646,
+          "semantic_score": 0.4464157223701477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9948998093605042,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9901672601699829,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.988349199295044,
+          "semantic_score": 0.4464157223701477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9840510487556458,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9838681221008301,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9788424968719482,
+          "semantic_score": 0.5344421863555908,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8870158195495605,
+          "semantic_score": 0.5672876834869385,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "2 2. Do a pH soil test.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "pH",
+          "start": 10,
+          "end": 12,
+          "confidence": 0.9491720795631409
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pH soil test",
+          "start": 10,
+          "end": 22,
+          "confidence": 0.581450343132019
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9908776879310608,
+          "semantic_score": 0.40345245599746704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9891175627708435,
+          "semantic_score": 0.4521292448043823,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9887877106666565,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9887485504150391,
+          "semantic_score": 0.4405156373977661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9901672601699829,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.989150881767273,
+          "semantic_score": 0.6477348804473877,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9751372933387756,
+          "semantic_score": 0.40345245599746704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9143646359443665,
+          "semantic_score": 0.4405156373977661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7872146368026733,
+          "semantic_score": 0.4521292448043823,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "This measures the alkalinity or acidity of the soil, and helps to determine what pH your fertilizer should have.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "alkalinity",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.4557059705257416
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "acidity",
+          "start": 32,
+          "end": 39,
+          "confidence": 0.6990895867347717
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "pH",
+          "start": 81,
+          "end": 83,
+          "confidence": 0.9793385863304138
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "alkalinity",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5896292328834534
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "acidity",
+          "start": 32,
+          "end": 39,
+          "confidence": 0.875689685344696
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soil",
+          "start": 47,
+          "end": 51,
+          "confidence": 0.9697587490081787
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pH",
+          "start": 81,
+          "end": 83,
+          "confidence": 0.5999206900596619
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fertilizer",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9865610003471375
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9868782162666321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B02",
+          "confidence": 0.9865662455558777,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B07",
+          "confidence": 0.9859301447868347,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B10",
+          "confidence": 0.9856672883033752,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9948998093605042,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9939070343971252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9924558401107788,
+          "semantic_score": 0.4596753716468811,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.991413950920105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.989150881767273,
+          "semantic_score": 0.6477348804473877,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9872112274169922,
+          "semantic_score": 0.5062216520309448,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "3 3. Measure your lawn.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 2,
+          "end": 3,
+          "confidence": 0.9959973096847534
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lawn",
+          "start": 18,
+          "end": 22,
+          "confidence": 0.9519329071044922
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968621730804443,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9958856701850891,
+          "semantic_score": 0.6502861976623535,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9952991008758545,
+          "semantic_score": 0.4936005175113678,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9908776879310608,
+          "semantic_score": 0.40345245599746704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.991413950920105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9751372933387756,
+          "semantic_score": 0.40345245599746704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.960427463054657,
+          "semantic_score": 0.4936005175113678,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.661916196346283,
+          "semantic_score": 0.6502861976623535,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Pour in the rest of the fertilizer.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9975019097328186,
+          "semantic_score": 0.41982632875442505,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969900846481323,
+          "semantic_score": 0.7632507681846619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968621730804443,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964643716812134,
+          "semantic_score": 0.5904257297515869,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9924558401107788,
+          "semantic_score": 0.4596753716468811,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9143646359443665,
+          "semantic_score": 0.4405156373977661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Apply the rest of fertilizer in a perpendicular pattern.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "fertilizer",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5050405859947205
+        },
+        {
+          "tag": "NEGATION",
+          "text": "fertilizer",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5176910758018494
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "perpendicular",
+          "start": 34,
+          "end": 47,
+          "confidence": 0.5060423612594604
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9975281357765198,
+          "semantic_score": 0.3409360945224762,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967895150184631,
+          "semantic_score": 0.6424891352653503,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9964256882667542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9961406588554382,
+          "semantic_score": 0.5531075596809387,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Step on the turf and if the leaf blade bounces back up, your lawn is in good shape.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "leaf blade bounces back up",
+          "start": 28,
+          "end": 54,
+          "confidence": 0.7472790479660034
+        },
+        {
+          "tag": "RESULT",
+          "text": "good shape",
+          "start": 72,
+          "end": 82,
+          "confidence": 0.7988467812538147
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "turf",
+          "start": 12,
+          "end": 16,
+          "confidence": 0.9922629594802856
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leaf blade",
+          "start": 28,
+          "end": 38,
+          "confidence": 0.9869662523269653
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lawn",
+          "start": 61,
+          "end": 65,
+          "confidence": 0.9894094467163086
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9973427653312683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966789484024048,
+          "semantic_score": 0.4666439890861511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9964256882667542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B14",
+          "confidence": 0.9961751699447632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.988349199295044,
+          "semantic_score": 0.4464157223701477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.960427463054657,
+          "semantic_score": 0.4936005175113678,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "If it lays flat, you've over-fertilized.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "it lays flat",
+          "start": 3,
+          "end": 15,
+          "confidence": 0.4966825246810913
+        },
+        {
+          "tag": "RESULT",
+          "text": "over-fertilized",
+          "start": 24,
+          "end": 39,
+          "confidence": 0.8647298812866211
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 3,
+          "end": 5,
+          "confidence": 0.9628246426582336
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.7696441411972046
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9975281357765198,
+          "semantic_score": 0.3409360945224762,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9975019097328186,
+          "semantic_score": 0.41982632875442505,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973427653312683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9971511960029602,
+          "semantic_score": 0.495048463344574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.793426399992313,
+      "neighbor_search": 11.507018499993137,
+      "relation_candidate_build": 0.00030139999580569565,
+      "relation_inference": 12.20717799999693
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 67,
+    "visible_relation_count": 56,
+    "internal_relation_count": 38
+  }
+}

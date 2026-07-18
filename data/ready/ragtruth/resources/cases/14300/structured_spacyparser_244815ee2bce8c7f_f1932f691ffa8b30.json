@@ -1,0 +1,1628 @@
+{
+  "case_id": "14300",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "f1932f691ffa8b30",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "In short,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9930785298347473,
+          "semantic_score": 0.15000019967556,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9800251722335815,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9753819704055786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9418757557868958,
+          "semantic_score": 0.07239179313182831,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.850714921951294,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7982260584831238,
+          "semantic_score": 0.07239179313182831,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "whether mechanics and technicians are entitled to overtime wages depends on (a) where they work (auto dealer or repair shop),",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "where they work",
+          "start": 80,
+          "end": 95,
+          "confidence": 0.70457524061203
+        },
+        {
+          "tag": "CONDITION",
+          "text": "repair shop",
+          "start": 112,
+          "end": 123,
+          "confidence": 0.5652459859848022
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mechanics",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.9888150095939636
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technicians",
+          "start": 22,
+          "end": 33,
+          "confidence": 0.9927692413330078
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "overtime wages",
+          "start": 50,
+          "end": 64,
+          "confidence": 0.8942306637763977
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "where they work",
+          "start": 80,
+          "end": 95,
+          "confidence": 0.6047742962837219
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "auto dealer",
+          "start": 97,
+          "end": 108,
+          "confidence": 0.981727123260498
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "repair shop",
+          "start": 112,
+          "end": 123,
+          "confidence": 0.9848654270172119
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9934332370758057,
+          "semantic_score": 0.6359682083129883,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9934263229370117,
+          "semantic_score": 0.5072462558746338,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9922003149986267,
+          "semantic_score": 0.4663969576358795,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9837913513183594,
+          "semantic_score": 0.6359682083129883,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9740437269210815,
+          "semantic_score": 0.4663969576358795,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9697582721710205,
+          "semantic_score": 0.5072462558746338,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.962685763835907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9201846122741699,
+          "semantic_score": 0.6359682083129883,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.850714921951294,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "(b) how they are paid (commission or not),",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.6073064208030701
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.996189534664154,
+          "semantic_score": 0.5838788151741028,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.995520830154419,
+          "semantic_score": 0.6098535060882568,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9703534841537476,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9636663794517517,
+          "semantic_score": 0.7966368198394775,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.962685763835907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "(c) how much they make (regular hourly rate and commissions),",
+      "tags": [
+        "NUMERIC",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "how much they make",
+          "start": 4,
+          "end": 22,
+          "confidence": 0.530917227268219
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "regular hourly rate",
+          "start": 24,
+          "end": 43,
+          "confidence": 0.6580485701560974
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "commissions",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.535087525844574
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 13,
+          "end": 17,
+          "confidence": 0.5291950702667236
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9968717694282532,
+          "semantic_score": 0.6278748512268066,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9966641068458557,
+          "semantic_score": 0.669768750667572,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9751946926116943,
+          "semantic_score": 0.2549963593482971,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9687533974647522,
+          "semantic_score": 0.2549963593482971,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8950971364974976,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "and (d) the state in which they work.d 1554,",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "(d)",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.5656426548957825
+        },
+        {
+          "tag": "CONDITION",
+          "text": "the state",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.6772029995918274
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1554",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.8632581233978271
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "the state",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.9200676083564758
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9937491416931152,
+          "semantic_score": 0.20167627930641174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9769685864448547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9766272306442261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B01",
+          "confidence": 0.9757378101348877,
+          "semantic_score": 0.13574418425559998,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8950971364974976,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "finding that certain automotive mechanics and technicians paid on a flat-rate or flag-rate are entitled to overtime under the FLSA.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "flat-rate",
+          "start": 68,
+          "end": 77,
+          "confidence": 0.9154839515686035
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "flag-rate",
+          "start": 81,
+          "end": 90,
+          "confidence": 0.9122321009635925
+        },
+        {
+          "tag": "RESULT",
+          "text": "overtime",
+          "start": 107,
+          "end": 115,
+          "confidence": 0.9575412273406982
+        },
+        {
+          "tag": "CONDITION",
+          "text": "FLSA",
+          "start": 126,
+          "end": 130,
+          "confidence": 0.9022804498672485
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "automotive mechanics",
+          "start": 21,
+          "end": 41,
+          "confidence": 0.9616518020629883
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "technicians",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.9021552801132202
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "FLSA",
+          "start": 126,
+          "end": 130,
+          "confidence": 0.5114690661430359
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "FLSA",
+          "start": 126,
+          "end": 130,
+          "confidence": 0.9575294256210327
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9934332370758057,
+          "semantic_score": 0.6359682083129883,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9932363629341125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B05",
+          "confidence": 0.992530882358551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9920084476470947,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9201846122741699,
+          "semantic_score": 0.6359682083129883,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8618656992912292,
+          "semantic_score": 0.4288688600063324,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Automotive technicians in Alaska have the highest average pay in regard to geography, at about $23.70 per hour or $49,400 per year.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Alaska",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.759772777557373
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$23.70 per hour",
+          "start": 95,
+          "end": 110,
+          "confidence": 0.9928902387619019
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per hour",
+          "start": 102,
+          "end": 110,
+          "confidence": 0.5737621188163757
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$49,400 per year",
+          "start": 114,
+          "end": 130,
+          "confidence": 0.9971544742584229
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Alaska",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.9979129433631897
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948675632476807,
+          "semantic_score": 0.6209090352058411,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9932363629341125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9929617047309875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9895260334014893,
+          "semantic_score": 0.5103704929351807,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Techs in Connecticut, Maryland, Massachusetts and Washington D.C. average $20.50 to $21.50 per hour.otential.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Connecticut",
+          "start": 9,
+          "end": 20,
+          "confidence": 0.5100477933883667
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$20.50",
+          "start": 74,
+          "end": 80,
+          "confidence": 0.997011661529541
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$21.50",
+          "start": 84,
+          "end": 90,
+          "confidence": 0.9936127066612244
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per hour",
+          "start": 91,
+          "end": 99,
+          "confidence": 0.963068425655365
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "otential",
+          "start": 100,
+          "end": 108,
+          "confidence": 0.6999406218528748
+        },
+        {
+          "tag": "NEGATION",
+          "text": "otential",
+          "start": 100,
+          "end": 108,
+          "confidence": 0.6348406672477722
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Connecticut",
+          "start": 9,
+          "end": 20,
+          "confidence": 0.9993616938591003
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Maryland",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.9991816878318787
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Massachusetts",
+          "start": 32,
+          "end": 45,
+          "confidence": 0.9997434020042419
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Washington D.C.",
+          "start": 50,
+          "end": 65,
+          "confidence": 0.9984723925590515
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "otential",
+          "start": 100,
+          "end": 108,
+          "confidence": 0.8961203098297119
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9952709078788757,
+          "semantic_score": 0.44648849964141846,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9948675632476807,
+          "semantic_score": 0.6209090352058411,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9943264126777649,
+          "semantic_score": 0.5978730916976929,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9926459789276123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9493415355682373,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "A small number of automotive technicians work in aerospace products and parts manufacturing, which is the highest-paying opportunity for these workers, indicates the BLS.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "small number",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.5993003249168396
+        },
+        {
+          "tag": "CONDITION",
+          "text": "aerospace products and parts manufacturing",
+          "start": 49,
+          "end": 91,
+          "confidence": 0.5223550796508789
+        },
+        {
+          "tag": "NEGATION",
+          "text": "BLS",
+          "start": 166,
+          "end": 169,
+          "confidence": 0.5705461502075195
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "automotive technicians",
+          "start": 18,
+          "end": 40,
+          "confidence": 0.9879314303398132
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "aerospace products",
+          "start": 49,
+          "end": 67,
+          "confidence": 0.8778164386749268
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "parts manufacturing",
+          "start": 72,
+          "end": 91,
+          "confidence": 0.7326891422271729
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "BLS",
+          "start": 166,
+          "end": 169,
+          "confidence": 0.4530279040336609
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "BLS",
+          "start": 166,
+          "end": 169,
+          "confidence": 0.8048568367958069
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9940787553787231,
+          "semantic_score": 0.4288688600063324,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9938490986824036,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B02",
+          "confidence": 0.9934468865394592,
+          "semantic_score": 0.4663969576358795,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9934045672416687,
+          "semantic_score": 0.07239179313182831,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9740437269210815,
+          "semantic_score": 0.4663969576358795,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9493415355682373,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8618656992912292,
+          "semantic_score": 0.4288688600063324,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7982260584831238,
+          "semantic_score": 0.07239179313182831,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Automotive techs in this industry earn about $32 per hour or $66,300 per year on average.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$32 per hour",
+          "start": 45,
+          "end": 57,
+          "confidence": 0.9891803860664368
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "hour",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.5063590407371521
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$66,300 per year",
+          "start": 61,
+          "end": 77,
+          "confidence": 0.9993610978126526
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Automotive techs",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9911326766014099
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "industry",
+          "start": 25,
+          "end": 33,
+          "confidence": 0.7868900299072266
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943264126777649,
+          "semantic_score": 0.5978730916976929,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9934263229370117,
+          "semantic_score": 0.5072462558746338,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9917773008346558,
+          "semantic_score": 0.3753367066383362,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B09",
+          "confidence": 0.9917323589324951,
+          "semantic_score": 0.5353258848190308,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9697582721710205,
+          "semantic_score": 0.5072462558746338,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "104 months ago.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9954416751861572,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9951536655426025,
+          "semantic_score": 0.1658473014831543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9937491416931152,
+          "semantic_score": 0.20167627930641174,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9930785298347473,
+          "semantic_score": 0.15000019967556,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "The amount of pay from company to company does not vary too much, but you do have a wide variety of compensation methods.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "amount of pay",
+          "start": 4,
+          "end": 17,
+          "confidence": 0.7467883229255676
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pay",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.6670154333114624
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "company",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.9962365031242371
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compensation methods",
+          "start": 100,
+          "end": 120,
+          "confidence": 0.5904838442802429
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9954473376274109,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9954416751861572,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.992462158203125,
+          "semantic_score": 0.5879985094070435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9041664004325867,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "There are various combinations of hourly and commission pay rates, which depending on what type of work you specialize in can vary your bottom line considerably.04 months ago.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "hourly and commission pay rates",
+          "start": 34,
+          "end": 65,
+          "confidence": 0.45766502618789673
+        },
+        {
+          "tag": "CONDITION",
+          "text": "type of work you specialize in",
+          "start": 91,
+          "end": 121,
+          "confidence": 0.7809578776359558
+        },
+        {
+          "tag": "RESULT",
+          "text": "bottom line",
+          "start": 136,
+          "end": 147,
+          "confidence": 0.9547468423843384
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "04 months ago",
+          "start": 161,
+          "end": 174,
+          "confidence": 0.9702695608139038
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "04 months ago",
+          "start": 161,
+          "end": 174,
+          "confidence": 0.7115436792373657
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bottom line",
+          "start": 136,
+          "end": 147,
+          "confidence": 0.7126259803771973
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9968717694282532,
+          "semantic_score": 0.6278748512268066,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.996189534664154,
+          "semantic_score": 0.5838788151741028,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9954473376274109,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9954473376274109,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "The amount of pay from company to company does not vary too much, but you do have a wide variety of compensation methods.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "amount of pay",
+          "start": 4,
+          "end": 17,
+          "confidence": 0.7467883229255676
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pay",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.6670154333114624
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "company",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.9962365031242371
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compensation methods",
+          "start": 100,
+          "end": 120,
+          "confidence": 0.5904838442802429
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9954473376274109,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9943660497665405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9041664004325867,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.7058621048927307,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "There are various combinations of hourly and commission pay rates, which depending on what type of work you specialize in can vary your bottom line considerably.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "hourly",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.7632076740264893
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "commission",
+          "start": 45,
+          "end": 55,
+          "confidence": 0.837658703327179
+        },
+        {
+          "tag": "CONDITION",
+          "text": "type of work you specialize in",
+          "start": 91,
+          "end": 121,
+          "confidence": 0.779514491558075
+        },
+        {
+          "tag": "RESULT",
+          "text": "bottom line",
+          "start": 136,
+          "end": 147,
+          "confidence": 0.9818629622459412
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "commission",
+          "start": 45,
+          "end": 55,
+          "confidence": 0.5200027823448181
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "type of work",
+          "start": 91,
+          "end": 103,
+          "confidence": 0.548616349697113
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bottom line",
+          "start": 136,
+          "end": 147,
+          "confidence": 0.8236352205276489
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966641068458557,
+          "semantic_score": 0.669768750667572,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995520830154419,
+          "semantic_score": 0.6098535060882568,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9952709078788757,
+          "semantic_score": 0.44648849964141846,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9943660497665405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.957510899999761,
+      "neighbor_search": 11.462792899998021,
+      "relation_candidate_build": 0.00034130000858567655,
+      "relation_inference": 12.270918200010783
+    },
+    "long_sentence_split_count": 1,
+    "block_count": 15,
+    "relation_candidate_count": 63,
+    "visible_relation_count": 60,
+    "internal_relation_count": 18
+  }
+}

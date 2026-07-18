@@ -1,0 +1,135 @@
+{
+  "artifact_key": "post_struct_comp_05",
+  "summary_provider": "azure",
+  "summary_model": "gpt-5-mini",
+  "summary_text": "Block B01\n---------\n[Tags: NUMERIC, CONDITION]\n[Anchors: NUMERIC=\"$100\u2013$300/ft\u00b2\"; NUMERIC=\"$400\u2013$500/ft\u00b2\"; NUMERIC=\"~20%\"; NUMERIC=\"same sq ft\"; CONDITION=\"land is limited\"]\n[Entities: ground level, land]\n[Relations: CONTRASTS_WITH->B04; CONTRASTS_WITH->B03; CONTRASTS_WITH->B02; RESULTS_IN->B02]\n- Second-floor addition (2\u20133 beds + bath + stairs): typically $100\u2013$300/ft\u00b2; can reach $400\u2013$500/ft\u00b2 depending on complexity, materials, local labor; second stories cost at least ~20% more than same sq ft at ground level; going up can make sense if land is limited.\n\nBlock B02\n---------\n[Tags: NUMERIC, CONDITION, CAUSE]\n[Anchors: CAUSE=\"pressure-treated deck\"; CONDITION=\"\u22643\u20134 stairs\"; NUMERIC=\"$30/ft\u00b2\"; NUMERIC=\"$9,539\"]\n[Entities: Remodeling data]\n[Relations: CONTRASTS_WITH->B01; CONTRASTS_WITH->B03; CONTRASTS_WITH->B04; RESULTS_IN->B03]\n(Remodeling data) - 16\u00d720 ft ground-level pressure-treated deck with \u22643\u20134 stairs \u2248 $30/ft\u00b2 (~$9,539).\n\nBlock B03\n---------\n[Tags: NUMERIC, CONDITION]\n[Anchors: NUMERIC=\"250 ft\u00b2\"; CONDITION=\"ZIP 47474\"; NUMERIC=\"$3.74\"; NUMERIC=\"$4.83/ft\u00b2\"]\n[Entities: Remodeling, ZIP 47474]\n[Relations: CONTRASTS_WITH->B01; CONTRASTS_WITH->B04; CONTRASTS_WITH->B02; RESULTS_IN->B01]\n(Remodeling, 2014) - Carpet installation for 250 ft\u00b2 in ZIP 47474: $3.74\u2013$4.83/ft\u00b2.\n\nBlock B04\n---------\n[Tags: ASSERTION]\n[Anchors: none]\n[Entities: calculator, trusted data]\n[Relations: CONTRASTS_WITH->B01; CONTRASTS_WITH->B03; CONTRASTS_WITH->B02; SUPPORTS->B03]\n(calculator/trusted data)",
+  "diagnostics": {
+    "mode": "global_corpus_summary",
+    "summary_provider": "azure",
+    "summary_model": "gpt-5-mini",
+    "summary_target_ratio": 0.05,
+    "summary_input_mode": "post_structured_summary_artifact",
+    "timings_s": {
+      "summary": 8.804964299983112,
+      "total": 29.82484790001763,
+      "post_structuring": 12.214919300051406
+    },
+    "selected_strategy": "recursive_global_summary",
+    "summary_status": "completed",
+    "summary_stop_reason": "non_compressive_step",
+    "effective_summary_depth": 2,
+    "summary_input_token_estimate": 816,
+    "summary_output_token_estimate": 131,
+    "summary_target_token_estimate": 41,
+    "summary_achieved_ratio": 0.16053921568627452,
+    "summary_generation": {
+      "summary_status": "completed",
+      "summary_stop_reason": "non_compressive_step",
+      "effective_summary_depth": 2,
+      "summary_input_token_estimate": 816,
+      "summary_output_token_estimate": 131,
+      "summary_target_ratio": 0.05,
+      "summary_target_token_estimate": 41,
+      "summary_achieved_ratio": 0.16053921568627452,
+      "summary_provider": "azure",
+      "summary_model": "gpt-5-mini",
+      "depths": [
+        {
+          "depth": 1,
+          "input_unit_count": 34,
+          "input_token_estimate": 816,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 138,
+          "batch_timings_s": [
+            2.7843524999916553
+          ]
+        },
+        {
+          "depth": 2,
+          "input_unit_count": 1,
+          "input_token_estimate": 138,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 131,
+          "batch_timings_s": [
+            2.5687373999971896
+          ]
+        },
+        {
+          "depth": 3,
+          "input_unit_count": 1,
+          "input_token_estimate": 131,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 133,
+          "batch_timings_s": [
+            3.104821399989305
+          ]
+        }
+      ]
+    },
+    "summary_variant": "post_struct",
+    "summary_artifact_key": "post_struct_comp_05",
+    "source_case_count": 2,
+    "source_case_ids": [
+      "15300",
+      "15103"
+    ],
+    "source_token_estimate": 816,
+    "prepared_resource_store": {
+      "reused": false,
+      "path": "C:\\Users\\ALVES\\projects\\uem-datascience-tfm-project\\grounded-context\\data\\ready\\ragtruth\\resources\\corpora\\summaries\\no_struct\\corpus_655fae5aa87ee427\\comp_05__azure__gpt-5-mini__cfg_a8c27d2ec330b022.json"
+    },
+    "reused_from_frozen_artifact": false,
+    "source_summary_artifact_key": "no_struct_comp_05",
+    "post_structuring": {
+      "runtime": {
+        "accelerator": {
+          "torch_available": true,
+          "requested_device": "cuda",
+          "preferred_device": "cuda",
+          "cuda_available": true,
+          "cuda_device_count": 1,
+          "cuda_devices": [
+            "NVIDIA GeForce RTX 3060 Laptop GPU"
+          ]
+        },
+        "annotation": {
+          "model": "fastino/gliner2-base-v1",
+          "device": "cuda:0",
+          "batch_size": 8
+        },
+        "semantic_neighbors": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "device": "cuda:0"
+        },
+        "relations": {
+          "model": "cross-encoder/nli-deberta-v3-base",
+          "device": "cuda:0"
+        },
+        "sentence_parser": {
+          "backend": "spacyparser",
+          "model": "en_core_web_sm",
+          "mode": "dependency_parser"
+        }
+      },
+      "timings_s": {
+        "local_annotation": 5.2880974000145216,
+        "neighbor_search": 2.912665300013032,
+        "relation_candidate_build": 0.00010210002074018121,
+        "relation_inference": 4.014004500000738,
+        "render": 5.0000002374872565e-05,
+        "total": 12.214919300051406
+      },
+      "long_sentence_split_count": 0,
+      "block_count": 4,
+      "relation_candidate_count": 12,
+      "visible_relation_count": 16,
+      "internal_relation_count": 0
+    }
+  }
+}

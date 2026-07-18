@@ -1,0 +1,1246 @@
+{
+  "case_id": "14410",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "4b0b96ddd6f44508",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 A fee of $75.00 must be paid to process a Water Stock Certificate transfer.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$75.00",
+          "start": 11,
+          "end": 17,
+          "confidence": 0.998786985874176
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Water Stock Certificate transfer",
+          "start": 44,
+          "end": 76,
+          "confidence": 0.8495890498161316
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Stock Certificate",
+          "start": 44,
+          "end": 67,
+          "confidence": 0.9241743683815002
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9954036474227905,
+          "semantic_score": 0.6374894380569458,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9952006340026855,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9930764436721802,
+          "semantic_score": 0.9937180280685425,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9909738898277283,
+          "semantic_score": 0.7570474743843079,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9921465516090393,
+          "semantic_score": 0.29643410444259644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9918532967567444,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9903456568717957,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9636273384094238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "A new Water Stock Certificate will be issued to the new owner of record.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "record",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.851053774356842
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Stock Certificate",
+          "start": 6,
+          "end": 29,
+          "confidence": 0.7213402390480042
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "owner of record",
+          "start": 56,
+          "end": 71,
+          "confidence": 0.6171780824661255
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "record",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.7469614744186401
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958958625793457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9954036474227905,
+          "semantic_score": 0.6374894380569458,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9953153133392334,
+          "semantic_score": 0.637584388256073,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9941983222961426,
+          "semantic_score": 0.7875670194625854,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "3 An additional fee of $75.00 must be paid when filing a Lost Certificate Affidavit form.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$75.00",
+          "start": 23,
+          "end": 29,
+          "confidence": 0.9991081357002258
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lost Certificate Affidavit form",
+          "start": 57,
+          "end": 88,
+          "confidence": 0.8161218762397766
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9958958625793457,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9952006340026855,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9910484552383423,
+          "semantic_score": 0.35531407594680786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9905986189842224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "4",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9927698969841003,
+          "semantic_score": 0.38401293754577637,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9905986189842224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9893742203712463,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.946725606918335,
+          "semantic_score": 0.833725094795227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "This document is furnished by the Company and must be signed and notarized.",
+      "tags": [
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "document",
+          "start": 5,
+          "end": 13,
+          "confidence": 0.7235900163650513
+        },
+        {
+          "tag": "CONDITION",
+          "text": "signed",
+          "start": 54,
+          "end": 60,
+          "confidence": 0.4839579164981842
+        },
+        {
+          "tag": "CONDITION",
+          "text": "notarized",
+          "start": 65,
+          "end": 74,
+          "confidence": 0.71772700548172
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "document",
+          "start": 5,
+          "end": 13,
+          "confidence": 0.851078987121582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Company",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.9857337474822998
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9925593137741089,
+          "semantic_score": 0.4581958055496216,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9910484552383423,
+          "semantic_score": 0.35531407594680786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9898918867111206,
+          "semantic_score": 0.36828476190567017,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9893742203712463,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The following steps are required to transfer a Water Stock Certificate: 1 Seller must return the Water Stock Certificate that was assigned to them and sign the back of the certificate.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 72,
+          "end": 73,
+          "confidence": 0.967714250087738
+        },
+        {
+          "tag": "RESULT",
+          "text": "return",
+          "start": 86,
+          "end": 92,
+          "confidence": 0.6815969944000244
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Stock Certificate",
+          "start": 47,
+          "end": 70,
+          "confidence": 0.9127911329269409
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Seller",
+          "start": 74,
+          "end": 80,
+          "confidence": 0.991397500038147
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9941983222961426,
+          "semantic_score": 0.7875670194625854,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9941712021827698,
+          "semantic_score": 0.4086463153362274,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9909738898277283,
+          "semantic_score": 0.7570474743843079,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9900150299072266,
+          "semantic_score": 0.5751869678497314,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9921465516090393,
+          "semantic_score": 0.29643410444259644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9916388392448425,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9897447228431702,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.946725606918335,
+          "semantic_score": 0.833725094795227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The new owner of the property must provide proof of ownership.",
+      "tags": [
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "property",
+          "start": 21,
+          "end": 29,
+          "confidence": 0.5027022957801819
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "proof of ownership",
+          "start": 43,
+          "end": 61,
+          "confidence": 0.9970178604125977
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "property",
+          "start": 21,
+          "end": 29,
+          "confidence": 0.8863883018493652
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948399662971497,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9925593137741089,
+          "semantic_score": 0.4581958055496216,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9916388392448425,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9905434250831604,
+          "semantic_score": 0.5278257727622986,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "3 A fee of $75.00 must be paid to process a Water Stock Certificate transfer.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$75.00",
+          "start": 11,
+          "end": 17,
+          "confidence": 0.9984532594680786
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Water Stock Certificate transfer",
+          "start": 44,
+          "end": 76,
+          "confidence": 0.8410496115684509
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Stock Certificate",
+          "start": 44,
+          "end": 67,
+          "confidence": 0.9235458970069885
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968475699424744,
+          "semantic_score": 0.3965560793876648,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9953153133392334,
+          "semantic_score": 0.637584388256073,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9948399662971497,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9930764436721802,
+          "semantic_score": 0.9937180280685425,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "4 A new Water Stock 5 ...",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9882543087005615
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 20,
+          "end": 21,
+          "confidence": 0.9395140409469604
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "...",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.7199835777282715
+        },
+        {
+          "tag": "NEGATION",
+          "text": "...",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.8006339073181152
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Water Stock",
+          "start": 8,
+          "end": 19,
+          "confidence": 0.989086389541626
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968475699424744,
+          "semantic_score": 0.3965560793876648,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9953649044036865,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9941712021827698,
+          "semantic_score": 0.4086463153362274,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937434792518616,
+          "semantic_score": 0.5232630968093872,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "An ... Buying a home with water shares or rights can be exciting but sometimes stressful if you do not have all the information.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "exciting",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.7058684229850769
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "stressful",
+          "start": 79,
+          "end": 88,
+          "confidence": 0.9337921738624573
+        },
+        {
+          "tag": "CONDITION",
+          "text": "all the information",
+          "start": 108,
+          "end": 127,
+          "confidence": 0.5660443902015686
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 16,
+          "end": 20,
+          "confidence": 0.9691001176834106
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water shares",
+          "start": 26,
+          "end": 38,
+          "confidence": 0.9657902717590332
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rights",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.9828730225563049
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "information",
+          "start": 116,
+          "end": 127,
+          "confidence": 0.6595324277877808
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9953649044036865,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9944453835487366,
+          "semantic_score": 0.46536487340927124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9935092329978943,
+          "semantic_score": 0.6643421053886414,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B15",
+          "confidence": 0.9879605174064636,
+          "semantic_score": 0.6643421053886414,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "This article will help buyer and sellers better understand how to deal with water when purchasing or selling a home.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "water",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.46185165643692017
+        },
+        {
+          "tag": "NEGATION",
+          "text": "water",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.6135863065719604
+        },
+        {
+          "tag": "CONDITION",
+          "text": "home",
+          "start": 111,
+          "end": 115,
+          "confidence": 0.6261696219444275
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "article",
+          "start": 5,
+          "end": 12,
+          "confidence": 0.994199275970459
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "buyer",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.9996163845062256
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sellers",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.9998101592063904
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.8950785398483276
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 111,
+          "end": 115,
+          "confidence": 0.9929232597351074
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9761101007461548,
+          "semantic_score": 0.6477317214012146,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "There are 3 types of water rights in the state of Utah.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 10,
+          "end": 11,
+          "confidence": 0.9992107152938843
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water rights",
+          "start": 21,
+          "end": 33,
+          "confidence": 0.8192854523658752
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Utah",
+          "start": 50,
+          "end": 54,
+          "confidence": 0.9530637860298157
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9944453835487366,
+          "semantic_score": 0.46536487340927124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9852588176727295,
+          "semantic_score": 0.434408962726593,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "If your home has water rights or shares you will want to understand the steps it will take to transfer the water rights into your name.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "home",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.48407670855522156
+        },
+        {
+          "tag": "CONDITION",
+          "text": "water rights",
+          "start": 17,
+          "end": 29,
+          "confidence": 0.5085414052009583
+        },
+        {
+          "tag": "CONDITION",
+          "text": "shares",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.5498940944671631
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.9444749355316162
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water rights",
+          "start": 17,
+          "end": 29,
+          "confidence": 0.8395191431045532
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shares",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.8703230023384094
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "name",
+          "start": 130,
+          "end": 134,
+          "confidence": 0.8295903205871582
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9935092329978943,
+          "semantic_score": 0.6643421053886414,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9900150299072266,
+          "semantic_score": 0.5751869678497314,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9900029897689819,
+          "semantic_score": 0.5178026556968689,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9852588176727295,
+          "semantic_score": 0.434408962726593,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.963826300008805,
+      "neighbor_search": 11.71174610000162,
+      "relation_candidate_build": 0.0003265999985160306,
+      "relation_inference": 12.27195209999627
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 15,
+    "relation_candidate_count": 68,
+    "visible_relation_count": 55,
+    "internal_relation_count": 0
+  }
+}

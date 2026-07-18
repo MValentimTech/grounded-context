@@ -1,0 +1,1598 @@
+{
+  "case_id": "15130",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "6778c202d152509c",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Freebase (0.00 / 0 votes) Rate this definition: Leasing.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "0.00 / 0 votes",
+          "start": 10,
+          "end": 24,
+          "confidence": 0.9930481910705566
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Freebase",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9453909397125244
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Freebase",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9558862447738647
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leasing",
+          "start": 48,
+          "end": 55,
+          "confidence": 0.7408590912818909
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9921525120735168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9921525120735168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9774181246757507,
+          "semantic_score": 1.000000238418579,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.876699686050415,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Leasing is a process by which a firm can obtain the use of a certain fixed assets for which it must pay a series of contractual, periodic, tax deductible payments.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Leasing",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6513047218322754
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "periodic",
+          "start": 129,
+          "end": 137,
+          "confidence": 0.9634093046188354
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "periodic",
+          "start": 129,
+          "end": 137,
+          "confidence": 0.6334540843963623
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leasing",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8111039400100708
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "firm",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.9606369137763977
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fixed assets",
+          "start": 69,
+          "end": 81,
+          "confidence": 0.9714462161064148
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.993855893611908,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9937855005264282,
+          "semantic_score": 0.5280854105949402,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9921525120735168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9917902946472168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The lessee is the receiver of the services or the assets under the lease contract and the lessor is the owner of the assets.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessee",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9977104663848877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "receiver",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.9624929428100586
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "services",
+          "start": 34,
+          "end": 42,
+          "confidence": 0.7424147129058838
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "assets",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.9091823101043701
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lease contract",
+          "start": 67,
+          "end": 81,
+          "confidence": 0.8048557043075562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessor",
+          "start": 90,
+          "end": 96,
+          "confidence": 0.9940086603164673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "owner",
+          "start": 104,
+          "end": 109,
+          "confidence": 0.9222190976142883
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9954653382301331,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9938854575157166,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.993855893611908,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9933784604072571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9793603420257568,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9745644330978394,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.974414050579071,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9182551503181458,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8064575791358948,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The relationship between the tenant and the landlord is called a tenancy, and can be for a fixed or an indefinite period of time.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "fixed",
+          "start": 91,
+          "end": 96,
+          "confidence": 0.9091259837150574
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "indefinite",
+          "start": 103,
+          "end": 113,
+          "confidence": 0.9370995759963989
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tenant",
+          "start": 29,
+          "end": 35,
+          "confidence": 0.9999957084655762
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "landlord",
+          "start": 44,
+          "end": 52,
+          "confidence": 0.9999986886978149
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tenancy",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.9308748841285706
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9911007285118103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9898465275764465,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9897543787956238,
+          "semantic_score": 0.4901619851589203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9853031635284424,
+          "semantic_score": 0.4773223400115967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.974414050579071,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9482328295707703,
+          "semantic_score": 0.4901619851589203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8172787427902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The consideration for the lease is called rent.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "rent",
+          "start": 42,
+          "end": 46,
+          "confidence": 0.6000877618789673
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9957578778266907,
+          "semantic_score": 0.7626422047615051,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948603510856628,
+          "semantic_score": 0.66554856300354,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9937310218811035,
+          "semantic_score": 0.6904641389846802,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9911007285118103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8172787427902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Freebase(0.00 / 0 votes)Rate this definition: Leasing.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "0.00 / 0 votes",
+          "start": 9,
+          "end": 23,
+          "confidence": 0.9930481910705566
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Freebase",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9453909397125244
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Freebase",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9558862447738647
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leasing",
+          "start": 46,
+          "end": 53,
+          "confidence": 0.7408590912818909
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948603510856628,
+          "semantic_score": 0.66554856300354,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9917902946472168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9917902946472168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9813287258148193,
+          "semantic_score": 0.66554856300354,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Leasing is a process by which a firm can obtain the use of a certain fixed assets for which it must pay a series of contractual, periodic, tax deductible payments.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Leasing",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6513047218322754
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "periodic",
+          "start": 129,
+          "end": 137,
+          "confidence": 0.9634093046188354
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "periodic",
+          "start": 129,
+          "end": 137,
+          "confidence": 0.6334540843963623
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leasing",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8111039400100708
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "firm",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.9606369137763977
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fixed assets",
+          "start": 69,
+          "end": 81,
+          "confidence": 0.9714462161064148
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9947746992111206,
+          "semantic_score": 0.5937135219573975,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.993855893611908,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9937855005264282,
+          "semantic_score": 0.5280854105949402,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9921525120735168,
+          "semantic_score": 0.7287148833274841,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The lessee is the receiver of the services or the assets under the lease contract and the lessor is the owner of the assets.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessee",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9977104663848877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "receiver",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.9624929428100586
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "services",
+          "start": 34,
+          "end": 42,
+          "confidence": 0.7424147129058838
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "assets",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.9091823101043701
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lease contract",
+          "start": 67,
+          "end": 81,
+          "confidence": 0.8048557043075562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessor",
+          "start": 90,
+          "end": 96,
+          "confidence": 0.9940086603164673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "owner",
+          "start": 104,
+          "end": 109,
+          "confidence": 0.9222190976142883
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9954653382301331,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9938854575157166,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.993855893611908,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9933784604072571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9793603420257568,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9745644330978394,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9182551503181458,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8064575791358948,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "A lease is a contractual arrangement calling for the lessee to pay the lessor for use of an asset.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "lease",
+          "start": 2,
+          "end": 7,
+          "confidence": 0.7583381533622742
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lease",
+          "start": 2,
+          "end": 7,
+          "confidence": 0.9963077306747437
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessee",
+          "start": 53,
+          "end": 59,
+          "confidence": 0.9997395873069763
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessor",
+          "start": 71,
+          "end": 77,
+          "confidence": 0.9997517466545105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "asset",
+          "start": 92,
+          "end": 97,
+          "confidence": 0.8993799090385437
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9960933327674866,
+          "semantic_score": 0.6065746545791626,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9957578778266907,
+          "semantic_score": 0.7626422047615051,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9954653382301331,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9954653382301331,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9793603420257568,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9793603420257568,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9482328295707703,
+          "semantic_score": 0.4901619851589203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9182551503181458,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9182551503181458,
+          "semantic_score": 0.8090077042579651,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Property, buildings and vehicles are common assets that are leased.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Property",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9485234618186951
+        },
+        {
+          "tag": "NEGATION",
+          "text": "buildings",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.9411565065383911
+        },
+        {
+          "tag": "NEGATION",
+          "text": "vehicles",
+          "start": 24,
+          "end": 32,
+          "confidence": 0.9518401026725769
+        },
+        {
+          "tag": "CONDITION",
+          "text": "leased",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.6121935844421387
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Property",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.999024510383606
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "buildings",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.9994329810142517
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vehicles",
+          "start": 24,
+          "end": 32,
+          "confidence": 0.9997891783714294
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9960933327674866,
+          "semantic_score": 0.6065746545791626,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9947746992111206,
+          "semantic_score": 0.5937135219573975,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9913612008094788,
+          "semantic_score": 0.6652657985687256,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Industrial or business equipment is also leased.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "leased",
+          "start": 41,
+          "end": 47,
+          "confidence": 0.7884426712989807
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Industrial",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.85964435338974
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.9176591634750366
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9947220087051392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9937855005264282,
+          "semantic_score": 0.5280854105949402,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9937855005264282,
+          "semantic_score": 0.5280854105949402,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9913612008094788,
+          "semantic_score": 0.6652657985687256,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Broadly put, a lease agreement is a contract between two parties, the lessor and the lessee.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lease agreement",
+          "start": 15,
+          "end": 30,
+          "confidence": 0.9478495717048645
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "contract",
+          "start": 36,
+          "end": 44,
+          "confidence": 0.6600280404090881
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "parties",
+          "start": 57,
+          "end": 64,
+          "confidence": 0.60374516248703
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessor",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.9984548091888428
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessee",
+          "start": 85,
+          "end": 91,
+          "confidence": 0.9988631010055542
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9947220087051392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9937310218811035,
+          "semantic_score": 0.6904641389846802,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9933784604072571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9933784604072571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The lessor is the legal owner of the asset; the lessee obtains the right to use the asset in return for regular rental payments.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "FREQUENCY",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "legal owner",
+          "start": 18,
+          "end": 29,
+          "confidence": 0.518639087677002
+        },
+        {
+          "tag": "RESULT",
+          "text": "return",
+          "start": 93,
+          "end": 99,
+          "confidence": 0.5118917226791382
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "regular",
+          "start": 104,
+          "end": 111,
+          "confidence": 0.7703441381454468
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessor",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9994809031486511
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "asset",
+          "start": 37,
+          "end": 42,
+          "confidence": 0.9581089615821838
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessee",
+          "start": 48,
+          "end": 54,
+          "confidence": 0.9992300271987915
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945987462997437,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9938854575157166,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9938854575157166,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9917474985122681,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9511844515800476,
+          "semantic_score": 0.5386871099472046,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8064575791358948,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8064575791358948,
+          "semantic_score": 0.848535418510437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "The lessee also agrees to abide by various conditions regardin",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "various conditions",
+          "start": 35,
+          "end": 53,
+          "confidence": 0.9177911281585693
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lessee",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9934850335121155
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945705533027649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9917546510696411,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9910248517990112,
+          "semantic_score": 0.5328397154808044,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9910248517990112,
+          "semantic_score": 0.5328397154808044,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9745644330978394,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9745644330978394,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9511844515800476,
+          "semantic_score": 0.5386871099472046,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.462160600000061,
+      "neighbor_search": 11.619273699994665,
+      "relation_candidate_build": 0.0006386000022757798,
+      "relation_inference": 12.650934299992514
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 65,
+    "visible_relation_count": 55,
+    "internal_relation_count": 24
+  }
+}

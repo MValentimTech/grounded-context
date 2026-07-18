@@ -1,0 +1,1293 @@
+{
+  "case_id": "14392",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "28b56ed7a417b1d4",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Nine out of the 20 amino acids are essential, but adults only need to obtain eight of them: valine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine and tryptophan.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Nine",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9250847101211548
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20",
+          "start": 16,
+          "end": 18,
+          "confidence": 0.9516488909721375
+        },
+        {
+          "tag": "CONDITION",
+          "text": "adults",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.895973265171051
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "eight",
+          "start": 77,
+          "end": 82,
+          "confidence": 0.9822607636451721
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "lysine",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.5572371482849121
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "tryptophan",
+          "start": 170,
+          "end": 180,
+          "confidence": 0.49486854672431946
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adults",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.9329115152359009
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leucine",
+          "start": 112,
+          "end": 119,
+          "confidence": 0.5743820667266846
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lysine",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.5626538991928101
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "methionine",
+          "start": 129,
+          "end": 139,
+          "confidence": 0.572568416595459
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phenylalanine",
+          "start": 141,
+          "end": 154,
+          "confidence": 0.6103383898735046
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "threonine",
+          "start": 156,
+          "end": 165,
+          "confidence": 0.47445836663246155
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tryptophan",
+          "start": 170,
+          "end": 180,
+          "confidence": 0.45686575770378113
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9967845678329468,
+          "semantic_score": 0.875359058380127,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9951228499412537,
+          "semantic_score": 0.6791903972625732,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9910043478012085,
+          "semantic_score": 0.5744109153747559,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9879128336906433,
+          "semantic_score": 0.6631091833114624,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The ninth amino acid -- histidine -- is only essential for infants.ine out of the 20 amino acids are essential, but adults only need to obtain eight of them: valine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine and tryptophan.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "infants",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.8747989535331726
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20",
+          "start": 82,
+          "end": 84,
+          "confidence": 0.8110615611076355
+        },
+        {
+          "tag": "CONDITION",
+          "text": "adults",
+          "start": 116,
+          "end": 122,
+          "confidence": 0.837256133556366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "eight",
+          "start": 143,
+          "end": 148,
+          "confidence": 0.8626050353050232
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "lysine",
+          "start": 187,
+          "end": 193,
+          "confidence": 0.5783960223197937
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "infants",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.8392611145973206
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adults",
+          "start": 116,
+          "end": 122,
+          "confidence": 0.9335892796516418
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "valine",
+          "start": 158,
+          "end": 164,
+          "confidence": 0.5234708786010742
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "isoleucine",
+          "start": 166,
+          "end": 176,
+          "confidence": 0.6835406422615051
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leucine",
+          "start": 178,
+          "end": 185,
+          "confidence": 0.7520081996917725
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lysine",
+          "start": 187,
+          "end": 193,
+          "confidence": 0.7721947431564331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "methionine",
+          "start": 195,
+          "end": 205,
+          "confidence": 0.7502053380012512
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phenylalanine",
+          "start": 207,
+          "end": 220,
+          "confidence": 0.818462610244751
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "threonine",
+          "start": 222,
+          "end": 231,
+          "confidence": 0.6565275192260742
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tryptophan",
+          "start": 236,
+          "end": 246,
+          "confidence": 0.7309060096740723
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967845678329468,
+          "semantic_score": 0.875359058380127,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964420199394226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9930029511451721,
+          "semantic_score": 0.6116887331008911,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.990565836429596,
+          "semantic_score": 0.5299618244171143,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 49
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Don't think of nonessential amino acids as being unnecessary..",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "amino acids",
+          "start": 28,
+          "end": 39,
+          "confidence": 0.8825624585151672
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977608919143677,
+          "semantic_score": 0.7424232363700867,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9977608919143677,
+          "semantic_score": 0.7424232363700867,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972513318061829,
+          "semantic_score": 0.6913450360298157,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9971792697906494,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Your body is able to make some amino acids if you don't get them from your diet.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "amino acids",
+          "start": 31,
+          "end": 42,
+          "confidence": 0.8691293597221375
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diet",
+          "start": 75,
+          "end": 79,
+          "confidence": 0.9256117343902588
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 5,
+          "end": 9,
+          "confidence": 0.5294957756996155
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "amino acids",
+          "start": 31,
+          "end": 42,
+          "confidence": 0.9164501428604126
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diet",
+          "start": 75,
+          "end": 79,
+          "confidence": 0.8781289458274841
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9978508949279785,
+          "semantic_score": 0.809699296951294,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9978508949279785,
+          "semantic_score": 0.809699296951294,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972513318061829,
+          "semantic_score": 0.6913450360298157,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955126643180847,
+          "semantic_score": 0.8132933974266052,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Your body creates them from essential amino acids or by breaking down protein products -- thus they are not essential to obtain from your diet.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "amino acids",
+          "start": 38,
+          "end": 49,
+          "confidence": 0.5266145467758179
+        },
+        {
+          "tag": "CAUSE",
+          "text": "protein products",
+          "start": 70,
+          "end": 86,
+          "confidence": 0.5274865627288818
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "not essential",
+          "start": 104,
+          "end": 117,
+          "confidence": 0.89289391040802
+        },
+        {
+          "tag": "NEGATION",
+          "text": "not essential",
+          "start": 104,
+          "end": 117,
+          "confidence": 0.7358950972557068
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diet",
+          "start": 138,
+          "end": 142,
+          "confidence": 0.4568421244621277
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diet",
+          "start": 138,
+          "end": 142,
+          "confidence": 0.7744951844215393
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9976328611373901,
+          "semantic_score": 0.7746639251708984,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9976328611373901,
+          "semantic_score": 0.7746639251708984,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9955126643180847,
+          "semantic_score": 0.8132933974266052,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9936052560806274,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "These acids include alanine, asparagine, aspartic acid, glutamic acid, arginine, cysteine, glutamine, glycine, ornithine, proline, serine and tyrosine.our body creates them from essential amino acids or by breaking down protein products -- thus they are not essential to obtain from your diet.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "essential amino acids",
+          "start": 178,
+          "end": 199,
+          "confidence": 0.6458492875099182
+        },
+        {
+          "tag": "CAUSE",
+          "text": "breaking down protein products",
+          "start": 206,
+          "end": 236,
+          "confidence": 0.6959080696105957
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "not essential",
+          "start": 254,
+          "end": 267,
+          "confidence": 0.5819350481033325
+        },
+        {
+          "tag": "NEGATION",
+          "text": "not essential",
+          "start": 254,
+          "end": 267,
+          "confidence": 0.7902988195419312
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diet",
+          "start": 288,
+          "end": 292,
+          "confidence": 0.5993852615356445
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9951228499412537,
+          "semantic_score": 0.6791903972625732,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9942179918289185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9942179918289185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9936052560806274,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 55
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "These acids include alanine, asparagine, aspartic acid, glutamic acid, arginine, cysteine, glutamine, glycine, ornithine, proline, serine and tyrosine.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9910043478012085,
+          "semantic_score": 0.5744109153747559,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.990565836429596,
+          "semantic_score": 0.5299618244171143,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9416653513908386,
+          "semantic_score": 0.864227294921875,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9254851937294006,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Amino acids are the basic building blocks of proteins.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Amino acids",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.738211452960968
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Amino acids",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9964519739151001
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "proteins",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.9814981818199158
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9978067278862,
+          "semantic_score": 0.6333009004592896,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9978067278862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968013763427734,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9946737289428711,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Nonessential amino acids can be made by the body, while essential amino acids cannot be made by the body so you must get them from your diet.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Nonessential amino acids",
+          "start": 0,
+          "end": 24,
+          "confidence": 0.7815803289413452
+        },
+        {
+          "tag": "NEGATION",
+          "text": "essential amino acids",
+          "start": 56,
+          "end": 77,
+          "confidence": 0.7529088258743286
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 100,
+          "end": 104,
+          "confidence": 0.6824707984924316
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diet",
+          "start": 136,
+          "end": 140,
+          "confidence": 0.5131226181983948
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.9056432843208313
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "amino acids",
+          "start": 66,
+          "end": 77,
+          "confidence": 0.5592485070228577
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diet",
+          "start": 136,
+          "end": 140,
+          "confidence": 0.8828012347221375
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9978781938552856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9978508949279785,
+          "semantic_score": 0.809699296951294,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9978067278862,
+          "semantic_score": 0.6333009004592896,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9977608919143677,
+          "semantic_score": 0.7424232363700867,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "You must have all of the amino acids so your body can build the wide variety of proteins it needs.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "amino acids",
+          "start": 25,
+          "end": 36,
+          "confidence": 0.5516452789306641
+        },
+        {
+          "tag": "NEGATION",
+          "text": "amino acids",
+          "start": 25,
+          "end": 36,
+          "confidence": 0.46293601393699646
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "amino acids",
+          "start": 25,
+          "end": 36,
+          "confidence": 0.9724288582801819
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 45,
+          "end": 49,
+          "confidence": 0.9475619792938232
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "proteins",
+          "start": 80,
+          "end": 88,
+          "confidence": 0.9692022204399109
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9978781938552856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9978781938552856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971792697906494,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9948551654815674,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Protein is needed for the repair, growth and maintenance of the cells.mino acids are the basic building blocks of proteins.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Protein",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6483750939369202
+        },
+        {
+          "tag": "NEGATION",
+          "text": "mino acids",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.8283567428588867
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Protein",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9794719219207764
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cells",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.8714699149131775
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mino acids",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.9230172634124756
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "proteins",
+          "start": 114,
+          "end": 122,
+          "confidence": 0.7727332711219788
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9975706934928894,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995728075504303,
+          "semantic_score": 0.5180822610855103,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9916481971740723,
+          "semantic_score": 0.6906455755233765,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9913992881774902,
+          "semantic_score": 0.6146305799484253,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Nonessential amino acids can be made by the body, while essential amino acids cannot be made by the body so you must get them from your diet.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Nonessential amino acids",
+          "start": 0,
+          "end": 24,
+          "confidence": 0.7815803289413452
+        },
+        {
+          "tag": "NEGATION",
+          "text": "essential amino acids",
+          "start": 56,
+          "end": 77,
+          "confidence": 0.7529088258743286
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 100,
+          "end": 104,
+          "confidence": 0.6824707984924316
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diet",
+          "start": 136,
+          "end": 140,
+          "confidence": 0.5131226181983948
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.9056432843208313
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "amino acids",
+          "start": 66,
+          "end": 77,
+          "confidence": 0.5592485070228577
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diet",
+          "start": 136,
+          "end": 140,
+          "confidence": 0.8828012347221375
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9978781938552856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9978508949279785,
+          "semantic_score": 0.809699296951294,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9978067278862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9977608919143677,
+          "semantic_score": 0.7424232363700867,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.788318300008541,
+      "neighbor_search": 11.489489200001117,
+      "relation_candidate_build": 0.00038519999361597,
+      "relation_inference": 12.992909599997802
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 66,
+    "visible_relation_count": 48,
+    "internal_relation_count": 0
+  }
+}

@@ -1,0 +1,1445 @@
+{
+  "case_id": "15143",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "68c5e07f86dbe850",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Another difference between compounds and mixtures of elements is the ease with which the elements can be separated.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "compounds",
+          "start": 27,
+          "end": 36,
+          "confidence": 0.5809153914451599
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "mixtures of elements",
+          "start": 41,
+          "end": 61,
+          "confidence": 0.6412633061408997
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "ease",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.700456440448761
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 27,
+          "end": 36,
+          "confidence": 0.9008765816688538
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mixtures",
+          "start": 41,
+          "end": 49,
+          "confidence": 0.6077613830566406
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 53,
+          "end": 61,
+          "confidence": 0.9646046161651611
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977019429206848,
+          "semantic_score": 0.7946228981018066,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.997462272644043,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9974098801612854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9974098801612854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Mixtures, such as the atmosphere, contain two or more substances that are relatively easy to separate.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "atmosphere",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.4985920488834381
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.5076926350593567
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mixtures",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.7246356010437012
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atmosphere",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.9312058687210083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "substances",
+          "start": 54,
+          "end": 64,
+          "confidence": 0.49504414200782776
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9974098801612854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971082806587219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9965023994445801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9931232333183289,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The individual components of a mixture can be physically separated from each other.nother difference between compounds and mixtures of elements is the ease with which the elements can be separated.",
+      "tags": [
+        "MODAL_UNCERTAINTY"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "ease",
+          "start": 151,
+          "end": 155,
+          "confidence": 0.6104161143302917
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mixture",
+          "start": 31,
+          "end": 38,
+          "confidence": 0.8295033574104309
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 109,
+          "end": 118,
+          "confidence": 0.8382153511047363
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 135,
+          "end": 143,
+          "confidence": 0.9358950257301331
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9976691603660583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9976542592048645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9976334571838379,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9975040555000305,
+          "semantic_score": 0.7473920583724976,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Mixtures, such as the atmosphere, contain two or more substances that are relatively easy to separate.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "atmosphere",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.4985920488834381
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.5076926350593567
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mixtures",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.7246356010437012
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atmosphere",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.9312058687210083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "substances",
+          "start": 54,
+          "end": 64,
+          "confidence": 0.49504414200782776
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9974098801612854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971082806587219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9965023994445801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9954355359077454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Best Answer: mixtures 1) elements and compounds just mix together to form a mixture and no new compound is formed.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "elements and compounds",
+          "start": 25,
+          "end": 47,
+          "confidence": 0.6495859026908875
+        },
+        {
+          "tag": "RESULT",
+          "text": "no new compound",
+          "start": 88,
+          "end": 103,
+          "confidence": 0.49582186341285706
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 25,
+          "end": 33,
+          "confidence": 0.9233789443969727
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.9155969619750977
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9978621602058411,
+          "semantic_score": 0.8109937906265259,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9977019429206848,
+          "semantic_score": 0.7946228981018066,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9976691603660583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9964189529418945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "2)A mixture has a variable composition.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "variable",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.5034639239311218
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "variable",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.6129279732704163
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9948864579200745,
+          "semantic_score": 0.3737064003944397,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9948762059211731,
+          "semantic_score": 0.7364839315414429,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9947658777236938,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9872675538063049,
+          "semantic_score": 0.7376859188079834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "3)A mixture shows the properties of constituent substances 4)The constiuents can be seperated easily byphysical method.est Answer: mixtures 1) elements and compounds just mix together to form a mixture and no new compound is formed.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "elements and compounds",
+          "start": 143,
+          "end": 165,
+          "confidence": 0.45112770795822144
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mixture",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.5379700064659119
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 143,
+          "end": 151,
+          "confidence": 0.7391183972358704
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 156,
+          "end": 165,
+          "confidence": 0.7125993967056274
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9979259967803955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9972546696662903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968180656433105,
+          "semantic_score": 0.8042547702789307,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948762059211731,
+          "semantic_score": 0.7364839315414429,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 44
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "2)A mixture has a variable composition.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "variable",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.5034639239311218
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "variable",
+          "start": 18,
+          "end": 26,
+          "confidence": 0.6129279732704163
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9948864579200745,
+          "semantic_score": 0.3737064003944397,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9948762059211731,
+          "semantic_score": 0.7364839315414429,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9872675538063049,
+          "semantic_score": 0.7376859188079834,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9696558117866516,
+          "semantic_score": 0.3737064003944397,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "3)A mixture shows the properties of constituent substances 4)The constiuents can be seperated easily byphysical method.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mixture",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.7515673041343689
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "constituent substances",
+          "start": 36,
+          "end": 58,
+          "confidence": 0.7695063352584839
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967759251594543,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9893283247947693,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9874629378318787,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9872675538063049,
+          "semantic_score": 0.7376859188079834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Compounds are substances composed of two or more different elements.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two or more different elements",
+          "start": 37,
+          "end": 67,
+          "confidence": 0.5038706064224243
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Compounds",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9615254998207092
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 59,
+          "end": 67,
+          "confidence": 0.8342544436454773
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9976334571838379,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967424273490906,
+          "semantic_score": 0.7228559255599976,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9963734745979309,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960281848907471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Compounds are also pure substances.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Compounds",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8997175097465515
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "substances",
+          "start": 24,
+          "end": 34,
+          "confidence": 0.767922580242157
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9976542592048645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964714050292969,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964189529418945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9957413673400879,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "A mixture is a physical combination of elements or compunds where the parts of the mixture are not chemically bonded and so retain their own identity.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "mixture",
+          "start": 2,
+          "end": 9,
+          "confidence": 0.47398149967193604
+        },
+        {
+          "tag": "CONDITION",
+          "text": "mixture",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.5297964811325073
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mixture",
+          "start": 2,
+          "end": 9,
+          "confidence": 0.9882305860519409
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "physical combination",
+          "start": 15,
+          "end": 35,
+          "confidence": 0.6164690256118774
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.878506600856781
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compunds",
+          "start": 51,
+          "end": 59,
+          "confidence": 0.8965333700180054
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "parts",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.6461285352706909
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.997462272644043,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9974556565284729,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972745776176453,
+          "semantic_score": 0.8221606016159058,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9963880777359009,
+          "semantic_score": 0.7958889603614807,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "These elements and compounds can be separated by physical means.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 6,
+          "end": 14,
+          "confidence": 0.7082263231277466
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 19,
+          "end": 28,
+          "confidence": 0.7149690985679626
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9975040555000305,
+          "semantic_score": 0.7473920583724976,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9963665008544922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9961918592453003,
+          "semantic_score": 0.7338653206825256,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9952664375305176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Answer #2).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 8,
+          "end": 9,
+          "confidence": 0.5109451413154602
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9958602786064148,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948864579200745,
+          "semantic_score": 0.3737064003944397,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948864579200745,
+          "semantic_score": 0.3737064003944397,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9870610237121582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "We are looking at the difference between elements, compounds, and mixtures.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "elements",
+          "start": 41,
+          "end": 49,
+          "confidence": 0.5605606436729431
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "compounds",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.5036402344703674
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elements",
+          "start": 41,
+          "end": 49,
+          "confidence": 0.9546804428100586
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.9534481167793274
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mixtures",
+          "start": 66,
+          "end": 74,
+          "confidence": 0.958712100982666
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9979259967803955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9978621602058411,
+          "semantic_score": 0.8109937906265259,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9974556565284729,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968920350074768,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Elements are the purest form of a chemical substance and are composed of only one type of atom.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "atom",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.5008800625801086
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Elements",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9813863635063171
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chemical substance",
+          "start": 34,
+          "end": 52,
+          "confidence": 0.9503756761550903
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atom",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.9052855968475342
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972113966941833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9968920350074768,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964025020599365,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9957417249679565,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "In other words, all of the atoms in an element will have the same number of protons.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "protons",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.7645240426063538
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atoms",
+          "start": 27,
+          "end": 32,
+          "confidence": 0.9498195648193359
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "element",
+          "start": 39,
+          "end": 46,
+          "confidence": 0.9755152463912964
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "protons",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.950040876865387
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9946452379226685,
+          "semantic_score": 0.38050469756126404,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9940943121910095,
+          "semantic_score": 0.5020859241485596,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9936643838882446,
+          "semantic_score": 0.4364114999771118,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.937470200005919,
+      "neighbor_search": 11.599021400004858,
+      "relation_candidate_build": 0.000555899998289533,
+      "relation_inference": 15.4451701999933
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 17,
+    "relation_candidate_count": 141,
+    "visible_relation_count": 67,
+    "internal_relation_count": 0
+  }
+}

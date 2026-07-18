@@ -1,0 +1,2473 @@
+{
+  "case_id": "15092",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "d26ff427268c2e0d",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 In order to switch off the device, hold down the Power button for a while.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9957041144371033
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "a while",
+          "start": 68,
+          "end": 75,
+          "confidence": 0.8832237124443054
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9919324517250061,
+          "semantic_score": 0.5376030206680298,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B25",
+          "confidence": 0.9836412668228149,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9820737838745117,
+          "semantic_score": 0.5221071839332581,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B25",
+          "confidence": 0.9704857468605042,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9867309331893921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9412513375282288,
+          "semantic_score": 0.5221071839332581,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8376668095588684,
+          "semantic_score": 0.5376030206680298,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "2 Then press and hold the Volume Down + Power key for a couple of seconds.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.7275698781013489
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Power key",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.48281997442245483
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "couple of seconds",
+          "start": 56,
+          "end": 73,
+          "confidence": 0.8950929641723633
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volume",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.9384851455688477
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.9418399930000305
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9934820532798767,
+          "semantic_score": 0.9339135885238647,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9934820532798767,
+          "semantic_score": 0.9339135885238647,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9919324517250061,
+          "semantic_score": 0.5376030206680298,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.991466760635376,
+          "semantic_score": 0.538652777671814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9901249408721924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9513782262802124,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8376668095588684,
+          "semantic_score": 0.5376030206680298,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "3",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950609803199768,
+          "semantic_score": 0.48468542098999023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9939561486244202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9911318421363831,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9400575160980225,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "When you see Bootloader Mode menu release held buttons.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.623649001121521
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.6146144270896912
+        },
+        {
+          "tag": "RESULT",
+          "text": "held buttons",
+          "start": 42,
+          "end": 54,
+          "confidence": 0.5944443941116333
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.9247143268585205
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "buttons",
+          "start": 47,
+          "end": 54,
+          "confidence": 0.6726458668708801
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959576725959778,
+          "semantic_score": 0.5863372087478638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953330159187317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9939561486244202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9798205494880676,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "4 From the menu choose option RECOVERY MODE by using Volume buttons to scroll and Power key to select options.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9919562339782715
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "menu",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.5794644951820374
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volume buttons",
+          "start": 53,
+          "end": 67,
+          "confidence": 0.48543792963027954
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 82,
+          "end": 91,
+          "confidence": 0.45885786414146423
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9953330159187317,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.991588294506073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9902516603469849,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9902516603469849,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.6886416077613831,
+          "semantic_score": 0.6940509080886841,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Then press and hold the Volume Down + Power key for a couple of seconds.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Volume",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.689990758895874
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Power",
+          "start": 38,
+          "end": 43,
+          "confidence": 0.6099991202354431
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "couple of seconds",
+          "start": 54,
+          "end": 71,
+          "confidence": 0.9196569919586182
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volume",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.9204869866371155
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.8531314730644226
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9934820532798767,
+          "semantic_score": 0.9339135885238647,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9925368428230286,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9919176697731018,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9902516603469849,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9938393235206604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9925368428230286,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9924123883247375,
+          "semantic_score": 0.48520034551620483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9917137622833252,
+          "semantic_score": 0.48520034551620483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "When you see Bootloader Mode menu release held buttons.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.623649001121521
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.6146144270896912
+        },
+        {
+          "tag": "RESULT",
+          "text": "held buttons",
+          "start": 42,
+          "end": 54,
+          "confidence": 0.5944443941116333
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.9247143268585205
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "buttons",
+          "start": 47,
+          "end": 54,
+          "confidence": 0.6726458668708801
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959576725959778,
+          "semantic_score": 0.5863372087478638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.99528568983078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9938393235206604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9798205494880676,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "3 From the menu choose option RECOVERY MODE by using Volume buttons to scroll and Power key to select options.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9903097748756409
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "menu",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.5859379768371582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volume buttons",
+          "start": 53,
+          "end": 67,
+          "confidence": 0.5048805475234985
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 82,
+          "end": 91,
+          "confidence": 0.4787061810493469
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9953124523162842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.99528568983078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9925221800804138,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9898220300674438,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.6867082118988037,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "4 Congratulations!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Congratulations",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.5626875162124634
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9964333772659302,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9960674047470093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9953124523162842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950609803199768,
+          "semantic_score": 0.48468542098999023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "5 You should be right now in the expected mode.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9921323657035828
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "expected mode",
+          "start": 33,
+          "end": 46,
+          "confidence": 0.9724679589271545
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9960674047470093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957820177078247,
+          "semantic_score": 0.429917573928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9929227828979492,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9891875386238098,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "1 First of all, switch off the phone by using the Power rocker.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Power rocker",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.5353661775588989
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone",
+          "start": 31,
+          "end": 36,
+          "confidence": 0.9735782146453857
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power rocker",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.9297551512718201
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.991466760635376,
+          "semantic_score": 0.538652777671814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9891875386238098,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9888805150985718,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B24",
+          "confidence": 0.9718271493911743,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9692185521125793,
+          "semantic_score": 0.5098699331283569,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.8566061854362488,
+          "semantic_score": 0.37453511357307434,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "2 After that, press and hold Volum Down and Power buttons together for a couple of seconds.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9611420035362244
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "couple of seconds",
+          "start": 73,
+          "end": 90,
+          "confidence": 0.9074559211730957
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volum",
+          "start": 29,
+          "end": 34,
+          "confidence": 0.9322215914726257
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.8173434734344482
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9896087050437927,
+          "semantic_score": 0.6923298835754395,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9896087050437927,
+          "semantic_score": 0.6923298835754395,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9855732321739197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B23",
+          "confidence": 0.9844415783882141,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9894446730613708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9692185521125793,
+          "semantic_score": 0.5098699331283569,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9412513375282288,
+          "semantic_score": 0.5221071839332581,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "3 You can release all keys when the Bootloader Mode appears on the screen.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9718034267425537
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Bootloader Mode",
+          "start": 36,
+          "end": 51,
+          "confidence": 0.9838839173316956
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bootloader Mode",
+          "start": 36,
+          "end": 51,
+          "confidence": 0.9329493045806885
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "screen",
+          "start": 67,
+          "end": 73,
+          "confidence": 0.9408376216888428
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959576725959778,
+          "semantic_score": 0.5863372087478638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959576725959778,
+          "semantic_score": 0.5863372087478638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9959576725959778,
+          "semantic_score": 0.5863372087478638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9957820177078247,
+          "semantic_score": 0.429917573928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9373452067375183,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "4 Choose the Factory Reset by pressing the Volum Down button to scroll and Power key to select.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9874424338340759
+        },
+        {
+          "tag": "RESULT",
+          "text": "Factory Reset",
+          "start": 13,
+          "end": 26,
+          "confidence": 0.9193032383918762
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "scroll",
+          "start": 64,
+          "end": 70,
+          "confidence": 0.4625697433948517
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volum Down button",
+          "start": 43,
+          "end": 60,
+          "confidence": 0.8246181607246399
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 75,
+          "end": 84,
+          "confidence": 0.8415149450302124
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.993135929107666,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9919176697731018,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9919176697731018,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.991588294506073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9874432682991028,
+          "semantic_score": 0.39599788188934326,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9373452067375183,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6886416077613831,
+          "semantic_score": 0.6940509080886841,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Then press and hold the Volume Down + Power key for a couple of seconds.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Volume",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.689990758895874
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Power",
+          "start": 38,
+          "end": 43,
+          "confidence": 0.6099991202354431
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "couple of seconds",
+          "start": 54,
+          "end": 71,
+          "confidence": 0.9196569919586182
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volume",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.9204869866371155
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.8531314730644226
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9934820532798767,
+          "semantic_score": 0.9339135885238647,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9925368428230286,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9919176697731018,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9902516603469849,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9808697700500488,
+          "semantic_score": 0.3745085597038269,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9938393235206604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9925368428230286,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9924123883247375,
+          "semantic_score": 0.48520034551620483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9917137622833252,
+          "semantic_score": 0.48520034551620483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "When you see Bootloader Mode menu release held buttons.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.6236490607261658
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.6146144270896912
+        },
+        {
+          "tag": "RESULT",
+          "text": "held buttons",
+          "start": 42,
+          "end": 54,
+          "confidence": 0.5944443941116333
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bootloader Mode menu",
+          "start": 13,
+          "end": 33,
+          "confidence": 0.9247143268585205
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "buttons",
+          "start": 47,
+          "end": 54,
+          "confidence": 0.6726458668708801
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959576725959778,
+          "semantic_score": 0.5863372087478638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.99528568983078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9938393235206604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9798205494880676,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "3 From the menu choose option RECOVERY MODE by using Volume buttons to scroll and Power key to select options.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9903097748756409
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "menu",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.5859379768371582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Volume buttons",
+          "start": 53,
+          "end": 67,
+          "confidence": 0.5048805475234985
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Power key",
+          "start": 82,
+          "end": 91,
+          "confidence": 0.4787061810493469
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9953124523162842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.99528568983078,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9925221800804138,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9898220300674438,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.6867082118988037,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "4 Congratulations!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Congratulations",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.5626875758171082
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9964333772659302,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9960674047470093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9953124523162842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9917137622833252,
+          "semantic_score": 0.48520034551620483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "5 You should be right now in the expected mode.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9921323657035828
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "expected mode",
+          "start": 33,
+          "end": 46,
+          "confidence": 0.9724679589271545
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9960674047470093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957820177078247,
+          "semantic_score": 0.429917573928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9929227828979492,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9922335147857666,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Be sure to back up any data and files you want to keep before you do a factory reset.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "factory reset",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.4907257854938507
+        },
+        {
+          "tag": "CONDITION",
+          "text": "factory reset",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.930866539478302
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "data",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.8844813108444214
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "files",
+          "start": 32,
+          "end": 37,
+          "confidence": 0.9060426950454712
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "factory reset",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.5940279364585876
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9922335147857666,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9864711165428162,
+          "semantic_score": 0.6846433877944946,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B23",
+          "confidence": 0.9849652051925659,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9831483364105225,
+          "semantic_score": 0.3569154739379883,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9662554860115051,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Hard reset your HTC One VX as follows: 1 Slide the Notifications panel open, and then tap.2 Tap Storage Factory data reset.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "1",
+          "start": 39,
+          "end": 40,
+          "confidence": 0.5043327212333679
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 90,
+          "end": 91,
+          "confidence": 0.5859264135360718
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Storage Factory data reset",
+          "start": 96,
+          "end": 122,
+          "confidence": 0.5743874907493591
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "HTC One VX",
+          "start": 16,
+          "end": 26,
+          "confidence": 0.9686487913131714
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Notifications panel",
+          "start": 51,
+          "end": 70,
+          "confidence": 0.8374180793762207
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Storage Factory data",
+          "start": 96,
+          "end": 116,
+          "confidence": 0.8545936942100525
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9929210543632507,
+          "semantic_score": 0.410740464925766,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.989837110042572,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B13",
+          "confidence": 0.9863706827163696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B24",
+          "confidence": 0.9854258298873901,
+          "semantic_score": 0.410740464925766,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9901249408721924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9898202419281006,
+          "semantic_score": 0.410740464925766,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9894446730613708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9874432682991028,
+          "semantic_score": 0.39599788188934326,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9662554860115051,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9513782262802124,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "3 Tap Reset phone, and then tap Erase everything.e sure to back up any data and files you want to keep before you do a factory reset.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9098568558692932
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Reset phone",
+          "start": 6,
+          "end": 17,
+          "confidence": 0.45661473274230957
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "tap",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.4891679286956787
+        },
+        {
+          "tag": "RESULT",
+          "text": "Erase everything",
+          "start": 32,
+          "end": 48,
+          "confidence": 0.8366386890411377
+        },
+        {
+          "tag": "NEGATION",
+          "text": "files",
+          "start": 80,
+          "end": 85,
+          "confidence": 0.4827062487602234
+        },
+        {
+          "tag": "CONDITION",
+          "text": "factory reset",
+          "start": 119,
+          "end": 132,
+          "confidence": 0.5972602367401123
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone",
+          "start": 12,
+          "end": 17,
+          "confidence": 0.9848349094390869
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "data",
+          "start": 71,
+          "end": 75,
+          "confidence": 0.8532454371452332
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "files",
+          "start": 80,
+          "end": 85,
+          "confidence": 0.863426923751831
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9930685758590698,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B25",
+          "confidence": 0.9929571151733398,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9929210543632507,
+          "semantic_score": 0.410740464925766,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B23",
+          "confidence": 0.9928926229476929,
+          "semantic_score": 0.410740464925766,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9898202419281006,
+          "semantic_score": 0.410740464925766,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9839978218078613,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6867082118988037,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.6867082118988037,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.6127493977546692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "Hard reset your HTC One VX as follows: 1 Slide the Notifications panel open, and then tap.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 39,
+          "end": 40,
+          "confidence": 0.8374602198600769
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Notifications panel",
+          "start": 51,
+          "end": 70,
+          "confidence": 0.6617444157600403
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9930685758590698,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B24",
+          "confidence": 0.9824140667915344,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B01",
+          "confidence": 0.9736195802688599,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B12",
+          "confidence": 0.972132682800293,
+          "semantic_score": 0.37453511357307434,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9867309331893921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9839978218078613,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9808697700500488,
+          "semantic_score": 0.3745085597038269,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8566061854362488,
+          "semantic_score": 0.37453511357307434,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.6127493977546692,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.4049609000067,
+      "neighbor_search": 11.764417499987758,
+      "relation_candidate_build": 0.0006456999981310219,
+      "relation_inference": 16.393897000001743
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 25,
+    "relation_candidate_count": 158,
+    "visible_relation_count": 100,
+    "internal_relation_count": 36
+  }
+}

@@ -1,0 +1,1442 @@
+{
+  "case_id": "15513",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "b8485e3dd04d88d9",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Share.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9903901815414429,
+          "semantic_score": 0.19920256733894348,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9867710471153259,
+          "semantic_score": 0.1626662015914917,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9715796709060669,
+          "semantic_score": 0.18069130182266235,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9676066637039185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9239367842674255,
+          "semantic_score": 0.18069130182266235,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Budget Germany: Travel to Germany on a budget with our budget travel tips.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Germany",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.706396222114563
+        },
+        {
+          "tag": "NEGATION",
+          "text": "budget",
+          "start": 55,
+          "end": 61,
+          "confidence": 0.6392183303833008
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Germany",
+          "start": 26,
+          "end": 33,
+          "confidence": 0.9995412826538086
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9914455413818359,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9894747734069824,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9867710471153259,
+          "semantic_score": 0.1626662015914917,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9855114221572876,
+          "semantic_score": 0.5125574469566345,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.990522563457489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9878867864608765,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9858893156051636,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9801231026649475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9720373153686523,
+          "semantic_score": 0.6563271880149841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9583823680877686,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9556218385696411,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9081088900566101,
+          "semantic_score": 0.5242740511894226,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Get discounts and save money in Germany, from bargain flights to Germany, and cheap hotels and hostels in Germany, to restaurants, public transportation, and sightseeing in German cities.efore you go to Germany, check out these helpful Germany travel tips, from visa requirements, when and where to go in Germany, what to see in Germany, to getting around in Germany and budget travel tips.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "money",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.6790825128555298
+        },
+        {
+          "tag": "NEGATION",
+          "text": "hostels",
+          "start": 95,
+          "end": 102,
+          "confidence": 0.483001172542572
+        },
+        {
+          "tag": "NEGATION",
+          "text": "public transportation",
+          "start": 131,
+          "end": 152,
+          "confidence": 0.5055391192436218
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Germany",
+          "start": 236,
+          "end": 243,
+          "confidence": 0.8725314140319824
+        },
+        {
+          "tag": "CONDITION",
+          "text": "visa requirements",
+          "start": 262,
+          "end": 279,
+          "confidence": 0.7880178093910217
+        },
+        {
+          "tag": "NEGATION",
+          "text": "visa requirements",
+          "start": 262,
+          "end": 279,
+          "confidence": 0.452070027589798
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "when and where to go",
+          "start": 281,
+          "end": 301,
+          "confidence": 0.6234074831008911
+        },
+        {
+          "tag": "NEGATION",
+          "text": "budget travel tips",
+          "start": 371,
+          "end": 389,
+          "confidence": 0.5067831873893738
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hotels",
+          "start": 84,
+          "end": 90,
+          "confidence": 0.5448442697525024
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hostels",
+          "start": 95,
+          "end": 102,
+          "confidence": 0.5932368636131287
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "restaurants",
+          "start": 118,
+          "end": 129,
+          "confidence": 0.6355291604995728
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "public transportation",
+          "start": 131,
+          "end": 152,
+          "confidence": 0.5582947134971619
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "German cities",
+          "start": 173,
+          "end": 186,
+          "confidence": 0.7283942699432373
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Germany",
+          "start": 203,
+          "end": 210,
+          "confidence": 0.9981416463851929
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9911194443702698,
+          "semantic_score": 0.5745171308517456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9761114120483398,
+          "semantic_score": 0.6563271880149841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9691601395606995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9617558717727661,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9720373153686523,
+          "semantic_score": 0.6563271880149841,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9548456072807312,
+          "semantic_score": 0.5745171308517456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9503035545349121,
+          "semantic_score": 0.694514274597168,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9321169853210449,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6076775193214417,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 76
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Plan ahead: We have helpful tips to plan you Germany travels with your pet.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Germany",
+          "start": 45,
+          "end": 52,
+          "confidence": 0.6136496067047119
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Germany",
+          "start": 45,
+          "end": 52,
+          "confidence": 0.9968199729919434
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pet",
+          "start": 71,
+          "end": 74,
+          "confidence": 0.6968326568603516
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9912551641464233,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9894747734069824,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.98265540599823,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9817240238189697,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9878867864608765,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9858893156051636,
+          "semantic_score": 0.5836229920387268,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9829720854759216,
+          "semantic_score": 0.6939294338226318,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9681310653686523,
+          "semantic_score": 0.7374500036239624,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6176751852035522,
+          "semantic_score": 0.6939294338226318,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Read about air travel with pets, vaccinations for pets, and pet-friendly hotels in Germany.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "air travel with pets",
+          "start": 11,
+          "end": 31,
+          "confidence": 0.6012479066848755
+        },
+        {
+          "tag": "CAUSE",
+          "text": "vaccinations for pets",
+          "start": 33,
+          "end": 54,
+          "confidence": 0.5335633158683777
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Germany",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.869647741317749
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air travel with pets",
+          "start": 11,
+          "end": 31,
+          "confidence": 0.8974723815917969
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vaccinations for pets",
+          "start": 33,
+          "end": 54,
+          "confidence": 0.9647762775421143
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pet-friendly hotels",
+          "start": 60,
+          "end": 79,
+          "confidence": 0.816834032535553
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Germany",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.9279555678367615
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B09",
+          "confidence": 0.9907519817352295,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9844212532043457,
+          "semantic_score": 0.6164361238479614,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9841886758804321,
+          "semantic_score": 0.18069130182266235,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.983288586139679,
+          "semantic_score": 0.5242740511894226,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9755584001541138,
+          "semantic_score": 0.6164361238479614,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9681310653686523,
+          "semantic_score": 0.7374500036239624,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9347464442253113,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9321169853210449,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9239367842674255,
+          "semantic_score": 0.18069130182266235,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9081088900566101,
+          "semantic_score": 0.5242740511894226,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6076775193214417,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Learn the rules for pets on German trains, and get helpful Germany travel tips for your cats and dogs.efore you go to Germany, check out these helpful Germany travel tips, from visa requirements, when and where to go in Germany, what to see in Germany, to getting around in Germany and budget travel tips.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Germany",
+          "start": 118,
+          "end": 125,
+          "confidence": 0.7642156481742859
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Germany",
+          "start": 151,
+          "end": 158,
+          "confidence": 0.4709043800830841
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "German trains",
+          "start": 28,
+          "end": 41,
+          "confidence": 0.7322629690170288
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cats",
+          "start": 88,
+          "end": 92,
+          "confidence": 0.5739163160324097
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dogs",
+          "start": 97,
+          "end": 101,
+          "confidence": 0.65452641248703
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Germany",
+          "start": 118,
+          "end": 125,
+          "confidence": 0.9891088008880615
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "visa requirements",
+          "start": 177,
+          "end": 194,
+          "confidence": 0.5265552997589111
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "budget travel tips",
+          "start": 286,
+          "end": 304,
+          "confidence": 0.5738354921340942
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9737505912780762,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9647153615951538,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9595782160758972,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8276858925819397,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.990522563457489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9829720854759216,
+          "semantic_score": 0.6939294338226318,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9803401827812195,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9801231026649475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9755584001541138,
+          "semantic_score": 0.6164361238479614,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9719572067260742,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9503035545349121,
+          "semantic_score": 0.694514274597168,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8322408199310303,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6176751852035522,
+          "semantic_score": 0.6939294338226318,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 63
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Every country and every culture offers a unique opportunity\u2014and sometimes a challenge\u2014to enlarge one\u2019s personal experience and understanding of the world.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "country",
+          "start": 6,
+          "end": 13,
+          "confidence": 0.6779645085334778
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "culture",
+          "start": 24,
+          "end": 31,
+          "confidence": 0.5939767956733704
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "country",
+          "start": 6,
+          "end": 13,
+          "confidence": 0.8096246123313904
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "culture",
+          "start": 24,
+          "end": 31,
+          "confidence": 0.9196120500564575
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "personal experience",
+          "start": 103,
+          "end": 122,
+          "confidence": 0.773779571056366
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "world",
+          "start": 148,
+          "end": 153,
+          "confidence": 0.8025503158569336
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9903901815414429,
+          "semantic_score": 0.19920256733894348,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9852902889251709,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9772690534591675,
+          "semantic_score": 0.19915485382080078,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9743955135345459,
+          "semantic_score": 0.5841601490974426,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9719572067260742,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Germany is no exception.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9852806925773621,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CORROBORATES",
+          "target_block_id": "B07",
+          "confidence": 0.9691197872161865,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.8931257724761963,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.6493117809295654,
+          "semantic_score": 0.39306342601776123,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The more you know about German life and German culture, the more enjoyable and rewarding your trip to Germany will be.very country and every culture offers a unique opportunity\u2014and sometimes a challenge\u2014to enlarge one\u2019s personal experience and understanding of the world.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "German",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.7518799304962158
+        },
+        {
+          "tag": "RESULT",
+          "text": "enjoyable",
+          "start": 65,
+          "end": 74,
+          "confidence": 0.45877474546432495
+        },
+        {
+          "tag": "RESULT",
+          "text": "rewarding",
+          "start": 79,
+          "end": 88,
+          "confidence": 0.8861284852027893
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "German life",
+          "start": 24,
+          "end": 35,
+          "confidence": 0.9286786913871765
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "German culture",
+          "start": 40,
+          "end": 54,
+          "confidence": 0.9654082655906677
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Germany",
+          "start": 102,
+          "end": 109,
+          "confidence": 0.9293375015258789
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "country",
+          "start": 123,
+          "end": 130,
+          "confidence": 0.6614392995834351
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "culture",
+          "start": 141,
+          "end": 148,
+          "confidence": 0.6389906406402588
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "personal experience",
+          "start": 220,
+          "end": 239,
+          "confidence": 0.7795381546020508
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "world",
+          "start": 265,
+          "end": 270,
+          "confidence": 0.7592304944992065
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9951966404914856,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9951542615890503,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9946144223213196,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9930101037025452,
+          "semantic_score": 0.39306342601776123,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9803401827812195,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9583823680877686,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9556218385696411,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9548456072807312,
+          "semantic_score": 0.5745171308517456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9347464442253113,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.8322408199310303,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 51
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Germany is no exception.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9852806925773621,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.6493117809295654,
+          "semantic_score": 0.39306342601776123,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.090936699998565,
+      "neighbor_search": 11.449509500002023,
+      "relation_candidate_build": 0.00029460000223480165,
+      "relation_inference": 12.345870400007698
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 50,
+    "visible_relation_count": 38,
+    "internal_relation_count": 42
+  }
+}

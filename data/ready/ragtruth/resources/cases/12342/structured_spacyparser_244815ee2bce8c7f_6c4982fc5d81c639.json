@@ -1,0 +1,2336 @@
+{
+  "case_id": "12342",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "6c4982fc5d81c639",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "3. Free DID (incoming numbers) from around the world.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Free",
+          "start": 3,
+          "end": 7,
+          "confidence": 0.7342720031738281
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "incoming numbers",
+          "start": 13,
+          "end": 29,
+          "confidence": 0.8338890075683594
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Free",
+          "start": 3,
+          "end": 7,
+          "confidence": 0.5239294767379761
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "world",
+          "start": 47,
+          "end": 52,
+          "confidence": 0.7150475978851318
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9944420456886292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941449761390686,
+          "semantic_score": 0.4411655068397522,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9934307932853699,
+          "semantic_score": 0.4356118440628052,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9898348450660706,
+          "semantic_score": 0.8690032362937927,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9642901420593262,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Now that you have found a free or paid VoIP service, you would like others to be able to phone you from a PSTN or mobile phone.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "free",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.735599935054779
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "paid",
+          "start": 34,
+          "end": 38,
+          "confidence": 0.8337029218673706
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VoIP service",
+          "start": 39,
+          "end": 51,
+          "confidence": 0.7513518929481506
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSTN",
+          "start": 106,
+          "end": 110,
+          "confidence": 0.9291935563087463
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mobile phone",
+          "start": 114,
+          "end": 126,
+          "confidence": 0.9562380909919739
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9960519671440125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9956781268119812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9944420456886292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.984033465385437,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.971969485282898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9642901420593262,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8804154396057129,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "There are a number of companies offering DID or imcoming numbers (VoIP-In) for a flat yearly rate or a monthly fee..",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "yearly rate",
+          "start": 86,
+          "end": 97,
+          "confidence": 0.8753930330276489
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "monthly",
+          "start": 103,
+          "end": 110,
+          "confidence": 0.4770796597003937
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "monthly fee",
+          "start": 103,
+          "end": 114,
+          "confidence": 0.8484216928482056
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "companies",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.8446123003959656
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DID or imcoming numbers",
+          "start": 41,
+          "end": 64,
+          "confidence": 0.6080105900764465
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VoIP-In",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.6942282915115356
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.996335506439209,
+          "semantic_score": 0.272606760263443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9956781268119812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9952534437179565,
+          "semantic_score": 0.6217895746231079,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9947276711463928,
+          "semantic_score": 0.5168713331222534,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.971969485282898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9292780756950378,
+          "semantic_score": 0.6217895746231079,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Free DID (incoming numbers) from around the world.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Free",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.6280980706214905
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Free",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.4607216715812683
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "incoming numbers",
+          "start": 10,
+          "end": 26,
+          "confidence": 0.6708340644836426
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Free DID",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8405843377113342
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "world",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.8369870185852051
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9955700039863586,
+          "semantic_score": 0.5174925327301025,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9949572682380676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9947276711463928,
+          "semantic_score": 0.5168713331222534,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9942435622215271,
+          "semantic_score": 0.2841700315475464,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9736729264259338,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Now that you have found a free or paid VoIP service, you would like others to be able to phone you from a PSTN or mobile phone.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "free",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.735599935054779
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "paid",
+          "start": 34,
+          "end": 38,
+          "confidence": 0.8337029218673706
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VoIP service",
+          "start": 39,
+          "end": 51,
+          "confidence": 0.7513518929481506
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "PSTN",
+          "start": 106,
+          "end": 110,
+          "confidence": 0.9291935563087463
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mobile phone",
+          "start": 114,
+          "end": 126,
+          "confidence": 0.9562380909919739
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9960519671440125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9955083131790161,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9949572682380676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.984033465385437,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9736729264259338,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9702507853507996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8804154396057129,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "There are a number of companies offering DID or imcoming numbers (VoIP-In) for a flat yearly rate or a monthly fee.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "yearly rate",
+          "start": 86,
+          "end": 97,
+          "confidence": 0.8660581707954407
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "monthly fee",
+          "start": 103,
+          "end": 114,
+          "confidence": 0.829871654510498
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "companies",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.8171831965446472
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DID or imcoming numbers",
+          "start": 41,
+          "end": 64,
+          "confidence": 0.604093611240387
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VoIP-In",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.6950201988220215
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9955700039863586,
+          "semantic_score": 0.5174925327301025,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955083131790161,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9941449761390686,
+          "semantic_score": 0.4411655068397522,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9939566850662231,
+          "semantic_score": 0.9973658919334412,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9702507853507996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9553631544113159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Visit my youtube channel at http://www.youtube.com/user/ricsil2037.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "youtube channel",
+          "start": 9,
+          "end": 24,
+          "confidence": 0.9489434361457825
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "youtube",
+          "start": 9,
+          "end": 16,
+          "confidence": 0.45165401697158813
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9939006567001343,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9929595589637756,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9929595589637756,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.985444962978363,
+          "semantic_score": 0.49188899993896484,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9788645505905151,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9788645505905151,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9553631544113159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "This video will show you how you can get a free Virtual Phone Number (VOIP).",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "video",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.8989656567573547
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virtual Phone Number",
+          "start": 48,
+          "end": 68,
+          "confidence": 0.8345397114753723
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VOIP",
+          "start": 70,
+          "end": 74,
+          "confidence": 0.7668895721435547
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9936768412590027,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9929595589637756,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9805163741111755,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9788645505905151,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8667654395103455,
+          "semantic_score": 0.5498614311218262,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.699242115020752,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "A voip number is a phone number that uses the internet to place and receive calls.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "voip number",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.9964501857757568
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone number",
+          "start": 19,
+          "end": 31,
+          "confidence": 0.97743159532547
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "internet",
+          "start": 46,
+          "end": 54,
+          "confidence": 0.9608330726623535
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calls",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.5093673467636108
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9929868578910828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9919700026512146,
+          "semantic_score": 0.5738515853881836,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Get your free number today from a respected company named Google.isit my youtube channel at http://www.youtube.com/user/ricsil2037.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Google",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.867912232875824
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Google",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.7942569255828857
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "youtube",
+          "start": 73,
+          "end": 80,
+          "confidence": 0.7760035991668701
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9929868578910828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9918889403343201,
+          "semantic_score": 0.8540474772453308,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9875622987747192,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.985444962978363,
+          "semantic_score": 0.49188899993896484,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8876834511756897,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8667654395103455,
+          "semantic_score": 0.5498614311218262,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.8079689741134644,
+          "semantic_score": 0.8540474772453308,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "This video will show you how you can get a free Virtual Phone Number (VOIP).",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "video",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.8989658355712891
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virtual Phone Number",
+          "start": 48,
+          "end": 68,
+          "confidence": 0.8345398902893066
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VOIP",
+          "start": 70,
+          "end": 74,
+          "confidence": 0.7668895721435547
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9936768412590027,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9929595589637756,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9805163741111755,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9788645505905151,
+          "semantic_score": 0.1724872887134552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9569618701934814,
+          "semantic_score": 0.6504155397415161,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.94345623254776,
+          "semantic_score": 0.587671160697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.94345623254776,
+          "semantic_score": 0.587671160697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8876834511756897,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.699242115020752,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "A voip number is a phone number that uses the internet to place and receive calls.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "voip number",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.9964501857757568
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone number",
+          "start": 19,
+          "end": 31,
+          "confidence": 0.97743159532547
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "internet",
+          "start": 46,
+          "end": 54,
+          "confidence": 0.9608330726623535
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calls",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.5093673467636108
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9951304197311401,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9935110211372375,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9919700026512146,
+          "semantic_score": 0.5738515853881836,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6915166974067688,
+          "semantic_score": 0.6929609775543213,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Get your free number today from a respected company named Google.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Google",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.998456597328186
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Google",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.988280177116394
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9936768412590027,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9936768412590027,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9935274720191956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9935110211372375,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9805163741111755,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9805163741111755,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8079689741134644,
+          "semantic_score": 0.8540474772453308,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.699242115020752,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.699242115020752,
+          "semantic_score": 0.505486249923706,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Cloud VoIP Service.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9952534437179565,
+          "semantic_score": 0.6217895746231079,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9935274720191956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9925827980041504,
+          "semantic_score": 0.6095782518386841,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9907932877540588,
+          "semantic_score": 0.702200174331665,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9292780756950378,
+          "semantic_score": 0.6217895746231079,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "With our Cloud VoIP service, you can get VoIP service completely in the cloud with no equipment required on your end.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cloud VoIP service",
+          "start": 9,
+          "end": 27,
+          "confidence": 0.7623776793479919
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "VoIP service",
+          "start": 41,
+          "end": 53,
+          "confidence": 0.5594072937965393
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cloud",
+          "start": 72,
+          "end": 77,
+          "confidence": 0.5817855596542358
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "equipment",
+          "start": 86,
+          "end": 95,
+          "confidence": 0.6205952167510986
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9962863922119141,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9960519671440125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960519671440125,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9919700026512146,
+          "semantic_score": 0.5738515853881836,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8804154396057129,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8804154396057129,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "We offer toll-free numbers and US local numbers that can be forwarded to any US number (like a cell phone) or used with a SIP device.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "US local numbers",
+          "start": 31,
+          "end": 47,
+          "confidence": 0.5256335139274597
+        },
+        {
+          "tag": "CONDITION",
+          "text": "US number",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.6123641133308411
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "US number",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.6062902808189392
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US",
+          "start": 31,
+          "end": 33,
+          "confidence": 0.7280861139297485
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US number",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.8516048192977905
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cell phone",
+          "start": 95,
+          "end": 105,
+          "confidence": 0.7976523041725159
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SIP device",
+          "start": 122,
+          "end": 132,
+          "confidence": 0.8438058495521545
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9962863922119141,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9928392171859741,
+          "semantic_score": 0.6494802832603455,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B15",
+          "confidence": 0.8043477535247803,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.7360486388206482,
+          "semantic_score": 0.7785418033599854,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Once you have a number, you'll also be able to use SIP devices to make outgoing calls to US numbers with your cloud account.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "US numbers",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9271957874298096
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US numbers",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9657366871833801
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9873088002204895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.987093985080719,
+          "semantic_score": 0.587671160697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.7360486388206482,
+          "semantic_score": 0.7785418033599854,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B18",
+          "confidence": 0.5895158052444458,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.94345623254776,
+          "semantic_score": 0.587671160697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.8828693628311157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "NEW: Lower pricing announced.e offer toll-free numbers and US local numbers that can be forwarded to any US number (like a cell phone) or used with a SIP device.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Lower pricing",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.6531751155853271
+        },
+        {
+          "tag": "CONDITION",
+          "text": "US local numbers",
+          "start": 59,
+          "end": 75,
+          "confidence": 0.6420591473579407
+        },
+        {
+          "tag": "CONDITION",
+          "text": "US number",
+          "start": 105,
+          "end": 114,
+          "confidence": 0.5766944885253906
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "US number",
+          "start": 105,
+          "end": 114,
+          "confidence": 0.45129382610321045
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "e",
+          "start": 29,
+          "end": 30,
+          "confidence": 0.5928127765655518
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US",
+          "start": 59,
+          "end": 61,
+          "confidence": 0.8140806555747986
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cell phone",
+          "start": 123,
+          "end": 133,
+          "confidence": 0.6493179798126221
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SIP device",
+          "start": 150,
+          "end": 160,
+          "confidence": 0.7010823488235474
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.993549644947052,
+          "semantic_score": 0.5357761383056641,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9928392171859741,
+          "semantic_score": 0.6494802832603455,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9873088002204895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9873088002204895,
+          "semantic_score": 0.5262041091918945,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.8828693628311157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8828693628311157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Once you have a number, you'll also be able to use SIP devices to make outgoing calls to US numbers with your cloud account.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "US numbers",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9271957874298096
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US numbers",
+          "start": 89,
+          "end": 99,
+          "confidence": 0.9657366871833801
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9941971302032471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B20",
+          "confidence": 0.989722728729248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9873088002204895,
+          "semantic_score": 0.5262041091918945,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.987093985080719,
+          "semantic_score": 0.587671160697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9776870608329773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.94345623254776,
+          "semantic_score": 0.587671160697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.8828693628311157,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "NEW: Lower pricing announced.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Lower pricing",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.7175787091255188
+        },
+        {
+          "tag": "RESULT",
+          "text": "Lower pricing",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.7130377292633057
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lower pricing",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.8219017386436462
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.996335506439209,
+          "semantic_score": 0.272606760263443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9942435622215271,
+          "semantic_score": 0.2841700315475464,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9941971302032471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.993549644947052,
+          "semantic_score": 0.5357761383056641,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9776870608329773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.313105300010648,
+      "neighbor_search": 11.522368199992343,
+      "relation_candidate_build": 0.00044169998727738857,
+      "relation_inference": 13.777752699999837
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 20,
+    "relation_candidate_count": 91,
+    "visible_relation_count": 80,
+    "internal_relation_count": 60
+  }
+}

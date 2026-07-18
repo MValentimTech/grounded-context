@@ -1,0 +1,2149 @@
+{
+  "case_id": "15583",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "c1c878ea4e2825be",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Add sliced onion to the mixture.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "onion",
+          "start": 11,
+          "end": 16,
+          "confidence": 0.6706728339195251
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972942471504211,
+          "semantic_score": 0.6434078216552734,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971809387207031,
+          "semantic_score": 0.48877137899398804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9957078695297241,
+          "semantic_score": 0.5590488910675049,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9829444289207458,
+          "semantic_score": 0.5590488910675049,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9189682602882385,
+          "semantic_score": 0.5590488910675049,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The initial stages of cooking the onions in the beer will soften them and allow them to take on a slight bit of the flavor of the beer.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "initial stages",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.7820022106170654
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cooking",
+          "start": 22,
+          "end": 29,
+          "confidence": 0.6836256980895996
+        },
+        {
+          "tag": "RESULT",
+          "text": "soften",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.9087387323379517
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "slight bit",
+          "start": 98,
+          "end": 108,
+          "confidence": 0.48727869987487793
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "onions",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.9821920990943909
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beer",
+          "start": 48,
+          "end": 52,
+          "confidence": 0.9876157641410828
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964894652366638,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963608384132385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9957408905029297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957078695297241,
+          "semantic_score": 0.5590488910675049,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9189682602882385,
+          "semantic_score": 0.5590488910675049,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Heat the oven to 350 F and place the casserole dish into the oven with the top removed.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "350",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.7795227766036987
+        },
+        {
+          "tag": "CONDITION",
+          "text": "top removed",
+          "start": 75,
+          "end": 86,
+          "confidence": 0.5150476694107056
+        },
+        {
+          "tag": "NEGATION",
+          "text": "top removed",
+          "start": 75,
+          "end": 86,
+          "confidence": 0.4589504301548004
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.9985625147819519
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "casserole dish",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.9921475052833557
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973313808441162,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9972924590110779,
+          "semantic_score": 0.6625638604164124,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9971410036087036,
+          "semantic_score": 0.5395662784576416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.996982991695404,
+          "semantic_score": 0.42529112100601196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9602808356285095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Allow the brats to cook for approximately 30 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "30",
+          "start": 42,
+          "end": 44,
+          "confidence": 0.6408848762512207
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "30 minutes",
+          "start": 42,
+          "end": 52,
+          "confidence": 0.9022812247276306
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brats",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.9942241311073303
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9973741769790649,
+          "semantic_score": 0.6315093040466309,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973313808441162,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971336126327515,
+          "semantic_score": 0.6351481676101685,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969747066497803,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9929026961326599,
+          "semantic_score": 0.20356619358062744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9602808356285095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.897655725479126,
+          "semantic_score": 0.6315093040466309,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "This should allow much of the beer to evaporate as it cooks.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "evaporate",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.9073936939239502
+        },
+        {
+          "tag": "CONDITION",
+          "text": "as it cooks",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.4548393785953522
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cooks",
+          "start": 54,
+          "end": 59,
+          "confidence": 0.4643279016017914
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971855282783508,
+          "semantic_score": 0.3420032262802124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9968855977058411,
+          "semantic_score": 0.588188886642456,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965847730636597,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9929813146591187,
+          "semantic_score": 0.3743089437484741,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Remove the casserole dish from the oven and pour off any beer that has not evaporated.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "evaporated",
+          "start": 75,
+          "end": 85,
+          "confidence": 0.7106872200965881
+        },
+        {
+          "tag": "RESULT",
+          "text": "evaporated",
+          "start": 75,
+          "end": 85,
+          "confidence": 0.8238998651504517
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "casserole dish",
+          "start": 11,
+          "end": 25,
+          "confidence": 0.978962242603302
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 35,
+          "end": 39,
+          "confidence": 0.9603949189186096
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beer",
+          "start": 57,
+          "end": 61,
+          "confidence": 0.9686365127563477
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973886609077454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972924590110779,
+          "semantic_score": 0.6625638604164124,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.997259259223938,
+          "semantic_score": 0.5133614540100098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972254037857056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Leave about 1 cup of the liquid in the dish with the brats and onions.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 cup",
+          "start": 12,
+          "end": 17,
+          "confidence": 0.997769832611084
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "liquid",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.5925458073616028
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dish",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.6701670289039612
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brats",
+          "start": 53,
+          "end": 58,
+          "confidence": 0.9162390232086182
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "onions",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.9437630772590637
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9973886609077454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9972942471504211,
+          "semantic_score": 0.6434078216552734,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9972788691520691,
+          "semantic_score": 0.645543098449707,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970609545707703,
+          "semantic_score": 0.627545177936554,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Messages: 15,800.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "15",
+          "start": 10,
+          "end": 12,
+          "confidence": 0.7680349349975586
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "800",
+          "start": 13,
+          "end": 16,
+          "confidence": 0.8140235543251038
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963862895965576,
+          "semantic_score": 0.14720551669597626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9955205917358398,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9950098991394043,
+          "semantic_score": 0.1945805549621582,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9942938685417175,
+          "semantic_score": 0.1632099449634552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Location: Green Bay Wisconsin.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9965894222259521,
+          "semantic_score": 0.3643222451210022,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9962382316589355,
+          "semantic_score": 0.15724261105060577,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9934240579605103,
+          "semantic_score": 0.12180888652801514,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9889194369316101,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Parboil the brats for 10 minutes, brown in the broiler, and serve the next day in a Nesco floating in beer and onions.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "10 minutes",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.8837166428565979
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "10 minutes",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.6310724020004272
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "next day",
+          "start": 70,
+          "end": 78,
+          "confidence": 0.7994005680084229
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "next day",
+          "start": 70,
+          "end": 78,
+          "confidence": 0.9359011054039001
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Nesco",
+          "start": 84,
+          "end": 89,
+          "confidence": 0.6402156352996826
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brats",
+          "start": 12,
+          "end": 17,
+          "confidence": 0.6426582336425781
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Nesco",
+          "start": 84,
+          "end": 89,
+          "confidence": 0.900519073009491
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beer",
+          "start": 102,
+          "end": 106,
+          "confidence": 0.8246882557868958
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "onions",
+          "start": 111,
+          "end": 117,
+          "confidence": 0.7437904477119446
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9972254037857056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971346855163574,
+          "semantic_score": 0.6752792000770569,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970609545707703,
+          "semantic_score": 0.627545177936554,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9969958066940308,
+          "semantic_score": 0.5672117471694946,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "PUrists will sneer at pre cooking but it's a necessity in this case.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "PUrists",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6248581409454346
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "sneer",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.5124533772468567
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "sneer",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.4554913341999054
+        },
+        {
+          "tag": "NEGATION",
+          "text": "sneer",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.8866093158721924
+        },
+        {
+          "tag": "CONDITION",
+          "text": "necessity",
+          "start": 45,
+          "end": 54,
+          "confidence": 0.6751118898391724
+        },
+        {
+          "tag": "CONDITION",
+          "text": "this case",
+          "start": 58,
+          "end": 67,
+          "confidence": 0.5028287172317505
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pre cooking",
+          "start": 22,
+          "end": 33,
+          "confidence": 0.9764225482940674
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9971935153007507,
+          "semantic_score": 0.45955124497413635,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971855282783508,
+          "semantic_score": 0.3420032262802124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.996911883354187,
+          "semantic_score": 0.4549068808555603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9968286156654358,
+          "semantic_score": 0.4056236445903778,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Works for us.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "us",
+          "start": 10,
+          "end": 12,
+          "confidence": 0.9456004500389099
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970093965530396,
+          "semantic_score": 0.19507670402526855,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966763257980347,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9950098991394043,
+          "semantic_score": 0.1945805549621582,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9912120699882507,
+          "semantic_score": 0.17692753672599792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9202120304107666,
+          "semantic_score": 0.17692753672599792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Use Johnsonville if you can get them.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "Johnsonville",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.8767264485359192
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Johnsonville",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.9977280497550964
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Johnsonville",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.9843457341194153
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.997114896774292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970093965530396,
+          "semantic_score": 0.19507670402526855,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9965894222259521,
+          "semantic_score": 0.3643222451210022,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9963862895965576,
+          "semantic_score": 0.14720551669597626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "They have a Stadium brat that is already pre cooked and very tasty.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "pre cooked",
+          "start": 41,
+          "end": 51,
+          "confidence": 0.9894205331802368
+        },
+        {
+          "tag": "RESULT",
+          "text": "very tasty",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.9671056866645813
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Stadium brat",
+          "start": 12,
+          "end": 24,
+          "confidence": 0.9933030605316162
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973741769790649,
+          "semantic_score": 0.6315093040466309,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9973425269126892,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971515536308289,
+          "semantic_score": 0.5357475280761719,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997114896774292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.897655725479126,
+          "semantic_score": 0.6315093040466309,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8933998942375183,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Preheat the broiler.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9973425269126892,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.997328519821167,
+          "semantic_score": 0.49166539311408997,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971935153007507,
+          "semantic_score": 0.45955124497413635,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971485733985901,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8933998942375183,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.6680981516838074,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Place the bratwursts on a broiler pan.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "bratwursts",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.7722328305244446
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bratwursts",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9994753003120422
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "broiler pan",
+          "start": 26,
+          "end": 37,
+          "confidence": 0.9950780868530273
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9975143671035767,
+          "semantic_score": 0.5497891306877136,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9974709749221802,
+          "semantic_score": 0.7187048196792603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972788691520691,
+          "semantic_score": 0.645543098449707,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9971809387207031,
+          "semantic_score": 0.48877137899398804,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.6680981516838074,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "This step is important to collect the grease that will drip from the bratwursts, which will reduce any potential flare ups in the toaster oven.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "grease",
+          "start": 38,
+          "end": 44,
+          "confidence": 0.7848503589630127
+        },
+        {
+          "tag": "RESULT",
+          "text": "flare ups",
+          "start": 113,
+          "end": 122,
+          "confidence": 0.9354206323623657
+        },
+        {
+          "tag": "CONDITION",
+          "text": "toaster oven",
+          "start": 130,
+          "end": 142,
+          "confidence": 0.7111435532569885
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bratwursts",
+          "start": 69,
+          "end": 79,
+          "confidence": 0.9961953163146973
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toaster oven",
+          "start": 130,
+          "end": 142,
+          "confidence": 0.9986311793327332
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9960873126983643,
+          "semantic_score": 0.535766065120697,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B18",
+          "confidence": 0.99604332447052,
+          "semantic_score": 0.684325635433197,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9959251880645752,
+          "semantic_score": 0.684325635433197,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.995103120803833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.6635986566543579,
+          "semantic_score": 0.684325635433197,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Put the bratwurst in the preheated toaster oven, but not too close to the heat source (lower level).",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "heat source",
+          "start": 74,
+          "end": 85,
+          "confidence": 0.6456292867660522
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bratwurst",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.9973704814910889
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toaster oven",
+          "start": 35,
+          "end": 47,
+          "confidence": 0.9910706281661987
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heat source",
+          "start": 74,
+          "end": 85,
+          "confidence": 0.6883179545402527
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9975425004959106,
+          "semantic_score": 0.5819524526596069,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9974709749221802,
+          "semantic_score": 0.7187048196792603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.997328519821167,
+          "semantic_score": 0.49166539311408997,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.997259259223938,
+          "semantic_score": 0.5133614540100098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9925164580345154,
+          "semantic_score": 0.671464204788208,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.821773111820221,
+          "semantic_score": 0.5819524526596069,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.6635986566543579,
+          "semantic_score": 0.684325635433197,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Do not leave the bratwurst unattended, as they do have a tendency to flare up and will need immediate attention to avoid the flare up getting out of control.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "flare up",
+          "start": 69,
+          "end": 77,
+          "confidence": 0.7313217520713806
+        },
+        {
+          "tag": "CONDITION",
+          "text": "flare up",
+          "start": 69,
+          "end": 77,
+          "confidence": 0.5539634823799133
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "immediate attention",
+          "start": 92,
+          "end": 111,
+          "confidence": 0.7275082468986511
+        },
+        {
+          "tag": "RESULT",
+          "text": "out of control",
+          "start": 142,
+          "end": 156,
+          "confidence": 0.9140157699584961
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bratwurst",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.9996984004974365
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9975425004959106,
+          "semantic_score": 0.5819524526596069,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9975143671035767,
+          "semantic_score": 0.5497891306877136,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9973616003990173,
+          "semantic_score": 0.491977334022522,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B18",
+          "confidence": 0.9972443580627441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9946288466453552,
+          "semantic_score": 0.21157687902450562,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9934558272361755,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8477463126182556,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.821773111820221,
+          "semantic_score": 0.5819524526596069,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.7919504046440125,
+          "semantic_score": 0.21157687902450562,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Turn the links about every 4 minutes.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9970721006393433,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.997032880783081,
+          "semantic_score": 0.21157687902450562,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965571165084839,
+          "semantic_score": 0.20356619358062744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9942938685417175,
+          "semantic_score": 0.1632099449634552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9968256950378418,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9946288466453552,
+          "semantic_score": 0.21157687902450562,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9929026961326599,
+          "semantic_score": 0.20356619358062744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9928211569786072,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9202120304107666,
+          "semantic_score": 0.17692753672599792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.7919504046440125,
+          "semantic_score": 0.21157687902450562,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "The bratwurst is done once the internal temperature with a meat thermometer reaches 160F. Check out Allrecipes.com's great bratwurst recipes complete with how-to videos, ratings, reviews and cooking tips.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "internal temperature",
+          "start": 31,
+          "end": 51,
+          "confidence": 0.7236330509185791
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "160F",
+          "start": 84,
+          "end": 88,
+          "confidence": 0.9528063535690308
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Allrecipes.com",
+          "start": 100,
+          "end": 114,
+          "confidence": 0.7485771179199219
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "how-to videos",
+          "start": 155,
+          "end": 168,
+          "confidence": 0.4609178900718689
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "ratings",
+          "start": 170,
+          "end": 177,
+          "confidence": 0.5222281217575073
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "reviews",
+          "start": 179,
+          "end": 186,
+          "confidence": 0.6607897281646729
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "cooking tips",
+          "start": 191,
+          "end": 203,
+          "confidence": 0.6037623882293701
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bratwurst",
+          "start": 4,
+          "end": 13,
+          "confidence": 0.6819550395011902
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Allrecipes.com",
+          "start": 100,
+          "end": 114,
+          "confidence": 0.9770390391349792
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9970721006393433,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9965996146202087,
+          "semantic_score": 0.671464204788208,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9964082837104797,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B19",
+          "confidence": 0.9962210059165955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9968256950378418,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.9934558272361755,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9928211569786072,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.9925164580345154,
+          "semantic_score": 0.671464204788208,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8477463126182556,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.00944989999698,
+      "neighbor_search": 11.483686299994588,
+      "relation_candidate_build": 0.00042559999565128237,
+      "relation_inference": 13.379054099990753
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 21,
+    "relation_candidate_count": 98,
+    "visible_relation_count": 84,
+    "internal_relation_count": 32
+  }
+}

@@ -1,0 +1,1618 @@
+{
+  "case_id": "15138",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "41b11f12a0d6d112",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Swiss chard.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Swiss chard",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9095807075500488
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.993453860282898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925024509429932,
+          "semantic_score": 0.5434838533401489,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9920048117637634,
+          "semantic_score": 0.6547616720199585,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9920048117637634,
+          "semantic_score": 0.6547616720199585,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Pronounce it: swiss shard.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "swiss shard",
+          "start": 14,
+          "end": 25,
+          "confidence": 0.8412585258483887
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "swiss shard",
+          "start": 14,
+          "end": 25,
+          "confidence": 0.9943826198577881
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950852990150452,
+          "semantic_score": 0.3458477854728699,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.993453860282898,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9906327724456787,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Also known as just plain chard, swiss chard has large, fleshy but tender deep green leaves and thick, crisp stalks.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "swiss chard",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.7297946214675903
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "swiss chard",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.9857786893844604
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996249258518219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957414865493774,
+          "semantic_score": 0.6958664655685425,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9950852990150452,
+          "semantic_score": 0.3458477854728699,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9950852990150452,
+          "semantic_score": 0.3458477854728699,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Although they're unrelated, chard is similar to spinach, but with a stronger, more assertive (some think, bitter) flavour.wiss chard.",
+      "tags": [
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "bitter",
+          "start": 106,
+          "end": 112,
+          "confidence": 0.7165575623512268
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chard",
+          "start": 28,
+          "end": 33,
+          "confidence": 0.920868992805481
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spinach",
+          "start": 48,
+          "end": 55,
+          "confidence": 0.8949421048164368
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "wiss chard",
+          "start": 122,
+          "end": 132,
+          "confidence": 0.8850624561309814
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9973822236061096,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967784285545349,
+          "semantic_score": 0.6413315534591675,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9966676831245422,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9965811371803284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Pronounce it: swiss shard.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "swiss shard",
+          "start": 14,
+          "end": 25,
+          "confidence": 0.8412585258483887
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "swiss shard",
+          "start": 14,
+          "end": 25,
+          "confidence": 0.9943826198577881
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965002536773682,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950852990150452,
+          "semantic_score": 0.3458477854728699,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9950852990150452,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9925024509429932,
+          "semantic_score": 0.5434838533401489,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Also known as just plain chard, swiss chard has large, fleshy but tender deep green leaves and thick, crisp stalks.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "swiss chard",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.7297946214675903
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "swiss chard",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.9857786893844604
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964466691017151,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996249258518219,
+          "semantic_score": 0.60247403383255,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957414865493774,
+          "semantic_score": 0.6958664655685425,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9950852990150452,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Although they're unrelated, chard is similar to spinach, but with a stronger, more assertive (some think, bitter) flavour.",
+      "tags": [
+        "NEGATION",
+        "CONTRAST",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "unrelated",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.5424354672431946
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "similar",
+          "start": 37,
+          "end": 44,
+          "confidence": 0.5009347796440125
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "bitter",
+          "start": 106,
+          "end": 112,
+          "confidence": 0.8055474758148193
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chard",
+          "start": 28,
+          "end": 33,
+          "confidence": 0.9786157608032227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spinach",
+          "start": 48,
+          "end": 55,
+          "confidence": 0.974567711353302
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9974512457847595,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970098733901978,
+          "semantic_score": 0.5250094532966614,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9968248605728149,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9966742992401123,
+          "semantic_score": 0.589009165763855,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Fresh young chard can be used raw in salads.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chard",
+          "start": 12,
+          "end": 17,
+          "confidence": 0.9520606994628906
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salads",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.8863722085952759
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9973631501197815,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970098733901978,
+          "semantic_score": 0.5250094532966614,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967777132987976,
+          "semantic_score": 0.5334763526916504,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965811371803284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9840161800384521,
+          "semantic_score": 0.5334763526916504,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Mature chard leaves and stalks are typically cooked (like in pizzoccheri) or sauteed; their bitterness fades with cooking, leaving a refined flavor which is more delicate than that of cooked spinach.hard is in the same subspecies as beetroot (garden beet) and all other beet cultivars.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "fades",
+          "start": 103,
+          "end": 108,
+          "confidence": 0.5100312232971191
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cooking",
+          "start": 114,
+          "end": 121,
+          "confidence": 0.8030542731285095
+        },
+        {
+          "tag": "RESULT",
+          "text": "refined flavor",
+          "start": 133,
+          "end": 147,
+          "confidence": 0.9163261651992798
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cooked",
+          "start": 184,
+          "end": 190,
+          "confidence": 0.6390282511711121
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "cooked",
+          "start": 184,
+          "end": 190,
+          "confidence": 0.5478460192680359
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chard",
+          "start": 7,
+          "end": 12,
+          "confidence": 0.5458757281303406
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pizzoccheri",
+          "start": 61,
+          "end": 72,
+          "confidence": 0.7970857620239258
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spinach",
+          "start": 191,
+          "end": 198,
+          "confidence": 0.6099583506584167
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hard",
+          "start": 199,
+          "end": 203,
+          "confidence": 0.5849863886833191
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beetroot",
+          "start": 233,
+          "end": 241,
+          "confidence": 0.9077854156494141
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beet",
+          "start": 270,
+          "end": 274,
+          "confidence": 0.8935702443122864
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9977110624313354,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971616268157959,
+          "semantic_score": 0.6724021434783936,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9970593452453613,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967784285545349,
+          "semantic_score": 0.6413315534591675,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9856530427932739,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9840161800384521,
+          "semantic_score": 0.5334763526916504,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9746852517127991,
+          "semantic_score": 0.6724021434783936,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9737537503242493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9732193946838379,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.7701184153556824,
+          "semantic_score": 0.6019136905670166,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 54
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "They are cultivated descendants of the sea beet, Beta vulgaris subsp.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "sea beet",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.8114399909973145
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sea beet",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.9680270552635193
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Beta vulgaris subsp.",
+          "start": 49,
+          "end": 69,
+          "confidence": 0.8193283677101135
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9955093860626221,
+          "semantic_score": 0.478262335062027,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9950259327888489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9942080974578857,
+          "semantic_score": 0.5217363238334656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9932436347007751,
+          "semantic_score": 0.43968313932418823,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9737537503242493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.7994694709777832,
+          "semantic_score": 0.5217363238334656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "maritima.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950259327888489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9915686249732971,
+          "semantic_score": 0.15884160995483398,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9914645552635193,
+          "semantic_score": 0.18345403671264648,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9857832193374634,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Chard.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Chard",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.5141941905021667
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9962738752365112,
+          "semantic_score": 0.5800588130950928,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9934865236282349,
+          "semantic_score": 0.49396148324012756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9916372895240784,
+          "semantic_score": 0.5173303484916687,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9897233247756958,
+          "semantic_score": 0.6795468330383301,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Chard is a beet that has been chosen for leaf production at the expense of storage root formation.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Chard",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.6788418889045715
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "beet",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.8066572546958923
+        },
+        {
+          "tag": "CAUSE",
+          "text": "leaf production",
+          "start": 41,
+          "end": 56,
+          "confidence": 0.8990197777748108
+        },
+        {
+          "tag": "CONDITION",
+          "text": "storage root formation",
+          "start": 75,
+          "end": 97,
+          "confidence": 0.7401785850524902
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chard",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9313523769378662
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beet",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.8733433485031128
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leaf production",
+          "start": 41,
+          "end": 56,
+          "confidence": 0.5055456757545471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "storage root formation",
+          "start": 75,
+          "end": 97,
+          "confidence": 0.7001668214797974
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971616268157959,
+          "semantic_score": 0.6724021434783936,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.996935248374939,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966742992401123,
+          "semantic_score": 0.589009165763855,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965392351150513,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9746852517127991,
+          "semantic_score": 0.6724021434783936,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7994694709777832,
+          "semantic_score": 0.5217363238334656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Chard will produce fresh white, yellow or red leaf stalks.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Chard",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.5308113098144531
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "white",
+          "start": 25,
+          "end": 30,
+          "confidence": 0.7038370370864868
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "yellow",
+          "start": 32,
+          "end": 38,
+          "confidence": 0.749665379524231
+        },
+        {
+          "tag": "RESULT",
+          "text": "yellow",
+          "start": 32,
+          "end": 38,
+          "confidence": 0.5267696976661682
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "red",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.7939773201942444
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chard",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9321534037590027
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "yellow",
+          "start": 32,
+          "end": 38,
+          "confidence": 0.4903320074081421
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leaf stalks",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.7098335027694702
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9972506165504456,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970593452453613,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968248605728149,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966676831245422,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9856530427932739,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "It is an attractive ornamental that adds color to the vegetable garden.hard can be harvested while the leaves are young and tender or after maturity when larger have slightly tougher stems.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "young and tender",
+          "start": 114,
+          "end": 130,
+          "confidence": 0.5094751715660095
+        },
+        {
+          "tag": "CONDITION",
+          "text": "after maturity",
+          "start": 134,
+          "end": 148,
+          "confidence": 0.674599289894104
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "after maturity",
+          "start": 134,
+          "end": 148,
+          "confidence": 0.8191404938697815
+        },
+        {
+          "tag": "CONDITION",
+          "text": "slightly tougher stems",
+          "start": 166,
+          "end": 188,
+          "confidence": 0.5283703804016113
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vegetable garden",
+          "start": 54,
+          "end": 70,
+          "confidence": 0.984596312046051
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "leaves",
+          "start": 103,
+          "end": 109,
+          "confidence": 0.5665581822395325
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stems",
+          "start": 183,
+          "end": 188,
+          "confidence": 0.5827631950378418
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.996574878692627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9964886903762817,
+          "semantic_score": 0.2690960168838501,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957147240638733,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9928313493728638,
+          "semantic_score": 0.45533835887908936,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7701184153556824,
+          "semantic_score": 0.6019136905670166,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Chard is extremely perishable, so keep refrigerator storage time to a minimum.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "extremely perishable",
+          "start": 9,
+          "end": 29,
+          "confidence": 0.561912477016449
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "refrigerator storage time",
+          "start": 39,
+          "end": 64,
+          "confidence": 0.7521509528160095
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "minimum",
+          "start": 70,
+          "end": 77,
+          "confidence": 0.6660515069961548
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chard",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9951115250587463
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977110624313354,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974512457847595,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973822236061096,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973631501197815,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9732193946838379,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Store unwashed leaves in plastic bags in the crisper for 2 to 3 days.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "unwashed leaves",
+          "start": 6,
+          "end": 21,
+          "confidence": 0.4635484516620636
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 to 3 days",
+          "start": 57,
+          "end": 68,
+          "confidence": 0.6846016049385071
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2 to 3 days",
+          "start": 57,
+          "end": 68,
+          "confidence": 0.9379004836082458
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9969989061355591,
+          "semantic_score": 0.330810546875,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9964886903762817,
+          "semantic_score": 0.2690960168838501,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9945787191390991,
+          "semantic_score": 0.28931596875190735,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.9910996556282043,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.99816170000122,
+      "neighbor_search": 11.57165339999483,
+      "relation_candidate_build": 0.00040809999336488545,
+      "relation_inference": 13.62013019999722
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 17,
+    "relation_candidate_count": 95,
+    "visible_relation_count": 67,
+    "internal_relation_count": 14
+  }
+}

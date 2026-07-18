@@ -1,0 +1,886 @@
+{
+  "case_id": "15577",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "e9686f32079a3b7c",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Global Egalitarianism.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Global Egalitarianism",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.6626003980636597
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970160722732544,
+          "semantic_score": 0.5674391388893127,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9904290437698364,
+          "semantic_score": 0.7955361008644104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9801698327064514,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9632883667945862,
+          "semantic_score": 0.08803197741508484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "DOI:10.1093/acprof:oso/9780199235056.003.0003.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "DOI",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.818449079990387
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "oso/9780199235056.003.0003",
+          "start": 19,
+          "end": 45,
+          "confidence": 0.4820293188095093
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DOI",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.6195944547653198
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oso",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.6512081623077393
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9974006414413452,
+          "semantic_score": 0.08085249364376068,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970882534980774,
+          "semantic_score": 0.08056417107582092,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9815719127655029,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9801698327064514,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8752442002296448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "This chapter examines global egalitarianism as a free-standing conception of global justice and provides some reasons for rejecting it.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "global justice",
+          "start": 77,
+          "end": 91,
+          "confidence": 0.6445379853248596
+        },
+        {
+          "tag": "NEGATION",
+          "text": "rejecting",
+          "start": 122,
+          "end": 131,
+          "confidence": 0.7437912225723267
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "global egalitarianism",
+          "start": 22,
+          "end": 43,
+          "confidence": 0.9818198680877686
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "global justice",
+          "start": 77,
+          "end": 91,
+          "confidence": 0.9788516759872437
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970563650131226,
+          "semantic_score": 0.505337119102478,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969310164451599,
+          "semantic_score": 0.6873639822006226,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.99186110496521,
+          "semantic_score": 0.6168465614318848,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9904290437698364,
+          "semantic_score": 0.7955361008644104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8752442002296448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "It argues that neither equality of resources nor equality of opportunity represents a workable principle of global justice.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "equality of resources",
+          "start": 23,
+          "end": 44,
+          "confidence": 0.9918215870857239
+        },
+        {
+          "tag": "NEGATION",
+          "text": "equality of opportunity",
+          "start": 49,
+          "end": 72,
+          "confidence": 0.9898674488067627
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.8309071063995361
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "equality of resources",
+          "start": 23,
+          "end": 44,
+          "confidence": 0.9206804633140564
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "equality of opportunity",
+          "start": 49,
+          "end": 72,
+          "confidence": 0.9106713533401489
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "global justice",
+          "start": 108,
+          "end": 122,
+          "confidence": 0.9056063294410706
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.997538685798645,
+          "semantic_score": 0.5206893682479858,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972637891769409,
+          "semantic_score": 0.7178449630737305,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971922039985657,
+          "semantic_score": 0.6996541023254395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970882534980774,
+          "semantic_score": 0.08056417107582092,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "In neither case can we measure the resources or opportunities available to people in different societies in a way that is neutral as between cultures, and such neutrality seems indispensable in a global principle of justice.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "neutrality",
+          "start": 160,
+          "end": 170,
+          "confidence": 0.8369553089141846
+        },
+        {
+          "tag": "CONDITION",
+          "text": "indispensable",
+          "start": 177,
+          "end": 190,
+          "confidence": 0.4954288899898529
+        },
+        {
+          "tag": "CAUSE",
+          "text": "global principle of justice",
+          "start": 196,
+          "end": 223,
+          "confidence": 0.5237711071968079
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "resources",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.5701593160629272
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "opportunities",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.5488801598548889
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 75,
+          "end": 81,
+          "confidence": 0.9539547562599182
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "societies",
+          "start": 95,
+          "end": 104,
+          "confidence": 0.8711184859275818
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cultures",
+          "start": 141,
+          "end": 149,
+          "confidence": 0.8795679807662964
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "global principle of justice",
+          "start": 196,
+          "end": 223,
+          "confidence": 0.874477207660675
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972637891769409,
+          "semantic_score": 0.7178449630737305,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972307085990906,
+          "semantic_score": 0.5081427693367004,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964465498924255,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.99186110496521,
+          "semantic_score": 0.6168465614318848,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 38
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "K. Ip, Egalitarianism and Global Justice , DOI10.1057/978-1-137-51407-3_1 CHAPTER 1 1.1 A N U NEQUAL W ORLD",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Egalitarianism and Global Justice",
+          "start": 7,
+          "end": 40,
+          "confidence": 0.7751553654670715
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "DOI10.1057/978-1-137-51407-3_1",
+          "start": 43,
+          "end": 73,
+          "confidence": 0.851263701915741
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "K. Ip",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9839745163917542
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Egalitarianism and Global Justice",
+          "start": 7,
+          "end": 40,
+          "confidence": 0.46971920132637024
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Egalitarianism and Global Justice",
+          "start": 7,
+          "end": 40,
+          "confidence": 0.9394522905349731
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9971922039985657,
+          "semantic_score": 0.6996541023254395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964465498924255,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9940726161003113,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9792637228965759,
+          "semantic_score": 0.8666024208068848,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The world we are living in is strikingly unequal in socio-economic terms.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "unequal",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.49557921290397644
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "world",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.8669118285179138
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "socio-economic terms",
+          "start": 52,
+          "end": 72,
+          "confidence": 0.7024891376495361
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9973410964012146,
+          "semantic_score": 0.4827953577041626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972307085990906,
+          "semantic_score": 0.5081427693367004,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967828989028931,
+          "semantic_score": 0.4984947741031647,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9940726161003113,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "1",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967960715293884,
+          "semantic_score": 0.10597024857997894,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9932947754859924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9632883667945862,
+          "semantic_score": 0.08803197741508484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Based on the most recent data generated by household survey, Christoph Lakner and Brankco Milanovic estimated that, in 2008, the global Gini The instrumental egalitarian values equality as a means to some independently specifiable goal; the non-instrumental egalitarian values equality for its own sake\u2014as an end, or as partly constitutive of some end.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "household survey",
+          "start": 43,
+          "end": 59,
+          "confidence": 0.4775332510471344
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Christoph Lakner",
+          "start": 61,
+          "end": 77,
+          "confidence": 0.6382498145103455
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Brankco Milanovic",
+          "start": 82,
+          "end": 99,
+          "confidence": 0.7073814272880554
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2008",
+          "start": 119,
+          "end": 123,
+          "confidence": 0.9458250999450684
+        },
+        {
+          "tag": "CONDITION",
+          "text": "end",
+          "start": 348,
+          "end": 351,
+          "confidence": 0.5615740418434143
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "household survey",
+          "start": 43,
+          "end": 59,
+          "confidence": 0.5392272472381592
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Christoph Lakner",
+          "start": 61,
+          "end": 77,
+          "confidence": 0.8641403913497925
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Christoph Lakner",
+          "start": 61,
+          "end": 77,
+          "confidence": 0.8110923767089844
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Brankco Milanovic",
+          "start": 82,
+          "end": 99,
+          "confidence": 0.7483243346214294
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Brankco Milanovic",
+          "start": 82,
+          "end": 99,
+          "confidence": 0.9005241990089417
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "global Gini",
+          "start": 129,
+          "end": 140,
+          "confidence": 0.696913480758667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "non-instrumental egalitarian",
+          "start": 241,
+          "end": 269,
+          "confidence": 0.6067485213279724
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997538685798645,
+          "semantic_score": 0.5206893682479858,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9974006414413452,
+          "semantic_score": 0.08085249364376068,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973410964012146,
+          "semantic_score": 0.4827953577041626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970563650131226,
+          "semantic_score": 0.505337119102478,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 63
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.876665999996476,
+      "neighbor_search": 11.60128080000868,
+      "relation_candidate_build": 0.0002420999953756109,
+      "relation_inference": 11.550974099998712
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 9,
+    "relation_candidate_count": 37,
+    "visible_relation_count": 35,
+    "internal_relation_count": 2
+  }
+}

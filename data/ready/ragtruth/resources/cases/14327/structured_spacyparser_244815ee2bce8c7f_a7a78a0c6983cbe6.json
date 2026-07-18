@@ -1,0 +1,1189 @@
+{
+  "case_id": "14327",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "a7a78a0c6983cbe6",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Magellan offers continuing education clock hours/credits for the e-learning courses listed on this page.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "clock hours",
+          "start": 37,
+          "end": 48,
+          "confidence": 0.6939219236373901
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "credits",
+          "start": 49,
+          "end": 56,
+          "confidence": 0.5839229822158813
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Magellan",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9529306888580322
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Magellan",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8473563194274902
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9795088768005371,
+          "semantic_score": 0.1631861925125122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9769439101219177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.6875202655792236,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8941810727119446,
+          "semantic_score": 0.37566888332366943,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "CE Clock Hours/Credits Magellan is approved to offer CE clock hours/credits by the following organizations when indicated on the course promotional material.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "CE",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.8290557861328125
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "CE Clock Hours/Credits",
+          "start": 0,
+          "end": 22,
+          "confidence": 0.8793609738349915
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Magellan",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.7079560160636902
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Magellan",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.5787297487258911
+        }
+      ],
+      "relations": [],
+      "token_count": 27
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "American Psychological Association (APA) Association of Social Work Boards (ASWB) Magellan of Virginia was selected by the Virginia Department of Medical Assistance Services (DMAS) to serve as the Behavioral Health Services Administrator (BHSA).",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "American Psychological Association",
+          "start": 0,
+          "end": 34,
+          "confidence": 0.5557595491409302
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Association of Social Work Boards",
+          "start": 41,
+          "end": 74,
+          "confidence": 0.45796868205070496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Magellan of Virginia",
+          "start": 82,
+          "end": 102,
+          "confidence": 0.8748928904533386
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virginia Department of Medical Assistance Services",
+          "start": 123,
+          "end": 173,
+          "confidence": 0.7531071901321411
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Behavioral Health Services Administrator",
+          "start": 197,
+          "end": 237,
+          "confidence": 0.6410694122314453
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9690773487091064,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9520517587661743,
+          "semantic_score": 0.6113848686218262,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9494532942771912,
+          "semantic_score": 0.2090686857700348,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9405472278594971,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.921772301197052,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8442227840423584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6414331793785095,
+          "semantic_score": 0.5259328484535217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Magellan administers behavioral health services for members enrolled in Virginia\u2019s Medicaid and FAMIS programs.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Virginia",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.5234228372573853
+        },
+        {
+          "tag": "CONDITION",
+          "text": "FAMIS",
+          "start": 96,
+          "end": 101,
+          "confidence": 0.5797665119171143
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Magellan",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9440335035324097
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virginia",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.6749435067176819
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Medicaid",
+          "start": 83,
+          "end": 91,
+          "confidence": 0.6325618028640747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "FAMIS",
+          "start": 96,
+          "end": 101,
+          "confidence": 0.8858512043952942
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9845415353775024,
+          "semantic_score": 0.22723913192749023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9769439101219177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9714885354042053,
+          "semantic_score": 0.22723913192749023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9520517587661743,
+          "semantic_score": 0.6113848686218262,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9682462811470032,
+          "semantic_score": 0.6089084148406982,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "This site is for members receiving behavioral health services in Virginia, their families and friends, and providers.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Virginia",
+          "start": 65,
+          "end": 73,
+          "confidence": 0.8926575183868408
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "members",
+          "start": 17,
+          "end": 24,
+          "confidence": 0.5033762454986572
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "behavioral health services",
+          "start": 35,
+          "end": 61,
+          "confidence": 0.7212077975273132
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virginia",
+          "start": 65,
+          "end": 73,
+          "confidence": 0.9574019908905029
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "families",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.938443660736084
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friends",
+          "start": 94,
+          "end": 101,
+          "confidence": 0.9442619681358337
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "providers",
+          "start": 107,
+          "end": 116,
+          "confidence": 0.9615299105644226
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9868023991584778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.901098906993866,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.8562722206115723,
+          "semantic_score": 0.6153767108917236,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.5724465847015381,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9714453220367432,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9682462811470032,
+          "semantic_score": 0.6089084148406982,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9626346230506897,
+          "semantic_score": 0.5188611745834351,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6414331793785095,
+          "semantic_score": 0.5259328484535217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Mission.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9915798902511597,
+          "semantic_score": 0.21251076459884644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9868023991584778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9860656261444092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9845415353775024,
+          "semantic_score": 0.22723913192749023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9714453220367432,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Magellan of Virginia ensures quality behavioral health services are delivered to Virginia Medicaid enrollees.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Magellan of Virginia",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.7508314251899719
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Virginia",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.6062207818031311
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Magellan of Virginia",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.9665833711624146
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Magellan of Virginia",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.9104230403900146
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virginia Medicaid",
+          "start": 81,
+          "end": 98,
+          "confidence": 0.9943187832832336
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9875485897064209,
+          "semantic_score": 0.5611938238143921,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9860656261444092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9821751713752747,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9812465310096741,
+          "semantic_score": 0.5611938238143921,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9823194146156311,
+          "semantic_score": 0.5611938238143921,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9500888586044312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Partnering with members, providers and stakeholders, we elevate the quality and satisfaction in healthcare delivery.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "quality",
+          "start": 68,
+          "end": 75,
+          "confidence": 0.7448756694793701
+        },
+        {
+          "tag": "RESULT",
+          "text": "satisfaction",
+          "start": 80,
+          "end": 92,
+          "confidence": 0.8551645874977112
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "members",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.9987226128578186
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "providers",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.9996117949485779
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stakeholders",
+          "start": 39,
+          "end": 51,
+          "confidence": 0.9997374415397644
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "healthcare delivery",
+          "start": 96,
+          "end": 115,
+          "confidence": 0.6618593335151672
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9915798902511597,
+          "semantic_score": 0.21251076459884644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9894573092460632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9835963249206543,
+          "semantic_score": 0.4446166157722473,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9821751713752747,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9580577611923218,
+          "semantic_score": 0.4446166157722473,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "We work to improve the overall health and well-being of Virginians.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Virginians",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.48398545384407043
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Virginians",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.9997404217720032
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9896155595779419,
+          "semantic_score": 0.5611938238143921,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9875485897064209,
+          "semantic_score": 0.5611938238143921,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.984315812587738,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9811962842941284,
+          "semantic_score": 0.4446166157722473,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9823194146156311,
+          "semantic_score": 0.5611938238143921,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9762436747550964,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9626346230506897,
+          "semantic_score": 0.5188611745834351,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9580577611923218,
+          "semantic_score": 0.4446166157722473,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Provider Q&A Sessions on Fridays Magellan of Virginia hosts a weekly call each Friday from 1 p.m. - 2:30 p.m.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "weekly",
+          "start": 62,
+          "end": 68,
+          "confidence": 0.6560080051422119
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Friday",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.9601448774337769
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 p.m.",
+          "start": 91,
+          "end": 97,
+          "confidence": 0.8280993103981018
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2:30 p.m.",
+          "start": 100,
+          "end": 109,
+          "confidence": 0.8894522190093994
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Magellan of Virginia",
+          "start": 33,
+          "end": 53,
+          "confidence": 0.981300950050354
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Magellan of Virginia",
+          "start": 33,
+          "end": 53,
+          "confidence": 0.6051337122917175
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.563886284828186,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9762436747550964,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9500888586044312,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.921772301197052,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8941810727119446,
+          "semantic_score": 0.37566888332366943,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8442227840423584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The call is open to all providers to address their questions and issues.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9768381118774414,
+          "semantic_score": 0.3724324703216553,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9704475998878479,
+          "semantic_score": 0.35850396752357483,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "The weekly calls will continue until further notice.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "weekly",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.8127710819244385
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "weekly",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.5300048589706421
+        },
+        {
+          "tag": "CONDITION",
+          "text": "further notice",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.7423990368843079
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "further notice",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.5363905429840088
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "weekly calls",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.923471987247467
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9795088768005371,
+          "semantic_score": 0.1631861925125122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9768381118774414,
+          "semantic_score": 0.3724324703216553,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 9
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.081960600000457,
+      "neighbor_search": 11.606639799996628,
+      "relation_candidate_build": 0.0002997999981744215,
+      "relation_inference": 12.41617870000482
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 54,
+    "visible_relation_count": 36,
+    "internal_relation_count": 22
+  }
+}

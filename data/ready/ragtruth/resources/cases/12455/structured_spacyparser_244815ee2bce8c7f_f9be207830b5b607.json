@@ -1,0 +1,1770 @@
+{
+  "case_id": "12455",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "f9be207830b5b607",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "SMS stands for Short Message Service and is also commonly referred to as a text message.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "SMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.5330185294151306
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9550169110298157
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "text message",
+          "start": 75,
+          "end": 87,
+          "confidence": 0.9015036821365356
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942104816436768,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9923374056816101,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9913868308067322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9884767532348633,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "With a SMS, you can send a message of up to 160 characters to another device.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "160 characters",
+          "start": 44,
+          "end": 58,
+          "confidence": 0.9773223400115967
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.8885704278945923
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "device",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.7415992617607117
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956830739974976,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9932023882865906,
+          "semantic_score": 0.7256741523742676,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9914844632148743,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.988828718662262,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Longer messages will automatically be split up into several parts.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9862874150276184,
+          "semantic_score": 0.4779679477214813,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.982849657535553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9776594042778015,
+          "semantic_score": 0.501609206199646,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Most cell phones support this type of text messaging.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995695948600769,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9925210475921631,
+          "semantic_score": 0.7186843156814575,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9886499643325806,
+          "semantic_score": 0.7280809879302979,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.982849657535553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "MMS: MMS stands for Multimedia Messaging Service and this type of text messaging is an evolution of the SMS.With a MMS, you can send a message including pictures, video, or audio content to another device.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "MMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.644070565700531
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Multimedia Messaging Service",
+          "start": 20,
+          "end": 48,
+          "confidence": 0.45874783396720886
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 104,
+          "end": 107,
+          "confidence": 0.882481038570404
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS",
+          "start": 115,
+          "end": 118,
+          "confidence": 0.9854544401168823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "video",
+          "start": 163,
+          "end": 168,
+          "confidence": 0.5597690343856812
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "device",
+          "start": 198,
+          "end": 204,
+          "confidence": 0.5499060153961182
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9965686798095703,
+          "semantic_score": 0.8083674907684326,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.995695948600769,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.995540201663971,
+          "semantic_score": 0.6714197397232056,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.995090126991272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8992945551872253,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6688225269317627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 42
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "It is most commonly used to send a photo taken with a camera phone to another phone.ith a SMS, you can send a message of up to 160 characters to another device.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "160 characters",
+          "start": 127,
+          "end": 141,
+          "confidence": 0.9700015187263489
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.8558816313743591
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 90,
+          "end": 93,
+          "confidence": 0.8171215057373047
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "device",
+          "start": 153,
+          "end": 159,
+          "confidence": 0.6919302344322205
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996446430683136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9942104816436768,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9932023882865906,
+          "semantic_score": 0.7256741523742676,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925525188446045,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6688225269317627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6256019473075867,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Longer messages will automatically be split up into several parts.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9921619296073914,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9862874150276184,
+          "semantic_score": 0.4779679477214813,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.982849657535553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9776594042778015,
+          "semantic_score": 0.501609206199646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Most cell phones support this type of text messaging.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9925210475921631,
+          "semantic_score": 0.7186843156814575,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9923783540725708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9886499643325806,
+          "semantic_score": 0.7280809879302979,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.982849657535553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "MMS: MMS stands for Multimedia Messaging Service and this type of text messaging is an evolution of the SMS.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "MMS",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.7506159543991089
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "MMS",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.7466444969177246
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "SMS",
+          "start": 104,
+          "end": 107,
+          "confidence": 0.6127232909202576
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.9859825968742371
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MMS",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.6246802806854248
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 104,
+          "end": 107,
+          "confidence": 0.940589189529419
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996344268321991,
+          "semantic_score": 0.8595328330993652,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9956454038619995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B12",
+          "confidence": 0.9926659464836121,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9923783540725708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9628814458847046,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.845588207244873,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6256019473075867,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "SMS vs MMS.",
+      "tags": [
+        "NUMERIC",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "SMS vs MMS",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.48218145966529846
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "SMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8787649869918823
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "MMS",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.657300591468811
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9828870892524719
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.97809237241745
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9965686798095703,
+          "semantic_score": 0.8083674907684326,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.996446430683136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996344268321991,
+          "semantic_score": 0.8595328330993652,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9961625337600708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "SMS or short messaging service/texting was the first premium service offered by mobile companies apart from making phone calls.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS or short messaging service/texting",
+          "start": 0,
+          "end": 38,
+          "confidence": 0.5121970176696777
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mobile companies",
+          "start": 80,
+          "end": 96,
+          "confidence": 0.8914340138435364
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone calls",
+          "start": 115,
+          "end": 126,
+          "confidence": 0.8435416221618652
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9930014610290527,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9893710613250732,
+          "semantic_score": 0.6484776735305786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9855023622512817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B12",
+          "confidence": 0.9606575965881348,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "It is necessarily restricted to sending text-only messages from one mobile phone to another via the service provider\u2019s special service offered for SMS.MS vs MMS.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "restricted",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5169069170951843
+        },
+        {
+          "tag": "NEGATION",
+          "text": "restricted",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.47074416279792786
+        },
+        {
+          "tag": "CONDITION",
+          "text": "text-only messages",
+          "start": 40,
+          "end": 58,
+          "confidence": 0.4821990132331848
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "SMS",
+          "start": 147,
+          "end": 150,
+          "confidence": 0.45583927631378174
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "MMS",
+          "start": 157,
+          "end": 160,
+          "confidence": 0.5822731852531433
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mobile phone",
+          "start": 68,
+          "end": 80,
+          "confidence": 0.9035207033157349
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "service provider",
+          "start": 100,
+          "end": 116,
+          "confidence": 0.845106303691864
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 147,
+          "end": 150,
+          "confidence": 0.5426166653633118
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS",
+          "start": 157,
+          "end": 160,
+          "confidence": 0.5356867909431458
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9965946078300476,
+          "semantic_score": 0.7678729295730591,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9964675903320312,
+          "semantic_score": 0.8065769672393799,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.995654821395874,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.995654821395874,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9664771556854248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9664771556854248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9628814458847046,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8992945551872253,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "SMS or short messaging service/texting was the first premium service offered by mobile companies apart from making phone calls.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS or short messaging service/texting",
+          "start": 0,
+          "end": 38,
+          "confidence": 0.5121970176696777
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mobile companies",
+          "start": 80,
+          "end": 96,
+          "confidence": 0.8914340138435364
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone calls",
+          "start": 115,
+          "end": 126,
+          "confidence": 0.8435416221618652
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9893710613250732,
+          "semantic_score": 0.6484776735305786,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9855023622512817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B12",
+          "confidence": 0.9606575965881348,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B14",
+          "confidence": 0.9355178475379944,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "It is necessarily restricted to sending text-only messages from one mobile phone to another via the service provider\u2019s special service offered for SMS.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "restricted",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5577946901321411
+        },
+        {
+          "tag": "NEGATION",
+          "text": "restricted",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.45899543166160583
+        },
+        {
+          "tag": "CONDITION",
+          "text": "text-only messages",
+          "start": 40,
+          "end": 58,
+          "confidence": 0.5166407227516174
+        },
+        {
+          "tag": "NEGATION",
+          "text": "text-only messages",
+          "start": 40,
+          "end": 58,
+          "confidence": 0.489188015460968
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mobile phone",
+          "start": 68,
+          "end": 80,
+          "confidence": 0.9521459937095642
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "service provider",
+          "start": 100,
+          "end": 116,
+          "confidence": 0.9301214218139648
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SMS",
+          "start": 147,
+          "end": 150,
+          "confidence": 0.541860818862915
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9958990216255188,
+          "semantic_score": 0.664610743522644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9958011507987976,
+          "semantic_score": 0.8684872984886169,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995173990726471,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9940646290779114,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.845588207244873,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "SMS only allows you to send text.",
+      "tags": [
+        "NEGATION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "SMS only",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.5992452502250671
+        },
+        {
+          "tag": "NEGATION",
+          "text": "SMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.47257933020591736
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9964675903320312,
+          "semantic_score": 0.8065769672393799,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9958011507987976,
+          "semantic_score": 0.8684872984886169,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9932865500450134,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9886499643325806,
+          "semantic_score": 0.7280809879302979,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "MMS allows you to send pictures, sounds, videos, text, or any combination of the four.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9441077709197998
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9367058277130127
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9961625337600708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.995654821395874,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9932895302772522,
+          "semantic_score": 0.8621286153793335,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9932865500450134,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9664771556854248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "MMS message can carry a larger size of content up to 300KB in extensions of WAV, JPEG, Gif etc.",
+      "tags": [
+        "NUMERIC",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "300KB",
+          "start": 53,
+          "end": 58,
+          "confidence": 0.9977558255195618
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "WAV",
+          "start": 76,
+          "end": 79,
+          "confidence": 0.9388247132301331
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "JPEG",
+          "start": 81,
+          "end": 85,
+          "confidence": 0.9363521933555603
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Gif",
+          "start": 87,
+          "end": 90,
+          "confidence": 0.9476118683815002
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS message",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.7458634972572327
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "WAV",
+          "start": 76,
+          "end": 79,
+          "confidence": 0.6775029301643372
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "JPEG",
+          "start": 81,
+          "end": 85,
+          "confidence": 0.6903822422027588
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gif",
+          "start": 87,
+          "end": 90,
+          "confidence": 0.6896151304244995
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995540201663971,
+          "semantic_score": 0.6714197397232056,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9923834204673767,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9887461066246033,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9862874150276184,
+          "semantic_score": 0.4779679477214813,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "You can find more information about it on the link below.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 36,
+          "end": 38,
+          "confidence": 0.5385262966156006
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "link",
+          "start": 46,
+          "end": 50,
+          "confidence": 0.7840491533279419
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9887461066246033,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.988373875617981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.6078583598136902,
+          "semantic_score": 0.15417054295539856,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "MS only allows you to send text.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MS",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.8788247108459473
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MS",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.8701835870742798
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9965946078300476,
+          "semantic_score": 0.7678729295730591,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9958990216255188,
+          "semantic_score": 0.664610743522644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.995044469833374,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.988373875617981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "MMS allows you to send pictures, sounds, videos, text, or any combination of the four.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9441077709197998
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "MMS",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9367058277130127
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9961625337600708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.995654821395874,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.995044469833374,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9932895302772522,
+          "semantic_score": 0.8621286153793335,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9664771556854248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.545571700000437,
+      "neighbor_search": 11.776891300003626,
+      "relation_candidate_build": 0.0006807999889133498,
+      "relation_inference": 16.273051500000292
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 20,
+    "relation_candidate_count": 141,
+    "visible_relation_count": 78,
+    "internal_relation_count": 14
+  }
+}

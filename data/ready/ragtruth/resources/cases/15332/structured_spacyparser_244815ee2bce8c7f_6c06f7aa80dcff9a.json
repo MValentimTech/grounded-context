@@ -1,0 +1,1407 @@
+{
+  "case_id": "15332",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "6c06f7aa80dcff9a",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Children proudly wave the American flag during a children naturalization ceremony in July 2011 at a stadium in Manchester, NH.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "American",
+          "start": 26,
+          "end": 34,
+          "confidence": 0.5237612128257751
+        },
+        {
+          "tag": "CAUSE",
+          "text": "naturalization ceremony",
+          "start": 58,
+          "end": 81,
+          "confidence": 0.6815244555473328
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "July 2011",
+          "start": 85,
+          "end": 94,
+          "confidence": 0.9673194885253906
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "July 2011",
+          "start": 85,
+          "end": 94,
+          "confidence": 0.529249370098114
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Manchester, NH",
+          "start": 111,
+          "end": 125,
+          "confidence": 0.7941388487815857
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Children",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9479526877403259
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "American flag",
+          "start": 26,
+          "end": 39,
+          "confidence": 0.9006611108779907
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stadium",
+          "start": 100,
+          "end": 107,
+          "confidence": 0.7384740710258484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Manchester, NH",
+          "start": 111,
+          "end": 125,
+          "confidence": 0.7873083353042603
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9897206425666809,
+          "semantic_score": 0.30188626050949097,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B12",
+          "confidence": 0.9882761836051941,
+          "semantic_score": 0.17284727096557617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B03",
+          "confidence": 0.9865084886550903,
+          "semantic_score": 0.309957355260849,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9760706424713135,
+          "semantic_score": 0.30188626050949097,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.6140750050544739,
+          "semantic_score": 0.17284727096557617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "(Photo courtesy of USCIS).",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "USCIS",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.6691001653671265
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "USCIS",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.9919916987419128
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9967345595359802,
+          "semantic_score": 0.17626523971557617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9897206425666809,
+          "semantic_score": 0.30188626050949097,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B01",
+          "confidence": 0.9807383418083191,
+          "semantic_score": 0.30188626050949097,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9796981811523438,
+          "semantic_score": 0.33873066306114197,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Immigration has shaped the United States as a nation since the first newcomers arrived over 400 years ago.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Immigration",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9603462219238281
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "over 400 years ago",
+          "start": 87,
+          "end": 105,
+          "confidence": 0.5051925778388977
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "400 years ago",
+          "start": 92,
+          "end": 105,
+          "confidence": 0.8257272839546204
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Immigration",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.8483282327651978
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United States",
+          "start": 27,
+          "end": 40,
+          "confidence": 0.9672446250915527
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nation",
+          "start": 46,
+          "end": 52,
+          "confidence": 0.5374743342399597
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9936864972114563,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9901948571205139,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9878396391868591,
+          "semantic_score": 0.309957355260849,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B01",
+          "confidence": 0.9863724112510681,
+          "semantic_score": 0.309957355260849,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Prompt: What were the long-term economic, social, and political effects of Reconstruction?",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "long-term",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.9449213147163391
+        },
+        {
+          "tag": "RESULT",
+          "text": "economic",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.9311351776123047
+        },
+        {
+          "tag": "RESULT",
+          "text": "social",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.935570240020752
+        },
+        {
+          "tag": "RESULT",
+          "text": "political",
+          "start": 54,
+          "end": 63,
+          "confidence": 0.9343423843383789
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Reconstruction",
+          "start": 75,
+          "end": 89,
+          "confidence": 0.9947336912155151
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "economic",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.6366709470748901
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "social",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.7914066314697266
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "political",
+          "start": 54,
+          "end": 63,
+          "confidence": 0.7311826348304749
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Reconstruction",
+          "start": 75,
+          "end": 89,
+          "confidence": 0.960113525390625
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9910932183265686,
+          "semantic_score": 0.4108891189098358,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9878106117248535,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9862528443336487,
+          "semantic_score": 0.3637579679489136,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9818843007087708,
+          "semantic_score": 0.7376207709312439,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The United States was challenged with many issues after the Civil War like crop lien work contracts, segregation, and unresolved problems with the seceded states.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "United States",
+          "start": 4,
+          "end": 17,
+          "confidence": 0.470133513212204
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Civil War",
+          "start": 60,
+          "end": 69,
+          "confidence": 0.8630771636962891
+        },
+        {
+          "tag": "NEGATION",
+          "text": "segregation",
+          "start": 101,
+          "end": 112,
+          "confidence": 0.6728371381759644
+        },
+        {
+          "tag": "NEGATION",
+          "text": "unresolved problems",
+          "start": 118,
+          "end": 137,
+          "confidence": 0.5284561514854431
+        },
+        {
+          "tag": "RESULT",
+          "text": "unresolved problems",
+          "start": 118,
+          "end": 137,
+          "confidence": 0.5507447719573975
+        },
+        {
+          "tag": "CONDITION",
+          "text": "seceded states",
+          "start": 147,
+          "end": 161,
+          "confidence": 0.928419291973114
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "seceded states",
+          "start": 147,
+          "end": 161,
+          "confidence": 0.6829952597618103
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United States",
+          "start": 4,
+          "end": 17,
+          "confidence": 0.8383641242980957
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Civil War",
+          "start": 60,
+          "end": 69,
+          "confidence": 0.6851361989974976
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crop lien work contracts",
+          "start": 75,
+          "end": 99,
+          "confidence": 0.8018285632133484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "segregation",
+          "start": 101,
+          "end": 112,
+          "confidence": 0.9630631804466248
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "seceded states",
+          "start": 147,
+          "end": 161,
+          "confidence": 0.9873861074447632
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9922323226928711,
+          "semantic_score": 0.3685559034347534,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.99196857213974,
+          "semantic_score": 0.4108891189098358,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B07",
+          "confidence": 0.9896842241287231,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B03",
+          "confidence": 0.9872875213623047,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9849298596382141,
+          "semantic_score": 0.3685559034347534,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9643341898918152,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "This period was called Reconstruction.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Reconstruction",
+          "start": 23,
+          "end": 37,
+          "confidence": 0.8898754119873047
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Reconstruction",
+          "start": 23,
+          "end": 37,
+          "confidence": 0.5708710551261902
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Reconstruction",
+          "start": 23,
+          "end": 37,
+          "confidence": 0.8898062109947205
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9889785647392273,
+          "semantic_score": 0.7376207709312439,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B07",
+          "confidence": 0.9888810515403748,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9789983630180359,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B04",
+          "confidence": 0.9708191156387329,
+          "semantic_score": 0.7376207709312439,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "After the Civil War, African Americans were free but with no place to live in or to work at, they settled with their former \u2018masters\u2019.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Civil War",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.9464721083641052
+        },
+        {
+          "tag": "RESULT",
+          "text": "free",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.7426474094390869
+        },
+        {
+          "tag": "RESULT",
+          "text": "settled",
+          "start": 98,
+          "end": 105,
+          "confidence": 0.5180029273033142
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Civil War",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.48551592230796814
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "African Americans",
+          "start": 21,
+          "end": 38,
+          "confidence": 0.9903379678726196
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "masters",
+          "start": 125,
+          "end": 132,
+          "confidence": 0.9587836265563965
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9964457154273987,
+          "semantic_score": 0.6100784540176392,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9944971203804016,
+          "semantic_score": 0.4454338550567627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9932535290718079,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B10",
+          "confidence": 0.9929497241973877,
+          "semantic_score": 0.4454338550567627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.984847366809845,
+          "semantic_score": 0.6100784540176392,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9643341898918152,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "African Americans were technically free, but no one wanted to hire a colored man, so they were put on crop lien work contracts.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "colored man",
+          "start": 69,
+          "end": 80,
+          "confidence": 0.4601624608039856
+        },
+        {
+          "tag": "RESULT",
+          "text": "crop lien work contracts",
+          "start": 102,
+          "end": 126,
+          "confidence": 0.5773254632949829
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "African Americans",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9961710572242737
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colored man",
+          "start": 69,
+          "end": 80,
+          "confidence": 0.9992333650588989
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9967345595359802,
+          "semantic_score": 0.17626523971557617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964457154273987,
+          "semantic_score": 0.6100784540176392,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963117241859436,
+          "semantic_score": 0.2704552412033081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9939431548118591,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9849298596382141,
+          "semantic_score": 0.3685559034347534,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.984847366809845,
+          "semantic_score": 0.6100784540176392,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8559837341308594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7346898317337036,
+          "semantic_score": 0.2704552412033081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The War also, for the first time, brought economic unity to the US.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "War",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.9795541763305664
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "first time",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.9729535579681396
+        },
+        {
+          "tag": "RESULT",
+          "text": "economic unity",
+          "start": 42,
+          "end": 56,
+          "confidence": 0.9986280202865601
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US",
+          "start": 64,
+          "end": 66,
+          "confidence": 0.9833078384399414
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9939431548118591,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9907248616218567,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9896434545516968,
+          "semantic_score": 0.4470875561237335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9838517308235168,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8559837341308594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7040231227874756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The South joined the market system, abandoning their former semi-subsistence economy.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "joined the market system",
+          "start": 10,
+          "end": 34,
+          "confidence": 0.5108135342597961
+        },
+        {
+          "tag": "CAUSE",
+          "text": "market system",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.5961400866508484
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "The South",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9916625022888184
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "semi-subsistence economy",
+          "start": 60,
+          "end": 84,
+          "confidence": 0.6888023018836975
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9963117241859436,
+          "semantic_score": 0.2704552412033081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9950283169746399,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9944971203804016,
+          "semantic_score": 0.4454338550567627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B07",
+          "confidence": 0.9941303133964539,
+          "semantic_score": 0.4454338550567627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9769271612167358,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.7346898317337036,
+          "semantic_score": 0.2704552412033081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7040231227874756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Industrialization and large economic enterprises clearly had arrived to stay.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Industrialization",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9644162058830261
+        },
+        {
+          "tag": "CAUSE",
+          "text": "large economic enterprises",
+          "start": 22,
+          "end": 48,
+          "confidence": 0.5642735362052917
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Industrialization",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9931368827819824
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "large economic enterprises",
+          "start": 22,
+          "end": 48,
+          "confidence": 0.9826998710632324
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950283169746399,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B10",
+          "confidence": 0.9921391606330872,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9919915795326233,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9905692338943481,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9769271612167358,
+          "semantic_score": 0.36679884791374207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Politically, important changes had accompanied the maintenance of the national unity.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "changes",
+          "start": 23,
+          "end": 30,
+          "confidence": 0.7652199268341064
+        },
+        {
+          "tag": "RESULT",
+          "text": "maintenance of the national unity",
+          "start": 51,
+          "end": 84,
+          "confidence": 0.8245163559913635
+        },
+        {
+          "tag": "CONDITION",
+          "text": "national unity",
+          "start": 70,
+          "end": 84,
+          "confidence": 0.65070641040802
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "national unity",
+          "start": 70,
+          "end": 84,
+          "confidence": 0.9974888563156128
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9814208149909973,
+          "semantic_score": 0.17284727096557617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9794974327087402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9788145422935486,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9490376114845276,
+          "semantic_score": 0.3672665059566498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.6140750050544739,
+          "semantic_score": 0.17284727096557617,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.996172400002251,
+      "neighbor_search": 12.307076899989625,
+      "relation_candidate_build": 0.00031740000122226775,
+      "relation_inference": 12.27598730000318
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 52,
+    "visible_relation_count": 48,
+    "internal_relation_count": 16
+  }
+}

@@ -1,0 +1,2358 @@
+{
+  "case_id": "15120",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "f9f95e8050b30337",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Place any root vegetable such as onions, potatoes and carrots in the crock pot and set the chicken on top of the vegetables.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "root vegetable",
+          "start": 10,
+          "end": 24,
+          "confidence": 0.9268059730529785
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "onions",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.9753026366233826
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potatoes",
+          "start": 41,
+          "end": 49,
+          "confidence": 0.9842609167098999
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carrots",
+          "start": 54,
+          "end": 61,
+          "confidence": 0.9825713038444519
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chicken",
+          "start": 91,
+          "end": 98,
+          "confidence": 0.9809914231300354
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9967151880264282,
+          "semantic_score": 0.4713325500488281,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9964559674263,
+          "semantic_score": 0.4611372947692871,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964559674263,
+          "semantic_score": 0.4611372947692871,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9946809411048889,
+          "semantic_score": 0.3418099880218506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Add half a cup of broth, white wine or water to the pot.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "half a cup",
+          "start": 4,
+          "end": 14,
+          "confidence": 0.9974179267883301
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "broth",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.9105194807052612
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white wine",
+          "start": 25,
+          "end": 35,
+          "confidence": 0.8960263133049011
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.9477617740631104
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pot",
+          "start": 52,
+          "end": 55,
+          "confidence": 0.683721125125885
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972781538963318,
+          "semantic_score": 0.7310395836830139,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970845580101013,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964559674263,
+          "semantic_score": 0.4611372947692871,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948127269744873,
+          "semantic_score": 0.9338911771774292,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.746638834476471,
+          "semantic_score": 0.7310395836830139,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Cook on low for 6 - 8 hours or until done.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Cook on low",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.4910745322704315
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7660613059997559
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7129734754562378
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.8723390102386475
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997352123260498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970845580101013,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.995258629322052,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995258629322052,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "(you may cook on high for 1 hour, then on low about 5 hours or until done. )",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.7430521249771118
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.7899736166000366
+        },
+        {
+          "tag": "CONDITION",
+          "text": "low",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.5131601095199585
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "low",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.451442152261734
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.7042161226272583
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.6936501264572144
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.7693732380867004
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9973852038383484,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.997352123260498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972975850105286,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972302317619324,
+          "semantic_score": 0.8160436153411865,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.7152680158615112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": ".dd",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972975850105286,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9960306286811829,
+          "semantic_score": 0.07573787122964859,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9958333969116211,
+          "semantic_score": 0.07402612268924713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957252740859985,
+          "semantic_score": 0.181070476770401,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "half a cup of broth, white wine or water to the pot.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "half a cup",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9933903217315674
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "broth",
+          "start": 14,
+          "end": 19,
+          "confidence": 0.9003937244415283
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white wine",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.881469190120697
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.9264371991157532
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pot",
+          "start": 48,
+          "end": 51,
+          "confidence": 0.8119286298751831
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972792267799377,
+          "semantic_score": 0.7293978929519653,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967859983444214,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9948127269744873,
+          "semantic_score": 0.9338911771774292,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9948127269744873,
+          "semantic_score": 0.9338911771774292,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Cook on low for 6 - 8 hours or until done.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Cook on low",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.4910745322704315
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7660613059997559
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7129734754562378
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.8723390102386475
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.997606635093689,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9974822402000427,
+          "semantic_score": 0.8448410034179688,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972302317619324,
+          "semantic_score": 0.8160436153411865,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9967859983444214,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "(you may cook on high for 1 hour, then on low about 5 hours or until done.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.7523719072341919
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.7915854454040527
+        },
+        {
+          "tag": "CONDITION",
+          "text": "low",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.49994713068008423
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.7342312932014465
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.7051990628242493
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.8433473110198975
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9978131055831909,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997606635093689,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9973902106285095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9973178505897522,
+          "semantic_score": 0.7880072593688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Add half a cup of broth, white wine or water to the pot.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "half a cup",
+          "start": 4,
+          "end": 14,
+          "confidence": 0.9974179267883301
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "broth",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.9105198979377747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white wine",
+          "start": 25,
+          "end": 35,
+          "confidence": 0.8960266709327698
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.9477620720863342
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pot",
+          "start": 52,
+          "end": 55,
+          "confidence": 0.6837218403816223
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9978131055831909,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972781538963318,
+          "semantic_score": 0.7310395836830139,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970845580101013,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964559674263,
+          "semantic_score": 0.4611372947692871,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.746638834476471,
+          "semantic_score": 0.7310395836830139,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Cook on low for 6 - 8 hours or until done.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Cook on low",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.4910745322704315
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7660613059997559
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7129734754562378
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.8723390102386475
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9976142644882202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970845580101013,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995258629322052,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.995258629322052,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "(you may cook on high for 1 hour, then on low about 5 hours or until done.dd half a cup of broth, white wine or water to the pot.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "high",
+          "start": 17,
+          "end": 21,
+          "confidence": 0.5114973783493042
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.6224837899208069
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.8190242052078247
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "low",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.5522763133049011
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "low",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.479507178068161
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.5734413266181946
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.8391197323799133
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.6059132218360901
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "half a cup",
+          "start": 77,
+          "end": 87,
+          "confidence": 0.8977048993110657
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9976142644882202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9976142644882202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973902106285095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973902106285095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.746638834476471,
+          "semantic_score": 0.7310395836830139,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.746638834476471,
+          "semantic_score": 0.7310395836830139,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7152680158615112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Cook on low for 6 - 8 hours or until done.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Cook on low",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.4910745322704315
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7660613059997559
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 - 8 hours",
+          "start": 16,
+          "end": 27,
+          "confidence": 0.7129734754562378
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.8723390102386475
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9976142644882202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997606635093689,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995258629322052,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.995258629322052,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "(you may cook on high for 1 hour, then on low about 5 hours or until done.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.7523719072341919
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 hour",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.7915854454040527
+        },
+        {
+          "tag": "CONDITION",
+          "text": "low",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.499947190284729
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.7342312932014465
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "5 hours",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.7051990628242493
+        },
+        {
+          "tag": "RESULT",
+          "text": "done",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.8433472514152527
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9977987408638,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.997606635093689,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974822402000427,
+          "semantic_score": 0.8448410034179688,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9973902106285095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Rating Newest Oldest.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Newest",
+          "start": 7,
+          "end": 13,
+          "confidence": 0.6003990769386292
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Oldest",
+          "start": 14,
+          "end": 20,
+          "confidence": 0.46916303038597107
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Oldest",
+          "start": 14,
+          "end": 20,
+          "confidence": 0.7228425741195679
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9977987408638,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9971119165420532,
+          "semantic_score": 0.07904450595378876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9971119165420532,
+          "semantic_score": 0.07904450595378876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9960567951202393,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.7558615803718567,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Best Answer: You would cook 8 chicken breasts on low for 8 hours in a slow cooker.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "8",
+          "start": 57,
+          "end": 58,
+          "confidence": 0.9978777170181274
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "8 hours",
+          "start": 57,
+          "end": 64,
+          "confidence": 0.6399961709976196
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chicken breasts",
+          "start": 30,
+          "end": 45,
+          "confidence": 0.9452738761901855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "slow cooker",
+          "start": 70,
+          "end": 81,
+          "confidence": 0.935024619102478
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9960567951202393,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9958049058914185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9950073957443237,
+          "semantic_score": 0.6163376569747925,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950073957443237,
+          "semantic_score": 0.6163376569747925,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9799930453300476,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7558615803718567,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "I make chicken tacos a lot, and this is how I do it.",
+      "tags": [
+        "FREQUENCY",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "chicken tacos",
+          "start": 7,
+          "end": 20,
+          "confidence": 0.8160415291786194
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "a lot",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.7452684640884399
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chicken tacos",
+          "start": 7,
+          "end": 20,
+          "confidence": 0.9981399774551392
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9970148801803589,
+          "semantic_score": 0.9718472361564636,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.996819257736206,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960306286811829,
+          "semantic_score": 0.07573787122964859,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9958049058914185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9799930453300476,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "You can cook it for 4 hours on high if your pinched for time.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4 hours",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.9322582483291626
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "4 hours",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.6484984755516052
+        },
+        {
+          "tag": "CAUSE",
+          "text": "high",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.5654628872871399
+        },
+        {
+          "tag": "CONDITION",
+          "text": "time",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.6679300665855408
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "time",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.45651742815971375
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "high",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.5002837777137756
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973178505897522,
+          "semantic_score": 0.7880072593688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973178505897522,
+          "semantic_score": 0.7880072593688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.996819257736206,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.996559202671051,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "It will still turn out fine.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "fine",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.993808925151825
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971119165420532,
+          "semantic_score": 0.07904450595378876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.996559202671051,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Most generally, chicken breast will always come out tender, as long as there is enough moisture.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "tender",
+          "start": 52,
+          "end": 58,
+          "confidence": 0.9912404417991638
+        },
+        {
+          "tag": "CONDITION",
+          "text": "moisture",
+          "start": 87,
+          "end": 95,
+          "confidence": 0.8457059264183044
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chicken breast",
+          "start": 16,
+          "end": 30,
+          "confidence": 0.9983680844306946
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "moisture",
+          "start": 87,
+          "end": 95,
+          "confidence": 0.5536060333251953
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9946809411048889,
+          "semantic_score": 0.3418099880218506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9936298727989197,
+          "semantic_score": 0.3897867798805237,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "It also works for beef, for shredded beef tacos and taquitos.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "beef",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.7470760941505432
+        },
+        {
+          "tag": "NEGATION",
+          "text": "beef",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.5058902502059937
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beef",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.9796905517578125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tacos",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.7274977564811707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "taquitos",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.9579454064369202
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9959428906440735,
+          "semantic_score": 0.6342005729675293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9955151677131653,
+          "semantic_score": 0.6328575015068054,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9891262054443359,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B21",
+          "confidence": 0.9807571172714233,
+          "semantic_score": 0.6342005729675293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "make chicken tacos a lot, and this is how I do it.",
+      "tags": [
+        "FREQUENCY",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "chicken tacos",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.7965784072875977
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "a lot",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.7419596910476685
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chicken tacos",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.9998316764831543
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9970148801803589,
+          "semantic_score": 0.9718472361564636,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967151880264282,
+          "semantic_score": 0.4713325500488281,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9965217113494873,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9959428906440735,
+          "semantic_score": 0.6342005729675293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "You can cook it for 4 hours on high if your pinched for time.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4 hours",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.9322582483291626
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "4 hours",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.6484984755516052
+        },
+        {
+          "tag": "CAUSE",
+          "text": "high",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.5654628872871399
+        },
+        {
+          "tag": "CONDITION",
+          "text": "time",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.6679300665855408
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "time",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.45651742815971375
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "high",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.5002837777137756
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973178505897522,
+          "semantic_score": 0.7880072593688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973178505897522,
+          "semantic_score": 0.7880072593688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.996559202671051,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9965217113494873,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "It will still turn out fine.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "fine",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.993808925151825
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971119165420532,
+          "semantic_score": 0.07904450595378876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.996559202671051,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Most generally, chicken breast will always come out tender, as long as there is enough moisture.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "tender",
+          "start": 52,
+          "end": 58,
+          "confidence": 0.9912404417991638
+        },
+        {
+          "tag": "CONDITION",
+          "text": "moisture",
+          "start": 87,
+          "end": 95,
+          "confidence": 0.8457059264183044
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chicken breast",
+          "start": 16,
+          "end": 30,
+          "confidence": 0.9983680844306946
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "moisture",
+          "start": 87,
+          "end": 95,
+          "confidence": 0.5536060333251953
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.995475709438324,
+          "semantic_score": 0.1523706018924713,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9946809411048889,
+          "semantic_score": 0.3418099880218506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9936298727989197,
+          "semantic_score": 0.3897867798805237,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "It also works for beef, for shredded beef tacos and taquitos.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "beef",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.747076153755188
+        },
+        {
+          "tag": "NEGATION",
+          "text": "beef",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.5058920383453369
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beef",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.9796905517578125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tacos",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.7274981141090393
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "taquitos",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.9579454064369202
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9959428906440735,
+          "semantic_score": 0.6342005729675293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9955151677131653,
+          "semantic_score": 0.6328575015068054,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9891262054443359,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B21",
+          "confidence": 0.9807571172714233,
+          "semantic_score": 0.6342005729675293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.124294499997632,
+      "neighbor_search": 11.558567500003846,
+      "relation_candidate_build": 0.000625400003627874,
+      "relation_inference": 14.39582689999952
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 25,
+    "relation_candidate_count": 123,
+    "visible_relation_count": 100,
+    "internal_relation_count": 10
+  }
+}

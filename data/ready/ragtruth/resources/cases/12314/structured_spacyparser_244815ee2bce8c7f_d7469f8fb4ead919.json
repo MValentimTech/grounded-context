@@ -1,0 +1,1226 @@
+{
+  "case_id": "12314",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "d7469f8fb4ead919",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Breathing Out (Exhalation)",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Breathing Out",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.9185162782669067
+        },
+        {
+          "tag": "RESULT",
+          "text": "Exhalation",
+          "start": 15,
+          "end": 25,
+          "confidence": 0.6666995882987976
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9958345890045166,
+          "semantic_score": 0.6630563139915466,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9888775944709778,
+          "semantic_score": 0.6983072757720947,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9835711717605591,
+          "semantic_score": 0.601786732673645,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "When you breathe out, or exhale, your diaphragm relaxes and moves upward into the chest cavity.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "breathe out",
+          "start": 9,
+          "end": 20,
+          "confidence": 0.8079833388328552
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "breathe out",
+          "start": 9,
+          "end": 20,
+          "confidence": 0.8205710649490356
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "exhale",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.9332918524742126
+        },
+        {
+          "tag": "RESULT",
+          "text": "diaphragm relaxes",
+          "start": 38,
+          "end": 55,
+          "confidence": 0.4613630771636963
+        },
+        {
+          "tag": "CONDITION",
+          "text": "chest cavity",
+          "start": 82,
+          "end": 94,
+          "confidence": 0.7512592673301697
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diaphragm",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.9875783324241638
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest cavity",
+          "start": 82,
+          "end": 94,
+          "confidence": 0.9909928441047668
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.99359130859375,
+          "semantic_score": 0.5673718452453613,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.993362545967102,
+          "semantic_score": 0.7291500568389893,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9932195544242859,
+          "semantic_score": 0.6923041343688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9926103949546814,
+          "semantic_score": 0.6099599003791809,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6251364946365356,
+          "semantic_score": 0.6662578582763672,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The intercostal muscles between the ribs also relax to reduce the space in the chest cavity.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "relax",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.9047002792358398
+        },
+        {
+          "tag": "CONDITION",
+          "text": "chest cavity",
+          "start": 79,
+          "end": 91,
+          "confidence": 0.6490204930305481
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "intercostal muscles",
+          "start": 4,
+          "end": 23,
+          "confidence": 0.8325244784355164
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ribs",
+          "start": 36,
+          "end": 40,
+          "confidence": 0.7473792433738708
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest cavity",
+          "start": 79,
+          "end": 91,
+          "confidence": 0.9618808627128601
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.992591142654419,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9902826547622681,
+          "semantic_score": 0.570417046546936,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9867488741874695,
+          "semantic_score": 0.6165692806243896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9706760048866272,
+          "semantic_score": 0.6165692806243896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "As the space in the chest cavity gets smaller, air rich in carbon dioxide is forced out of your lungs and windpipe, and then out of your nose or mouth.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "air rich in carbon dioxide",
+          "start": 47,
+          "end": 73,
+          "confidence": 0.6939163208007812
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest cavity",
+          "start": 20,
+          "end": 32,
+          "confidence": 0.9799891114234924
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air",
+          "start": 47,
+          "end": 50,
+          "confidence": 0.5650044083595276
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon dioxide",
+          "start": 59,
+          "end": 73,
+          "confidence": 0.9003363251686096
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 96,
+          "end": 101,
+          "confidence": 0.9877977967262268
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "windpipe",
+          "start": 106,
+          "end": 114,
+          "confidence": 0.9923056960105896
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nose",
+          "start": 137,
+          "end": 141,
+          "confidence": 0.9928227663040161
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mouth",
+          "start": 145,
+          "end": 150,
+          "confidence": 0.9878717660903931
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9956781268119812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9956369996070862,
+          "semantic_score": 0.5911402702331543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945536851882935,
+          "semantic_score": 0.6475985050201416,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.99442058801651,
+          "semantic_score": 0.7513081431388855,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Breathing out requires no effort from your body unless you have a lung disease or are doing physical activity.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Breathing out",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.5913209319114685
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lung disease",
+          "start": 66,
+          "end": 78,
+          "confidence": 0.9834486842155457
+        },
+        {
+          "tag": "CONDITION",
+          "text": "physical activity",
+          "start": 92,
+          "end": 109,
+          "confidence": 0.9541025757789612
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 43,
+          "end": 47,
+          "confidence": 0.5052183270454407
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lung disease",
+          "start": 66,
+          "end": 78,
+          "confidence": 0.9650833606719971
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "physical activity",
+          "start": 92,
+          "end": 109,
+          "confidence": 0.9450223445892334
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9961692690849304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9958345890045166,
+          "semantic_score": 0.6630563139915466,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9956781268119812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.99359130859375,
+          "semantic_score": 0.5673718452453613,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "When you inhale: 1 the intercostal muscles contract, expanding the ribcage.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "When you inhale",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.6875743865966797
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 17,
+          "end": 18,
+          "confidence": 0.996934175491333
+        },
+        {
+          "tag": "CAUSE",
+          "text": "intercostal muscles contract",
+          "start": 23,
+          "end": 51,
+          "confidence": 0.6442160606384277
+        },
+        {
+          "tag": "RESULT",
+          "text": "expanding the ribcage",
+          "start": 53,
+          "end": 74,
+          "confidence": 0.9302715063095093
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "intercostal muscles",
+          "start": 23,
+          "end": 42,
+          "confidence": 0.933108389377594
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ribcage",
+          "start": 67,
+          "end": 74,
+          "confidence": 0.9257176518440247
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9961692690849304,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9920682907104492,
+          "semantic_score": 0.6473432779312134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9913105964660645,
+          "semantic_score": 0.5893977880477905,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9867488741874695,
+          "semantic_score": 0.6165692806243896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "2 the diaphragm contracts, pulling downwards to increase the volume of the chest.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "contracts",
+          "start": 16,
+          "end": 25,
+          "confidence": 0.559472918510437
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "downwards",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.4718451201915741
+        },
+        {
+          "tag": "CONDITION",
+          "text": "chest",
+          "start": 75,
+          "end": 80,
+          "confidence": 0.525189220905304
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diaphragm",
+          "start": 6,
+          "end": 15,
+          "confidence": 0.9882587194442749
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest",
+          "start": 75,
+          "end": 80,
+          "confidence": 0.9930406808853149
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9940385818481445,
+          "semantic_score": 0.7265483140945435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9939382076263428,
+          "semantic_score": 0.5961959362030029,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9913105964660645,
+          "semantic_score": 0.5893977880477905,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9902826547622681,
+          "semantic_score": 0.570417046546936,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "3 pressure inside the chest is lowered and air is sucked into the lungs.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9846145510673523
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.9694164991378784
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air",
+          "start": 43,
+          "end": 46,
+          "confidence": 0.4732531011104584
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 66,
+          "end": 71,
+          "confidence": 0.9455241560935974
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948824644088745,
+          "semantic_score": 0.7131829261779785,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.99442058801651,
+          "semantic_score": 0.7513081431388855,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9940385818481445,
+          "semantic_score": 0.7265483140945435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9927963614463806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "When you breath, the outside air pushes into your windpipe (trachea) into your lungs.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "breath",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.6045953631401062
+        },
+        {
+          "tag": "CAUSE",
+          "text": "outside air",
+          "start": 21,
+          "end": 32,
+          "confidence": 0.8578303456306458
+        },
+        {
+          "tag": "CONDITION",
+          "text": "windpipe",
+          "start": 50,
+          "end": 58,
+          "confidence": 0.533854603767395
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lungs",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.6077219843864441
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "windpipe",
+          "start": 50,
+          "end": 58,
+          "confidence": 0.9491130113601685
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trachea",
+          "start": 60,
+          "end": 67,
+          "confidence": 0.831351101398468
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.9670790433883667
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9945536851882935,
+          "semantic_score": 0.6475985050201416,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9934034943580627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9932195544242859,
+          "semantic_score": 0.6923041343688965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9930395483970642,
+          "semantic_score": 0.6739869117736816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8183952569961548,
+          "semantic_score": 0.6739869117736816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "When there is a hole in the chest wall, the outside air can come in through that hole.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "hole in the chest wall",
+          "start": 16,
+          "end": 38,
+          "confidence": 0.6832796335220337
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest wall",
+          "start": 28,
+          "end": 38,
+          "confidence": 0.9704020023345947
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "outside air",
+          "start": 44,
+          "end": 55,
+          "confidence": 0.9722602367401123
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hole",
+          "start": 81,
+          "end": 85,
+          "confidence": 0.4608415365219116
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9965317845344543,
+          "semantic_score": 0.5850849747657776,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948824644088745,
+          "semantic_score": 0.7131829261779785,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9941562414169312,
+          "semantic_score": 0.6604581475257874,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9937081336975098,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9363260865211487,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The air gathers around the lung and collapses it.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "air",
+          "start": 4,
+          "end": 7,
+          "confidence": 0.9261433482170105
+        },
+        {
+          "tag": "RESULT",
+          "text": "collapses",
+          "start": 36,
+          "end": 45,
+          "confidence": 0.9336116313934326
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lung",
+          "start": 27,
+          "end": 31,
+          "confidence": 0.9923962950706482
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9955099821090698,
+          "semantic_score": 0.7145692706108093,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9937081336975098,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9930395483970642,
+          "semantic_score": 0.6739869117736816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9915647506713867,
+          "semantic_score": 0.6662578582763672,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9363260865211487,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8183952569961548,
+          "semantic_score": 0.6739869117736816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6251364946365356,
+          "semantic_score": 0.6662578582763672,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "With a large amount of air around the outside of the lung, it can't expand.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "can't expand",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.7890902161598206
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lung",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.9743476510047913
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9965317845344543,
+          "semantic_score": 0.5850849747657776,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9956369996070862,
+          "semantic_score": 0.5911402702331543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9955099821090698,
+          "semantic_score": 0.7145692706108093,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B11",
+          "confidence": 0.9932836294174194,
+          "semantic_score": 0.7145692706108093,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.965768100009882,
+      "neighbor_search": 11.573451399992337,
+      "relation_candidate_build": 0.0002750999992713332,
+      "relation_inference": 11.703285100011271
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 51,
+    "visible_relation_count": 47,
+    "internal_relation_count": 6
+  }
+}

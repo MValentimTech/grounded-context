@@ -1,0 +1,1825 @@
+{
+  "case_id": "15543",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "38672413ecac5712",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Because it is one of Florida's northernmost cities, Tallahassee has an overall average high temperature of just 79 degrees and an average low of only 56 degrees, making it an ideal vacation destination year-round.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "79 degrees",
+          "start": 112,
+          "end": 122,
+          "confidence": 0.9893051385879517
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "56 degrees",
+          "start": 150,
+          "end": 160,
+          "confidence": 0.9917982816696167
+        },
+        {
+          "tag": "RESULT",
+          "text": "ideal vacation destination",
+          "start": 175,
+          "end": 201,
+          "confidence": 0.6979750990867615
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "year-round",
+          "start": 202,
+          "end": 212,
+          "confidence": 0.8593049645423889
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Florida",
+          "start": 21,
+          "end": 28,
+          "confidence": 0.9582662582397461
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tallahassee",
+          "start": 52,
+          "end": 63,
+          "confidence": 0.9990008473396301
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9974229335784912,
+          "semantic_score": 0.6952980160713196,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9973375201225281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970904588699341,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9970635771751404,
+          "semantic_score": 0.7518116235733032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9852498173713684,
+          "semantic_score": 0.6412755846977234,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.981219470500946,
+          "semantic_score": 0.6952980160713196,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.97198086977005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9199286103248596,
+          "semantic_score": 0.7518116235733032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.8629100918769836,
+          "semantic_score": 0.8098613023757935,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "\u00b0",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970904588699341,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9962731599807739,
+          "semantic_score": 0.10597532987594604,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9936046004295349,
+          "semantic_score": 0.1015811562538147,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9935830235481262,
+          "semantic_score": 0.22096356749534607,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "C | \u00b0F.",
+      "tags": [
+        "NUMERIC",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "C",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8604491949081421
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "\u00b0F",
+          "start": 4,
+          "end": 6,
+          "confidence": 0.5161423683166504
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "C",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.5259228944778442
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.996566653251648,
+          "semantic_score": 0.22916728258132935,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9963794350624084,
+          "semantic_score": 0.34289801120758057,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9937282800674438,
+          "semantic_score": 0.20658795535564423,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9935830235481262,
+          "semantic_score": 0.22096356749534607,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Climate data for tallahassee municipal ap, Longitude: -84.3533, Latitude: 30.3931.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Climate data",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.5586894154548645
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "-84.3533",
+          "start": 54,
+          "end": 62,
+          "confidence": 0.9586210250854492
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "30.3931",
+          "start": 74,
+          "end": 81,
+          "confidence": 0.9955567717552185
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tallahassee municipal ap",
+          "start": 17,
+          "end": 41,
+          "confidence": 0.9639794230461121
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "tallahassee municipal ap",
+          "start": 17,
+          "end": 41,
+          "confidence": 0.8288240432739258
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964886903762817,
+          "semantic_score": 0.6163809299468994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9853164553642273,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9794806241989136,
+          "semantic_score": 0.5878673195838928,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B05",
+          "confidence": 0.935907781124115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Average weather Tallahassee, FL - 32310 - 1981-2010 normals.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Tallahassee, FL",
+          "start": 16,
+          "end": 31,
+          "confidence": 0.47533589601516724
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9942511320114136,
+          "semantic_score": 0.6412755846977234,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B04",
+          "confidence": 0.9726575016975403,
+          "semantic_score": 0.5614038705825806,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.967136800289154,
+          "semantic_score": 0.644568681716919,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9631627202033997,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9852498173713684,
+          "semantic_score": 0.6412755846977234,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Jan: January, Feb: February, Mar: March, Apr: April, May: May, Jun: June, Jul: July, Aug:",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Jan",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.7059697508811951
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Jan",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.4545881450176239
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "January",
+          "start": 5,
+          "end": 12,
+          "confidence": 0.8099751472473145
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "January",
+          "start": 5,
+          "end": 12,
+          "confidence": 0.701762855052948
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Feb",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.9586079120635986
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Feb",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.7272921204566956
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "February",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.9309563040733337
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "February",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.6595059037208557
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Mar",
+          "start": 29,
+          "end": 32,
+          "confidence": 0.8873116374015808
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Mar",
+          "start": 29,
+          "end": 32,
+          "confidence": 0.5987328290939331
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "March",
+          "start": 34,
+          "end": 39,
+          "confidence": 0.8557078242301941
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "March",
+          "start": 34,
+          "end": 39,
+          "confidence": 0.5743418335914612
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Apr",
+          "start": 41,
+          "end": 44,
+          "confidence": 0.8503611087799072
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Apr",
+          "start": 41,
+          "end": 44,
+          "confidence": 0.5221684575080872
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "April",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.8761299848556519
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "April",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.7953367829322815
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "May",
+          "start": 58,
+          "end": 61,
+          "confidence": 0.9643990397453308
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "May",
+          "start": 58,
+          "end": 61,
+          "confidence": 0.872039258480072
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Jun",
+          "start": 63,
+          "end": 66,
+          "confidence": 0.937858521938324
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Jun",
+          "start": 63,
+          "end": 66,
+          "confidence": 0.561587393283844
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "June",
+          "start": 68,
+          "end": 72,
+          "confidence": 0.9239111542701721
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "June",
+          "start": 68,
+          "end": 72,
+          "confidence": 0.7118766903877258
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Jul",
+          "start": 74,
+          "end": 77,
+          "confidence": 0.9293733239173889
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "July",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.9187251925468445
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "July",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.5129594206809998
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Aug",
+          "start": 85,
+          "end": 88,
+          "confidence": 0.8796075582504272
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Aug",
+          "start": 85,
+          "end": 88,
+          "confidence": 0.49755045771598816
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jan",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.7474689483642578
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Jan",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9279686212539673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "January",
+          "start": 5,
+          "end": 12,
+          "confidence": 0.7348984479904175
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "January",
+          "start": 5,
+          "end": 12,
+          "confidence": 0.553344190120697
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Feb",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.6984221935272217
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Feb",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.7779983282089233
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "February",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.6471849679946899
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "February",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.6054646372795105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mar",
+          "start": 29,
+          "end": 32,
+          "confidence": 0.7406450510025024
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Mar",
+          "start": 29,
+          "end": 32,
+          "confidence": 0.9167255163192749
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Apr",
+          "start": 41,
+          "end": 44,
+          "confidence": 0.6289368867874146
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Apr",
+          "start": 41,
+          "end": 44,
+          "confidence": 0.9218862652778625
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "April",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.5516483783721924
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "April",
+          "start": 46,
+          "end": 51,
+          "confidence": 0.5755688548088074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "May",
+          "start": 58,
+          "end": 61,
+          "confidence": 0.8497765064239502
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "May",
+          "start": 58,
+          "end": 61,
+          "confidence": 0.9100402593612671
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jun",
+          "start": 63,
+          "end": 66,
+          "confidence": 0.8161358833312988
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Jun",
+          "start": 63,
+          "end": 66,
+          "confidence": 0.9360315203666687
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "June",
+          "start": 68,
+          "end": 72,
+          "confidence": 0.7518519759178162
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "June",
+          "start": 68,
+          "end": 72,
+          "confidence": 0.8713721036911011
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jul",
+          "start": 74,
+          "end": 77,
+          "confidence": 0.8166853189468384
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Jul",
+          "start": 74,
+          "end": 77,
+          "confidence": 0.9339613318443298
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "July",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.7981152534484863
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "July",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.8542284369468689
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Aug",
+          "start": 85,
+          "end": 88,
+          "confidence": 0.8218725919723511
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Aug",
+          "start": 85,
+          "end": 88,
+          "confidence": 0.8769494295120239
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.993139922618866,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9884020686149597,
+          "semantic_score": 0.58468097448349,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9845876693725586,
+          "semantic_score": 0.46778005361557007,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9823050498962402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "August, Sep:",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Sep",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.6004896759986877
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sep",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.4671069383621216
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937282800674438,
+          "semantic_score": 0.20658795535564423,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9918791055679321,
+          "semantic_score": 0.4978882074356079,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9845876693725586,
+          "semantic_score": 0.46778005361557007,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.8653345704078674,
+          "semantic_score": 0.46778005361557007,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "September, Oct: October, Nov: November, Dec: December.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "September",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8503847718238831
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "September",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.462510883808136
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Oct",
+          "start": 11,
+          "end": 14,
+          "confidence": 0.9337554574012756
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "October",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.9371802806854248
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Nov",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.9174286723136902
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Nov",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.5122623443603516
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "November",
+          "start": 30,
+          "end": 38,
+          "confidence": 0.9064391851425171
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "November",
+          "start": 30,
+          "end": 38,
+          "confidence": 0.5036482214927673
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Dec",
+          "start": 40,
+          "end": 43,
+          "confidence": 0.9475200176239014
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "December",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.9261313676834106
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "December",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.6542983651161194
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "September",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9145075082778931
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "September",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5793030858039856
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oct",
+          "start": 11,
+          "end": 14,
+          "confidence": 0.9049685597419739
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Oct",
+          "start": 11,
+          "end": 14,
+          "confidence": 0.49604856967926025
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "October",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.8826897144317627
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Nov",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.8180299401283264
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Nov",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.4889412224292755
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "November",
+          "start": 30,
+          "end": 38,
+          "confidence": 0.8107827305793762
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "November",
+          "start": 30,
+          "end": 38,
+          "confidence": 0.4810078740119934
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Dec",
+          "start": 40,
+          "end": 43,
+          "confidence": 0.8564296960830688
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Dec",
+          "start": 40,
+          "end": 43,
+          "confidence": 0.6401386260986328
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "December",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.8734496831893921
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "December",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.621329665184021
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9949939846992493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9918791055679321,
+          "semantic_score": 0.4978882074356079,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B09",
+          "confidence": 0.9904184937477112,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9894691705703735,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "How Often Tallahassee Has Cold Temperatures.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "How Often",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5692991614341736
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Cold Temperatures",
+          "start": 26,
+          "end": 43,
+          "confidence": 0.9256517887115479
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tallahassee",
+          "start": 10,
+          "end": 21,
+          "confidence": 0.9999371767044067
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9960857629776001,
+          "semantic_score": 0.8098613023757935,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9939281940460205,
+          "semantic_score": 0.7906299829483032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9923337697982788,
+          "semantic_score": 0.23483845591545105,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9920840263366699,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.8629100918769836,
+          "semantic_score": 0.8098613023757935,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Freezing temperatures happen sporadically from November to March at Tallahassee.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Freezing temperatures",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.7921010851860046
+        },
+        {
+          "tag": "RESULT",
+          "text": "Freezing temperatures",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.6260335445404053
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "sporadically",
+          "start": 29,
+          "end": 41,
+          "confidence": 0.9633857011795044
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "November",
+          "start": 47,
+          "end": 55,
+          "confidence": 0.9193806052207947
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "November to March",
+          "start": 47,
+          "end": 64,
+          "confidence": 0.8009136915206909
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "March",
+          "start": 59,
+          "end": 64,
+          "confidence": 0.8978407979011536
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Tallahassee",
+          "start": 68,
+          "end": 79,
+          "confidence": 0.9115517735481262
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tallahassee",
+          "start": 68,
+          "end": 79,
+          "confidence": 0.9998207688331604
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9973375201225281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963735938072205,
+          "semantic_score": 0.2813607454299927,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9961752891540527,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.995313286781311,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.97198086977005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Two or three nights on average even drop down to 20 \u00b0F (-8 \u00b0C) or lower.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "drop down",
+          "start": 36,
+          "end": 45,
+          "confidence": 0.4593453109264374
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20 \u00b0F",
+          "start": 49,
+          "end": 54,
+          "confidence": 0.8707845211029053
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "-8 \u00b0C",
+          "start": 56,
+          "end": 61,
+          "confidence": 0.8924334049224854
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967009425163269,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9963794350624084,
+          "semantic_score": 0.34289801120758057,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995313286781311,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9940348267555237,
+          "semantic_score": 0.48453065752983093,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Tallahassee can get a day when the temperature never rises above 32 \u00b0F.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "day",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.5252344608306885
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "day",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.5069170594215393
+        },
+        {
+          "tag": "CONDITION",
+          "text": "temperature",
+          "start": 35,
+          "end": 46,
+          "confidence": 0.6022569537162781
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "32 \u00b0F",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.9537175893783569
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tallahassee",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9982581734657288
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9974309802055359,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9974229335784912,
+          "semantic_score": 0.6952980160713196,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967009425163269,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.996566653251648,
+          "semantic_score": 0.22916728258132935,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.981219470500946,
+          "semantic_score": 0.6952980160713196,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "But this is a rare event that typically occurs just once a decade.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "once a decade",
+          "start": 52,
+          "end": 65,
+          "confidence": 0.7109501957893372
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "once a decade",
+          "start": 52,
+          "end": 65,
+          "confidence": 0.5854307413101196
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9974309802055359,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963735938072205,
+          "semantic_score": 0.2813607454299927,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9962731599807739,
+          "semantic_score": 0.10597532987594604,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9955871105194092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Days per month on average in Tallahassee when the minimum temperature drops to 40, 32 or 20 \u00b0F or lower.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Days per month",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.7919263243675232
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Days per month",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.4591985046863556
+        },
+        {
+          "tag": "CONDITION",
+          "text": "minimum temperature",
+          "start": 50,
+          "end": 69,
+          "confidence": 0.7774297595024109
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "40",
+          "start": 79,
+          "end": 81,
+          "confidence": 0.9775719046592712
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "32",
+          "start": 83,
+          "end": 85,
+          "confidence": 0.9845320582389832
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20",
+          "start": 89,
+          "end": 91,
+          "confidence": 0.939601480960846
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tallahassee",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.9997474551200867
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970635771751404,
+          "semantic_score": 0.7518116235733032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9955871105194092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9943593144416809,
+          "semantic_score": 0.7739266157150269,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9940348267555237,
+          "semantic_score": 0.48453065752983093,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9199286103248596,
+          "semantic_score": 0.7518116235733032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.849318599997787,
+      "neighbor_search": 11.430676299991319,
+      "relation_candidate_build": 0.00035289999505039304,
+      "relation_inference": 12.173790200002259
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 65,
+    "visible_relation_count": 56,
+    "internal_relation_count": 10
+  }
+}

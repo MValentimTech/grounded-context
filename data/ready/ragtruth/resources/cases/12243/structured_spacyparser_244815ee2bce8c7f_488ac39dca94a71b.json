@@ -1,0 +1,1058 @@
+{
+  "case_id": "12243",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "488ac39dca94a71b",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "It is when you have muscle, and when you have a low enough body fat percentage so that this muscle can be seen.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "body fat percentage",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.7931082248687744
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "body fat percentage",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.8295977711677551
+        },
+        {
+          "tag": "CAUSE",
+          "text": "muscle",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.45630475878715515
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscle",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.7318138480186462
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body fat percentage",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.9980536699295044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscle",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.9997534155845642
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9948038458824158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9944334626197815,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9878616333007812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9814867377281189,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9826667308807373,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8752115964889526,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "So, the less fat you have covering your muscles, the more \u201ctone\u201d and \u201cdefinition\u201d you will appear to have.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "fat",
+          "start": 13,
+          "end": 16,
+          "confidence": 0.837274432182312
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscles",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.6811032295227051
+        },
+        {
+          "tag": "RESULT",
+          "text": "tone",
+          "start": 59,
+          "end": 63,
+          "confidence": 0.7967654466629028
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "definition",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.5949995517730713
+        },
+        {
+          "tag": "RESULT",
+          "text": "definition",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.8204076290130615
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fat",
+          "start": 13,
+          "end": 16,
+          "confidence": 0.8848007321357727
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscles",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.9429864883422852
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tone",
+          "start": 59,
+          "end": 63,
+          "confidence": 0.9764665365219116
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "definition",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.9897124767303467
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972372055053711,
+          "semantic_score": 0.785473108291626,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962892532348633,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.995989978313446,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9948038458824158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9826667308807373,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9826667308807373,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9742410182952881,
+          "semantic_score": 0.596589982509613,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9400320053100586,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The fatter you are, the less tone/definition you\u2019ll see.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "less tone/definition",
+          "start": 24,
+          "end": 44,
+          "confidence": 0.462274968624115
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "tone/definition",
+          "start": 29,
+          "end": 44,
+          "confidence": 0.6157329678535461
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 11,
+          "end": 14,
+          "confidence": 0.7033647894859314
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9975597858428955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9972372055053711,
+          "semantic_score": 0.785473108291626,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9972372055053711,
+          "semantic_score": 0.785473108291626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9968680739402771,
+          "semantic_score": 0.5768564343452454,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Being toned or being defined means only one thing.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Being toned",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.6465543508529663
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968680739402771,
+          "semantic_score": 0.5768564343452454,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9945856928825378,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9931139349937439,
+          "semantic_score": 0.625796377658844,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9931139349937439,
+          "semantic_score": 0.625796377658844,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9440439343452454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "It is when you have muscle, and when you have a low enough body fat percentage so that this muscle can be seen.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "body fat percentage",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.7931082248687744
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "body fat percentage",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.8295977711677551
+        },
+        {
+          "tag": "CAUSE",
+          "text": "muscle",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.45630475878715515
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscle",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.7318138480186462
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body fat percentage",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.9980536699295044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscle",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.9997534155845642
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9948038458824158,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948038458824158,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9945856928825378,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9878616333007812,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9826667308807373,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9826667308807373,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9440439343452454,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "So, the less fat you have covering your muscles, the more \u201ctone\u201d and \u201cdefinition\u201d you will appear to have.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "fat",
+          "start": 13,
+          "end": 16,
+          "confidence": 0.837274432182312
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscles",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.6811032295227051
+        },
+        {
+          "tag": "RESULT",
+          "text": "tone",
+          "start": 59,
+          "end": 63,
+          "confidence": 0.7967654466629028
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "definition",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.5949995517730713
+        },
+        {
+          "tag": "RESULT",
+          "text": "definition",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.8204076290130615
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fat",
+          "start": 13,
+          "end": 16,
+          "confidence": 0.8848007321357727
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscles",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.9429864883422852
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tone",
+          "start": 59,
+          "end": 63,
+          "confidence": 0.9764665365219116
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "definition",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.9897124767303467
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972372055053711,
+          "semantic_score": 0.785473108291626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962892532348633,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.995989978313446,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948038458824158,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9826667308807373,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9742410182952881,
+          "semantic_score": 0.596589982509613,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9400320053100586,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8752115964889526,
+          "semantic_score": 0.6401791572570801,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Maybe you want to tone up your legs, or your stomach, or your arms, or your chest, or your back or your shoulders.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "tone up",
+          "start": 18,
+          "end": 25,
+          "confidence": 0.6618296504020691
+        },
+        {
+          "tag": "NEGATION",
+          "text": "legs",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.5793184041976929
+        },
+        {
+          "tag": "NEGATION",
+          "text": "stomach",
+          "start": 45,
+          "end": 52,
+          "confidence": 0.7779148817062378
+        },
+        {
+          "tag": "NEGATION",
+          "text": "arms",
+          "start": 62,
+          "end": 66,
+          "confidence": 0.7310914397239685
+        },
+        {
+          "tag": "NEGATION",
+          "text": "chest",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.7603587508201599
+        },
+        {
+          "tag": "NEGATION",
+          "text": "back",
+          "start": 91,
+          "end": 95,
+          "confidence": 0.7300531268119812
+        },
+        {
+          "tag": "NEGATION",
+          "text": "shoulders",
+          "start": 104,
+          "end": 113,
+          "confidence": 0.7086057662963867
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "legs",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.9999996423721313
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stomach",
+          "start": 45,
+          "end": 52,
+          "confidence": 1.0
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arms",
+          "start": 62,
+          "end": 66,
+          "confidence": 1.0
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest",
+          "start": 76,
+          "end": 81,
+          "confidence": 1.0
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "back",
+          "start": 91,
+          "end": 95,
+          "confidence": 1.0
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shoulders",
+          "start": 104,
+          "end": 113,
+          "confidence": 0.9999969005584717
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9956364035606384,
+          "semantic_score": 0.7865777015686035,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9947564601898193,
+          "semantic_score": 0.596589982509613,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9947564601898193,
+          "semantic_score": 0.596589982509613,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9818941950798035,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9742410182952881,
+          "semantic_score": 0.596589982509613,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9742410182952881,
+          "semantic_score": 0.596589982509613,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Hell, maybe you want to tone up your entire body.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Hell",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8769492506980896
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.8076967597007751
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9975597858428955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9962892532348633,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9962892532348633,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9956364035606384,
+          "semantic_score": 0.7865777015686035,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9400320053100586,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9400320053100586,
+          "semantic_score": 0.5896575450897217,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.801662800004124,
+      "neighbor_search": 11.497367200005101,
+      "relation_candidate_build": 0.00020680000307038426,
+      "relation_inference": 10.992810600000666
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 8,
+    "relation_candidate_count": 30,
+    "visible_relation_count": 32,
+    "internal_relation_count": 18
+  }
+}

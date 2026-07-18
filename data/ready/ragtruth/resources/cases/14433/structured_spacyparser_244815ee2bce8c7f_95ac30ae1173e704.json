@@ -1,0 +1,1844 @@
+{
+  "case_id": "14433",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "95ac30ae1173e704",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "So in other words the trends in India are much more typical than are the trends in Vietnam.",
+      "tags": [
+        "FREQUENCY",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "typical",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.45049750804901123
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "Vietnam",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.5375369787216187
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "India",
+          "start": 32,
+          "end": 37,
+          "confidence": 0.9999668598175049
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnam",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.9999744892120361
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968718886375427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967645406723022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9965149164199829,
+          "semantic_score": 0.4742066562175751,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9962366223335266,
+          "semantic_score": 0.6478971242904663,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.955634593963623,
+          "semantic_score": 0.6478971242904663,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.7182131409645081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "And the early focus, which was a very appropriate one at the time, was getting children into school in the first place, which meant basically looking at resources and facilities, setting up schools, training teachers and so on.t the same time the education system in Vietnam is relatively equitable and this means that poorer children really get the same deal as those who are better-off than they are.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "early focus",
+          "start": 8,
+          "end": 19,
+          "confidence": 0.8749728798866272
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "at the time",
+          "start": 54,
+          "end": 65,
+          "confidence": 0.6421180963516235
+        },
+        {
+          "tag": "CAUSE",
+          "text": "getting children into school",
+          "start": 71,
+          "end": 99,
+          "confidence": 0.5797788500785828
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "first place",
+          "start": 107,
+          "end": 118,
+          "confidence": 0.6204870939254761
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Vietnam",
+          "start": 267,
+          "end": 274,
+          "confidence": 0.5594617128372192
+        },
+        {
+          "tag": "RESULT",
+          "text": "poorer children really get the same deal",
+          "start": 319,
+          "end": 359,
+          "confidence": 0.4626862406730652
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "school",
+          "start": 93,
+          "end": 99,
+          "confidence": 0.7913259863853455
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "resources",
+          "start": 153,
+          "end": 162,
+          "confidence": 0.8226404786109924
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "facilities",
+          "start": 167,
+          "end": 177,
+          "confidence": 0.8871548771858215
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "schools",
+          "start": 190,
+          "end": 197,
+          "confidence": 0.7005786299705505
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "teachers",
+          "start": 208,
+          "end": 216,
+          "confidence": 0.9546091556549072
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "education system",
+          "start": 247,
+          "end": 263,
+          "confidence": 0.8266540765762329
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnam",
+          "start": 267,
+          "end": 274,
+          "confidence": 0.6121864318847656
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "children",
+          "start": 326,
+          "end": 334,
+          "confidence": 0.9604999423027039
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "better-off",
+          "start": 377,
+          "end": 387,
+          "confidence": 0.598476767539978
+        }
+      ],
+      "relations": [
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9937900900840759,
+          "semantic_score": 0.35124385356903076,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9932597279548645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9923315048217773,
+          "semantic_score": 0.35124385356903076,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B10",
+          "confidence": 0.9914604425430298,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9895706176757812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.973965585231781,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9718899726867676,
+          "semantic_score": 0.35124385356903076,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9575130343437195,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9398869872093201,
+          "semantic_score": 0.4199671447277069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 78
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "And they are therefore not less advantaged in the school system.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "not less advantaged",
+          "start": 23,
+          "end": 42,
+          "confidence": 0.7645817399024963
+        },
+        {
+          "tag": "CONDITION",
+          "text": "school system",
+          "start": 50,
+          "end": 63,
+          "confidence": 0.8399360775947571
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "school system",
+          "start": 50,
+          "end": 63,
+          "confidence": 0.9980698227882385
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9960862398147583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9952700734138489,
+          "semantic_score": 0.29573237895965576,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9911063313484192,
+          "semantic_score": 0.35124385356903076,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B04",
+          "confidence": 0.9871625304222107,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9718899726867676,
+          "semantic_score": 0.35124385356903076,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9466642737388611,
+          "semantic_score": 0.12288903445005417,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "AB: That\u2019s really interesting.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "AB",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.7484036684036255
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "AB",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9789815545082092
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "AB",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.9856973886489868
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9960862398147583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9929161071777344,
+          "semantic_score": 0.008588519878685474,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9890753030776978,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9879129528999329,
+          "semantic_score": 0.06684720516204834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6662185192108154,
+          "semantic_score": 0.06684720516204834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "India supported Vietnam's independence from France, opposed American involvement in the Vietnam War, and supported unification of Vietnam.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "India",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.6492173671722412
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Vietnam's independence from France",
+          "start": 16,
+          "end": 50,
+          "confidence": 0.5055814385414124
+        },
+        {
+          "tag": "CAUSE",
+          "text": "American involvement in the Vietnam War",
+          "start": 60,
+          "end": 99,
+          "confidence": 0.5912044644355774
+        },
+        {
+          "tag": "CAUSE",
+          "text": "unification of Vietnam",
+          "start": 115,
+          "end": 137,
+          "confidence": 0.9600474834442139
+        },
+        {
+          "tag": "RESULT",
+          "text": "unification of Vietnam",
+          "start": 115,
+          "end": 137,
+          "confidence": 0.7011573910713196
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "India",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8778867125511169
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "India",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9054978489875793
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "France",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.9099960327148438
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "France",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.5387061238288879
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "American",
+          "start": 60,
+          "end": 68,
+          "confidence": 0.7988935708999634
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "American",
+          "start": 60,
+          "end": 68,
+          "confidence": 0.6326354146003723
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnam",
+          "start": 130,
+          "end": 137,
+          "confidence": 0.9923648834228516
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967645406723022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9935513734817505,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.993202269077301,
+          "semantic_score": 0.7559552192687988,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9929520487785339,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9913644790649414,
+          "semantic_score": 0.6048052906990051,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9853336215019226,
+          "semantic_score": 0.5068055391311646,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9623382091522217,
+          "semantic_score": 0.7559552192687988,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9575130343437195,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9441103339195251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "During the Vietnam War, India supported the North, albeit not by conducting military hostilities against the South.he Republic of India and the Socialist Republic of Vietnam enjoy strong bilateral relations.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "CAUSE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Vietnam War",
+          "start": 11,
+          "end": 22,
+          "confidence": 0.5806697010993958
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Vietnam",
+          "start": 11,
+          "end": 18,
+          "confidence": 0.49686795473098755
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "India",
+          "start": 24,
+          "end": 29,
+          "confidence": 0.5886810421943665
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "South",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.45397546887397766
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnam War",
+          "start": 11,
+          "end": 22,
+          "confidence": 0.6209548115730286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "North",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.9183079600334167
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "South",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.9276863932609558
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "India",
+          "start": 130,
+          "end": 135,
+          "confidence": 0.9828668236732483
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Socialist Republic of Vietnam",
+          "start": 144,
+          "end": 173,
+          "confidence": 0.9748855233192444
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9965149164199829,
+          "semantic_score": 0.4742066562175751,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B10",
+          "confidence": 0.9938462376594543,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.993202269077301,
+          "semantic_score": 0.7559552192687988,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B11",
+          "confidence": 0.9929227828979492,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9896298050880432,
+          "semantic_score": 0.3739396929740906,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.988642156124115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9623382091522217,
+          "semantic_score": 0.7559552192687988,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6570764183998108,
+          "semantic_score": 0.6114383935928345,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Cultural and economic links between India and Vietnam date back to 2nd century.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2nd century",
+          "start": 67,
+          "end": 78,
+          "confidence": 0.9842603802680969
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "India",
+          "start": 36,
+          "end": 41,
+          "confidence": 0.991489827632904
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnam",
+          "start": 46,
+          "end": 53,
+          "confidence": 0.9943699240684509
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9962366223335266,
+          "semantic_score": 0.6478971242904663,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9899525046348572,
+          "semantic_score": 0.35744959115982056,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9895727038383484,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9844712018966675,
+          "semantic_score": 0.6048052906990051,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9913644790649414,
+          "semantic_score": 0.6048052906990051,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9911177754402161,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9785811305046082,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.973965585231781,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.971600353717804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.955634593963623,
+          "semantic_score": 0.6478971242904663,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9466642737388611,
+          "semantic_score": 0.12288903445005417,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6570764183998108,
+          "semantic_score": 0.6114383935928345,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.6241318583488464,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The Indic Ch\u0103m Pa kingdom had some influence on Vietnamese music.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Ch\u0103m Pa kingdom",
+          "start": 10,
+          "end": 25,
+          "confidence": 0.9741841554641724
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Vietnamese music",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.6960265040397644
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Vietnamese",
+          "start": 48,
+          "end": 58,
+          "confidence": 0.5172213912010193
+        },
+        {
+          "tag": "RESULT",
+          "text": "Vietnamese music",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.4580501317977905
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Indic Ch\u0103m Pa kingdom",
+          "start": 4,
+          "end": 25,
+          "confidence": 0.48064175248146057
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnamese music",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.9853675365447998
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9929161071777344,
+          "semantic_score": 0.008588519878685474,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9917857050895691,
+          "semantic_score": 0.4199671447277069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9904503226280212,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B09",
+          "confidence": 0.9889561533927917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.971600353717804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9398869872093201,
+          "semantic_score": 0.4199671447277069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.6408202648162842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "France and the United Kingdom, holding some of the largest colonies in the world, were feeling this wave of nationalism, and both suffered colonial loss around the same time.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "nationalism",
+          "start": 108,
+          "end": 119,
+          "confidence": 0.9377012848854065
+        },
+        {
+          "tag": "RESULT",
+          "text": "colonial loss",
+          "start": 139,
+          "end": 152,
+          "confidence": 0.998195230960846
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "France",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9726012349128723
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United Kingdom",
+          "start": 15,
+          "end": 29,
+          "confidence": 0.9193296432495117
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonies",
+          "start": 59,
+          "end": 67,
+          "confidence": 0.76805180311203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "world",
+          "start": 75,
+          "end": 80,
+          "confidence": 0.5172308087348938
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nationalism",
+          "start": 108,
+          "end": 119,
+          "confidence": 0.8753998875617981
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonial loss",
+          "start": 139,
+          "end": 152,
+          "confidence": 0.8749234676361084
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9951430559158325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B11",
+          "confidence": 0.9931349754333496,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9929497241973877,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B11",
+          "confidence": 0.9921783208847046,
+          "semantic_score": 0.29853084683418274,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9921228289604187,
+          "semantic_score": 0.6697982549667358,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9621440768241882,
+          "semantic_score": 0.29853084683418274,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6408202648162842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The United Kingdom lost India in 1947, and France lost the colony of Indochina, modern day Vietnam, shortly after World War II in 1945.The two colonies were both the largest of their colonizers at the time and both were economically most contributing.ollowing decolonization both France and left their respective colonies in similar conditions.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "United Kingdom",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.47743871808052063
+        },
+        {
+          "tag": "NEGATION",
+          "text": "India",
+          "start": 24,
+          "end": 29,
+          "confidence": 0.7567607760429382
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1947",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.9883303642272949
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "France",
+          "start": 43,
+          "end": 49,
+          "confidence": 0.46567338705062866
+        },
+        {
+          "tag": "NEGATION",
+          "text": "France",
+          "start": 43,
+          "end": 49,
+          "confidence": 0.48526155948638916
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Indochina",
+          "start": 69,
+          "end": 78,
+          "confidence": 0.7253320217132568
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Vietnam",
+          "start": 91,
+          "end": 98,
+          "confidence": 0.5441436171531677
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "shortly after World War II",
+          "start": 100,
+          "end": 126,
+          "confidence": 0.5504236221313477
+        },
+        {
+          "tag": "CAUSE",
+          "text": "World War II",
+          "start": 114,
+          "end": 126,
+          "confidence": 0.7832998037338257
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1945",
+          "start": 130,
+          "end": 134,
+          "confidence": 0.9780383110046387
+        },
+        {
+          "tag": "CAUSE",
+          "text": "decolonization",
+          "start": 260,
+          "end": 274,
+          "confidence": 0.5726080536842346
+        },
+        {
+          "tag": "CONDITION",
+          "text": "similar conditions",
+          "start": 325,
+          "end": 343,
+          "confidence": 0.7867304682731628
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United Kingdom",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.9898003935813904
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "India",
+          "start": 24,
+          "end": 29,
+          "confidence": 0.9936380982398987
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "France",
+          "start": 43,
+          "end": 49,
+          "confidence": 0.9919111132621765
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indochina",
+          "start": 69,
+          "end": 78,
+          "confidence": 0.9880693554878235
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Vietnam",
+          "start": 91,
+          "end": 98,
+          "confidence": 0.9852638244628906
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonies",
+          "start": 143,
+          "end": 151,
+          "confidence": 0.49581262469291687
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.995989978313446,
+          "semantic_score": 0.3982158899307251,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9947079420089722,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9940481185913086,
+          "semantic_score": 0.6697982549667358,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9940091371536255,
+          "semantic_score": 0.5068055391311646,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9921228289604187,
+          "semantic_score": 0.6697982549667358,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9920369386672974,
+          "semantic_score": 0.3982158899307251,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9911177754402161,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9895706176757812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.988642156124115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9853336215019226,
+          "semantic_score": 0.5068055391311646,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.6241318583488464,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 61
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "After The United Kingdom left India the country became divided between the Hindus, Muslims and Sikhs, which resulted in numerous conflicts.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "India",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.5441441535949707
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "numerous",
+          "start": 120,
+          "end": 128,
+          "confidence": 0.6071285605430603
+        },
+        {
+          "tag": "RESULT",
+          "text": "conflicts",
+          "start": 129,
+          "end": 138,
+          "confidence": 0.8226231932640076
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United Kingdom",
+          "start": 10,
+          "end": 24,
+          "confidence": 0.9857343435287476
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "India",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.994690477848053
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hindus",
+          "start": 75,
+          "end": 81,
+          "confidence": 0.9992801547050476
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Muslims",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.9995896220207214
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sikhs",
+          "start": 95,
+          "end": 100,
+          "confidence": 0.9997054934501648
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9968718886375427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9956392049789429,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9947730898857117,
+          "semantic_score": 0.29853084683418274,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.994224488735199,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9920369386672974,
+          "semantic_score": 0.3982158899307251,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9896298050880432,
+          "semantic_score": 0.3739396929740906,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9785811305046082,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9621440768241882,
+          "semantic_score": 0.29853084683418274,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9441103339195251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.7182131409645081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6662185192108154,
+          "semantic_score": 0.06684720516204834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.837999399998807,
+      "neighbor_search": 11.512914299994009,
+      "relation_candidate_build": 0.0003360999980941415,
+      "relation_inference": 12.69350470000063
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 61,
+    "visible_relation_count": 44,
+    "internal_relation_count": 48
+  }
+}

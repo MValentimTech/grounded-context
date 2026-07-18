@@ -1,0 +1,2186 @@
+{
+  "case_id": "15124",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "f2cce1bd62d9dd4e",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Table-stand Grouping.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9949067234992981,
+          "semantic_score": 0.4989233613014221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949067234992981,
+          "semantic_score": 0.4989233613014221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9949067234992981,
+          "semantic_score": 0.4989233613014221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9938774704933167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Select two or three frames of the same wood molding.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.9568340182304382
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 14,
+          "end": 19,
+          "confidence": 0.9648865461349487
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9954890608787537,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9954890608787537,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9938774704933167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9930036664009094,
+          "semantic_score": 0.5822151303291321,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9903545379638672,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9903545379638672,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "For joining two together, use identical frames.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "identical frames",
+          "start": 30,
+          "end": 46,
+          "confidence": 0.47142699360847473
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9779801368713379,
+          "semantic_score": 0.7102866768836975,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.955672562122345,
+          "semantic_score": 0.4040018320083618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "For joining three together, choose either three of the same or one which is larger to be the middle frame.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.9952155351638794
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "one",
+          "start": 63,
+          "end": 66,
+          "confidence": 0.9357120394706726
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "three",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.6476271748542786
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950903654098511,
+          "semantic_score": 0.5066314339637756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9930036664009094,
+          "semantic_score": 0.5822151303291321,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9884215593338013,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9779801368713379,
+          "semantic_score": 0.7102866768836975,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9904040098190308,
+          "semantic_score": 0.5066314339637756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Lay them beside each other to see if you like the effect.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "effect",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.7379520535469055
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9964361190795898,
+          "semantic_score": 0.40641921758651733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9951465725898743,
+          "semantic_score": 0.42861315608024597,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.99510657787323,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9884215593338013,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9859660267829895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Put two frames together back to back, and mark the hinge placement.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "frames",
+          "start": 8,
+          "end": 14,
+          "confidence": 0.46122434735298157
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frames",
+          "start": 8,
+          "end": 14,
+          "confidence": 0.9946380257606506
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.99510657787323,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9945933222770691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9912428855895996,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9907656908035278,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9902646541595459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9899008870124817,
+          "semantic_score": 0.33208826184272766,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9873830676078796,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9873830676078796,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9859660267829895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9818253517150879,
+          "semantic_score": 0.9112632870674133,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9772400259971619,
+          "semantic_score": 0.881822943687439,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.7833603620529175,
+          "semantic_score": 0.5202752351760864,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The placement must be the same distance from the bottom edges of each frame to ensure that the grouped pictures stand securely on the table top.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frame",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.7989501953125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pictures",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.6819186806678772
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "table top",
+          "start": 134,
+          "end": 143,
+          "confidence": 0.8886511325836182
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9953162670135498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949067234992981,
+          "semantic_score": 0.4989233613014221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945933222770691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.993471622467041,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9945213794708252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9902646541595459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Attach two small hinges to the connecting sides of the frames.ut two frames together back to back, and mark the hinge placement.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "ut",
+          "start": 62,
+          "end": 64,
+          "confidence": 0.47185394167900085
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "frames",
+          "start": 69,
+          "end": 75,
+          "confidence": 0.51366126537323
+        },
+        {
+          "tag": "RESULT",
+          "text": "hinge placement",
+          "start": 112,
+          "end": 127,
+          "confidence": 0.5683886408805847
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hinges",
+          "start": 17,
+          "end": 23,
+          "confidence": 0.7982152104377747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frames",
+          "start": 55,
+          "end": 61,
+          "confidence": 0.951266884803772
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hinge placement",
+          "start": 112,
+          "end": 127,
+          "confidence": 0.48448097705841064
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.993471622467041,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.993471622467041,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9914470911026001,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9872335195541382,
+          "semantic_score": 0.9112632870674133,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9945213794708252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9945213794708252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9933695793151855,
+          "semantic_score": 0.8868287801742554,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9818253517150879,
+          "semantic_score": 0.9112632870674133,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8800857067108154,
+          "semantic_score": 0.9080514907836914,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8800857067108154,
+          "semantic_score": 0.9080514907836914,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The placement must be the same distance from the bottom edges of each frame to ensure that the grouped pictures stand securely on the table top.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frame",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.7989501953125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pictures",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.6819186806678772
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "table top",
+          "start": 134,
+          "end": 143,
+          "confidence": 0.8886511325836182
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9953162670135498,
+          "semantic_score": 0.6121559143066406,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9951678514480591,
+          "semantic_score": 0.5399907827377319,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949067234992981,
+          "semantic_score": 0.4989233613014221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9949060678482056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9945213794708252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.993077278137207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Attach two small hinges to the connecting sides of the frames.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.7840629816055298
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.997104823589325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9954890608787537,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950903654098511,
+          "semantic_score": 0.5066314339637756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949060678482056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9958930015563965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.993077278137207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9928345680236816,
+          "semantic_score": 0.7561770677566528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9904040098190308,
+          "semantic_score": 0.5066314339637756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9903545379638672,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9873830676078796,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8800857067108154,
+          "semantic_score": 0.9080514907836914,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.729718029499054,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Figuring out how to hang multiple pictures together can be a little overwhelming.",
+      "tags": [
+        "MODAL_UNCERTAINTY"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "overwhelming",
+          "start": 68,
+          "end": 80,
+          "confidence": 0.9522371888160706
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.997104823589325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9965822100639343,
+          "semantic_score": 0.548802375793457,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9965432286262512,
+          "semantic_score": 0.6165652871131897,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964361190795898,
+          "semantic_score": 0.40641921758651733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9958930015563965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.8015824556350708,
+          "semantic_score": 0.8088455200195312,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "With these tips, however, you can make short order of the mission and transform your space with a stunning group of wall art.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "short order",
+          "start": 39,
+          "end": 50,
+          "confidence": 0.8304224014282227
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "short order",
+          "start": 39,
+          "end": 50,
+          "confidence": 0.8016801476478577
+        },
+        {
+          "tag": "CAUSE",
+          "text": "mission",
+          "start": 58,
+          "end": 65,
+          "confidence": 0.6034426093101501
+        },
+        {
+          "tag": "RESULT",
+          "text": "stunning group of wall art",
+          "start": 98,
+          "end": 124,
+          "confidence": 0.7922454476356506
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mission",
+          "start": 58,
+          "end": 65,
+          "confidence": 0.7997525930404663
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "space",
+          "start": 85,
+          "end": 90,
+          "confidence": 0.9750681519508362
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wall art",
+          "start": 116,
+          "end": 124,
+          "confidence": 0.9736981391906738
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9959818124771118,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9879897236824036,
+          "semantic_score": 0.3970239758491516,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9745065569877625,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B11",
+          "confidence": 0.9103565812110901,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Test ideas by laying the group of multiple pictures out on the floor first.iguring out how to hang multiple pictures together can be a little overwhelming.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "multiple pictures",
+          "start": 34,
+          "end": 51,
+          "confidence": 0.47551533579826355
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "overwhelming",
+          "start": 142,
+          "end": 154,
+          "confidence": 0.8623772859573364
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "multiple pictures",
+          "start": 99,
+          "end": 116,
+          "confidence": 0.6818882822990417
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9951678514480591,
+          "semantic_score": 0.5399907827377319,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9951465725898743,
+          "semantic_score": 0.42861315608024597,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9946513772010803,
+          "semantic_score": 0.8088455200195312,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9913913011550903,
+          "semantic_score": 0.8231077790260315,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.8015824556350708,
+          "semantic_score": 0.8088455200195312,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "With these tips, however, you can make short order of the mission and transform your space with a stunning group of wall art.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "short order",
+          "start": 39,
+          "end": 50,
+          "confidence": 0.8304224014282227
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "short order",
+          "start": 39,
+          "end": 50,
+          "confidence": 0.8016801476478577
+        },
+        {
+          "tag": "CAUSE",
+          "text": "mission",
+          "start": 58,
+          "end": 65,
+          "confidence": 0.6034426093101501
+        },
+        {
+          "tag": "RESULT",
+          "text": "stunning group of wall art",
+          "start": 98,
+          "end": 124,
+          "confidence": 0.7922454476356506
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mission",
+          "start": 58,
+          "end": 65,
+          "confidence": 0.7997525930404663
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "space",
+          "start": 85,
+          "end": 90,
+          "confidence": 0.9750681519508362
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wall art",
+          "start": 116,
+          "end": 124,
+          "confidence": 0.9736981391906738
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9958557486534119,
+          "semantic_score": 0.4252222180366516,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9879897236824036,
+          "semantic_score": 0.3970239758491516,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9858647584915161,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9745065569877625,
+          "semantic_score": 0.9999999403953552,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Test ideas by laying the group of multiple pictures out on the floor first. Screw the frame to the backer board.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "group of multiple pictures",
+          "start": 25,
+          "end": 51,
+          "confidence": 0.7416388988494873
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frame",
+          "start": 86,
+          "end": 91,
+          "confidence": 0.7707415819168091
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "backer board",
+          "start": 99,
+          "end": 111,
+          "confidence": 0.8968283534049988
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965432286262512,
+          "semantic_score": 0.6165652871131897,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9959651231765747,
+          "semantic_score": 0.600669801235199,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9953162670135498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9953162670135498,
+          "semantic_score": 0.6121559143066406,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.5950306057929993,
+          "semantic_score": 0.600669801235199,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.5662869811058044,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Repeat with each frame.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9884788393974304,
+          "semantic_score": 0.5202752351760864,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9835432767868042,
+          "semantic_score": 0.5388381481170654,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9583514928817749,
+          "semantic_score": 0.5388381481170654,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9563976526260376,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7833603620529175,
+          "semantic_score": 0.5202752351760864,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.5662869811058044,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Save time by having the pictures all ready in the frames.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "Save time",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5260929465293884
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Save time",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.7690427899360657
+        },
+        {
+          "tag": "CONDITION",
+          "text": "frames",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.6498934626579285
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965822100639343,
+          "semantic_score": 0.548802375793457,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9960554838180542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9959651231765747,
+          "semantic_score": 0.600669801235199,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9835432767868042,
+          "semantic_score": 0.5388381481170654,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9169324636459351,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.5950306057929993,
+          "semantic_score": 0.600669801235199,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "You can always unscrew them at a later date to change the picture if you want.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "unscrew them",
+          "start": 15,
+          "end": 27,
+          "confidence": 0.4581417143344879
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "later date",
+          "start": 33,
+          "end": 43,
+          "confidence": 0.8950276374816895
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "date",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.45103710889816284
+        },
+        {
+          "tag": "RESULT",
+          "text": "change the picture",
+          "start": 47,
+          "end": 65,
+          "confidence": 0.5745845437049866
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "picture",
+          "start": 58,
+          "end": 65,
+          "confidence": 0.7533047795295715
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9963678121566772,
+          "semantic_score": 0.3516775369644165,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9960554838180542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9914255142211914,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9884350299835205,
+          "semantic_score": 0.33208826184272766,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9899008870124817,
+          "semantic_score": 0.33208826184272766,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9867929220199585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9169324636459351,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Attach a hanging wire to the back, hang it up and step back and enjoy the results.ut two frames together back to back, and mark the hinge placement.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "results",
+          "start": 74,
+          "end": 81,
+          "confidence": 0.8081767559051514
+        },
+        {
+          "tag": "CONDITION",
+          "text": "hinge placement",
+          "start": 132,
+          "end": 147,
+          "confidence": 0.6994648575782776
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ut",
+          "start": 82,
+          "end": 84,
+          "confidence": 0.478456974029541
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "ut",
+          "start": 82,
+          "end": 84,
+          "confidence": 0.6458690762519836
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frames",
+          "start": 89,
+          "end": 95,
+          "confidence": 0.8454529643058777
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9923059344291687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9914470911026001,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9906085729598999,
+          "semantic_score": 0.7561770677566528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9879642724990845,
+          "semantic_score": 0.881822943687439,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9933695793151855,
+          "semantic_score": 0.8868287801742554,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9928345680236816,
+          "semantic_score": 0.7561770677566528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9867929220199585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9845273494720459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9772400259971619,
+          "semantic_score": 0.881822943687439,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "The placement must be the same distance from the bottom edges of each frame to ensure that the grouped pictures stand securely on the table top.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frame",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.7989504933357239
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pictures",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.6819184422492981
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "table top",
+          "start": 134,
+          "end": 143,
+          "confidence": 0.8886511325836182
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9953162670135498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949067234992981,
+          "semantic_score": 0.4989233613014221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9949060678482056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9923059344291687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.993077278137207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9845273494720459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Attach two small hinges to the connecting sides of the frames.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.7840641140937805
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9954890608787537,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9949060678482056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9907656908035278,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9899231791496277,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.993077278137207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9903545379638672,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9873830676078796,
+          "semantic_score": 0.7946686744689941,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8800857067108154,
+          "semantic_score": 0.9080514907836914,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.729718029499054,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.992672199994558,
+      "neighbor_search": 11.491449900000589,
+      "relation_candidate_build": 0.0004279000131646171,
+      "relation_inference": 13.871341000005486
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 21,
+    "relation_candidate_count": 100,
+    "visible_relation_count": 82,
+    "internal_relation_count": 54
+  }
+}

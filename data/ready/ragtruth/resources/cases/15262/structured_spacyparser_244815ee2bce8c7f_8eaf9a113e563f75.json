@@ -1,0 +1,3259 @@
+{
+  "case_id": "15262",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "8eaf9a113e563f75",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "How to cook a frozen pork roastDefrost first.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "frozen pork roastDefrost",
+          "start": 14,
+          "end": 38,
+          "confidence": 0.5795338153839111
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9959203004837036,
+          "semantic_score": 0.7802954912185669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9946154952049255,
+          "semantic_score": 0.7773383259773254,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9910578727722168,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9910122156143188,
+          "semantic_score": 0.887637197971344,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9853478074073792,
+          "semantic_score": 0.7773383259773254,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8760088086128235,
+          "semantic_score": 0.7802954912185669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8559414744377136,
+          "semantic_score": 0.887637197971344,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7477006912231445,
+          "semantic_score": 0.7802954912185669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "If you do not have time to defrost first; put in the oven @ 250 F. for about 1 hour.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "250 F.",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.7505137920379639
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 hour",
+          "start": 77,
+          "end": 83,
+          "confidence": 0.6967573165893555
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 hour",
+          "start": 77,
+          "end": 83,
+          "confidence": 0.8982468843460083
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972670078277588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B29",
+          "confidence": 0.9951344132423401,
+          "semantic_score": 0.5735050439834595,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Take it out, season it.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Take it out",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.6042884588241577
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "season it",
+          "start": 13,
+          "end": 22,
+          "confidence": 0.6258360147476196
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9972670078277588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970449805259705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9965613484382629,
+          "semantic_score": 0.463310182094574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9965613484382629,
+          "semantic_score": 0.463310182094574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Turn your oven up to 350 F. Put in the oven for 1.5 - 3 hours (according to size of roast).",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "350 F",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.975522518157959
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1.5 - 3 hours",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.8249980807304382
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1.5 - 3 hours",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.9322454333305359
+        },
+        {
+          "tag": "CONDITION",
+          "text": "size of roast",
+          "start": 76,
+          "end": 89,
+          "confidence": 0.8811501264572144
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.9893525838851929
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972355961799622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970449805259705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9155351519584656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.8059126734733582,
+          "semantic_score": 0.5513148307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Make sure roast is cooked all the way through!ow to cook a frozen pork roastDefrost first.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "frozen pork roastDefrost",
+          "start": 59,
+          "end": 83,
+          "confidence": 0.5761604309082031
+        },
+        {
+          "tag": "CONDITION",
+          "text": "frozen pork roastDefrost",
+          "start": 59,
+          "end": 83,
+          "confidence": 0.7356858849525452
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roast",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.9830386638641357
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork roastDefrost",
+          "start": 66,
+          "end": 83,
+          "confidence": 0.8923993110656738
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970941543579102,
+          "semantic_score": 0.7704461812973022,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967849254608154,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960517287254333,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9959895014762878,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9869058728218079,
+          "semantic_score": 0.7477943897247314,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9734737277030945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.9502948522567749,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8559414744377136,
+          "semantic_score": 0.887637197971344,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "If you do not have time to defrost first; put in the oven @ 250 F. for about 1 hour.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "250 F.",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.7505137920379639
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 hour",
+          "start": 77,
+          "end": 83,
+          "confidence": 0.6967573165893555
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 hour",
+          "start": 77,
+          "end": 83,
+          "confidence": 0.8982468843460083
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972670078277588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960517287254333,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Take it out, season it.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Take it out",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.6042884588241577
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "season it",
+          "start": 13,
+          "end": 22,
+          "confidence": 0.6258360147476196
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9972670078277588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970449805259705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9965613484382629,
+          "semantic_score": 0.463310182094574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9965613484382629,
+          "semantic_score": 0.463310182094574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Turn your oven up to 350 F. Put in the oven for 1.5 - 3 hours (according to size of roast).",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "350 F",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.975522518157959
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1.5 - 3 hours",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.8249980807304382
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1.5 - 3 hours",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.9322454333305359
+        },
+        {
+          "tag": "CONDITION",
+          "text": "size of roast",
+          "start": 76,
+          "end": 89,
+          "confidence": 0.8811501264572144
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.9893525838851929
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972355961799622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970782995223999,
+          "semantic_score": 0.6850550174713135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970449805259705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9155351519584656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.8059126734733582,
+          "semantic_score": 0.5513148307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Make sure roast is cooked all the way through! Instructions.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "roast",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.5422336459159851
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roast",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.9975652694702148
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9964535236358643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959909319877625,
+          "semantic_score": 0.7913802862167358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9959909319877625,
+          "semantic_score": 0.7913802862167358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9958721995353699,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9856688976287842,
+          "semantic_score": 0.5236819386482239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.979387104511261,
+          "semantic_score": 0.7913802862167358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.979387104511261,
+          "semantic_score": 0.7913802862167358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.9783257246017456,
+          "semantic_score": 0.9371035099029541,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9734737277030945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9631479978561401,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.7702736854553223,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.642979085445404,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Preheat your oven to 325 degrees F. Place your frozen pork roast in a roasting pan and rub the surface with 2 tsp.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "325 degrees F",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.5535750389099121
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "325 degrees F",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.84627366065979
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 tsp",
+          "start": 108,
+          "end": 113,
+          "confidence": 0.9139571785926819
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 13,
+          "end": 17,
+          "confidence": 0.9447836875915527
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork roast",
+          "start": 54,
+          "end": 64,
+          "confidence": 0.9260254502296448
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roasting pan",
+          "start": 70,
+          "end": 82,
+          "confidence": 0.9278638958930969
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9975709319114685,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9974884986877441,
+          "semantic_score": 0.756291389465332,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972355961799622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972355961799622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B26",
+          "confidence": 0.972432017326355,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9677485227584839,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9631479978561401,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9501602053642273,
+          "semantic_score": 0.756291389465332,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9438226819038391,
+          "semantic_score": 0.756291389465332,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9359430074691772,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9155351519584656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9155351519584656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8760088086128235,
+          "semantic_score": 0.7802954912185669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.8368268013000488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.7477006912231445,
+          "semantic_score": 0.7802954912185669,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.642979085445404,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.5953642725944519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "of olive oil.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9975709319114685,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970123767852783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9950640797615051,
+          "semantic_score": 0.2887765169143677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9949705004692078,
+          "semantic_score": 1.000000238418579,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9722282290458679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9677485227584839,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8368268013000488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Season the outside of the roast with salt, pepper and any seasonings you desire.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roast",
+          "start": 26,
+          "end": 31,
+          "confidence": 0.8097463846206665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salt",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.6744022965431213
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pepper",
+          "start": 43,
+          "end": 49,
+          "confidence": 0.7060651779174805
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972001314163208,
+          "semantic_score": 0.660609245300293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970123767852783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9968658089637756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9965613484382629,
+          "semantic_score": 0.463310182094574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9722282290458679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Thyme, oregano or garlic are good choices for pork roasts.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Thyme",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9593054056167603
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oregano",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.980073869228363
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "garlic",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.9787625670433044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork roasts",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.8472647070884705
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.99664705991745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9959995746612549,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9945923686027527,
+          "semantic_score": 0.5233957767486572,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B30",
+          "confidence": 0.9904904365539551,
+          "semantic_score": 0.683289647102356,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.623415470123291,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Place the roast, uncovered, in the preheated oven.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "uncovered",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.4654412269592285
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9972001314163208,
+          "semantic_score": 0.660609245300293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9972001314163208,
+          "semantic_score": 0.660609245300293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9971024394035339,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B28",
+          "confidence": 0.996973991394043,
+          "semantic_score": 0.4172593355178833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9808674454689026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.979387104511261,
+          "semantic_score": 0.7913802862167358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9588514566421509,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.7443765997886658,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.623415470123291,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Determine the cooking time.lace your frozen pork roast in a roasting pan and rub the surface with 2 tsp.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "cooking time",
+          "start": 14,
+          "end": 26,
+          "confidence": 0.9803655743598938
+        },
+        {
+          "tag": "CAUSE",
+          "text": "frozen pork roast",
+          "start": 37,
+          "end": 54,
+          "confidence": 0.4907967746257782
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 tsp",
+          "start": 98,
+          "end": 103,
+          "confidence": 0.9792394638061523
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork roast",
+          "start": 44,
+          "end": 54,
+          "confidence": 0.9096879363059998
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roasting pan",
+          "start": 60,
+          "end": 72,
+          "confidence": 0.9283848404884338
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9966965913772583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9966362714767456,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9965184926986694,
+          "semantic_score": 0.8546995520591736,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995822548866272,
+          "semantic_score": 0.7477943897247314,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9883688688278198,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9869058728218079,
+          "semantic_score": 0.7477943897247314,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9853478074073792,
+          "semantic_score": 0.7773383259773254,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9808674454689026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9588514566421509,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "of olive oil.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9970123767852783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9966965913772583,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9950640797615051,
+          "semantic_score": 0.2887765169143677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9949705004692078,
+          "semantic_score": 1.000000238418579,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9883688688278198,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9722282290458679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Season the outside of the roast with salt, pepper and any seasonings you desire.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roast",
+          "start": 26,
+          "end": 31,
+          "confidence": 0.8097463846206665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salt",
+          "start": 37,
+          "end": 41,
+          "confidence": 0.6744022965431213
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pepper",
+          "start": 43,
+          "end": 49,
+          "confidence": 0.7060651779174805
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972001314163208,
+          "semantic_score": 0.660609245300293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9970123767852783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9968658089637756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B28",
+          "confidence": 0.9966409206390381,
+          "semantic_score": 0.4128381609916687,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9722282290458679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Thyme, oregano or garlic are good choices for pork roasts.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Thyme",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9593054056167603
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oregano",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.980073869228363
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "garlic",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.9787625670433044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork roasts",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.8472647070884705
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.99664705991745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9959995746612549,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9950640797615051,
+          "semantic_score": 0.2887765169143677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9950640797615051,
+          "semantic_score": 0.2887765169143677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.623415470123291,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Place the roast, uncovered, in the preheated oven.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "uncovered",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.4654412269592285
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9971024394035339,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B28",
+          "confidence": 0.996973991394043,
+          "semantic_score": 0.4172593355178833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.99664705991745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965659976005554,
+          "semantic_score": 0.7689530849456787,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.979387104511261,
+          "semantic_score": 0.7913802862167358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9688745737075806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.7443765997886658,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.623415470123291,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Determine the cooking time.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966102242469788,
+          "semantic_score": 0.5513148307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9966102242469788,
+          "semantic_score": 0.5513148307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9962366223335266,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9961584210395813,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9892812967300415,
+          "semantic_score": 0.5394370555877686,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9688745737075806,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9534690380096436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.8191096782684326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8059126734733582,
+          "semantic_score": 0.5513148307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8059126734733582,
+          "semantic_score": 0.5513148307800293,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "To cook a frozen pork loin, start by preheating the oven to 350 degrees Fahrenheit.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "350",
+          "start": 60,
+          "end": 63,
+          "confidence": 0.8171161413192749
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Fahrenheit",
+          "start": 72,
+          "end": 82,
+          "confidence": 0.531653881072998
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork loin",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.8972917199134827
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.9474785327911377
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9974884986877441,
+          "semantic_score": 0.756291389465332,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.996992826461792,
+          "semantic_score": 0.7942919731140137,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9968357682228088,
+          "semantic_score": 0.6448495984077454,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9962165951728821,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9713463187217712,
+          "semantic_score": 0.6448495984077454,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9534690380096436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9501602053642273,
+          "semantic_score": 0.756291389465332,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9438226819038391,
+          "semantic_score": 0.756291389465332,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B22",
+          "confidence": 0.8618873357772827,
+          "semantic_score": 0.7942919731140137,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.8191096782684326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Put the frozen pork loin in a shallow baking pan on top of a roasting rack with the fat of the pork loin facing upwards.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork loin",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.9880508184432983
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baking pan",
+          "start": 38,
+          "end": 48,
+          "confidence": 0.9546935558319092
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roasting rack",
+          "start": 61,
+          "end": 74,
+          "confidence": 0.9712702035903931
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fat",
+          "start": 84,
+          "end": 87,
+          "confidence": 0.6540262699127197
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.996992826461792,
+          "semantic_score": 0.7942919731140137,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9963210821151733,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9957934617996216,
+          "semantic_score": 0.7243300080299377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9844841361045837,
+          "semantic_score": 0.7243300080299377,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.8618873357772827,
+          "semantic_score": 0.7942919731140137,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Next, cook the pork loin for about 20-30 minutes per pound.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "20-30 minutes",
+          "start": 35,
+          "end": 48,
+          "confidence": 0.9753818511962891
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "pound",
+          "start": 53,
+          "end": 58,
+          "confidence": 0.67906653881073
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork loin",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.9263838529586792
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9968357682228088,
+          "semantic_score": 0.6448495984077454,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9963210821151733,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9930389523506165,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B22",
+          "confidence": 0.9775035381317139,
+          "semantic_score": 0.6849703788757324,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.9883881211280823,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9883069396018982,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9713463187217712,
+          "semantic_score": 0.6448495984077454,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Insert a meat thermometer, and test the meat after cooking.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "after cooking",
+          "start": 45,
+          "end": 58,
+          "confidence": 0.7196156978607178
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "meat",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.9971297383308411
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.995124876499176,
+          "semantic_score": 0.5889438390731812,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9950305223464966,
+          "semantic_score": 0.5394370555877686,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9937513470649719,
+          "semantic_score": 0.5236819386482239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9930389523506165,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9892812967300415,
+          "semantic_score": 0.5394370555877686,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9883881211280823,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9883069396018982,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9856688976287842,
+          "semantic_score": 0.5236819386482239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.8455893993377686,
+          "semantic_score": 0.5889438390731812,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "When internal temperature of the meat is 150 degrees Fahrenheit, the meat is ready to be taken out of the oven.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "internal temperature",
+          "start": 5,
+          "end": 25,
+          "confidence": 0.5082720518112183
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "150 degrees Fahrenheit",
+          "start": 41,
+          "end": 63,
+          "confidence": 0.9093261957168579
+        },
+        {
+          "tag": "RESULT",
+          "text": "ready to be taken out of the oven",
+          "start": 77,
+          "end": 110,
+          "confidence": 0.7948444485664368
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "meat",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.9914051294326782
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 106,
+          "end": 110,
+          "confidence": 0.918782651424408
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970731735229492,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996543824672699,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.996543824672699,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9962165951728821,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9359430074691772,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.8455893993377686,
+          "semantic_score": 0.5889438390731812,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B26",
+      "title": "",
+      "text": "Cover the roast with aluminum foil, and let it sit for 30 minutes before serving.urn your oven up to \u2026 350 F. Put in the oven for 1.5 - 3 hours (according to size of roast).",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "30 minutes",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.8210457563400269
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "30 minutes",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.890217661857605
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "350 F",
+          "start": 103,
+          "end": 108,
+          "confidence": 0.9189736247062683
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1.5 - 3 hours",
+          "start": 130,
+          "end": 143,
+          "confidence": 0.943009078502655
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1.5 - 3 hours",
+          "start": 130,
+          "end": 143,
+          "confidence": 0.8447976112365723
+        },
+        {
+          "tag": "CONDITION",
+          "text": "size of roast",
+          "start": 158,
+          "end": 171,
+          "confidence": 0.49975907802581787
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roast",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.4680972397327423
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "aluminum foil",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.6408599019050598
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oven",
+          "start": 121,
+          "end": 125,
+          "confidence": 0.8907712697982788
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9960677623748779,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9960677623748779,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9960260391235352,
+          "semantic_score": 0.9090403914451599,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9960260391235352,
+          "semantic_score": 0.9090403914451599,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.972432017326355,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7702736854553223,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.5953642725944519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 44
+    },
+    {
+      "block_id": "B27",
+      "title": "",
+      "text": "Make sure roast is cooked all the way through!",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "roast",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.5808696150779724
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roast",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.999828577041626
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971024394035339,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9971024394035339,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9968658089637756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9968658089637756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9783257246017456,
+          "semantic_score": 0.9371035099029541,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9502948522567749,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7443765997886658,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.7443765997886658,
+          "semantic_score": 0.733101487159729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B28",
+      "title": "",
+      "text": "Take out and cove with a tea towel until ready to cut and serve.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.996973991394043,
+          "semantic_score": 0.4172593355178833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.996973991394043,
+          "semantic_score": 0.4172593355178833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9966409206390381,
+          "semantic_score": 0.4128381609916687,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B29",
+          "confidence": 0.996619701385498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B29",
+      "title": "",
+      "text": "Enjoy I agree that you need to defrost it first.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "defrost it",
+          "start": 31,
+          "end": 41,
+          "confidence": 0.4990183413028717
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Enjoy",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.6791337132453918
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 6,
+          "end": 7,
+          "confidence": 0.4598747193813324
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "I",
+          "start": 6,
+          "end": 7,
+          "confidence": 0.5175744295120239
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.8083100914955139
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B28",
+          "confidence": 0.996619701385498,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964278340339661,
+          "semantic_score": 0.4084473252296448,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B30",
+          "confidence": 0.9955321550369263,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9951344132423401,
+          "semantic_score": 0.5735050439834595,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B30",
+      "title": "",
+      "text": "Here's an excellent clue not only for pork, but for any roasts.",
+      "tags": [
+        "NEGATION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "clue",
+          "start": 20,
+          "end": 24,
+          "confidence": 0.6727853417396545
+        },
+        {
+          "tag": "NEGATION",
+          "text": "pork",
+          "start": 38,
+          "end": 42,
+          "confidence": 0.4711942970752716
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pork",
+          "start": 38,
+          "end": 42,
+          "confidence": 0.9966797828674316
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roasts",
+          "start": 56,
+          "end": 62,
+          "confidence": 0.9946562051773071
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9944406151771545,
+          "semantic_score": 0.3125625550746918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9944406151771545,
+          "semantic_score": 0.3125625550746918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B29",
+          "confidence": 0.994082510471344,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B13",
+          "confidence": 0.9939515590667725,
+          "semantic_score": 0.683289647102356,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.281880499998806,
+      "neighbor_search": 11.640938399999868,
+      "relation_candidate_build": 0.0006938000005902722,
+      "relation_inference": 17.056864700003644
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 30,
+    "relation_candidate_count": 185,
+    "visible_relation_count": 120,
+    "internal_relation_count": 86
+  }
+}

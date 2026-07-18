@@ -1,0 +1,1640 @@
+{
+  "case_id": "12300",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "beca895c3f100599",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Shares & Saves.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Shares",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7598291039466858
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shares & Saves",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.5739437341690063
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9935683608055115,
+          "semantic_score": 0.42471593618392944,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9935683608055115,
+          "semantic_score": 0.42471593618392944,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.991443932056427,
+          "semantic_score": 0.22081883251667023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9450377821922302,
+          "semantic_score": 0.42471593618392944,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Save.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9935683608055115,
+          "semantic_score": 0.42471593618392944,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9922766089439392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9916846752166748,
+          "semantic_score": 0.40623003244400024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9912887811660767,
+          "semantic_score": 0.3356722295284271,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Blood is made up of three parts: red cells, white cells and platelets.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Blood",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9789930582046509
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red cells",
+          "start": 33,
+          "end": 42,
+          "confidence": 0.8923861384391785
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white cells",
+          "start": 44,
+          "end": 55,
+          "confidence": 0.9087164998054504
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "platelets",
+          "start": 60,
+          "end": 69,
+          "confidence": 0.8964922428131104
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9922766089439392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9865375757217407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9793968200683594,
+          "semantic_score": 0.6874693036079407,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9551440477371216,
+          "semantic_score": 0.6134224534034729,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Red blood cells are responsible for the oxygen delivery from the lungs to the tissue in the body.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oxygen delivery",
+          "start": 40,
+          "end": 55,
+          "confidence": 0.7041552066802979
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Red blood cells",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.9960038065910339
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.5141282081604004
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.961871325969696
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tissue",
+          "start": 78,
+          "end": 84,
+          "confidence": 0.9388649463653564
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 92,
+          "end": 96,
+          "confidence": 0.9095776677131653
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925967454910278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9865375757217407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9859886169433594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9847780466079712,
+          "semantic_score": 0.7214547395706177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "White blood cells are a part of the immune system.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "White blood cells",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9751951098442078
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "White blood cells",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9982500672340393
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "immune system",
+          "start": 36,
+          "end": 49,
+          "confidence": 0.9982182383537292
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9926390647888184,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9925967454910278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9925806522369385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9914381504058838,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "These components circulate in the fluids in the blood vessels, which is pumped by the heart.hares & Saves.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood vessels",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.7875368595123291
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart",
+          "start": 86,
+          "end": 91,
+          "confidence": 0.9032012224197388
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hares & Saves",
+          "start": 92,
+          "end": 105,
+          "confidence": 0.6223884224891663
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "hares & Saves",
+          "start": 92,
+          "end": 105,
+          "confidence": 0.960889995098114
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.991443932056427,
+          "semantic_score": 0.22081883251667023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9914381504058838,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9851475358009338,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9664443135261536,
+          "semantic_score": 0.5052348971366882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Save.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9935683608055115,
+          "semantic_score": 0.42471593618392944,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9922766089439392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9916846752166748,
+          "semantic_score": 0.40623003244400024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9912887811660767,
+          "semantic_score": 0.3356722295284271,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Blood is made up of three parts: red cells, white cells and platelets.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Blood",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9789930582046509
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red cells",
+          "start": 33,
+          "end": 42,
+          "confidence": 0.8923861384391785
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white cells",
+          "start": 44,
+          "end": 55,
+          "confidence": 0.9087164998054504
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "platelets",
+          "start": 60,
+          "end": 69,
+          "confidence": 0.8964922428131104
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9922766089439392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9865375757217407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9793968200683594,
+          "semantic_score": 0.6874693036079407,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9551440477371216,
+          "semantic_score": 0.6134224534034729,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Red blood cells are responsible for the oxygen delivery from the lungs to the tissue in the body.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oxygen delivery",
+          "start": 40,
+          "end": 55,
+          "confidence": 0.7041552066802979
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Red blood cells",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.9960038065910339
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.514128565788269
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.961871325969696
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tissue",
+          "start": 78,
+          "end": 84,
+          "confidence": 0.9388649463653564
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 92,
+          "end": 96,
+          "confidence": 0.9095776677131653
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9925967454910278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9865375757217407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9859886169433594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9847780466079712,
+          "semantic_score": 0.7214547395706177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "White blood cells are a part of the immune system.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "White blood cells",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9751951098442078
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "White blood cells",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9982500672340393
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "immune system",
+          "start": 36,
+          "end": 49,
+          "confidence": 0.9982182383537292
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9926390647888184,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9925967454910278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9925806522369385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9906156659126282,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9913445711135864,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9912887811660767,
+          "semantic_score": 0.3356722295284271,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9912887811660767,
+          "semantic_score": 0.3356722295284271,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9902603030204773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Both red blood cells and white blood cells are found in blood.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "red blood cells",
+          "start": 5,
+          "end": 20,
+          "confidence": 0.9178382158279419
+        },
+        {
+          "tag": "NEGATION",
+          "text": "white blood cells",
+          "start": 25,
+          "end": 42,
+          "confidence": 0.8996208310127258
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 31,
+          "end": 36,
+          "confidence": 0.9974038004875183
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925806522369385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9925806522369385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9913445711135864,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9897564053535461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "2.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9916846752166748,
+          "semantic_score": 0.40623003244400024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9916846752166748,
+          "semantic_score": 0.40623003244400024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9897564053535461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9829480051994324,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Both red blood cells and white blood cells can be carried by blood from one part to other part of our body \u2026 .3.The red blood cells and the White Blood Cells can are found in the circulatory system.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "red blood cells",
+          "start": 116,
+          "end": 131,
+          "confidence": 0.8738480806350708
+        },
+        {
+          "tag": "NEGATION",
+          "text": "White Blood Cells",
+          "start": 140,
+          "end": 157,
+          "confidence": 0.9251566529273987
+        },
+        {
+          "tag": "CONDITION",
+          "text": "circulatory system",
+          "start": 179,
+          "end": 197,
+          "confidence": 0.7384961247444153
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red blood cells",
+          "start": 5,
+          "end": 20,
+          "confidence": 0.9912180304527283
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.848956823348999
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "White Blood Cells",
+          "start": 140,
+          "end": 157,
+          "confidence": 0.9804967045783997
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circulatory system",
+          "start": 179,
+          "end": 197,
+          "confidence": 0.9149882793426514
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9859886169433594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9859886169433594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9851577281951904,
+          "semantic_score": 0.6991990804672241,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9839527010917664,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "4.It both have cell membrane and cytoplasm.hite blood cells are part of the Immune System and help the body combat disease, viruses, etc.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.687989354133606
+        },
+        {
+          "tag": "NEGATION",
+          "text": "cell membrane",
+          "start": 15,
+          "end": 28,
+          "confidence": 0.6118802428245544
+        },
+        {
+          "tag": "NEGATION",
+          "text": "cytoplasm",
+          "start": 33,
+          "end": 42,
+          "confidence": 0.6467087864875793
+        },
+        {
+          "tag": "CONDITION",
+          "text": "disease",
+          "start": 115,
+          "end": 122,
+          "confidence": 0.6223105192184448
+        },
+        {
+          "tag": "CONDITION",
+          "text": "viruses",
+          "start": 124,
+          "end": 131,
+          "confidence": 0.5812187194824219
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hite blood cells",
+          "start": 43,
+          "end": 59,
+          "confidence": 0.8586952090263367
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Immune System",
+          "start": 76,
+          "end": 89,
+          "confidence": 0.8837334513664246
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 103,
+          "end": 107,
+          "confidence": 0.7760787010192871
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disease",
+          "start": 115,
+          "end": 122,
+          "confidence": 0.9243935346603394
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "viruses",
+          "start": 124,
+          "end": 131,
+          "confidence": 0.9223803281784058
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9926390647888184,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9926390647888184,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9906513690948486,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9846359491348267,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Red blood cells are part of the Circulatory System and carry things such as oxy \u2026 gen throughout the body.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "oxy \u2026 gen",
+          "start": 76,
+          "end": 85,
+          "confidence": 0.6701814532279968
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Red blood cells",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.9982115030288696
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Circulatory System",
+          "start": 32,
+          "end": 50,
+          "confidence": 0.9917749166488647
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 101,
+          "end": 105,
+          "confidence": 0.9288306832313538
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9906513690948486,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9851577281951904,
+          "semantic_score": 0.6991990804672241,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9847780466079712,
+          "semantic_score": 0.7214547395706177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9847780466079712,
+          "semantic_score": 0.7214547395706177,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Best Answer: Similarities: - RBCs, WBCs are formed elements of blood.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "Similarities",
+          "start": 13,
+          "end": 25,
+          "confidence": 0.8175416588783264
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "RBCs",
+          "start": 29,
+          "end": 33,
+          "confidence": 0.9998148083686829
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "WBCs",
+          "start": 35,
+          "end": 39,
+          "confidence": 0.9996457099914551
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.8842645883560181,
+          "semantic_score": 0.8288029432296753,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B18",
+          "confidence": 0.6864810585975647,
+          "semantic_score": 0.8288029432296753,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B15",
+          "confidence": 0.6760796308517456,
+          "semantic_score": 0.5635585188865662,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "- RBCs, WBCs are formed from pluripotent stem cells in red bone marrow.est Answer: Similarities: - RBCs, WBCs are formed elements of blood.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "WBCs",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.6964200139045715
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pluripotent stem cells",
+          "start": 29,
+          "end": 51,
+          "confidence": 0.5066835284233093
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Similarities",
+          "start": 83,
+          "end": 95,
+          "confidence": 0.5398547053337097
+        },
+        {
+          "tag": "NEGATION",
+          "text": "RBCs",
+          "start": 99,
+          "end": 103,
+          "confidence": 0.4738003611564636
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "RBCs",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.9701830148696899
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pluripotent stem cells",
+          "start": 29,
+          "end": 51,
+          "confidence": 0.7814188599586487
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red bone marrow",
+          "start": 55,
+          "end": 70,
+          "confidence": 0.8771742582321167
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "WBCs",
+          "start": 105,
+          "end": 109,
+          "confidence": 0.9735293984413147
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 133,
+          "end": 138,
+          "confidence": 0.8262008428573608
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.916231095790863,
+          "semantic_score": 0.8288029432296753,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.8842645883560181,
+          "semantic_score": 0.8288029432296753,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "- RBCs, WBCs are formed from pluripotent stem cells in red bone marrow.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "RBCs",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.6209987998008728
+        },
+        {
+          "tag": "NEGATION",
+          "text": "WBCs",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.6255015730857849
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pluripotent stem cells",
+          "start": 29,
+          "end": 51,
+          "confidence": 0.5152531266212463
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "RBCs",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.9351162314414978
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "RBCs",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.8311847448348999
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "WBCs",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.9306926131248474
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "WBCs",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.7338932752609253
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pluripotent stem cells",
+          "start": 29,
+          "end": 51,
+          "confidence": 0.887190043926239
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red bone marrow",
+          "start": 55,
+          "end": 70,
+          "confidence": 0.9192358255386353
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.976182222366333,
+          "semantic_score": 0.5391601920127869,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.976182222366333,
+          "semantic_score": 0.5391601920127869,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.919593870639801,
+          "semantic_score": 0.5938366055488586,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.8900763988494873,
+          "semantic_score": 0.7225863933563232,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.901321400000597,
+      "neighbor_search": 11.863939700007904,
+      "relation_candidate_build": 0.0004675999953178689,
+      "relation_inference": 13.932242099996074
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 19,
+    "relation_candidate_count": 109,
+    "visible_relation_count": 73,
+    "internal_relation_count": 0
+  }
+}

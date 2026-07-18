@@ -1,0 +1,2063 @@
+{
+  "case_id": "14318",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "685fe649b9577322",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "9. Get help from a doctor now \u203a. Medication duration: Succinate (toprol) is the long acting form of metoprolol where as tartrate (lopressor) is the shorter acting form.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "9",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8961923718452454
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "now",
+          "start": 26,
+          "end": 29,
+          "confidence": 0.7388047575950623
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "doctor",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.8531187176704407
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Succinate",
+          "start": 54,
+          "end": 63,
+          "confidence": 0.5214802622795105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toprol",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.526179850101471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol",
+          "start": 100,
+          "end": 110,
+          "confidence": 0.6383746862411499
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tartrate",
+          "start": 120,
+          "end": 128,
+          "confidence": 0.5214577317237854
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lopressor",
+          "start": 130,
+          "end": 139,
+          "confidence": 0.6410170197486877
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9976182579994202,
+          "semantic_score": 0.5531446933746338,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972917437553406,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971463084220886,
+          "semantic_score": 0.7500314712524414,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969931840896606,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Toprol can be taken once a day and Lopressor is usually taken at least twice a day....Read more.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "once a day",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.8890978693962097
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "once a day",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.7347685098648071
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "at least twice a day",
+          "start": 62,
+          "end": 82,
+          "confidence": 0.768308162689209
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "at least twice a day",
+          "start": 62,
+          "end": 82,
+          "confidence": 0.7722197771072388
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "Read more",
+          "start": 86,
+          "end": 95,
+          "confidence": 0.5709196329116821
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Read more",
+          "start": 86,
+          "end": 95,
+          "confidence": 0.6202062368392944
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Toprol",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9972226619720459
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lopressor",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.9961122870445251
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9969152212142944,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9955797791481018,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9953149557113647,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9949348568916321,
+          "semantic_score": 0.9924840927124023,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Great you're all set!.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975922107696533,
+          "semantic_score": 0.0640789270401001,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969152212142944,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9966801404953003,
+          "semantic_score": 0.13875925540924072,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9965540170669556,
+          "semantic_score": 0.07322871685028076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Get help from a doctor now \u203a. Medication duration: Succinate (toprol) is the long acting form of metoprolol where as tartrate (lopressor) is the shorter acting form.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "now",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.4928362965583801
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "doctor",
+          "start": 16,
+          "end": 22,
+          "confidence": 0.8569604158401489
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Succinate",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.6159443259239197
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "toprol",
+          "start": 62,
+          "end": 68,
+          "confidence": 0.5628489851951599
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol",
+          "start": 97,
+          "end": 107,
+          "confidence": 0.6965276598930359
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tartrate",
+          "start": 117,
+          "end": 125,
+          "confidence": 0.6183757185935974
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lopressor",
+          "start": 127,
+          "end": 136,
+          "confidence": 0.6741663813591003
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9976535439491272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9975922107696533,
+          "semantic_score": 0.0640789270401001,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.997338593006134,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972148537635803,
+          "semantic_score": 0.7500725388526917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Toprol can be taken once a day and Lopressor is usually taken at least twice a day.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "once a day",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.8870283961296082
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "once a day",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.7429694533348083
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "at least twice a day",
+          "start": 62,
+          "end": 82,
+          "confidence": 0.8069990873336792
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "at least twice a day",
+          "start": 62,
+          "end": 82,
+          "confidence": 0.8321702480316162
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Toprol",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9981416463851929
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lopressor",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.9976112842559814
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964840412139893,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9956037998199463,
+          "semantic_score": 0.5555030703544617,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9954249262809753,
+          "semantic_score": 0.5502908229827881,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9949348568916321,
+          "semantic_score": 0.9924840927124023,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Tartrate vs Succinate.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tartrate",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9625720977783203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Succinate",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.955366849899292
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9978633522987366,
+          "semantic_score": 0.8149991035461426,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9976656436920166,
+          "semantic_score": 0.6415990591049194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970449805259705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969931840896606,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The key difference between tartrate and succinate is that succinate is derived from the succinic acid and tartrate is derived from the tartaric acid.",
+      "tags": [
+        "CAUSE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "tartrate",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.479947566986084
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "succinate",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.803627610206604
+        },
+        {
+          "tag": "CAUSE",
+          "text": "succinic acid",
+          "start": 88,
+          "end": 101,
+          "confidence": 0.9195314645767212
+        },
+        {
+          "tag": "CAUSE",
+          "text": "tartaric acid",
+          "start": 135,
+          "end": 148,
+          "confidence": 0.8389341831207275
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tartrate",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.987138569355011
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "tartrate",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.7297674417495728
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "succinate",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.9962493777275085
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "succinate",
+          "start": 58,
+          "end": 67,
+          "confidence": 0.6121817827224731
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "succinic acid",
+          "start": 88,
+          "end": 101,
+          "confidence": 0.9069890975952148
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "succinic acid",
+          "start": 88,
+          "end": 101,
+          "confidence": 0.8090397715568542
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tartaric acid",
+          "start": 135,
+          "end": 148,
+          "confidence": 0.8234169483184814
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "tartaric acid",
+          "start": 135,
+          "end": 148,
+          "confidence": 0.7154092788696289
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9978633522987366,
+          "semantic_score": 0.8149991035461426,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977542757987976,
+          "semantic_score": 0.4461328685283661,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.997734785079956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9976925849914551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "These two chemical substances are widely used in the beverage industry and drug manufacturing.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chemical substances",
+          "start": 10,
+          "end": 29,
+          "confidence": 0.464408814907074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beverage industry",
+          "start": 53,
+          "end": 70,
+          "confidence": 0.9815705418586731
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "drug manufacturing",
+          "start": 75,
+          "end": 93,
+          "confidence": 0.9923186302185059
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997734785079956,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9857332706451416,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9800623059272766,
+          "semantic_score": 0.3042093813419342,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9769848585128784,
+          "semantic_score": 0.29293426871299744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Succinic acid is ethan-1,2-dicarboxylic acid.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Succinic acid",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.4888281524181366
+        },
+        {
+          "tag": "NEGATION",
+          "text": "ethan-1,2-dicarboxylic acid",
+          "start": 17,
+          "end": 44,
+          "confidence": 0.6229686737060547
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Succinic acid",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.9813843965530396
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ethan-1,2-dicarboxylic acid",
+          "start": 17,
+          "end": 44,
+          "confidence": 0.8016242384910583
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9977542757987976,
+          "semantic_score": 0.4461328685283661,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9949199557304382,
+          "semantic_score": 0.41751301288604736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942684173583984,
+          "semantic_score": 0.4536248743534088,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9857332706451416,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Succinate form of metoprolol is an extended release drug and it plays its role in the circulatory system for 24 hours.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "circulatory system",
+          "start": 86,
+          "end": 104,
+          "confidence": 0.658449113368988
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "24 hours",
+          "start": 109,
+          "end": 117,
+          "confidence": 0.9293129444122314
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "24 hours",
+          "start": 109,
+          "end": 117,
+          "confidence": 0.9551729559898376
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5617967844009399
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circulatory system",
+          "start": 86,
+          "end": 104,
+          "confidence": 0.9821603298187256
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971510767936707,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9960427284240723,
+          "semantic_score": 0.8049250841140747,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958666563034058,
+          "semantic_score": 0.8017699122428894,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949199557304382,
+          "semantic_score": 0.41751301288604736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.757723867893219,
+          "semantic_score": 0.8265171051025391,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "However, the tartrate form of metoprolol does not appear in the blood stream for 24 hours because metoprolol tartrate is an immediate-release drug.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "24 hours",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.7044398784637451
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "24 hours",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.8830111622810364
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tartrate",
+          "start": 13,
+          "end": 21,
+          "confidence": 0.6474649310112
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol",
+          "start": 98,
+          "end": 108,
+          "confidence": 0.8997368812561035
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9978398084640503,
+          "semantic_score": 0.5795462131500244,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9976925849914551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9976521134376526,
+          "semantic_score": 0.7520634531974792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997338593006134,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9612258076667786,
+          "semantic_score": 0.7520634531974792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Release time.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967778325080872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9967561364173889,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966801404953003,
+          "semantic_score": 0.13875925540924072,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9948397278785706,
+          "semantic_score": 0.1587061882019043,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The primary difference between metoprolol succinate and metoprolol tartrate is the length of time that the drugs stay in your bloodstream.",
+      "tags": [
+        "TEMPORAL",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "metoprolol succinate",
+          "start": 31,
+          "end": 51,
+          "confidence": 0.6394098997116089
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "length of time",
+          "start": 83,
+          "end": 97,
+          "confidence": 0.8826900720596313
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol succinate",
+          "start": 31,
+          "end": 51,
+          "confidence": 0.8848106861114502
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol tartrate",
+          "start": 56,
+          "end": 75,
+          "confidence": 0.893176257610321
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "drugs",
+          "start": 107,
+          "end": 112,
+          "confidence": 0.5111313462257385
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bloodstream",
+          "start": 126,
+          "end": 137,
+          "confidence": 0.7416958808898926
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9977115392684937,
+          "semantic_score": 0.7706093788146973,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972148537635803,
+          "semantic_score": 0.7500725388526917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.997200608253479,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9971463084220886,
+          "semantic_score": 0.7500314712524414,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Metoprolol succinate will stay in a person's bloodstream for 24 complete hours.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Metoprolol succinate",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.6401952505111694
+        },
+        {
+          "tag": "CONDITION",
+          "text": "person's bloodstream",
+          "start": 36,
+          "end": 56,
+          "confidence": 0.5315947532653809
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "24",
+          "start": 61,
+          "end": 63,
+          "confidence": 0.8679201602935791
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "24 complete hours",
+          "start": 61,
+          "end": 78,
+          "confidence": 0.7964917421340942
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Metoprolol succinate",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.7214334011077881
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.845513641834259
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9973682761192322,
+          "semantic_score": 0.7281085848808289,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970619082450867,
+          "semantic_score": 0.7367905378341675,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9959536790847778,
+          "semantic_score": 0.7007242441177368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9957973957061768,
+          "semantic_score": 0.35721367597579956,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.757723867893219,
+          "semantic_score": 0.8265171051025391,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "This means that the medication is a once per day pill.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "medication",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.47022420167922974
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "once per day",
+          "start": 36,
+          "end": 48,
+          "confidence": 0.6152240633964539
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "once per day",
+          "start": 36,
+          "end": 48,
+          "confidence": 0.6612393856048584
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "once per day",
+          "start": 36,
+          "end": 48,
+          "confidence": 0.6727550625801086
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "medication",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.9492483139038086
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968652129173279,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9965540170669556,
+          "semantic_score": 0.07322871685028076,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957973957061768,
+          "semantic_score": 0.35721367597579956,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9948397278785706,
+          "semantic_score": 0.1587061882019043,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9482450485229492,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Metoprolol tartrate, on the other hand, will not stay in the bloodstream as long and thus needs to be taken at regular intervals.etoprolol succinate has a greater dehydrating effect.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "bloodstream",
+          "start": 61,
+          "end": 72,
+          "confidence": 0.7224792242050171
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "regular intervals",
+          "start": 111,
+          "end": 128,
+          "confidence": 0.9785167574882507
+        },
+        {
+          "tag": "RESULT",
+          "text": "dehydrating effect",
+          "start": 163,
+          "end": 181,
+          "confidence": 0.9740800857543945
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Metoprolol tartrate",
+          "start": 0,
+          "end": 19,
+          "confidence": 0.9770987629890442
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "etoprolol succinate",
+          "start": 129,
+          "end": 148,
+          "confidence": 0.9706445336341858
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9977115392684937,
+          "semantic_score": 0.7706093788146973,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9976656436920166,
+          "semantic_score": 0.6415990591049194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9976521134376526,
+          "semantic_score": 0.7520634531974792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9974884986877441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.9861159324645996,
+          "semantic_score": 0.6173375844955444,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9836665391921997,
+          "semantic_score": 0.33861497044563293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9612258076667786,
+          "semantic_score": 0.7520634531974792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.8837231993675232,
+          "semantic_score": 0.33861497044563293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Thus, the side effects constipation and dry mouth are primarily associated with this version of the medication.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "constipation",
+          "start": 23,
+          "end": 35,
+          "confidence": 0.9310865998268127
+        },
+        {
+          "tag": "RESULT",
+          "text": "constipation",
+          "start": 23,
+          "end": 35,
+          "confidence": 0.8617896437644958
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dry mouth",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.925392210483551
+        },
+        {
+          "tag": "RESULT",
+          "text": "dry mouth",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.8939439058303833
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "constipation",
+          "start": 23,
+          "end": 35,
+          "confidence": 0.9466876983642578
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dry mouth",
+          "start": 40,
+          "end": 49,
+          "confidence": 0.9550805687904358
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "medication",
+          "start": 100,
+          "end": 110,
+          "confidence": 0.7994150519371033
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9974884986877441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9973766803741455,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9919740557670593,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.9907498955726624,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9836665391921997,
+          "semantic_score": 0.33861497044563293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9721469283103943,
+          "semantic_score": 0.47314995527267456,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9482450485229492,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9164085984230042,
+          "semantic_score": 0.3242228031158447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.8837231993675232,
+          "semantic_score": 0.33861497044563293,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Conversely, metoprolol tartrate may cause diarrhea.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "metoprolol tartrate",
+          "start": 12,
+          "end": 31,
+          "confidence": 0.9006014466285706
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "metoprolol tartrate",
+          "start": 12,
+          "end": 31,
+          "confidence": 0.5393834114074707
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diarrhea",
+          "start": 42,
+          "end": 50,
+          "confidence": 0.8919793963432312
+        },
+        {
+          "tag": "RESULT",
+          "text": "diarrhea",
+          "start": 42,
+          "end": 50,
+          "confidence": 0.9355538487434387
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "metoprolol tartrate",
+          "start": 12,
+          "end": 31,
+          "confidence": 0.9251064658164978
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diarrhea",
+          "start": 42,
+          "end": 50,
+          "confidence": 0.9476605653762817
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9978398084640503,
+          "semantic_score": 0.5795462131500244,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.997414231300354,
+          "semantic_score": 0.6173375844955444,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9973766803741455,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997200608253479,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9861159324645996,
+          "semantic_score": 0.6173375844955444,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9721469283103943,
+          "semantic_score": 0.47314995527267456,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "It also has the potential to cause sleep issues such as insomnia or unusual dreams.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.6131569743156433
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "potential",
+          "start": 16,
+          "end": 25,
+          "confidence": 0.6486684679985046
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cause",
+          "start": 29,
+          "end": 34,
+          "confidence": 0.5373705625534058
+        },
+        {
+          "tag": "CONDITION",
+          "text": "sleep issues",
+          "start": 35,
+          "end": 47,
+          "confidence": 0.6564034819602966
+        },
+        {
+          "tag": "CONDITION",
+          "text": "insomnia",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.8090636134147644
+        },
+        {
+          "tag": "RESULT",
+          "text": "insomnia",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.7756058573722839
+        },
+        {
+          "tag": "CONDITION",
+          "text": "unusual dreams",
+          "start": 68,
+          "end": 82,
+          "confidence": 0.5674619078636169
+        },
+        {
+          "tag": "RESULT",
+          "text": "unusual dreams",
+          "start": 68,
+          "end": 82,
+          "confidence": 0.9572871923446655
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.4806518852710724
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sleep issues",
+          "start": 35,
+          "end": 47,
+          "confidence": 0.8995932340621948
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "insomnia",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.9797618389129639
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "unusual dreams",
+          "start": 68,
+          "end": 82,
+          "confidence": 0.9179282188415527
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9972161054611206,
+          "semantic_score": 0.2656163275241852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9968892931938171,
+          "semantic_score": 0.32080215215682983,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9748234152793884,
+          "semantic_score": 0.3242228031158447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9164085984230042,
+          "semantic_score": 0.3242228031158447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 10.389448999994784,
+      "neighbor_search": 12.323407600008068,
+      "relation_candidate_build": 0.000966899999184534,
+      "relation_inference": 18.98339599999599
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 19,
+    "relation_candidate_count": 103,
+    "visible_relation_count": 75,
+    "internal_relation_count": 16
+  }
+}

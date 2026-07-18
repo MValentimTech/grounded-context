@@ -1,0 +1,2069 @@
+{
+  "case_id": "15535",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "436de0fc47695fd3",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "In a tropical rainforest biome, there are several characteristics that have been identified.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "characteristics",
+          "start": 50,
+          "end": 65,
+          "confidence": 0.8551483154296875
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rainforest biome",
+          "start": 5,
+          "end": 30,
+          "confidence": 0.9870355725288391
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9919963479042053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9858470559120178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9783766269683838,
+          "semantic_score": 0.5823125243186951,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9661230444908142,
+          "semantic_score": 0.6150146722793579,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9555917978286743,
+          "semantic_score": 0.4469112455844879,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "They have rainfall that can occur all year long, and often in heavy volume.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "rainfall",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.8646125793457031
+        },
+        {
+          "tag": "RESULT",
+          "text": "rainfall",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.5172774195671082
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "all year long",
+          "start": 34,
+          "end": 47,
+          "confidence": 0.9611997008323669
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heavy volume",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.7372050285339355
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "heavy volume",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.5773897171020508
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "heavy volume",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.6072947382926941
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "heavy volume",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.49213796854019165
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rainfall",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.9801718592643738
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9959238767623901,
+          "semantic_score": 0.39331573247909546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.994422972202301,
+          "semantic_score": 0.2858831584453583,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.99424147605896,
+          "semantic_score": 0.6497904658317566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.993960976600647,
+          "semantic_score": 0.6096073985099792,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6962759494781494,
+          "semantic_score": 0.5039074420928955,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "It is common for them to get at least 100 inches per year.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "common",
+          "start": 6,
+          "end": 12,
+          "confidence": 0.8034401535987854
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "100 inches",
+          "start": 38,
+          "end": 48,
+          "confidence": 0.884067714214325
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 49,
+          "end": 57,
+          "confidence": 0.8631699085235596
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "them",
+          "start": 17,
+          "end": 21,
+          "confidence": 0.9137676358222961
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9959238767623901,
+          "semantic_score": 0.39331573247909546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9949066042900085,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9937439560890198,
+          "semantic_score": 0.3756377696990967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9934822916984558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Some areas get up to 400 inches of rain annually.ue to the heat and the moisture of the tropical rainforest biome, the plants and animals that die in this location rot quickly.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "400 inches",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.8859468102455139
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "annually",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.5614097714424133
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "annually",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.9236873388290405
+        },
+        {
+          "tag": "CAUSE",
+          "text": "heat and the moisture",
+          "start": 59,
+          "end": 80,
+          "confidence": 0.7940863370895386
+        },
+        {
+          "tag": "CONDITION",
+          "text": "tropical rainforest biome",
+          "start": 88,
+          "end": 113,
+          "confidence": 0.8619222044944763
+        },
+        {
+          "tag": "RESULT",
+          "text": "rot quickly",
+          "start": 164,
+          "end": 175,
+          "confidence": 0.9701181650161743
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rainforest biome",
+          "start": 88,
+          "end": 113,
+          "confidence": 0.9391352534294128
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plants",
+          "start": 119,
+          "end": 125,
+          "confidence": 0.6857821941375732
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "animals",
+          "start": 130,
+          "end": 137,
+          "confidence": 0.6606799960136414
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "location",
+          "start": 155,
+          "end": 163,
+          "confidence": 0.4748633801937103
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955137372016907,
+          "semantic_score": 0.6916872262954712,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9954255223274231,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9951828122138977,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9951828122138977,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8842377662658691,
+          "semantic_score": 0.6916872262954712,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.7843101024627686,
+          "semantic_score": 0.6673832535743713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The decay though offers plenty of rich nutrients for other plants to grow from.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "decay",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.7219458222389221
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "The decay",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5492411851882935
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nutrients",
+          "start": 39,
+          "end": 48,
+          "confidence": 0.722446620464325
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plants",
+          "start": 59,
+          "end": 65,
+          "confidence": 0.8921937346458435
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957868456840515,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951828122138977,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941455125808716,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9940431714057922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9954937696456909,
+          "semantic_score": 0.3631998300552368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.8778775334358215,
+          "semantic_score": 0.5010674595832825,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.7995059490203857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7321410179138184,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Plants Animals Climate Southeast Asian Rainforests The tropical rain forest is a forest of tall trees in a region of year-round warmth.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Climate",
+          "start": 15,
+          "end": 22,
+          "confidence": 0.6138432025909424
+        },
+        {
+          "tag": "CONDITION",
+          "text": "year-round warmth",
+          "start": 117,
+          "end": 134,
+          "confidence": 0.6598743796348572
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "year-round",
+          "start": 117,
+          "end": 127,
+          "confidence": 0.8234943747520447
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Plants",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9019930958747864
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Animals",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.8809769749641418
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Climate",
+          "start": 15,
+          "end": 22,
+          "confidence": 0.6263009905815125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Southeast Asian Rainforests",
+          "start": 23,
+          "end": 50,
+          "confidence": 0.8657411336898804
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rain forest",
+          "start": 55,
+          "end": 75,
+          "confidence": 0.9267709851264954
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9941455125808716,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9941455125808716,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9936047196388245,
+          "semantic_score": 0.5739035606384277,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9924485683441162,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7995059490203857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.7995059490203857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "An average of 50 to 260 inches (125 to 660 cm.) of rain falls yearly.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "50 to 260 inches",
+          "start": 14,
+          "end": 30,
+          "confidence": 0.9927351474761963
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "125 to 660 cm.",
+          "start": 32,
+          "end": 46,
+          "confidence": 0.9912672638893127
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rain",
+          "start": 51,
+          "end": 55,
+          "confidence": 0.9916673302650452
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "yearly",
+          "start": 62,
+          "end": 68,
+          "confidence": 0.9580501914024353
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "yearly",
+          "start": 62,
+          "end": 68,
+          "confidence": 0.9737062454223633
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain",
+          "start": 51,
+          "end": 55,
+          "confidence": 0.8968746066093445
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937439560890198,
+          "semantic_score": 0.3756377696990967,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9929051995277405,
+          "semantic_score": 0.47440266609191895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9907808899879456,
+          "semantic_score": 0.6059216856956482,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.989192545413971,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Rain forests belong to the tropical wet climate group.n an average year the climate in a tropical rain forest is very humid because of all the rainfall.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "average year",
+          "start": 59,
+          "end": 71,
+          "confidence": 0.8913499712944031
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "average year",
+          "start": 59,
+          "end": 71,
+          "confidence": 0.9538040161132812
+        },
+        {
+          "tag": "CONDITION",
+          "text": "climate",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.6076041460037231
+        },
+        {
+          "tag": "RESULT",
+          "text": "very humid",
+          "start": 113,
+          "end": 123,
+          "confidence": 0.9328810572624207
+        },
+        {
+          "tag": "CAUSE",
+          "text": "rainfall",
+          "start": 143,
+          "end": 151,
+          "confidence": 0.8624746799468994
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rain forests",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9834077954292297
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "climate",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.9282113313674927
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rain forest",
+          "start": 89,
+          "end": 109,
+          "confidence": 0.8157580494880676
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "humid",
+          "start": 118,
+          "end": 123,
+          "confidence": 0.7024017572402954
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rainfall",
+          "start": 143,
+          "end": 151,
+          "confidence": 0.8964200019836426
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9932286143302917,
+          "semantic_score": 0.6673832535743713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.991828978061676,
+          "semantic_score": 0.5039074420928955,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9873871207237244,
+          "semantic_score": 0.671923041343689,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9869733452796936,
+          "semantic_score": 0.6673832535743713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7843101024627686,
+          "semantic_score": 0.6673832535743713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7396056056022644,
+          "semantic_score": 0.671923041343689,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6962759494781494,
+          "semantic_score": 0.5039074420928955,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "A tropical rainforest gets about 150 cm of rain per year.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "tropical rainforest",
+          "start": 2,
+          "end": 21,
+          "confidence": 0.4681796133518219
+        },
+        {
+          "tag": "CONDITION",
+          "text": "tropical rainforest",
+          "start": 2,
+          "end": 21,
+          "confidence": 0.775936484336853
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "150 cm",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.8576692342758179
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "per year",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.7533214688301086
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.9304527044296265
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rainforest",
+          "start": 2,
+          "end": 21,
+          "confidence": 0.9982841610908508
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9951477646827698,
+          "semantic_score": 0.6601831912994385,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9948458671569824,
+          "semantic_score": 0.8198142051696777,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9934822916984558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9916062355041504,
+          "semantic_score": 0.2718762755393982,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "It gets lots of rain because it is very hot and wet in rain forests.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "lots of rain",
+          "start": 8,
+          "end": 20,
+          "confidence": 0.9630699753761292
+        },
+        {
+          "tag": "CONDITION",
+          "text": "very hot and wet",
+          "start": 35,
+          "end": 51,
+          "confidence": 0.47586682438850403
+        },
+        {
+          "tag": "RESULT",
+          "text": "rain",
+          "start": 55,
+          "end": 59,
+          "confidence": 0.7350385189056396
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 29,
+          "end": 31,
+          "confidence": 0.63118976354599
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rain forests",
+          "start": 55,
+          "end": 67,
+          "confidence": 0.9596860408782959
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9955137372016907,
+          "semantic_score": 0.6916872262954712,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9951477646827698,
+          "semantic_score": 0.6601831912994385,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9948122501373291,
+          "semantic_score": 0.36764782667160034,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.99424147605896,
+          "semantic_score": 0.6497904658317566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8842377662658691,
+          "semantic_score": 0.6916872262954712,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7396056056022644,
+          "semantic_score": 0.671923041343689,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The hotter the air, the more water vapor it can hold.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "hotter",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.8511671423912048
+        },
+        {
+          "tag": "CAUSE",
+          "text": "air",
+          "start": 15,
+          "end": 18,
+          "confidence": 0.6912340521812439
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air",
+          "start": 15,
+          "end": 18,
+          "confidence": 0.9949256181716919
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water vapor",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.9930817484855652
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948122501373291,
+          "semantic_score": 0.36764782667160034,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.994422972202301,
+          "semantic_score": 0.2858831584453583,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9924718141555786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9916062355041504,
+          "semantic_score": 0.2718762755393982,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Both vines and ferns grow all over the tropical rainforest biome.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "vines",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.8901880383491516
+        },
+        {
+          "tag": "NEGATION",
+          "text": "ferns",
+          "start": 15,
+          "end": 20,
+          "confidence": 0.8969815373420715
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vines",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.8060958385467529
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ferns",
+          "start": 15,
+          "end": 20,
+          "confidence": 0.8149351477622986
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rainforest biome",
+          "start": 39,
+          "end": 64,
+          "confidence": 0.9724564552307129
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9954255223274231,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9924718141555786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9913520812988281,
+          "semantic_score": 0.6324238181114197,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9875613451004028,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9863604307174683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "They help to connect the various layers found in the biome.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "biome",
+          "start": 53,
+          "end": 58,
+          "confidence": 0.999200165271759
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925670623779297,
+          "semantic_score": 0.3631998300552368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9925670623779297,
+          "semantic_score": 0.3631998300552368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9858776330947876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9833647608757019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9954937696456909,
+          "semantic_score": 0.3631998300552368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9954937696456909,
+          "semantic_score": 0.3631998300552368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9952037334442139,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9870783090591431,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9863604307174683,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9555917978286743,
+          "semantic_score": 0.4469112455844879,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "For example there are herbs and mushrooms that grow on the floor.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "herbs",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.8583157062530518
+        },
+        {
+          "tag": "NEGATION",
+          "text": "mushrooms",
+          "start": 32,
+          "end": 41,
+          "confidence": 0.8081197142601013
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "herbs",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.9910340905189514
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mushrooms",
+          "start": 32,
+          "end": 41,
+          "confidence": 0.9933793544769287
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "floor",
+          "start": 59,
+          "end": 64,
+          "confidence": 0.991486132144928
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9957868456840515,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9957868456840515,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9915508031845093,
+          "semantic_score": 0.5035552382469177,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9833647608757019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9870783090591431,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7321410179138184,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.7321410179138184,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Various types of fruits and nuts grow on the plants and in the trees.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fruits",
+          "start": 17,
+          "end": 23,
+          "confidence": 0.9564555883407593
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nuts",
+          "start": 28,
+          "end": 32,
+          "confidence": 0.9338365793228149
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plants",
+          "start": 45,
+          "end": 51,
+          "confidence": 0.9806253910064697
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trees",
+          "start": 63,
+          "end": 68,
+          "confidence": 0.9771360158920288
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9946300983428955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9937120676040649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9937120676040649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9915508031845093,
+          "semantic_score": 0.5035552382469177,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Bananas grow on the vines in this particular biome as well.ue to the heat and the moisture of the tropical rainforest biome, the plants and animals that die in this location rot quickly.",
+      "tags": [
+        "NEGATION",
+        "FREQUENCY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Bananas",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8307991623878479
+        },
+        {
+          "tag": "CAUSE",
+          "text": "heat",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.6561236381530762
+        },
+        {
+          "tag": "CAUSE",
+          "text": "moisture",
+          "start": 82,
+          "end": 90,
+          "confidence": 0.514231264591217
+        },
+        {
+          "tag": "CONDITION",
+          "text": "tropical rainforest biome",
+          "start": 98,
+          "end": 123,
+          "confidence": 0.5303624868392944
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "rot quickly",
+          "start": 174,
+          "end": 185,
+          "confidence": 0.45471733808517456
+        },
+        {
+          "tag": "RESULT",
+          "text": "rot quickly",
+          "start": 174,
+          "end": 185,
+          "confidence": 0.9842801094055176
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bananas",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8790177702903748
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vines",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.8288779854774475
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tropical rainforest",
+          "start": 98,
+          "end": 117,
+          "confidence": 0.5935683846473694
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "biome",
+          "start": 118,
+          "end": 123,
+          "confidence": 0.7706065773963928
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plants",
+          "start": 129,
+          "end": 135,
+          "confidence": 0.8490411639213562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "animals",
+          "start": 140,
+          "end": 147,
+          "confidence": 0.8542325496673584
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9940431714057922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9940431714057922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9924485683441162,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9913694262504578,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9952037334442139,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8778775334358215,
+          "semantic_score": 0.5010674595832825,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.8778775334358215,
+          "semantic_score": 0.5010674595832825,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "The decay though offers plenty of rich nutrients for other plants to grow from.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "decay",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.7219454646110535
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "The decay",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5492417812347412
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nutrients",
+          "start": 39,
+          "end": 48,
+          "confidence": 0.7224463820457458
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plants",
+          "start": 59,
+          "end": 65,
+          "confidence": 0.8921938538551331
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9957868456840515,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951828122138977,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941455125808716,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9940431714057922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9954937696456909,
+          "semantic_score": 0.3631998300552368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.8778775334358215,
+          "semantic_score": 0.5010674595832825,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.7995059490203857,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7321410179138184,
+          "semantic_score": 0.492378830909729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.320718800008763,
+      "neighbor_search": 11.634382299991557,
+      "relation_candidate_build": 0.0006549999961862341,
+      "relation_inference": 14.066057200005162
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 17,
+    "relation_candidate_count": 100,
+    "visible_relation_count": 68,
+    "internal_relation_count": 32
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "artifact_key": "pre_post_struct_comp_20",
+  "summary_provider": "azure",
+  "summary_model": "gpt-5-mini",
+  "summary_text": "Block B01\n---------\n[Tags: NUMERIC, EVIDENCE_ATTRIBUTION]\n[Anchors: NUMERIC=\"S001\"; EVIDENCE_ATTRIBUTION=\"photos\"; NUMERIC=\"S026\"; EVIDENCE_ATTRIBUTION=\"procedures/effects\"; NUMERIC=\"S011\"; EVIDENCE_ATTRIBUTION=\"effect/approach endorsements\"]\n[Entities: S001, photos, S003\u2013S026, procedures/effects, S005\u2013S011, effect/approach endorsements]\n[Relations: CONTRASTS_WITH->B02; CAUSES->B03; CORROBORATES->B23; SUPPORTS->B07]\nSources: S001 (photos), S003\u2013S026 (procedures/effects), S005\u2013S011 (effect/approach endorsements).\n\nBlock B02\n---------\n[Tags: NEGATION, NUMERIC, CAUSE, EXCEPTION]\n[Anchors: EXCEPTION=\"Irrelevant\"; NEGATION=\"Irrelevant\"; NUMERIC=\"S041\u2013S043\"; CAUSE=\"grill/steak\"; NUMERIC=\"S007\u2013S008\"; NUMERIC=\"S012\u2013S013\"; CAUSE=\"social/thanks\"]\n[Entities: grill/steak, social/thanks]\n[Relations: CONTRASTS_WITH->B03; RESULTS_IN->B03; CONTRASTS_WITH->B01; CAUSES->B03]\nIrrelevant: S029\u2013S039, S041\u2013S043 (grill/steak), S007\u2013S008, S012\u2013S013 (social/thanks).\n\nBlock B03\n---------\n[Tags: CAUSE, RESULT, EVIDENCE_ATTRIBUTION]\n[Anchors: EVIDENCE_ATTRIBUTION=\"Multiple sources\"; CAUSE=\"layering stain\"; RESULT=\"layering stain for a cool effect\"; RESULT=\"really cool look\"]\n[Entities: Layering stain, S002, S004, S005, S009, S010]\n[Relations: CONTRASTS_WITH->B02; RESULTS_IN->B04; CONTRASTS_WITH->B24; CONTRASTS_WITH->B04]\nCore claims/effects - Multiple sources state layering stain/\u201clayering stain for a cool effect\u201d or \u201cLayering stain produces a \u2018really cool look\u2019\u201d (S002, S004, S005, S009, S010).\n\nBlock B04\n---------\n[Tags: NUMERIC, CAUSE, RESULT]\n[Anchors: NUMERIC=\"S003\"; CAUSE=\"painting then distressing\"; CAUSE=\"distress it\"; RESULT=\"antique finish\"]\n[Entities: S003, painting, antique finish]\n[Relations: CONTRASTS_WITH->B19; CONTRASTS_WITH->B15; CONTRASTS_WITH->B05; SUPPORTS->B05]\nS003 links \u201cpainting then distressing\u201d/\u201cdistress it\u201d to achieving an \u201cantique finish.\u201d\n\nBlock B05\n---------\n[Tags: NUMERIC, RESULT]\n[Anchors: NUMERIC=\"S009\u2013S010\"; NUMERIC=\"S003\"; RESULT=\"great results\"]\n[Entities: technique]\n[Relations: CONTRASTS_WITH->B25; CONTRASTS_WITH->B06; CONTRASTS_WITH->B04; SUPPORTS->B04]\n(S002\u2013S005, S009\u2013S010, S003) - Technique is described as \u201ca very simple finishing technique that anyone can accomplish and get great results!\u201d\n\nBlock B06\n---------\n[Tags: TEMPORAL, CONDITION, RESULT]\n[Anchors: TEMPORAL=\"decades\"; RESULT=\"vintage look\"; CONDITION=\"age\u2011worn finishes\"; RESULT=\"vintage patina\"; TEMPORAL=\"little time\"]\n[Entities: S006, S011, wood pieces, decorative painting, antique stores, wooden furniture, accessories, cabinetry]\n[Relations: CONTRASTS_WITH->B19; CONTRASTS_WITH->B05; CONTRASTS_WITH->B07; CONTRASTS_WITH->B25]\n(S006, S011). - Time claim: you \u201cdon\u2019t have to wait decades for your wood pieces to acquire a vintage look\u201d; decorative painting can duplicate age\u2011worn finishes seen in antique stores and \u201cgive your wooden furniture, accessories and cabinetry a vintage patina in little time.\u201d\n\nBlock B07\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S026\"; NUMERIC=\"S028\"]\n[Relations: CONTRASTS_WITH->B06; CONTRASTS_WITH->B08; RESULTS_IN->B06; CONTRASTS_WITH->B01]\n(S026\u2013S028)\n\nBlock B08\n---------\n[Tags: NEGATION, NUMERIC, RESULT]\n[Anchors: NUMERIC=\"S014\u2013S026\"; NUMERIC=\"S014\u2013S018\"; NEGATION=\"dries white\"; RESULT=\"dries white\"]\n[Entities: Primary cohesive procedures, Molding\u2011paste/embossed tinted finish, molding paste]\n[Relations: CONTRASTS_WITH->B09; CONTRASTS_WITH->B11; CONTRASTS_WITH->B07; CONTRASTS_WITH->B24]\nPrimary cohesive procedures (S014\u2013S026) 1) Molding\u2011paste/embossed tinted finish (S014\u2013S018) - Apply a layer of molding paste; molding paste \u201cdries white.\u201d\n\nBlock B09\n---------\n[Tags: NUMERIC, CONDITION, CONTRAST]\n[Anchors: NUMERIC=\"S014\"; CONDITION=\"yellow ochre\"; CONDITION=\"paynes grey\"; CONTRAST=\"paynes grey\"]\n[Entities: yellow ochre, paynes grey]\n[Relations: CONTRASTS_WITH->B12; CONTRASTS_WITH->B10; CONTRASTS_WITH->B15; CONTRASTS_WITH->B08]\n(S014) - \u201cMix in a rust or dull color, such as yellow ochre or paynes grey.\u201d\n\nBlock B10\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S015\"]\n[Entities: palette knife, mixture, canvas]\n[Relations: CONTRASTS_WITH->B12; CONTRASTS_WITH->B09; CONTRASTS_WITH->B20; CONTRASTS_WITH->B17]\n(S015) - Use a palette knife to spread the mixture over the canvas and let dry.\n\nBlock B11\n---------\n[Tags: MODAL_UNCERTAINTY, NUMERIC, RESULT]\n[Anchors: NUMERIC=\"S016\"; MODAL_UNCERTAINTY=\"Optionally\"; RESULT=\"embossed design\"]\n[Entities: Patty]\n[Relations: CONTRASTS_WITH->B15; CONTRASTS_WITH->B10; CONTRASTS_WITH->B12; CONTRASTS_WITH->B08]\n(S016) - Optionally, \u201cPatty uses a stencil to create an embossed design with the remaining molding paste mixture.\u201d\n\nBlock B12\n---------\n[Tags: NEGATION, NUMERIC, EXCEPTION]\n[Anchors: NUMERIC=\"S017\"; EXCEPTION=\"Alternate\"; NEGATION=\"Alternate\"]\n[Entities: blue paint]\n[Relations: CONTRASTS_WITH->B10; CONTRASTS_WITH->B09; CONTRASTS_WITH->B17; CONTRASTS_WITH->B15]\n(S017) - Alternate/appended: spread a layer of blue paint and dry this.\n\nBlock B13\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S018\"]\n[Relations: CONTRASTS_WITH->B12; CONTRASTS_WITH->B14; RESULTS_IN->B12; PRECEDES->B14]\n(S018)\n\nBlock B14\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S019\"; NUMERIC=\"S022\"]\n[Relations: CONTRASTS_WITH->B15; CONTRASTS_WITH->B10; CONTRASTS_WITH->B16; CONTRASTS_WITH->B13]\n2) Gel medium + wash variant (S019\u2013S022) - Spread acrylic gel medium thinly with a palette knife and let dry.\n\nBlock B15\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S019\"]\n[Entities: burnt sienna]\n[Relations: CONTRASTS_WITH->B12; CONTRASTS_WITH->B09; CONTRASTS_WITH->B20; CONTRASTS_WITH->B16]\n(S019) - Paint a thin layer with burnt sienna (or approximate color).\n\nBlock B16\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S020\"]\n[Relations: CONTRASTS_WITH->B10; CONTRASTS_WITH->B15; CONTRASTS_WITH->B14; CONTRASTS_WITH->B24]\n(S020) - Dab with a paper towel/cloth to remove excess.\n\nBlock B17\n---------\n[Tags: NEGATION]\n[Anchors: NEGATION=\"Dry this.\"]\n[Entities: Dry this.]\n[Relations: CONTRASTS_WITH->B12; CONTRASTS_WITH->B10; CONTRASTS_WITH->B16; CAUSES->B12]\n(S020\u2013S021) - \u201cDry this.\u201d\n\nBlock B18\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S022\"]\n[Relations: CONTRASTS_WITH->B19; CONTRASTS_WITH->B14; CONTRASTS_WITH->B17; PRECEDES->B14]\n(S022)\n\nBlock B19\n---------\n[Tags: NUMERIC, RESULT, COMPARISON]\n[Anchors: NUMERIC=\"S023\u2013S025\"; COMPARISON=\"easier to work with\"; RESULT=\"older look\"]\n[Entities: wood]\n[Relations: CONTRASTS_WITH->B21; CONTRASTS_WITH->B18; CONTRASTS_WITH->B04; CONTRASTS_WITH->B06]\n3) Basecoat + glaze for aged wood look (S023\u2013S025) - Paint wood with a basecoat of flat or satin paint; satin is easier to work with, but flat paint \u201cresults in an older look.\u201d\n\nBlock B20\n---------\n[Tags: NUMERIC, CONTRAST]\n[Anchors: CONTRAST=\"basecoat\"; NUMERIC=\"1:1\"]\n[Entities: paint, basecoat, glaze]\n[Relations: CONTRASTS_WITH->B19; CONTRASTS_WITH->B21; CONTRASTS_WITH->B10; CONTRASTS_WITH->B15]\n(S023) - Mix paint two shades darker than your basecoat with an equal amount of glaze (1:1).\n\nBlock B21\n---------\n[Tags: NUMERIC, TEMPORAL, CONDITION, RESULT]\n[Anchors: NUMERIC=\"S024\"; TEMPORAL=\"Once the basecoat dries\"; CONDITION=\"new wood\"; RESULT=\"vintage look\"]\n[Entities: basecoat, wood]\n[Relations: CONTRASTS_WITH->B19; CONTRASTS_WITH->B20; CONTRASTS_WITH->B22; CONTRASTS_WITH->B25]\n(S024) - Once the basecoat dries, \u201cdrip a crumpled rag or plastic bag in the glaze mixture\u201d to give new wood a vintage look.\n\nBlock B22\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S025\"]\n[Relations: CONTRASTS_WITH->B21; PRECEDES->B21; RESULTS_IN->B23; RESULTS_IN->B21]\n(S025)\n\nBlock B23\n---------\n[Tags: NUMERIC, CONTRAST]\n[Anchors: NUMERIC=\"S014\u2013S026\"; CONTRAST=\"yellow ochre\"; CONTRAST=\"payne\u2019s grey\"]\n[Entities: faithful, S014\u2013S026, rust/dull tones, yellow ochre, payne\u2019s grey, palette knife]\n[Relations: CONDITIONS->B11; CONTRASTS_WITH->B08; RESULTS_IN->B11; SUPPORTS->B11]\nSynthesis/summary statement (faithful) - Across S014\u2013S026, cohesive guidance centers on three approaches: (a) applying/embossing molding paste (which dries white) tinted with rust/dull tones (yellow ochre, payne\u2019s grey) and spread with a palette knife, optionally stenciled for embossed designs;\n\nBlock B24\n---------\n[Tags: COMPARISON]\n[Anchors: COMPARISON=\"alternative\"]\n[Entities: acrylic gel layer, burnt\u2011sienna wash]\n[Relations: CONTRASTS_WITH->B16; CONTRASTS_WITH->B14; CONTRASTS_WITH->B15; CONTRASTS_WITH->B25]\n(b) an alternative of a thin acrylic gel layer followed by a burnt\u2011sienna wash dabbed off and dried;\n\nBlock B25\n---------\n[Tags: NUMERIC, CONDITION]\n[Anchors: NUMERIC=\"1:1\"; CONDITION=\"aged wood\"]\n[Entities: aged wood]\n[Relations: CONTRASTS_WITH->B19; CONTRASTS_WITH->B20; CONTRASTS_WITH->B21; CONTRASTS_WITH->B05]\nand (c) a basecoat plus glaze method (paint two shades darker mixed 1:1 with glaze, applied/removed with a crumpled rag or plastic) to simulate aged wood.\n\nBlock B26\n---------\n[Tags: NUMERIC, TEMPORAL, RESULT]\n[Anchors: TEMPORAL=\"time\u2011efficient\"; RESULT=\"vintage\"; RESULT=\"antique\"; NUMERIC=\"decades\"; TEMPORAL=\"decades\"]\n[Entities: anyone, vintage, antique]\n[Relations: RESULTS_IN->B04; CAUSES->B04; CONTRASTS_WITH->B04; CONTRASTS_WITH->B25]\nThese approaches are presented as simple, achievable by anyone, and time\u2011efficient\u2014able to produce vintage or antique finishes without waiting decades.\n\nBlock B27\n---------\n[Tags: NUMERIC, EVIDENCE_ATTRIBUTION]\n[Anchors: EVIDENCE_ATTRIBUTION=\"Primary procedural sources\"; NUMERIC=\"S026\"; EVIDENCE_ATTRIBUTION=\"endorsements/effect claims\"; NUMERIC=\"S005\u2013S011\"; EVIDENCE_ATTRIBUTION=\"photos\"; NUMERIC=\"S001\"]\n[Entities: Primary procedural sources, endorsements/effect claims, S005\u2013S011, photos, S001]\n[Relations: CONTRASTS_WITH->B11; CONTRASTS_WITH->B26; PRECEDES->B11; SUPPORTS->B23]\n(Primary procedural sources: S014\u2013S026; endorsements/effect claims: S005\u2013S011; photos: S001.)",
+  "diagnostics": {
+    "mode": "global_corpus_summary",
+    "summary_provider": "azure",
+    "summary_model": "gpt-5-mini",
+    "summary_target_ratio": 0.2,
+    "summary_input_mode": "post_structured_summary_artifact",
+    "timings_s": {
+      "summary": 47.83944270000211,
+      "total": 115.95768169997609,
+      "post_structuring": 20.278796299971873
+    },
+    "selected_strategy": "recursive_global_summary",
+    "summary_status": "completed",
+    "summary_stop_reason": "max_depth_reached",
+    "effective_summary_depth": 4,
+    "summary_input_token_estimate": 2659,
+    "summary_output_token_estimate": 657,
+    "summary_target_token_estimate": 532,
+    "summary_achieved_ratio": 0.24708537044001505,
+    "summary_generation": {
+      "summary_status": "completed",
+      "summary_stop_reason": "max_depth_reached",
+      "effective_summary_depth": 4,
+      "summary_input_token_estimate": 2659,
+      "summary_output_token_estimate": 657,
+      "summary_target_ratio": 0.2,
+      "summary_target_token_estimate": 532,
+      "summary_achieved_ratio": 0.24708537044001505,
+      "summary_provider": "azure",
+      "summary_model": "gpt-5-mini",
+      "depths": [
+        {
+          "depth": 1,
+          "input_unit_count": 43,
+          "input_token_estimate": 2659,
+          "batch_count": 2,
+          "batch_target_tokens": 266,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 1061,
+          "batch_timings_s": [
+            7.655761300004087,
+            10.623450099985348
+          ]
+        },
+        {
+          "depth": 2,
+          "input_unit_count": 2,
+          "input_token_estimate": 1061,
+          "batch_count": 1,
+          "batch_target_tokens": 532,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 834,
+          "batch_timings_s": [
+            10.22380159999011
+          ]
+        },
+        {
+          "depth": 3,
+          "input_unit_count": 1,
+          "input_token_estimate": 834,
+          "batch_count": 1,
+          "batch_target_tokens": 532,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 682,
+          "batch_timings_s": [
+            8.141813099995488
+          ]
+        },
+        {
+          "depth": 4,
+          "input_unit_count": 1,
+          "input_token_estimate": 682,
+          "batch_count": 1,
+          "batch_target_tokens": 532,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 657,
+          "batch_timings_s": [
+            11.19124029998784
+          ]
+        }
+      ]
+    },
+    "summary_variant": "pre_post_struct",
+    "summary_artifact_key": "pre_post_struct_comp_20",
+    "source_case_count": 2,
+    "source_case_ids": [
+      "15369",
+      "14323"
+    ],
+    "source_token_estimate": 2659,
+    "prepared_resource_store": {
+      "reused": false,
+      "path": "C:\\Users\\ALVES\\projects\\uem-datascience-tfm-project\\grounded-context\\data\\ready\\ragtruth\\resources\\corpora\\summaries\\pre_struct\\corpus_91bf9263e5a5b87e\\comp_20__azure__gpt-5-mini__cfg_3835578fc08d3d18.json"
+    },
+    "reused_from_frozen_artifact": false,
+    "source_summary_artifact_key": "pre_struct_comp_20",
+    "post_structuring": {
+      "runtime": {
+        "accelerator": {
+          "torch_available": true,
+          "requested_device": "cuda",
+          "preferred_device": "cuda",
+          "cuda_available": true,
+          "cuda_device_count": 1,
+          "cuda_devices": [
+            "NVIDIA GeForce RTX 3060 Laptop GPU"
+          ]
+        },
+        "annotation": {
+          "model": "fastino/gliner2-base-v1",
+          "device": "cuda:0",
+          "batch_size": 8
+        },
+        "semantic_neighbors": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "device": "cuda:0"
+        },
+        "relations": {
+          "model": "cross-encoder/nli-deberta-v3-base",
+          "device": "cuda:0"
+        },
+        "sentence_parser": {
+          "backend": "spacyparser",
+          "model": "en_core_web_sm",
+          "mode": "dependency_parser"
+        }
+      },
+      "timings_s": {
+        "local_annotation": 7.578208199993242,
+        "neighbor_search": 2.944113000005018,
+        "relation_candidate_build": 0.0008735999872442335,
+        "relation_inference": 9.755348399979994,
+        "render": 0.0002531000063754618,
+        "total": 20.278796299971873
+      },
+      "long_sentence_split_count": 1,
+      "block_count": 27,
+      "relation_candidate_count": 135,
+      "visible_relation_count": 108,
+      "internal_relation_count": 70
+    }
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "case_id": "15339",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "670aa00a5fb9d53a",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "An ad hominem (Latin for to the man or to the person), short for argumentum ad hominem, is an attack on an argument made by attacking the character, motive, or other attribute of the person making the argument, rather than attacking the argument directly.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "ad hominem",
+          "start": 76,
+          "end": 86,
+          "confidence": 0.733614444732666
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 46,
+          "end": 52,
+          "confidence": 0.8752536773681641
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "character",
+          "start": 138,
+          "end": 147,
+          "confidence": 0.8591031432151794
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "motive",
+          "start": 149,
+          "end": 155,
+          "confidence": 0.846886932849884
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "attribute",
+          "start": 166,
+          "end": 175,
+          "confidence": 0.6561702489852905
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "argument",
+          "start": 201,
+          "end": 209,
+          "confidence": 0.8284794688224792
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960293769836426,
+          "semantic_score": 0.2697085738182068,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9949234127998352,
+          "semantic_score": 0.29509931802749634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9922009110450745,
+          "semantic_score": 0.47237300872802734,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.979682981967926,
+          "semantic_score": 0.7730693221092224,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 51
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Abusive ad hominem usually involves attacking the traits of an opponent as a means to invalidate their arguments.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "traits of an opponent",
+          "start": 50,
+          "end": 71,
+          "confidence": 0.6229796409606934
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "opponent",
+          "start": 63,
+          "end": 71,
+          "confidence": 0.998494029045105
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.994358241558075,
+          "semantic_score": 0.2728171944618225,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9862163066864014,
+          "semantic_score": 0.4716697037220001,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9835852384567261,
+          "semantic_score": 0.33715587854385376,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.979682981967926,
+          "semantic_score": 0.7730693221092224,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Equating someone's character with the soundness of their argument is a logical fallacy.",
+      "tags": [
+        "NEGATION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Equating someone's character",
+          "start": 0,
+          "end": 28,
+          "confidence": 0.4668043255805969
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "logical fallacy",
+          "start": 71,
+          "end": 86,
+          "confidence": 0.5700242519378662
+        },
+        {
+          "tag": "NEGATION",
+          "text": "logical fallacy",
+          "start": 71,
+          "end": 86,
+          "confidence": 0.47193601727485657
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "someone's character",
+          "start": 9,
+          "end": 28,
+          "confidence": 0.7902488708496094
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soundness of their argument",
+          "start": 38,
+          "end": 65,
+          "confidence": 0.573614776134491
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949234127998352,
+          "semantic_score": 0.29509931802749634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.994665265083313,
+          "semantic_score": 0.3381965160369873,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9891161322593689,
+          "semantic_score": 0.24865618348121643,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9835852384567261,
+          "semantic_score": 0.33715587854385376,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Poisoning the Well Fallacy.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Poisoning the Well",
+          "start": 0,
+          "end": 18,
+          "confidence": 0.7390806078910828
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Fallacy",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.45230862498283386
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996542751789093,
+          "semantic_score": 0.7090132832527161,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.994665265083313,
+          "semantic_score": 0.3381965160369873,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.994358241558075,
+          "semantic_score": 0.2728171944618225,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9910974502563477,
+          "semantic_score": 0.7090132832527161,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Poisoning the well is an ad hominem attack (see \u201cAd hominem,\u201d above) on a person\u2019s integrity or intelligence that takes place before the merits of a case can be considered.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "ad hominem",
+          "start": 25,
+          "end": 35,
+          "confidence": 0.47701889276504517
+        },
+        {
+          "tag": "NEGATION",
+          "text": "ad hominem",
+          "start": 25,
+          "end": 35,
+          "confidence": 0.7224274277687073
+        },
+        {
+          "tag": "CONDITION",
+          "text": "integrity",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.5212141275405884
+        },
+        {
+          "tag": "CONDITION",
+          "text": "intelligence",
+          "start": 96,
+          "end": 108,
+          "confidence": 0.7367871999740601
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "before",
+          "start": 126,
+          "end": 132,
+          "confidence": 0.5646947026252747
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 74,
+          "end": 80,
+          "confidence": 0.53968745470047
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "integrity",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.8835598230361938
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "intelligence",
+          "start": 96,
+          "end": 108,
+          "confidence": 0.9680518507957458
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "merits",
+          "start": 137,
+          "end": 143,
+          "confidence": 0.6481468081474304
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "case",
+          "start": 149,
+          "end": 153,
+          "confidence": 0.8235728740692139
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996542751789093,
+          "semantic_score": 0.7090132832527161,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.994517982006073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B01",
+          "confidence": 0.9930503368377686,
+          "semantic_score": 0.47237300872802734,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9923940896987915,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "It redirects a discussion to the faults of one of the parties.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "faults",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.500825047492981
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.5725575685501099
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "parties",
+          "start": 54,
+          "end": 61,
+          "confidence": 0.8782733082771301
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9960293769836426,
+          "semantic_score": 0.2697085738182068,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.994517982006073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9891161322593689,
+          "semantic_score": 0.24865618348121643,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9774156212806702,
+          "semantic_score": 0.3118373155593872,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.325472800002899,
+      "neighbor_search": 11.554527800006326,
+      "relation_candidate_build": 0.00015619999612681568,
+      "relation_inference": 10.915480399999069
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 6,
+    "relation_candidate_count": 20,
+    "visible_relation_count": 24,
+    "internal_relation_count": 0
+  }
+}

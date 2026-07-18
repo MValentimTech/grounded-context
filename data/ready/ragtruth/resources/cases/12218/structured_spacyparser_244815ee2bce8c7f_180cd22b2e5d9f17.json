@@ -1,0 +1,981 @@
+{
+  "case_id": "12218",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "180cd22b2e5d9f17",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Audit Assistant.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9906420111656189,
+          "semantic_score": 0.28067582845687866,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9906420111656189,
+          "semantic_score": 0.28067582845687866,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.98533034324646,
+          "semantic_score": 0.26841431856155396,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Get the information you need.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9906420111656189,
+          "semantic_score": 0.28067582845687866,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9893500208854675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9869931936264038,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Form 1099-PATR (Taxable Distributions Received From Cooperatives).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1099-PATR",
+          "start": 5,
+          "end": 14,
+          "confidence": 0.9578799605369568
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Form 1099-PATR",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.9335796236991882
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cooperatives",
+          "start": 52,
+          "end": 64,
+          "confidence": 0.9962726831436157
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9943115711212158,
+          "semantic_score": 0.457911878824234,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9893500208854675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Per the IRS instructions, patronage dividends and other distributions in boxes 1,2,3, and 5 from a cooperative are reported on Schedule C, Schedule F, or Form 4835.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "patronage dividends",
+          "start": 26,
+          "end": 45,
+          "confidence": 0.9113907217979431
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 79,
+          "end": 80,
+          "confidence": 0.5391313433647156
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 81,
+          "end": 82,
+          "confidence": 0.7839921712875366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 83,
+          "end": 84,
+          "confidence": 0.8665320873260498
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 90,
+          "end": 91,
+          "confidence": 0.9252910614013672
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cooperative",
+          "start": 99,
+          "end": 110,
+          "confidence": 0.4846787750720978
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Schedule C",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.9629725813865662
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Schedule F",
+          "start": 139,
+          "end": 149,
+          "confidence": 0.9122087955474854
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Form 4835",
+          "start": 154,
+          "end": 163,
+          "confidence": 0.732922375202179
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IRS",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.5078310966491699
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "IRS instructions",
+          "start": 8,
+          "end": 24,
+          "confidence": 0.7810822129249573
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "patronage dividends",
+          "start": 26,
+          "end": 45,
+          "confidence": 0.6730276346206665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cooperative",
+          "start": 99,
+          "end": 110,
+          "confidence": 0.9489537477493286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Schedule C",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.6171436905860901
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Schedule C",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.46503105759620667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Schedule F",
+          "start": 139,
+          "end": 149,
+          "confidence": 0.5006513595581055
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Schedule F",
+          "start": 139,
+          "end": 149,
+          "confidence": 0.6330345869064331
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Form 4835",
+          "start": 154,
+          "end": 163,
+          "confidence": 0.7030677199363708
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9959563612937927,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B05",
+          "confidence": 0.8134199380874634,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Get the information you need.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9906420111656189,
+          "semantic_score": 0.28067582845687866,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9893500208854675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9869931936264038,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9504592418670654,
+          "semantic_score": 0.23880097270011902,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Form 1099-PATR (Taxable Distributions Received From Cooperatives).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1099-PATR",
+          "start": 5,
+          "end": 14,
+          "confidence": 0.9578799605369568
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Form 1099-PATR",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.9335796236991882
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cooperatives",
+          "start": 52,
+          "end": 64,
+          "confidence": 0.9962726831436157
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9943115711212158,
+          "semantic_score": 0.457911878824234,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9893500208854675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Per the IRS instructions, patronage dividends and other distributions in boxes 1,2,3, and 5 from a cooperative are reported on Schedule C, Schedule F, or Form 4835.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "patronage dividends",
+          "start": 26,
+          "end": 45,
+          "confidence": 0.9113907217979431
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 79,
+          "end": 80,
+          "confidence": 0.5391313433647156
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 81,
+          "end": 82,
+          "confidence": 0.7839921712875366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 83,
+          "end": 84,
+          "confidence": 0.8665320873260498
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 90,
+          "end": 91,
+          "confidence": 0.9252910614013672
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cooperative",
+          "start": 99,
+          "end": 110,
+          "confidence": 0.4846787750720978
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Schedule C",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.9629725813865662
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Schedule F",
+          "start": 139,
+          "end": 149,
+          "confidence": 0.9122087955474854
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Form 4835",
+          "start": 154,
+          "end": 163,
+          "confidence": 0.732922375202179
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IRS",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.5078310966491699
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "IRS instructions",
+          "start": 8,
+          "end": 24,
+          "confidence": 0.7810822129249573
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "patronage dividends",
+          "start": 26,
+          "end": 45,
+          "confidence": 0.6730276346206665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cooperative",
+          "start": 99,
+          "end": 110,
+          "confidence": 0.9489537477493286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Schedule C",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.6171436905860901
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Schedule C",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.46503105759620667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Schedule F",
+          "start": 139,
+          "end": 149,
+          "confidence": 0.5006513595581055
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Schedule F",
+          "start": 139,
+          "end": 149,
+          "confidence": 0.6330345869064331
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Form 4835",
+          "start": 154,
+          "end": 163,
+          "confidence": 0.7030677199363708
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9959563612937927,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.965691864490509,
+          "semantic_score": 0.08467531204223633,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.957012414932251,
+          "semantic_score": 0.5552048683166504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Copy A appears in red, similar to the official IRS form.",
+      "tags": [
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "red",
+          "start": 18,
+          "end": 21,
+          "confidence": 0.8142288327217102
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IRS",
+          "start": 47,
+          "end": 50,
+          "confidence": 0.7190662622451782
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "IRS",
+          "start": 47,
+          "end": 50,
+          "confidence": 0.9587677717208862
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9939672946929932,
+          "semantic_score": 0.3136993646621704,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.98533034324646,
+          "semantic_score": 0.26841431856155396,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9597281813621521,
+          "semantic_score": 0.6993627548217773,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.7167165279388428,
+          "semantic_score": 0.3136993646621704,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Do not file copy A downloaded from this website.",
+      "tags": [
+        "NEGATION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "Do not file copy",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.45764243602752686
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Do not file copy",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.6201781034469604
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "website",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.7878139019012451
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9967445135116577,
+          "semantic_score": 0.26582762598991394,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9939672946929932,
+          "semantic_score": 0.3136993646621704,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9680087566375732,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.965691864490509,
+          "semantic_score": 0.08467531204223633,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The official printed version of this IRS form is scannable, but the online version of it, printed from this website, is not.",
+      "tags": [
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "online version",
+          "start": 68,
+          "end": 82,
+          "confidence": 0.6786335110664368
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IRS",
+          "start": 37,
+          "end": 40,
+          "confidence": 0.6220125555992126
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "IRS form",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.5511412620544434
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "website",
+          "start": 108,
+          "end": 115,
+          "confidence": 0.5680328607559204
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "website",
+          "start": 108,
+          "end": 115,
+          "confidence": 0.804793119430542
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967445135116577,
+          "semantic_score": 0.26582762598991394,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959563612937927,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9959563612937927,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9943115711212158,
+          "semantic_score": 0.457911878824234,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.913391800000682,
+      "neighbor_search": 11.497988099989016,
+      "relation_candidate_build": 0.00023179998970590532,
+      "relation_inference": 11.51667890000681
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 45,
+    "visible_relation_count": 38,
+    "internal_relation_count": 0
+  }
+}

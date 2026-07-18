@@ -1,0 +1,1727 @@
+{
+  "case_id": "15420",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "5488d4844d6b490e",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Universal Product Code.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9914210438728333,
+          "semantic_score": 0.4219571053981781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9883711934089661,
+          "semantic_score": 0.3432328701019287,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8712365627288818,
+          "semantic_score": 0.6436709761619568,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The Universal Product Code (UPC) is a barcode symbology that is widely used in the United States, Canada, United Kingdom, Australia, New Zealand, in Europe and other countries for tracking trade items in stores.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Universal Product Code",
+          "start": 4,
+          "end": 26,
+          "confidence": 0.9308741688728333
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "UPC",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.7915775179862976
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Universal Product Code",
+          "start": 4,
+          "end": 26,
+          "confidence": 0.8582558631896973
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.6636524200439453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United States",
+          "start": 83,
+          "end": 96,
+          "confidence": 0.985114336013794
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Canada",
+          "start": 98,
+          "end": 104,
+          "confidence": 0.9915027618408203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United Kingdom",
+          "start": 106,
+          "end": 120,
+          "confidence": 0.9885613322257996
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Australia",
+          "start": 122,
+          "end": 131,
+          "confidence": 0.9869248867034912
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "New Zealand",
+          "start": 133,
+          "end": 144,
+          "confidence": 0.9864046573638916
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Europe",
+          "start": 149,
+          "end": 155,
+          "confidence": 0.9701730608940125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trade items",
+          "start": 189,
+          "end": 200,
+          "confidence": 0.49468645453453064
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stores",
+          "start": 204,
+          "end": 210,
+          "confidence": 0.5079978108406067
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.991445779800415,
+          "semantic_score": 0.47632768750190735,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.99125075340271,
+          "semantic_score": 0.47632768750190735,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9908722043037415,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9903494119644165,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9669525027275085,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9625713229179382,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9355233907699585,
+          "semantic_score": 0.47632768750190735,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 42
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "UPC (technically refers to UPC-A) consists of 12 numeric digits, that are uniquely assigned to each trade item.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "UPC",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8566768765449524
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "12",
+          "start": 46,
+          "end": 48,
+          "confidence": 0.9803857803344727
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8177436590194702
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UPC",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9173846244812012
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC-A",
+          "start": 27,
+          "end": 32,
+          "confidence": 0.6007930636405945
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UPC-A",
+          "start": 27,
+          "end": 32,
+          "confidence": 0.8345494270324707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trade item",
+          "start": 100,
+          "end": 110,
+          "confidence": 0.9165765047073364
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.99397212266922,
+          "semantic_score": 0.4574114680290222,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B09",
+          "confidence": 0.9933180809020996,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.99257493019104,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9890589118003845,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8889949321746826,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6652340292930603,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Along with the related EAN barcode, the UPC is the barcode mainly used for scanning of trade items at the point of sale, per GS1 specifications.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "EAN",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.8524625897407532
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "UPC",
+          "start": 40,
+          "end": 43,
+          "confidence": 0.9663291573524475
+        },
+        {
+          "tag": "CONDITION",
+          "text": "GS1",
+          "start": 125,
+          "end": 128,
+          "confidence": 0.8398475646972656
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "EAN",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.674812912940979
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 40,
+          "end": 43,
+          "confidence": 0.8730231523513794
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "GS1",
+          "start": 125,
+          "end": 128,
+          "confidence": 0.7516496181488037
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "GS1",
+          "start": 125,
+          "end": 128,
+          "confidence": 0.8394758105278015
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9941673278808594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9940555095672607,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9936971068382263,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9936569333076477,
+          "semantic_score": 0.44607794284820557,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9936869740486145,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9921420812606812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9903424978256226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9893766641616821,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9119223952293396,
+          "semantic_score": 0.43043771386146545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Does the UPC receive specimen bottle from member and ensure it contains a minimum of 30 milliliters of urine and is not reopen?",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "UPC",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.6455060243606567
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "30 milliliters",
+          "start": 85,
+          "end": 99,
+          "confidence": 0.9555935263633728
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.9682018160820007
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "member",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.9855353832244873
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.993747353553772,
+          "semantic_score": 0.42667609453201294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9935543537139893,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9919622540473938,
+          "semantic_score": 0.4565727114677429,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.990422248840332,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9937224984169006,
+          "semantic_score": 0.4565727114677429,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9936869740486145,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9925333261489868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9918220639228821,
+          "semantic_score": 0.42667609453201294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9730240702629089,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9669525027275085,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8889949321746826,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Does UPC initial the label in the member's presence?",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "UPC",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.9207403063774109
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.6532605886459351
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UPC",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.9956674575805664
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "member",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.9984089732170105
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.99397212266922,
+          "semantic_score": 0.4574114680290222,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9924867153167725,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.99125075340271,
+          "semantic_score": 0.47632768750190735,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9906278848648071,
+          "semantic_score": 0.42728304862976074,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9937224984169006,
+          "semantic_score": 0.4565727114677429,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9921420812606812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9906574487686157,
+          "semantic_score": 0.42728304862976074,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9873424768447876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9355233907699585,
+          "semantic_score": 0.47632768750190735,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "OPNAVINST 5350.4D appendix B to Encl (2), 1. f., pg.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5350.4D",
+          "start": 10,
+          "end": 17,
+          "confidence": 0.8324411511421204
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "OPNAVINST 5350.4D",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.824788510799408
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Encl",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.8034640550613403
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Encl",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.7323063611984253
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9881919026374817,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9880048632621765,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9838165044784546,
+          "semantic_score": 0.3048871159553528,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9817580580711365,
+          "semantic_score": 0.20113667845726013,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "B-3.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "B-3",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8759346604347229
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "B-3",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.828399658203125
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9886236190795898,
+          "semantic_score": 0.1717819720506668,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9831749796867371,
+          "semantic_score": 0.23760920763015747,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9794314503669739,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B09",
+          "confidence": 0.966597855091095,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Does the UPC confirm data on DD 2624 (dates etc.) and verify that the information on the label and DD2624 match?",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "data",
+          "start": 21,
+          "end": 25,
+          "confidence": 0.45849183201789856
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "DD 2624",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.976927638053894
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "information",
+          "start": 70,
+          "end": 81,
+          "confidence": 0.6029412746429443
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "label",
+          "start": 89,
+          "end": 94,
+          "confidence": 0.5818780064582825
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "DD2624",
+          "start": 99,
+          "end": 105,
+          "confidence": 0.921821117401123
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "match",
+          "start": 106,
+          "end": 111,
+          "confidence": 0.8359547853469849
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UPC",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.995169460773468
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DD 2624",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.9927030801773071
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "label",
+          "start": 89,
+          "end": 94,
+          "confidence": 0.8237787485122681
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DD2624",
+          "start": 99,
+          "end": 105,
+          "confidence": 0.9666640162467957
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.990918755531311,
+          "semantic_score": 0.6744165420532227,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.990450918674469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9901435375213623,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9900739192962646,
+          "semantic_score": 0.345242440700531,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9925333261489868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9919536709785461,
+          "semantic_score": 0.6744165420532227,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9903424978256226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9873424768447876,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6652340292930603,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Does UPC sign and date block 12 of DD2624 when collection of all samples is completed?",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "12",
+          "start": 29,
+          "end": 31,
+          "confidence": 0.45008087158203125
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "DD2624",
+          "start": 35,
+          "end": 41,
+          "confidence": 0.6753316521644592
+        },
+        {
+          "tag": "CONDITION",
+          "text": "collection of all samples",
+          "start": 47,
+          "end": 72,
+          "confidence": 0.5342689752578735
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.6867727637290955
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UPC",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.8136648535728455
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "block 12 of DD2624",
+          "start": 23,
+          "end": 41,
+          "confidence": 0.7670407891273499
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "samples",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.498685359954834
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.99257493019104,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9914064407348633,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9910287857055664,
+          "semantic_score": 0.42667609453201294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9906278848648071,
+          "semantic_score": 0.42728304862976074,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9919536709785461,
+          "semantic_score": 0.6744165420532227,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9918220639228821,
+          "semantic_score": 0.42667609453201294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9906574487686157,
+          "semantic_score": 0.42728304862976074,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9893766641616821,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9862591028213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9625713229179382,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "OPNAVINST Choosing the right barcode partner is critical.",
+      "tags": [
+        "MODAL_UNCERTAINTY"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "critical",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.46762344241142273
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9905425906181335,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9899813532829285,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9895413517951965,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9892945289611816,
+          "semantic_score": 0.19376403093338013,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9862591028213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9119223952293396,
+          "semantic_score": 0.43043771386146545,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "1 GS1 Originated UPC and EAN codes.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.6757509708404541
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "1 GS1",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9426594972610474
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1 GS1",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.613601803779602
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UPC",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.8528097867965698
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UPC",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9790493249893188
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "EAN",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.8458791375160217
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "EAN",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.9814496040344238
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9914210438728333,
+          "semantic_score": 0.4219571053981781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9909150004386902,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9906200170516968,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.990307092666626,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9730240702629089,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "2 Toll Free: 1-888-356-7770.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.7585133910179138
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1-888-356-7770",
+          "start": 13,
+          "end": 27,
+          "confidence": 0.8614562153816223
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "1-888-356-7770",
+          "start": 13,
+          "end": 27,
+          "confidence": 0.8611541986465454
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1-888-356-7770",
+          "start": 13,
+          "end": 27,
+          "confidence": 0.6223485469818115
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9906200170516968,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9892945289611816,
+          "semantic_score": 0.19376403093338013,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9847261309623718,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9776595234870911,
+          "semantic_score": 0.1669599860906601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "3 Wow, Thanks, Love your Service, Easy, Professional, Straightforward, Comprehensive and Affordable are just a few of the words used to describe our service.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9137469530105591
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "service",
+          "start": 149,
+          "end": 156,
+          "confidence": 0.8334790468215942
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9847261309623718,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9831749796867371,
+          "semantic_score": 0.23760920763015747,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9572563767433167,
+          "semantic_score": 0.22112521529197693,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9389116168022156,
+          "semantic_score": 0.23760920763015747,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 31
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.056830100002117,
+      "neighbor_search": 11.441996800000197,
+      "relation_candidate_build": 0.00039339999784715474,
+      "relation_inference": 13.364696300006472
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 86,
+    "visible_relation_count": 55,
+    "internal_relation_count": 36
+  }
+}

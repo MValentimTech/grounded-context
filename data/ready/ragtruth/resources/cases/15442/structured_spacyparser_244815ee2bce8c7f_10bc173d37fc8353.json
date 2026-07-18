@@ -1,0 +1,2199 @@
+{
+  "case_id": "15442",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "10bc173d37fc8353",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Here a website for people search in France could of course be helpful.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "France",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.6193630695343018
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "website",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.8716456890106201
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "France",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.996487021446228
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9906286597251892,
+          "semantic_score": 0.6960341334342957,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9888118505477905,
+          "semantic_score": 0.584792971611023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.9863224029541016,
+          "semantic_score": 0.7124952077865601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B02",
+          "confidence": 0.9688675999641418,
+          "semantic_score": 0.5151360034942627,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9587171077728271,
+          "semantic_score": 0.7124952077865601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6606279611587524,
+          "semantic_score": 0.584792971611023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "If you have lost relatives in Paris,",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Paris",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.8746097087860107
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Paris",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.9999675750732422
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9958691000938416,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9924604296684265,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9872304797172546,
+          "semantic_score": 0.5485613942146301,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B06",
+          "confidence": 0.9807688593864441,
+          "semantic_score": 0.5485613942146301,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Avignon,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Avignon",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9795968532562256
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9924817085266113,
+          "semantic_score": 0.44825872778892517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9844531416893005,
+          "semantic_score": 0.4362480938434601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.977191686630249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.970070481300354,
+          "semantic_score": 0.6222720146179199,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Bordeaux,",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bordeaux",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9756278395652771
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9923232793807983,
+          "semantic_score": 0.4894321858882904,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9765163064002991,
+          "semantic_score": 0.6150754690170288,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.970070481300354,
+          "semantic_score": 0.6222720146179199,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B15",
+          "confidence": 0.5711735486984253,
+          "semantic_score": 0.25125157833099365,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Lyon,",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Lyon",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.4545087516307831
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lyon",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9816739559173584
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9897177219390869,
+          "semantic_score": 0.40285786986351013,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9844531416893005,
+          "semantic_score": 0.4362480938434601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B06",
+          "confidence": 0.9841645359992981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9765163064002991,
+          "semantic_score": 0.6150754690170288,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Nice or some other French city or little town and if that family member or relative was actually born there,",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Nice",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.49769681692123413
+        },
+        {
+          "tag": "CONDITION",
+          "text": "little town",
+          "start": 34,
+          "end": 45,
+          "confidence": 0.4708646833896637
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "little town",
+          "start": 34,
+          "end": 45,
+          "confidence": 0.5816903710365295
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Nice",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8528308272361755
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "French city",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.8910742998123169
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "little town",
+          "start": 34,
+          "end": 45,
+          "confidence": 0.8082370758056641
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "family member",
+          "start": 58,
+          "end": 71,
+          "confidence": 0.9837996959686279
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "relative",
+          "start": 75,
+          "end": 83,
+          "confidence": 0.9783265590667725
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9926995635032654,
+          "semantic_score": 0.5746153593063354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9924817085266113,
+          "semantic_score": 0.44825872778892517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9923232793807983,
+          "semantic_score": 0.4894321858882904,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9906159043312073,
+          "semantic_score": 0.5485613942146301,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9356645345687866,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.6606279611587524,
+          "semantic_score": 0.584792971611023,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "you can send an email or letter to the town Hall in their city of birth.ut if you have not seen the person for over ten or maybe even twenty years,",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "email",
+          "start": 16,
+          "end": 21,
+          "confidence": 0.4686518609523773
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "ut",
+          "start": 72,
+          "end": 74,
+          "confidence": 0.8448531627655029
+        },
+        {
+          "tag": "NEGATION",
+          "text": "ut",
+          "start": 72,
+          "end": 74,
+          "confidence": 0.5186727046966553
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "ten",
+          "start": 116,
+          "end": 119,
+          "confidence": 0.9589763283729553
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "twenty",
+          "start": 134,
+          "end": 140,
+          "confidence": 0.9053232073783875
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "town Hall",
+          "start": 39,
+          "end": 48,
+          "confidence": 0.9906325340270996
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "city of birth",
+          "start": 58,
+          "end": 71,
+          "confidence": 0.9301179051399231
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 100,
+          "end": 106,
+          "confidence": 0.45782166719436646
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9956998825073242,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9925306439399719,
+          "semantic_score": 0.46648257970809937,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9925306439399719,
+          "semantic_score": 0.46648257970809937,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.991081953048706,
+          "semantic_score": 0.4358498156070709,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9356645345687866,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.7957103848457336,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.7957103848457336,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.5654981732368469,
+          "semantic_score": 0.5845868587493896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "then the pictures that will come up on the above people search France will not help much,",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "France",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.45765024423599243
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "France",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.9998475313186646
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9969462752342224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9928777813911438,
+          "semantic_score": 0.6572638750076294,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9926995635032654,
+          "semantic_score": 0.5746153593063354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9906286597251892,
+          "semantic_score": 0.6960341334342957,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "you won't know if it is the right person.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.9050658941268921
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9969462752342224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9966651797294617,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9966651797294617,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.996159553527832,
+          "semantic_score": 0.37106966972351074,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Try to find out the person's middle name, that is often very helpful to have-it will make things easier.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "middle name",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.9999265670776367
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996159553527832,
+          "semantic_score": 0.37106966972351074,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9956249594688416,
+          "semantic_score": 0.34198036789894104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9941591024398804,
+          "semantic_score": 0.6043395400047302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9941591024398804,
+          "semantic_score": 0.6043395400047302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.5654981732368469,
+          "semantic_score": 0.5845868587493896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "You can try the French white pages (in English): http://www.pagesjaunes.fr/pb.cgi?lang=en Little hint: instead of typing Paris in the City field, write IDF (or Ile de France) in the Dept district or region field.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "French",
+          "start": 16,
+          "end": 22,
+          "confidence": 0.6399821043014526
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "French white pages",
+          "start": 16,
+          "end": 34,
+          "confidence": 0.907214343547821
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Paris",
+          "start": 121,
+          "end": 126,
+          "confidence": 0.9507970809936523
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IDF",
+          "start": 152,
+          "end": 155,
+          "confidence": 0.8677982091903687
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ile de France",
+          "start": 160,
+          "end": 173,
+          "confidence": 0.8940770030021667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Dept district",
+          "start": 182,
+          "end": 195,
+          "confidence": 0.5716683864593506
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "region",
+          "start": 199,
+          "end": 205,
+          "confidence": 0.4926735758781433
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9924604296684265,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9870561361312866,
+          "semantic_score": 0.5765389204025269,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9841530919075012,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9835377335548401,
+          "semantic_score": 0.7880350351333618,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 54
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "This will search for the person in Paris and its suburbs.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Paris",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.9941710829734802
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "suburbs",
+          "start": 49,
+          "end": 56,
+          "confidence": 0.9157745838165283
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9942944645881653,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9928777813911438,
+          "semantic_score": 0.6572638750076294,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9817148447036743,
+          "semantic_score": 0.6301227807998657,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9796966910362244,
+          "semantic_score": 0.6991320848464966,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9587171077728271,
+          "semantic_score": 0.7124952077865601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "You can also try posting an MC (missed connection) on Paris Craigslist (http:",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "missed connection",
+          "start": 32,
+          "end": 49,
+          "confidence": 0.7444214224815369
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Paris Craigslist",
+          "start": 54,
+          "end": 70,
+          "confidence": 0.5274154543876648
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Paris Craigslist",
+          "start": 54,
+          "end": 70,
+          "confidence": 0.9794588685035706
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9889527559280396,
+          "semantic_score": 0.16570988297462463,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9808062314987183,
+          "semantic_score": 0.5293048024177551,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "//paris.craigslist.org/cgi-bin/pers...ou can try the French white pages (in English):",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "French",
+          "start": 53,
+          "end": 59,
+          "confidence": 0.6288779377937317
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "English",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.5777783393859863
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paris",
+          "start": 2,
+          "end": 7,
+          "confidence": 0.9412867426872253
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "French white pages",
+          "start": 53,
+          "end": 71,
+          "confidence": 0.5811392664909363
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9926969408988953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9835377335548401,
+          "semantic_score": 0.7880350351333618,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.9374725222587585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.8755776882171631,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "http:",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9897735714912415,
+          "semantic_score": 0.2253921926021576,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "//www.pagesjaunes.fr/pb.cgi?lang=en Little hint:",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "//www.pagesjaunes.fr/pb.cgi?lang=en",
+          "start": 0,
+          "end": 35,
+          "confidence": 0.8633878231048584
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9924334287643433,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "instead of typing Paris in the City field, write IDF (or Ile de France) in the Dept district or region field.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Paris",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.5194217562675476
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "IDF",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.5098409652709961
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Ile de France",
+          "start": 57,
+          "end": 70,
+          "confidence": 0.47095605731010437
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Paris",
+          "start": 18,
+          "end": 23,
+          "confidence": 0.9444200396537781
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IDF",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.8567587733268738
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ile de France",
+          "start": 57,
+          "end": 70,
+          "confidence": 0.8756775856018066
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9968945980072021,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9958691000938416,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9942944645881653,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9926969408988953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Instructions.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9968945980072021,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9956222176551819,
+          "semantic_score": 0.2393338829278946,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9897735714912415,
+          "semantic_score": 0.2253921926021576,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9889527559280396,
+          "semantic_score": 0.16570988297462463,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Visit www.pagesjaunes.fr, the Pages Blanches, which is the French version of the white pages.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "French",
+          "start": 59,
+          "end": 65,
+          "confidence": 0.8964490294456482
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Pages Blanches",
+          "start": 30,
+          "end": 44,
+          "confidence": 0.7549257874488831
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white pages",
+          "start": 81,
+          "end": 92,
+          "confidence": 0.8258750438690186
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9908460974693298,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9865084886550903,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Enter the last name of the person you're searching for in the Nom field.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "last name",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.7023525834083557
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "last name",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.9068558812141418
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 27,
+          "end": 33,
+          "confidence": 0.6939171552658081
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966651797294617,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9956653714179993,
+          "semantic_score": 0.3688444495201111,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9951948523521423,
+          "semantic_score": 0.40443870425224304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9950726628303528,
+          "semantic_score": 0.4888206720352173,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9849762320518494,
+          "semantic_score": 0.5242323875427246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7957103848457336,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "You can enter a first name in Prenom..",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Prenom",
+          "start": 30,
+          "end": 36,
+          "confidence": 0.7606404423713684
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "first name",
+          "start": 16,
+          "end": 26,
+          "confidence": 0.9966577291488647
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Prenom",
+          "start": 30,
+          "end": 36,
+          "confidence": 0.9656205177307129
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9956653714179993,
+          "semantic_score": 0.3688444495201111,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9956653714179993,
+          "semantic_score": 0.3688444495201111,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956249594688416,
+          "semantic_score": 0.34198036789894104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9945138692855835,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Enter address information, if known, in the Ou section.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "address information",
+          "start": 6,
+          "end": 25,
+          "confidence": 0.6385604739189148
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Ou",
+          "start": 44,
+          "end": 46,
+          "confidence": 0.5815792083740234
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9961983561515808,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9956222176551819,
+          "semantic_score": 0.2393338829278946,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9947716593742371,
+          "semantic_score": 0.4834064245223999,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9947716593742371,
+          "semantic_score": 0.4834064245223999,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Otherwise, leave it blank to search the entire country.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "leave it blank",
+          "start": 11,
+          "end": 25,
+          "confidence": 0.7662335634231567
+        },
+        {
+          "tag": "CAUSE",
+          "text": "search the entire country",
+          "start": 29,
+          "end": 54,
+          "confidence": 0.500086784362793
+        },
+        {
+          "tag": "CONDITION",
+          "text": "entire country",
+          "start": 40,
+          "end": 54,
+          "confidence": 0.4981372356414795
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "country",
+          "start": 47,
+          "end": 54,
+          "confidence": 0.9676463007926941
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9961983561515808,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9951948523521423,
+          "semantic_score": 0.40443870425224304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9946163296699524,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9885899424552917,
+          "semantic_score": 0.4399268627166748,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Click Trouver to search for the name.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9950726628303528,
+          "semantic_score": 0.4888206720352173,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9950726628303528,
+          "semantic_score": 0.4888206720352173,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9946163296699524,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.992809534072876,
+          "semantic_score": 0.4542897641658783,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "The search results will display name, address and phone number for all listings that match your search criteria.nstructions.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "name",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.8287540078163147
+        },
+        {
+          "tag": "RESULT",
+          "text": "name",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.6724103689193726
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "address",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.5365849137306213
+        },
+        {
+          "tag": "RESULT",
+          "text": "address",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.6738383173942566
+        },
+        {
+          "tag": "RESULT",
+          "text": "phone number",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.8530606031417847
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "nstructions",
+          "start": 112,
+          "end": 123,
+          "confidence": 0.9219511151313782
+        },
+        {
+          "tag": "NEGATION",
+          "text": "nstructions",
+          "start": 112,
+          "end": 123,
+          "confidence": 0.9395183324813843
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "name",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.983488142490387
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "address",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.9917478561401367
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phone number",
+          "start": 50,
+          "end": 62,
+          "confidence": 0.9889829754829407
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.992158055305481,
+          "semantic_score": 0.5242323875427246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.992158055305481,
+          "semantic_score": 0.5242323875427246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.986301064491272,
+          "semantic_score": 0.42368870973587036,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9837154746055603,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9849762320518494,
+          "semantic_score": 0.5242323875427246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.9849762320518494,
+          "semantic_score": 0.5242323875427246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B26",
+      "title": "",
+      "text": "Visit www.pagesjaunes.fr, the Pages Blanches, which is the French version of the white pages.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "French",
+          "start": 59,
+          "end": 65,
+          "confidence": 0.8964491486549377
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Pages Blanches",
+          "start": 30,
+          "end": 44,
+          "confidence": 0.754925549030304
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white pages",
+          "start": 81,
+          "end": 92,
+          "confidence": 0.825874924659729
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9908460974693298,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.98173987865448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B25",
+          "confidence": 0.9525783658027649,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B27",
+      "title": "",
+      "text": "Enter the last name of the person you're searching for in the Nom field.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "last name",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.7023543119430542
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "last name",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.9068558812141418
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 27,
+          "end": 33,
+          "confidence": 0.6939175128936768
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966651797294617,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9956653714179993,
+          "semantic_score": 0.3688444495201111,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9950726628303528,
+          "semantic_score": 0.4888206720352173,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9947716593742371,
+          "semantic_score": 0.4834064245223999,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9849762320518494,
+          "semantic_score": 0.5242323875427246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7957103848457336,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.322904800006654,
+      "neighbor_search": 11.621871199997258,
+      "relation_candidate_build": 0.0005546000029426068,
+      "relation_inference": 15.227652300003683
+    },
+    "long_sentence_split_count": 2,
+    "block_count": 27,
+    "relation_candidate_count": 137,
+    "visible_relation_count": 97,
+    "internal_relation_count": 16
+  }
+}

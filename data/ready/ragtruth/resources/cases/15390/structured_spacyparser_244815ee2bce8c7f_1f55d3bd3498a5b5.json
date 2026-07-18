@@ -1,0 +1,2099 @@
+{
+  "case_id": "15390",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "1f55d3bd3498a5b5",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "To remove the rear door panel in your Chevy HHR, you will need to remove the two screws located inside of the door pull cup, and there's also one in the middle of the inside d \u2026 oor handle.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "rear door panel",
+          "start": 14,
+          "end": 29,
+          "confidence": 0.5186310410499573
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 77,
+          "end": 80,
+          "confidence": 0.7848601341247559
+        },
+        {
+          "tag": "NEGATION",
+          "text": "door pull cup",
+          "start": 110,
+          "end": 123,
+          "confidence": 0.5680978894233704
+        },
+        {
+          "tag": "NEGATION",
+          "text": "d \u2026 oor handle",
+          "start": 174,
+          "end": 188,
+          "confidence": 0.5348618626594543
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rear door panel",
+          "start": 14,
+          "end": 29,
+          "confidence": 0.7413602471351624
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chevy HHR",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.9820027351379395
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "door pull cup",
+          "start": 110,
+          "end": 123,
+          "confidence": 0.9125674962997437
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.995864748954773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9939367175102234,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9939367175102234,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9760580658912659,
+          "semantic_score": 0.5448862314224243,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9074327945709229,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 44
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "On the outer edge of the door there's also a pin the holds the panel in place, you will need to remove that.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973564147949219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968439340591431,
+          "semantic_score": 0.7136918902397156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966455101966858,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.995864748954773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9796887040138245,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9747183918952942,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9074327945709229,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9028595685958862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.7961744070053101,
+          "semantic_score": 0.9140539765357971,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6773020029067993,
+          "semantic_score": 0.6424033641815186,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Then use a door panel removal tool to pry the door panel off of the HHR rear door.se a screwdriver to remove all screws and clips in the door panel, and gently pull the panel away from the frame.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "HHR rear door",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.691006064414978
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9973564147949219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966213703155518,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9965345859527588,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9965345859527588,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9899853467941284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9839174747467041,
+          "semantic_score": 0.6832239627838135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9747183918952942,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9552329182624817,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9552329182624817,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9333741664886475,
+          "semantic_score": 0.6832239627838135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9028595685958862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8585161566734314,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Remove any wiring connections, and the panel will come o \u2026 ff of the frame.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wiring connections",
+          "start": 11,
+          "end": 29,
+          "confidence": 0.5059496760368347
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "panel",
+          "start": 39,
+          "end": 44,
+          "confidence": 0.9875312447547913
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "frame",
+          "start": 69,
+          "end": 74,
+          "confidence": 0.9791619777679443
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9966455101966858,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966455101966858,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966213703155518,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9950410723686218,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9899853467941284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9796887040138245,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9796887040138245,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9364044666290283,
+          "semantic_score": 0.5774418711662292,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8585161566734314,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7633310556411743,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Answered.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950410723686218,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941281080245972,
+          "semantic_score": 0.13389381766319275,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9902312159538269,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9833126664161682,
+          "semantic_score": 0.03596767783164978,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9742906093597412,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9501798748970032,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7633310556411743,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.7010092735290527,
+          "semantic_score": 0.03596767783164978,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "In Auto Parts and Repairs.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Auto Parts",
+          "start": 3,
+          "end": 13,
+          "confidence": 0.9856774806976318
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Repairs",
+          "start": 18,
+          "end": 25,
+          "confidence": 0.9667975902557373
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9966326355934143,
+          "semantic_score": 0.3041136860847473,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9941281080245972,
+          "semantic_score": 0.13389381766319275,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9913806319236755,
+          "semantic_score": 0.3199461102485657,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9876482486724854,
+          "semantic_score": 0.13389381766319275,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9801056981086731,
+          "semantic_score": 0.3199461102485657,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9770834445953369,
+          "semantic_score": 0.3199461102485657,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9729573726654053,
+          "semantic_score": 0.3220077157020569,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "In this video 1A Auto shows you how to remove or replace the interior door panel trim on your vehicle.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1A",
+          "start": 14,
+          "end": 16,
+          "confidence": 0.722898542881012
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1A Auto",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.9864605665206909
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "interior door panel trim",
+          "start": 61,
+          "end": 85,
+          "confidence": 0.5242225527763367
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vehicle",
+          "start": 94,
+          "end": 101,
+          "confidence": 0.8964879512786865
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9913806319236755,
+          "semantic_score": 0.3199461102485657,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9902312159538269,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9881551265716553,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9840659499168396,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9801056981086731,
+          "semantic_score": 0.3199461102485657,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9770834445953369,
+          "semantic_score": 0.3199461102485657,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9742906093597412,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9501798748970032,
+          "semantic_score": 0.012608546763658524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9496093988418579,
+          "semantic_score": 0.7948154211044312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.824902355670929,
+          "semantic_score": 0.7948154211044312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7429863214492798,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.6773020029067993,
+          "semantic_score": 0.6424033641815186,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6773020029067993,
+          "semantic_score": 0.6424033641815186,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "You need to remove the door panel for a number of different repairs, for example door handles, window regulators, power window motors, door locks and more.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "door panel",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.9420647621154785
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "door handles",
+          "start": 81,
+          "end": 93,
+          "confidence": 0.9749066829681396
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "window regulators",
+          "start": 95,
+          "end": 112,
+          "confidence": 0.9817183017730713
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "power window motors",
+          "start": 114,
+          "end": 133,
+          "confidence": 0.9828867316246033
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "door locks",
+          "start": 135,
+          "end": 145,
+          "confidence": 0.9640884399414062
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9968439340591431,
+          "semantic_score": 0.7136918902397156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968439340591431,
+          "semantic_score": 0.7136918902397156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9966326355934143,
+          "semantic_score": 0.3041136860847473,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9890750050544739,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9837478995323181,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.983028769493103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9734066128730774,
+          "semantic_score": 0.670143723487854,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7429863214492798,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "This video applies to the Chevy Impala, model years 06, 07, 08, 09, 10, 11, and 12.n this video 1A Auto shows you how to remove or replace the interior door panel trim on your vehicle.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "06",
+          "start": 52,
+          "end": 54,
+          "confidence": 0.9987289309501648
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "07",
+          "start": 56,
+          "end": 58,
+          "confidence": 0.9996656179428101
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "08",
+          "start": 60,
+          "end": 62,
+          "confidence": 0.9993661046028137
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "09",
+          "start": 64,
+          "end": 66,
+          "confidence": 0.9990894794464111
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10",
+          "start": 68,
+          "end": 70,
+          "confidence": 0.9983837604522705
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "11",
+          "start": 72,
+          "end": 74,
+          "confidence": 0.9986982345581055
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "12",
+          "start": 80,
+          "end": 82,
+          "confidence": 0.997876763343811
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "video",
+          "start": 90,
+          "end": 95,
+          "confidence": 0.48904553055763245
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chevy Impala",
+          "start": 26,
+          "end": 38,
+          "confidence": 0.8695905804634094
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "model years",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.5631259083747864
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1A Auto",
+          "start": 96,
+          "end": 103,
+          "confidence": 0.6784909963607788
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "interior door panel trim",
+          "start": 143,
+          "end": 167,
+          "confidence": 0.6454275846481323
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vehicle",
+          "start": 176,
+          "end": 183,
+          "confidence": 0.6690935492515564
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9793130159378052,
+          "semantic_score": 0.7948154211044312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9772138595581055,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9671235084533691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B07",
+          "confidence": 0.9589192271232605,
+          "semantic_score": 0.7948154211044312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9837478995323181,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.983028769493103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9731658697128296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9496093988418579,
+          "semantic_score": 0.7948154211044312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.824902355670929,
+          "semantic_score": 0.7948154211044312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7095217108726501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 46
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "To remove the rear door panel in your Chevy HHR, you will need to remove the two screws located inside of the door pull cup, and there's also one in the middle of the inside d \u2026 oor handle.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "rear door panel",
+          "start": 14,
+          "end": 29,
+          "confidence": 0.5186297297477722
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 77,
+          "end": 80,
+          "confidence": 0.7848593592643738
+        },
+        {
+          "tag": "NEGATION",
+          "text": "door pull cup",
+          "start": 110,
+          "end": 123,
+          "confidence": 0.5680963397026062
+        },
+        {
+          "tag": "NEGATION",
+          "text": "d \u2026 oor handle",
+          "start": 174,
+          "end": 188,
+          "confidence": 0.5348606705665588
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rear door panel",
+          "start": 14,
+          "end": 29,
+          "confidence": 0.7413598299026489
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Chevy HHR",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.982002854347229
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "door pull cup",
+          "start": 110,
+          "end": 123,
+          "confidence": 0.9125673174858093
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.995864748954773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9942943453788757,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9942943453788757,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937161803245544,
+          "semantic_score": 0.7995726466178894,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9731658697128296,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9074327945709229,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7095217108726501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 44
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "On the outer edge of the door there's also a pin the holds the panel in place, you will need to remove that.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9972350001335144,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968439340591431,
+          "semantic_score": 0.7136918902397156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966455101966858,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995864748954773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9796887040138245,
+          "semantic_score": 0.6364443302154541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9074327945709229,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.7961744070053101,
+          "semantic_score": 0.9140539765357971,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6773020029067993,
+          "semantic_score": 0.6424033641815186,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.6029377579689026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Then use a door panel removal tool to pry the door panel off of the HHR rear door.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "HHR rear door",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.844624936580658
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9972350001335144,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9965345859527588,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9944901466369629,
+          "semantic_score": 0.9999998807907104,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9942943453788757,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9759315848350525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9552329182624817,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6029377579689026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "An instructional video has also been enclosed below that shows this entire process and where everything's located.n the outer edge of the door there's also a pin the holds the panel in place, you will need to remove that.",
+      "tags": [
+        "NEGATION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "instructional video",
+          "start": 3,
+          "end": 22,
+          "confidence": 0.790534496307373
+        },
+        {
+          "tag": "NEGATION",
+          "text": "pin",
+          "start": 158,
+          "end": 161,
+          "confidence": 0.7045421600341797
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "instructional video",
+          "start": 3,
+          "end": 22,
+          "confidence": 0.9405244588851929
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "door",
+          "start": 138,
+          "end": 142,
+          "confidence": 0.9449988007545471
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pin",
+          "start": 158,
+          "end": 161,
+          "confidence": 0.9392749071121216
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "panel",
+          "start": 176,
+          "end": 181,
+          "confidence": 0.9184884428977966
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9852352142333984,
+          "semantic_score": 0.670143723487854,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9851412773132324,
+          "semantic_score": 0.5774418711662292,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B08",
+          "confidence": 0.9839212894439697,
+          "semantic_score": 0.670143723487854,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9800587296485901,
+          "semantic_score": 0.5774418711662292,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9839174747467041,
+          "semantic_score": 0.6832239627838135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9759315848350525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9759315848350525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9734066128730774,
+          "semantic_score": 0.670143723487854,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9364044666290283,
+          "semantic_score": 0.5774418711662292,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9333741664886475,
+          "semantic_score": 0.6832239627838135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7961744070053101,
+          "semantic_score": 0.9140539765357971,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.7961744070053101,
+          "semantic_score": 0.9140539765357971,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.7382650375366211,
+          "semantic_score": 0.49489444494247437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 47
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Then use a door panel removal tool to pry the door panel off of the HHR rear door.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "HHR rear door",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.844624936580658
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9965345859527588,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9944901466369629,
+          "semantic_score": 0.9999998807907104,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9942943453788757,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9939367175102234,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9759315848350525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9552329182624817,
+          "semantic_score": 0.9638864398002625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8650262951850891,
+          "semantic_score": 0.8040614128112793,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "An instructional video has also been enclosed below that shows this entire process and where everything's located.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "instructional video",
+          "start": 3,
+          "end": 22,
+          "confidence": 0.7156124711036682
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "instructional video",
+          "start": 3,
+          "end": 22,
+          "confidence": 0.5510768294334412
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "instructional video",
+          "start": 3,
+          "end": 22,
+          "confidence": 0.9088343977928162
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "process",
+          "start": 75,
+          "end": 82,
+          "confidence": 0.5901123881340027
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "everything",
+          "start": 93,
+          "end": 103,
+          "confidence": 0.6174668073654175
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9833126664161682,
+          "semantic_score": 0.03596767783164978,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9784638285636902,
+          "semantic_score": 0.03596767783164978,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.966996431350708,
+          "semantic_score": 0.3220077157020569,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B13",
+          "confidence": 0.9627275466918945,
+          "semantic_score": 0.49489444494247437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9729573726654053,
+          "semantic_score": 0.3220077157020569,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.7382650375366211,
+          "semantic_score": 0.49489444494247437,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7010092735290527,
+          "semantic_score": 0.03596767783164978,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.052764699998079,
+      "neighbor_search": 11.419607999996515,
+      "relation_candidate_build": 0.0002199000009568408,
+      "relation_inference": 13.13274430000456
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 15,
+    "relation_candidate_count": 71,
+    "visible_relation_count": 60,
+    "internal_relation_count": 80
+  }
+}

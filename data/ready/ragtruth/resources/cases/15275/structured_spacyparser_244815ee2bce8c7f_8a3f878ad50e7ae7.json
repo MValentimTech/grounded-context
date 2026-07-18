@@ -1,0 +1,986 @@
+{
+  "case_id": "15275",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "8a3f878ad50e7ae7",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The kinetic energy of an object depends on both its mass and velocity, with its velocity playing a much greater role.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "kinetic energy",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.6506310105323792
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "kinetic energy",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.5408151745796204
+        },
+        {
+          "tag": "CONDITION",
+          "text": "mass",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.7709398865699768
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "mass",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.7755383849143982
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "velocity",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.7169597744941711
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "velocity",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.6023776531219482
+        },
+        {
+          "tag": "CONDITION",
+          "text": "velocity",
+          "start": 80,
+          "end": 88,
+          "confidence": 0.8228270411491394
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kinetic energy",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.978184700012207
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "object",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.9952765703201294
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mass",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.9881298542022705
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "velocity",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.9979987740516663
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973106384277344,
+          "semantic_score": 0.626340389251709,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9926177859306335,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9909747242927551,
+          "semantic_score": 0.6201235055923462,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9894418716430664,
+          "semantic_score": 0.6306842565536499,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Examples of Kinetic Energy: 1.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 28,
+          "end": 29,
+          "confidence": 0.9101503491401672
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Kinetic Energy",
+          "start": 12,
+          "end": 26,
+          "confidence": 0.9513486623764038
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9963261485099792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9738065004348755,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.965468168258667,
+          "semantic_score": 0.612838864326477,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9409616589546204,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "An airplane has a large amount of kinetic energy in flight due to its large mass and fast velocity.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "mass",
+          "start": 76,
+          "end": 80,
+          "confidence": 0.7172031402587891
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "fast velocity",
+          "start": 85,
+          "end": 98,
+          "confidence": 0.5474677681922913
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "airplane",
+          "start": 3,
+          "end": 11,
+          "confidence": 0.9944517016410828
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kinetic energy",
+          "start": 34,
+          "end": 48,
+          "confidence": 0.6730906963348389
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mass",
+          "start": 76,
+          "end": 80,
+          "confidence": 0.8519687056541443
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "velocity",
+          "start": 90,
+          "end": 98,
+          "confidence": 0.8054269552230835
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973137974739075,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9911143779754639,
+          "semantic_score": 0.6133743524551392,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9909747242927551,
+          "semantic_score": 0.6201235055923462,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.986305832862854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "2.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.986305832862854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9828086495399475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9552989602088928,
+          "semantic_score": 0.19019323587417603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8872178196907043,
+          "semantic_score": 0.12310928851366043,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "A baseball thrown by a pitcher, although having a small mass, can have a large amount of kinetic energy due to its fast velocity.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "mass",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.45643386244773865
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "fast velocity",
+          "start": 115,
+          "end": 128,
+          "confidence": 0.6385476589202881
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baseball",
+          "start": 2,
+          "end": 10,
+          "confidence": 0.99293053150177
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pitcher",
+          "start": 23,
+          "end": 30,
+          "confidence": 0.9742728471755981
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kinetic energy",
+          "start": 89,
+          "end": 103,
+          "confidence": 0.4603917896747589
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "velocity",
+          "start": 120,
+          "end": 128,
+          "confidence": 0.4796472191810608
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972844123840332,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9911143779754639,
+          "semantic_score": 0.6133743524551392,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9894418716430664,
+          "semantic_score": 0.6306842565536499,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9860280752182007,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "3. Examples of Potential Energy and Kinetic Energy.",
+      "tags": [
+        "CAUSE",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Potential Energy",
+          "start": 15,
+          "end": 31,
+          "confidence": 0.9311681389808655
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Kinetic Energy",
+          "start": 36,
+          "end": 50,
+          "confidence": 0.8888806104660034
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Kinetic Energy",
+          "start": 36,
+          "end": 50,
+          "confidence": 0.5400665998458862
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Potential Energy",
+          "start": 15,
+          "end": 31,
+          "confidence": 0.9989873766899109
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Kinetic Energy",
+          "start": 36,
+          "end": 50,
+          "confidence": 0.9987579584121704
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9963800311088562,
+          "semantic_score": 0.7198468446731567,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9862240552902222,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9860280752182007,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9842455983161926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Potential energy is that energy stored in any body whereas kinetic energy is the energy a body possesses by its motion.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Potential energy",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.6917665600776672
+        },
+        {
+          "tag": "CAUSE",
+          "text": "kinetic energy",
+          "start": 59,
+          "end": 73,
+          "confidence": 0.5957335829734802
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Potential energy",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9589688777923584
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kinetic energy",
+          "start": 59,
+          "end": 73,
+          "confidence": 0.9641741514205933
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.9170864224433899
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "motion",
+          "start": 112,
+          "end": 118,
+          "confidence": 0.5110899209976196
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973137974739075,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9973106384277344,
+          "semantic_score": 0.626340389251709,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972844123840332,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9969260096549988,
+          "semantic_score": 0.6213485598564148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "We see many a activities across us like a car moves,a ball rolls, river flows, an athlete runs, rides in amusement park, a satellite in orbit etc. Gravitational Potential Energy.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Gravitational Potential Energy",
+          "start": 147,
+          "end": 177,
+          "confidence": 0.8069471716880798
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "car",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.9759231805801392
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ball",
+          "start": 54,
+          "end": 58,
+          "confidence": 0.9701219797134399
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "river",
+          "start": 66,
+          "end": 71,
+          "confidence": 0.972614586353302
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "athlete",
+          "start": 82,
+          "end": 89,
+          "confidence": 0.9894909262657166
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "amusement park",
+          "start": 105,
+          "end": 119,
+          "confidence": 0.8988034129142761
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "satellite",
+          "start": 123,
+          "end": 132,
+          "confidence": 0.9768562912940979
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gravitational Potential Energy",
+          "start": 147,
+          "end": 177,
+          "confidence": 0.6754425168037415
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968621730804443,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9857930541038513,
+          "semantic_score": 0.5791442394256592,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9597082138061523,
+          "semantic_score": 0.5791442394256592,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9219517111778259,
+          "semantic_score": 0.4817970097064972,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 38
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The two examples above illustrate the two forms of potential energy to be discussed in this course-gravitational potential energy and elastic potential energy.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "elastic potential energy",
+          "start": 134,
+          "end": 158,
+          "confidence": 0.7026053667068481
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potential energy",
+          "start": 113,
+          "end": 129,
+          "confidence": 0.8188059329986572
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "elastic potential energy",
+          "start": 134,
+          "end": 158,
+          "confidence": 0.8493738174438477
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9946877956390381,
+          "semantic_score": 0.6170054078102112,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Gravitational potential energy is the energy stored in an object as the result of its vertical position or height.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "vertical position",
+          "start": 86,
+          "end": 103,
+          "confidence": 0.70040363073349
+        },
+        {
+          "tag": "CONDITION",
+          "text": "vertical position",
+          "start": 86,
+          "end": 103,
+          "confidence": 0.5137715339660645
+        },
+        {
+          "tag": "CONDITION",
+          "text": "height",
+          "start": 107,
+          "end": 113,
+          "confidence": 0.8497170209884644
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gravitational potential energy",
+          "start": 0,
+          "end": 30,
+          "confidence": 0.9498661756515503
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "object",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.9788458347320557
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vertical position",
+          "start": 86,
+          "end": 103,
+          "confidence": 0.6816872358322144
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "height",
+          "start": 107,
+          "end": 113,
+          "confidence": 0.7522185444831848
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969260096549988,
+          "semantic_score": 0.6213485598564148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9926177859306335,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9857930541038513,
+          "semantic_score": 0.5791442394256592,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.721438199994736,
+      "neighbor_search": 11.45303089999652,
+      "relation_candidate_build": 0.00033090000215452164,
+      "relation_inference": 12.076642400003038
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 55,
+    "visible_relation_count": 36,
+    "internal_relation_count": 0
+  }
+}

@@ -1,0 +1,1598 @@
+{
+  "case_id": "12372",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "2cfd0cdb463fbc58",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The Tennessee Flag has a field of crimson red and a blue circle in its center bordered in white.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee Flag",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.9690296649932861
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9955863952636719,
+          "semantic_score": 0.46702611446380615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.995183527469635,
+          "semantic_score": 0.48723652958869934,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9946269392967224,
+          "semantic_score": 0.6584921479225159,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9922921061515808,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9820598363876343,
+          "semantic_score": 0.6584921479225159,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Within the circle there are 3 white stars, each provided with 5 points.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5 points",
+          "start": 62,
+          "end": 70,
+          "confidence": 0.9179140329360962
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circle",
+          "start": 11,
+          "end": 17,
+          "confidence": 0.7972058653831482
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "white stars",
+          "start": 30,
+          "end": 41,
+          "confidence": 0.8976467847824097
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9953076243400574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9935868978500366,
+          "semantic_score": 0.6221186518669128,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9925617575645447,
+          "semantic_score": 0.5145736932754517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9922921061515808,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "There is a narrow vertical stripe of blue on the flag's left side and another thin white line on the inner side.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.9958128333091736
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9960904717445374,
+          "semantic_score": 0.6454126834869385,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.995888888835907,
+          "semantic_score": 0.5770348310470581,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955240488052368,
+          "semantic_score": 0.5885521173477173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9955240488052368,
+          "semantic_score": 0.5885521173477173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "According to the designer of the Tennessee Flag, each symbol had a notable meaning.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "designer",
+          "start": 17,
+          "end": 25,
+          "confidence": 0.6651445627212524
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "designer",
+          "start": 17,
+          "end": 25,
+          "confidence": 0.5674059391021729
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee Flag",
+          "start": 33,
+          "end": 47,
+          "confidence": 0.8829780220985413
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9951155185699463,
+          "semantic_score": 0.6964476108551025,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9927942156791687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9909324645996094,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9886638522148132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Firstly the colors on the flag are extremely significant.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.9994066953659058
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9955240488052368,
+          "semantic_score": 0.5885521173477173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9951866269111633,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945909976959229,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9945437908172607,
+          "semantic_score": 0.487631231546402,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "White, red and blue are the national colors of the US.White is a symbol of purity, blue stands for the patriotism of the people of Tennessee and red stands for the readiness of the people to shed blood during warfare.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "White",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.702261745929718
+        },
+        {
+          "tag": "CAUSE",
+          "text": "patriotism",
+          "start": 103,
+          "end": 113,
+          "confidence": 0.6272624135017395
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Tennessee",
+          "start": 131,
+          "end": 140,
+          "confidence": 0.732028067111969
+        },
+        {
+          "tag": "CAUSE",
+          "text": "warfare",
+          "start": 209,
+          "end": 216,
+          "confidence": 0.48637330532073975
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "White",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8586286902427673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red",
+          "start": 7,
+          "end": 10,
+          "confidence": 0.8679190874099731
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US",
+          "start": 51,
+          "end": 53,
+          "confidence": 0.7537548542022705
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "purity",
+          "start": 75,
+          "end": 81,
+          "confidence": 0.6240668296813965
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blue",
+          "start": 83,
+          "end": 87,
+          "confidence": 0.8570162653923035
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "patriotism",
+          "start": 103,
+          "end": 113,
+          "confidence": 0.5605432987213135
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.6962422728538513
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee",
+          "start": 131,
+          "end": 140,
+          "confidence": 0.8986412882804871
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "warfare",
+          "start": 209,
+          "end": 216,
+          "confidence": 0.5088809728622437
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.989925742149353,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.986247718334198,
+          "semantic_score": 0.6277150511741638,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9795777201652527,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9792256355285645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9210675358772278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 45
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The 3 white stars symbolize the 3 disparate forms of land that divide the state.here is a narrow vertical stripe of blue on the flag's left side and another thin white line on the inner side.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 32,
+          "end": 33,
+          "confidence": 0.9927927255630493
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "3 white stars",
+          "start": 4,
+          "end": 17,
+          "confidence": 0.7070722579956055
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "land",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.5428825616836548
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "state",
+          "start": 74,
+          "end": 79,
+          "confidence": 0.8445999622344971
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag",
+          "start": 128,
+          "end": 132,
+          "confidence": 0.854311466217041
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9960904717445374,
+          "semantic_score": 0.6454126834869385,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9954434633255005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9945437908172607,
+          "semantic_score": 0.487631231546402,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945437908172607,
+          "semantic_score": 0.487631231546402,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9210675358772278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.6043661832809448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "According to the designer of the Tennessee Flag, each symbol had a notable meaning.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "designer",
+          "start": 17,
+          "end": 25,
+          "confidence": 0.6651445627212524
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "designer",
+          "start": 17,
+          "end": 25,
+          "confidence": 0.5674059391021729
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee Flag",
+          "start": 33,
+          "end": 47,
+          "confidence": 0.8829780220985413
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9951155185699463,
+          "semantic_score": 0.6964476108551025,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9922161102294922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9909324645996094,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9886638522148132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Firstly the colors on the flag are extremely significant.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.9994066953659058
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9955240488052368,
+          "semantic_score": 0.5885521173477173,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9951866269111633,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950531125068665,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9945909976959229,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The flag was designed by Colonel LeRoy Reeves of the Tennessee National Guard, a Johnson City attorney who was serving in the Tennessee National Guard in 1905 when he created the new flag design.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1905",
+          "start": 154,
+          "end": 158,
+          "confidence": 0.9811564683914185
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Colonel LeRoy Reeves",
+          "start": 25,
+          "end": 45,
+          "confidence": 0.9573304653167725
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Johnson City",
+          "start": 81,
+          "end": 93,
+          "confidence": 0.7485915422439575
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee National Guard",
+          "start": 126,
+          "end": 150,
+          "confidence": 0.9524135589599609
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9950531125068665,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9938674569129944,
+          "semantic_score": 0.6670238971710205,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9876669645309448,
+          "semantic_score": 0.6680623292922974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9876669645309448,
+          "semantic_score": 0.6680623292922974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9889315366744995,
+          "semantic_score": 0.6670238971710205,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The Tennessee State Legislature officially adopted the flag on April 17, 1905.In a 2001 poll conducted by the North American Vexillological Association, the flag of Tennessee was ranked 14th in a list of 72 flags of North America, including all the state and provincial flags of the United States and Canada.he Tennessee State Legislature officially adopted the flag on April 17, 1905.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2001",
+          "start": 83,
+          "end": 87,
+          "confidence": 0.7472625374794006
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "14th",
+          "start": 186,
+          "end": 190,
+          "confidence": 0.4701884686946869
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "72",
+          "start": 204,
+          "end": 206,
+          "confidence": 0.9849557280540466
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "April 17, 1905",
+          "start": 370,
+          "end": 384,
+          "confidence": 0.906467616558075
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee State Legislature",
+          "start": 4,
+          "end": 31,
+          "confidence": 0.978847086429596
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "North American Vexillological Association",
+          "start": 110,
+          "end": 151,
+          "confidence": 0.518404483795166
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "North American Vexillological Association",
+          "start": 110,
+          "end": 151,
+          "confidence": 0.7954944968223572
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag of Tennessee",
+          "start": 157,
+          "end": 174,
+          "confidence": 0.9042049646377563
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United States",
+          "start": 283,
+          "end": 296,
+          "confidence": 0.8139496445655823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Canada",
+          "start": 301,
+          "end": 307,
+          "confidence": 0.852834165096283
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951155185699463,
+          "semantic_score": 0.6964476108551025,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9951155185699463,
+          "semantic_score": 0.6964476108551025,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9946269392967224,
+          "semantic_score": 0.6584921479225159,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9938674569129944,
+          "semantic_score": 0.6670238971710205,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9889315366744995,
+          "semantic_score": 0.6670238971710205,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9820598363876343,
+          "semantic_score": 0.6584921479225159,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 71
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "In a 2001 poll conducted by the North American Vexillological Association, the flag of Tennessee was ranked 14th in a list of 72 flags of North America, including all the state and provincial flags of the United States and Canada.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2001",
+          "start": 5,
+          "end": 9,
+          "confidence": 0.8126155138015747
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "14th",
+          "start": 108,
+          "end": 112,
+          "confidence": 0.5414527654647827
+        },
+        {
+          "tag": "RESULT",
+          "text": "14th",
+          "start": 108,
+          "end": 112,
+          "confidence": 0.6887404322624207
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "72",
+          "start": 126,
+          "end": 128,
+          "confidence": 0.9893893599510193
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "United States",
+          "start": 205,
+          "end": 218,
+          "confidence": 0.6671872735023499
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Canada",
+          "start": 223,
+          "end": 229,
+          "confidence": 0.5682960748672485
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "North American Vexillological Association",
+          "start": 32,
+          "end": 73,
+          "confidence": 0.8824333548545837
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag of Tennessee",
+          "start": 79,
+          "end": 96,
+          "confidence": 0.9974602460861206
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United States",
+          "start": 205,
+          "end": 218,
+          "confidence": 0.9838472008705139
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Canada",
+          "start": 223,
+          "end": 229,
+          "confidence": 0.9909760355949402
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9900367259979248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9891152381896973,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9800785779953003,
+          "semantic_score": 0.8438634872436523,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B11",
+          "confidence": 0.7980376482009888,
+          "semantic_score": 0.8438634872436523,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The white stars on a field of blue represent the three additional stars on the American Flag as Tennessee was the 16th state admitted to the union.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 49,
+          "end": 54,
+          "confidence": 0.5640336275100708
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Tennessee",
+          "start": 96,
+          "end": 105,
+          "confidence": 0.722025990486145
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "16th",
+          "start": 114,
+          "end": 118,
+          "confidence": 0.8306834697723389
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "American Flag",
+          "start": 79,
+          "end": 92,
+          "confidence": 0.8416785001754761
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee",
+          "start": 96,
+          "end": 105,
+          "confidence": 0.9791485071182251
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "union",
+          "start": 141,
+          "end": 146,
+          "confidence": 0.8773196935653687
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9932312965393066,
+          "semantic_score": 0.7335970997810364,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9925617575645447,
+          "semantic_score": 0.5145736932754517,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9914867877960205,
+          "semantic_score": 0.6535840034484863,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9900367259979248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "They also represent the thr \u2026 ee Grand Divisions of Tennessee-East, Middle and West.hey are bound together by the endless circle of the blue field, the symbol being three bound together in one-an indissoluble trinity.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "West",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.4966464638710022
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 165,
+          "end": 170,
+          "confidence": 0.9530897736549377
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tennessee-East",
+          "start": 52,
+          "end": 66,
+          "confidence": 0.8989261388778687
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Middle",
+          "start": 68,
+          "end": 74,
+          "confidence": 0.8927954435348511
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "West",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.8622948527336121
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blue field",
+          "start": 136,
+          "end": 146,
+          "confidence": 0.9897710084915161
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9897403717041016,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9862610697746277,
+          "semantic_score": 0.557743489742279,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9756843447685242,
+          "semantic_score": 0.3537634611129761,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9749504327774048,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 44
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "The large field is crimson.",
+      "tags": [
+        "NEGATION",
+        "CONTRAST",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "crimson",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.6952805519104004
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "crimson",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.4647987484931946
+        },
+        {
+          "tag": "NEGATION",
+          "text": "crimson",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.9737864136695862
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "large field",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.6777387261390686
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968603849411011,
+          "semantic_score": 0.47563010454177856,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9955863952636719,
+          "semantic_score": 0.46702611446380615,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9940512776374817,
+          "semantic_score": 0.26557037234306335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9897403717041016,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "The final blue bar relieves the sameness of the crimson field and prevents the flag from showing too much crimson when hanging limp.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "showing too much crimson",
+          "start": 89,
+          "end": 113,
+          "confidence": 0.5228254199028015
+        },
+        {
+          "tag": "CONDITION",
+          "text": "hanging limp",
+          "start": 119,
+          "end": 131,
+          "confidence": 0.7023542523384094
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "hanging limp",
+          "start": 119,
+          "end": 131,
+          "confidence": 0.5158719420433044
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blue bar",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.7028517723083496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "crimson field",
+          "start": 48,
+          "end": 61,
+          "confidence": 0.8340070247650146
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flag",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.9607751965522766
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9968603849411011,
+          "semantic_score": 0.47563010454177856,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995888888835907,
+          "semantic_score": 0.5770348310470581,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9954434633255005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9951866269111633,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.6043661832809448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.427112700010184,
+      "neighbor_search": 11.648569800003315,
+      "relation_candidate_build": 0.000596199999563396,
+      "relation_inference": 14.324643300002208
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 16,
+    "relation_candidate_count": 86,
+    "visible_relation_count": 64,
+    "internal_relation_count": 8
+  }
+}

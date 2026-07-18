@@ -1,0 +1,1977 @@
+{
+  "case_id": "15422",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "fbc5e84aeff9d7a2",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Monoamniotic twins occur when the split takes place after the ninth day after fertilization.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Monoamniotic twins",
+          "start": 0,
+          "end": 18,
+          "confidence": 0.9384610056877136
+        },
+        {
+          "tag": "CAUSE",
+          "text": "split",
+          "start": 34,
+          "end": 39,
+          "confidence": 0.9640125632286072
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "ninth day",
+          "start": 62,
+          "end": 71,
+          "confidence": 0.846092700958252
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "ninth day after fertilization",
+          "start": 62,
+          "end": 91,
+          "confidence": 0.7366538643836975
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Monoamniotic twins",
+          "start": 0,
+          "end": 18,
+          "confidence": 0.9963774085044861
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "split",
+          "start": 34,
+          "end": 39,
+          "confidence": 0.864170253276825
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fertilization",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.8174448013305664
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9925020933151245,
+          "semantic_score": 0.6150466203689575,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9885580539703369,
+          "semantic_score": 0.6178423762321472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9883629679679871,
+          "semantic_score": 0.6615173816680908,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9766353368759155,
+          "semantic_score": 0.6615173816680908,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9768441319465637,
+          "semantic_score": 0.6150466203689575,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Conjoined twins: When the division of the developing zygote into 2 embryos occurs, 99% of the time it is within 8 days of fertilization.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "division",
+          "start": 26,
+          "end": 34,
+          "confidence": 0.6543010473251343
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 65,
+          "end": 66,
+          "confidence": 0.8043086528778076
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "99%",
+          "start": 83,
+          "end": 86,
+          "confidence": 0.8236281275749207
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "99%",
+          "start": 83,
+          "end": 86,
+          "confidence": 0.8462622761726379
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "8 days",
+          "start": 112,
+          "end": 118,
+          "confidence": 0.5877135992050171
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "8 days",
+          "start": 112,
+          "end": 118,
+          "confidence": 0.8014695048332214
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Conjoined twins",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.9340788125991821
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zygote",
+          "start": 53,
+          "end": 59,
+          "confidence": 0.932813823223114
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "embryos",
+          "start": 67,
+          "end": 74,
+          "confidence": 0.9020785689353943
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fertilization",
+          "start": 122,
+          "end": 135,
+          "confidence": 0.5921036005020142
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9941049218177795,
+          "semantic_score": 0.618607759475708,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9940164089202881,
+          "semantic_score": 0.5922881364822388,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9925020933151245,
+          "semantic_score": 0.6150466203689575,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9919179081916809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9895316362380981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9880452752113342,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9768441319465637,
+          "semantic_score": 0.6150466203689575,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9675381779670715,
+          "semantic_score": 0.618607759475708,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9667831063270569,
+          "semantic_score": 0.618607759475708,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9649978876113892,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7589057683944702,
+          "semantic_score": 0.5922881364822388,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Mortality is highest for conjoined twins due to the many complications resulting from shared organs.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Mortality",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.694761335849762
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "highest",
+          "start": 13,
+          "end": 20,
+          "confidence": 0.5789902210235596
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "conjoined twins",
+          "start": 25,
+          "end": 40,
+          "confidence": 0.48753154277801514
+        },
+        {
+          "tag": "CONDITION",
+          "text": "conjoined twins",
+          "start": 25,
+          "end": 40,
+          "confidence": 0.8391088247299194
+        },
+        {
+          "tag": "RESULT",
+          "text": "complications",
+          "start": 57,
+          "end": 70,
+          "confidence": 0.9692997336387634
+        },
+        {
+          "tag": "CAUSE",
+          "text": "shared organs",
+          "start": 86,
+          "end": 99,
+          "confidence": 0.990292489528656
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mortality",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8491635322570801
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "conjoined twins",
+          "start": 25,
+          "end": 40,
+          "confidence": 0.9924744963645935
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "complications",
+          "start": 57,
+          "end": 70,
+          "confidence": 0.9687339067459106
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shared organs",
+          "start": 86,
+          "end": 99,
+          "confidence": 0.9890433549880981
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9919179081916809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9907649755477905,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.99000084400177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9899507164955139,
+          "semantic_score": 0.4421384930610657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9926034808158875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9880452752113342,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9645578265190125,
+          "semantic_score": 0.48373520374298096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9489041566848755,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7530952095985413,
+          "semantic_score": 0.4421384930610657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Dizygotic twin pregnancies are slightly more likely when the following factors are present in the woman: 1 She is of West African descent (especially Yoruba) 2",
+      "tags": [
+        "NEGATION",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Dizygotic twin pregnancies",
+          "start": 0,
+          "end": 26,
+          "confidence": 0.7408356070518494
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "slightly more likely",
+          "start": 31,
+          "end": 51,
+          "confidence": 0.5287147164344788
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "slightly more likely",
+          "start": 31,
+          "end": 51,
+          "confidence": 0.7045542597770691
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 105,
+          "end": 106,
+          "confidence": 0.586316704750061
+        },
+        {
+          "tag": "CAUSE",
+          "text": "West African descent",
+          "start": 117,
+          "end": 137,
+          "confidence": 0.740531861782074
+        },
+        {
+          "tag": "CONDITION",
+          "text": "West African descent",
+          "start": 117,
+          "end": 137,
+          "confidence": 0.47710365056991577
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Yoruba",
+          "start": 150,
+          "end": 156,
+          "confidence": 0.6040759086608887
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Yoruba",
+          "start": 150,
+          "end": 156,
+          "confidence": 0.461448609828949
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 158,
+          "end": 159,
+          "confidence": 0.671997606754303
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "woman",
+          "start": 98,
+          "end": 103,
+          "confidence": 0.5285933017730713
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "West African",
+          "start": 117,
+          "end": 129,
+          "confidence": 0.8068773150444031
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Yoruba",
+          "start": 150,
+          "end": 156,
+          "confidence": 0.9879516959190369
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9918243288993835,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9916222095489502,
+          "semantic_score": 0.2744787633419037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9905967712402344,
+          "semantic_score": 0.21178269386291504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9902963042259216,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9926034808158875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9922234416007996,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9895316362380981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9852109551429749,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.979253888130188,
+          "semantic_score": 0.21178269386291504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9777920246124268,
+          "semantic_score": 0.21178269386291504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9775101542472839,
+          "semantic_score": 0.2744787633419037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9649978876113892,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9535669684410095,
+          "semantic_score": 0.2744787633419037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9489041566848755,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9070138335227966,
+          "semantic_score": 0.5721312761306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7179103493690491,
+          "semantic_score": 0.5721312761306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6292959451675415,
+          "semantic_score": 0.5254983305931091,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "She is between the age of 30 and 40 years.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "30",
+          "start": 26,
+          "end": 28,
+          "confidence": 0.978005588054657
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "40",
+          "start": 33,
+          "end": 35,
+          "confidence": 0.9813887476921082
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "She",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9961791038513184
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9949683547019958,
+          "semantic_score": 0.48460984230041504,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9897935390472412,
+          "semantic_score": 0.4579077363014221,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9887481927871704,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.988146960735321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.979253888130188,
+          "semantic_score": 0.21178269386291504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9777920246124268,
+          "semantic_score": 0.21178269386291504,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "3",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972227811813354,
+          "semantic_score": 0.09917580336332321,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9941018223762512,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.988146960735321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9860981702804565,
+          "semantic_score": 0.8587828874588013,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "She is greater than average height and weight.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "weight",
+          "start": 39,
+          "end": 45,
+          "confidence": 0.5936520099639893
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "She",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8881918787956238
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "height",
+          "start": 28,
+          "end": 34,
+          "confidence": 0.5001958608627319
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "weight",
+          "start": 39,
+          "end": 45,
+          "confidence": 0.6862652897834778
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9952200055122375,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9949683547019958,
+          "semantic_score": 0.48460984230041504,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941018223762512,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9938473105430603,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9775101542472839,
+          "semantic_score": 0.2744787633419037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9535669684410095,
+          "semantic_score": 0.2744787633419037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "4",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971572160720825,
+          "semantic_score": 0.1234627515077591,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9938473105430603,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9860981702804565,
+          "semantic_score": 0.8587828874588013,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.985905110836029,
+          "semantic_score": 0.0708559975028038,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "She has had several previous pregnancies.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "several",
+          "start": 12,
+          "end": 19,
+          "confidence": 0.8664243817329407
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pregnancies",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.7081453800201416
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "She",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9941376447677612
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9952200055122375,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9907037615776062,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9900140762329102,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9897935390472412,
+          "semantic_score": 0.4579077363014221,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9922234416007996,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9852109551429749,
+          "semantic_score": 0.4956144690513611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Twins are two offspring produced by the same pregnancy.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Twins",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.6850041151046753
+        },
+        {
+          "tag": "RESULT",
+          "text": "Twins",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.5513316988945007
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 10,
+          "end": 13,
+          "confidence": 0.8676228523254395
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pregnancy",
+          "start": 45,
+          "end": 54,
+          "confidence": 0.7713251709938049
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pregnancy",
+          "start": 45,
+          "end": 54,
+          "confidence": 0.5183853507041931
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Twins",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9950785636901855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "offspring",
+          "start": 14,
+          "end": 23,
+          "confidence": 0.9462528228759766
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pregnancy",
+          "start": 45,
+          "end": 54,
+          "confidence": 0.9472947120666504
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9975305199623108,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9922004342079163,
+          "semantic_score": 0.7061905860900879,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9896995425224304,
+          "semantic_score": 0.777101993560791,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9883629679679871,
+          "semantic_score": 0.6615173816680908,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9841622114181519,
+          "semantic_score": 0.5328894257545471,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9645578265190125,
+          "semantic_score": 0.48373520374298096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9070138335227966,
+          "semantic_score": 0.5721312761306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.7179103493690491,
+          "semantic_score": 0.5721312761306763,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Twins can be either monozygotic (identical), meaning that they develop from one zygote, which splits and forms two embryos, or dizygotic (fraternal), meaning that they develop from two different eggs.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "monozygotic",
+          "start": 20,
+          "end": 31,
+          "confidence": 0.5863634347915649
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 181,
+          "end": 184,
+          "confidence": 0.5151345133781433
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Twins",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9707605838775635
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "monozygotic",
+          "start": 20,
+          "end": 31,
+          "confidence": 0.6057496666908264
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zygote",
+          "start": 80,
+          "end": 86,
+          "confidence": 0.8009697198867798
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "embryos",
+          "start": 115,
+          "end": 122,
+          "confidence": 0.7407379150390625
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dizygotic",
+          "start": 127,
+          "end": 136,
+          "confidence": 0.7074377536773682
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 195,
+          "end": 199,
+          "confidence": 0.6825610995292664
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997162401676178,
+          "semantic_score": 0.5965923070907593,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9941049218177795,
+          "semantic_score": 0.618607759475708,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9896995425224304,
+          "semantic_score": 0.777101993560791,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9893850684165955,
+          "semantic_score": 0.5254983305931091,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9862784743309021,
+          "semantic_score": 0.5384811758995056,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9675381779670715,
+          "semantic_score": 0.618607759475708,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9667831063270569,
+          "semantic_score": 0.618607759475708,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.6292959451675415,
+          "semantic_score": 0.5254983305931091,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "In fraternal twins, each twin is fertilized by its own sperm cell.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "sperm cell",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.9272257089614868
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fraternal twins",
+          "start": 3,
+          "end": 18,
+          "confidence": 0.9448367357254028
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "twin",
+          "start": 25,
+          "end": 29,
+          "confidence": 0.8005916476249695
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sperm cell",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.9605188965797424
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973570108413696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9940164089202881,
+          "semantic_score": 0.5922881364822388,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9922004342079163,
+          "semantic_score": 0.7061905860900879,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9899507164955139,
+          "semantic_score": 0.4421384930610657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9901505708694458,
+          "semantic_score": 0.3927720785140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9263741374015808,
+          "semantic_score": 0.3927720785140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7589057683944702,
+          "semantic_score": 0.5922881364822388,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7530952095985413,
+          "semantic_score": 0.4421384930610657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "In contrast, a fetus that develops alone in the womb is called a singleton, and the general term for one offspring of a multiple birth is multiple.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONTRAST",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "singleton",
+          "start": 65,
+          "end": 74,
+          "confidence": 0.5423009991645813
+        },
+        {
+          "tag": "NEGATION",
+          "text": "singleton",
+          "start": 65,
+          "end": 74,
+          "confidence": 0.5473196506500244
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "one",
+          "start": 101,
+          "end": 104,
+          "confidence": 0.8450644016265869
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "multiple",
+          "start": 138,
+          "end": 146,
+          "confidence": 0.533983051776886
+        },
+        {
+          "tag": "NEGATION",
+          "text": "multiple",
+          "start": 138,
+          "end": 146,
+          "confidence": 0.6097692847251892
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fetus",
+          "start": 15,
+          "end": 20,
+          "confidence": 0.9821711778640747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "womb",
+          "start": 48,
+          "end": 52,
+          "confidence": 0.8668367266654968
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "singleton",
+          "start": 65,
+          "end": 74,
+          "confidence": 0.6395837068557739
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "offspring",
+          "start": 105,
+          "end": 114,
+          "confidence": 0.9765497446060181
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "multiple",
+          "start": 120,
+          "end": 128,
+          "confidence": 0.8050189018249512
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9975305199623108,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9973570108413696,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9972227811813354,
+          "semantic_score": 0.09917580336332321,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972086548805237,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9551042318344116,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Non-related look-alikes whose resemblance parallels that of twins are referred to as doppelgangers.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "doppelgangers",
+          "start": 85,
+          "end": 98,
+          "confidence": 0.4813919961452484
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Non-related look-alikes",
+          "start": 0,
+          "end": 23,
+          "confidence": 0.8778016567230225
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "twins",
+          "start": 60,
+          "end": 65,
+          "confidence": 0.9704874157905579
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "doppelgangers",
+          "start": 85,
+          "end": 98,
+          "confidence": 0.9794628024101257
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972086548805237,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9875131249427795,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9751209020614624,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9608623385429382,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9901505708694458,
+          "semantic_score": 0.3927720785140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9862784743309021,
+          "semantic_score": 0.5384811758995056,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9841622114181519,
+          "semantic_score": 0.5328894257545471,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9551042318344116,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9263741374015808,
+          "semantic_score": 0.3927720785140991,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.81942899999558,
+      "neighbor_search": 11.659270999996806,
+      "relation_candidate_build": 0.0003209999995306134,
+      "relation_inference": 12.105219499993837
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 63,
+    "visible_relation_count": 56,
+    "internal_relation_count": 50
+  }
+}

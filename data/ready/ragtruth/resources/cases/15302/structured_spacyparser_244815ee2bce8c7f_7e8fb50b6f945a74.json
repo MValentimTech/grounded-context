@@ -1,0 +1,1878 @@
+{
+  "case_id": "15302",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "7e8fb50b6f945a74",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Your carbon footprint measures the environmental impact of your lifestyle.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "carbon footprint",
+          "start": 5,
+          "end": 21,
+          "confidence": 0.747380793094635
+        },
+        {
+          "tag": "CAUSE",
+          "text": "environmental impact",
+          "start": 35,
+          "end": 55,
+          "confidence": 0.5107877254486084
+        },
+        {
+          "tag": "RESULT",
+          "text": "environmental impact",
+          "start": 35,
+          "end": 55,
+          "confidence": 0.8746882081031799
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lifestyle",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.473007470369339
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 5,
+          "end": 21,
+          "confidence": 0.9690125584602356
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "environmental impact",
+          "start": 35,
+          "end": 55,
+          "confidence": 0.9705443382263184
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lifestyle",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.939708948135376
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9875195026397705,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9874901175498962,
+          "semantic_score": 0.730523943901062,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9831937551498413,
+          "semantic_score": 0.5316009521484375,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9825133681297302,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.6406353712081909,
+          "semantic_score": 0.5785093903541565,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Everything you do has an impact --- positive or negative --- on the environment.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Everything you do",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.725391685962677
+        },
+        {
+          "tag": "RESULT",
+          "text": "positive",
+          "start": 36,
+          "end": 44,
+          "confidence": 0.719052791595459
+        },
+        {
+          "tag": "RESULT",
+          "text": "negative",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.6720747351646423
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "environment",
+          "start": 68,
+          "end": 79,
+          "confidence": 0.9988446235656738
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9908080697059631,
+          "semantic_score": 0.3443591296672821,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.982951819896698,
+          "semantic_score": 0.4127838611602783,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9828420281410217,
+          "semantic_score": 0.3443591296672821,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9573932886123657,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "That's the concept behind your carbon footprint, which is one method of measuring the environmental effect of your lifestyle.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "carbon footprint",
+          "start": 31,
+          "end": 47,
+          "confidence": 0.7097823619842529
+        },
+        {
+          "tag": "RESULT",
+          "text": "environmental effect",
+          "start": 86,
+          "end": 106,
+          "confidence": 0.7384071350097656
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lifestyle",
+          "start": 115,
+          "end": 124,
+          "confidence": 0.5765588283538818
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 31,
+          "end": 47,
+          "confidence": 0.9918501377105713
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "environmental effect",
+          "start": 86,
+          "end": 106,
+          "confidence": 0.9471569061279297
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lifestyle",
+          "start": 115,
+          "end": 124,
+          "confidence": 0.9760004878044128
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9909970760345459,
+          "semantic_score": 0.6508391499519348,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.988287627696991,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9850010871887207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9847791790962219,
+          "semantic_score": 0.522377073764801,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9695134162902832,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9488597512245178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9354367852210999,
+          "semantic_score": 0.6508391499519348,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "A carbon footprint, measured in tons, indicates the amount of carbon dioxide and other greenhouse gases that are produced as a result of your daily activities.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "carbon footprint",
+          "start": 2,
+          "end": 18,
+          "confidence": 0.9241980910301208
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "tons",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.999134361743927
+        },
+        {
+          "tag": "NEGATION",
+          "text": "carbon dioxide",
+          "start": 62,
+          "end": 76,
+          "confidence": 0.6048389673233032
+        },
+        {
+          "tag": "NEGATION",
+          "text": "greenhouse gases",
+          "start": 87,
+          "end": 103,
+          "confidence": 0.5255330801010132
+        },
+        {
+          "tag": "RESULT",
+          "text": "greenhouse gases",
+          "start": 87,
+          "end": 103,
+          "confidence": 0.5088211894035339
+        },
+        {
+          "tag": "CAUSE",
+          "text": "daily activities",
+          "start": 142,
+          "end": 158,
+          "confidence": 0.9145528674125671
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 2,
+          "end": 18,
+          "confidence": 0.9845589995384216
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon dioxide",
+          "start": 62,
+          "end": 76,
+          "confidence": 0.9568119049072266
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "greenhouse gases",
+          "start": 87,
+          "end": 103,
+          "confidence": 0.9469196796417236
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "daily activities",
+          "start": 142,
+          "end": 158,
+          "confidence": 0.8049867749214172
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9892144799232483,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9885254502296448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B15",
+          "confidence": 0.9883038997650146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.98711097240448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9723595380783081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "You can reduce your footprint by changing the way you live your life.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "reduce your footprint",
+          "start": 8,
+          "end": 29,
+          "confidence": 0.8016843795776367
+        },
+        {
+          "tag": "NEGATION",
+          "text": "footprint",
+          "start": 20,
+          "end": 29,
+          "confidence": 0.5780712962150574
+        },
+        {
+          "tag": "CAUSE",
+          "text": "changing the way you live your life",
+          "start": 33,
+          "end": 68,
+          "confidence": 0.8492106199264526
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "footprint",
+          "start": 20,
+          "end": 29,
+          "confidence": 0.9315407276153564
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 50,
+          "end": 53,
+          "confidence": 0.8393559455871582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "life",
+          "start": 64,
+          "end": 68,
+          "confidence": 0.7474238276481628
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9929384589195251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9925264120101929,
+          "semantic_score": 0.4127838611602783,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.992313802242279,
+          "semantic_score": 0.5251691341400146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9892144799232483,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Even seemingly tiny changes can make a significant difference.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "tiny",
+          "start": 15,
+          "end": 19,
+          "confidence": 0.6119725108146667
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "tiny",
+          "start": 15,
+          "end": 19,
+          "confidence": 0.5403058528900146
+        },
+        {
+          "tag": "RESULT",
+          "text": "significant difference",
+          "start": 39,
+          "end": 61,
+          "confidence": 0.9792909026145935
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "changes",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.6921030879020691
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "difference",
+          "start": 51,
+          "end": 61,
+          "confidence": 0.6664864420890808
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9929384589195251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9923336505889893,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9908080697059631,
+          "semantic_score": 0.3443591296672821,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9808412194252014,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "It all comes back to the average carbon footprint.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "average carbon footprint",
+          "start": 25,
+          "end": 49,
+          "confidence": 0.6887685656547546
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 33,
+          "end": 49,
+          "confidence": 0.977568507194519
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9937936067581177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9933879375457764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9923336505889893,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9919946193695068,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9622673392295837,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9488597512245178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9390753507614136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The average per capita carbon footprint is 6 tons per year.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "average",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.4934503138065338
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 tons per year",
+          "start": 43,
+          "end": 58,
+          "confidence": 0.9614850282669067
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 50,
+          "end": 58,
+          "confidence": 0.6826974153518677
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 23,
+          "end": 39,
+          "confidence": 0.8169154524803162
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.994175136089325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.989831268787384,
+          "semantic_score": 0.6883154511451721,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9897342920303345,
+          "semantic_score": 0.6647368669509888,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.988827109336853,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "In the U.S. the average is 20 tons per year, and a third of that is created by automobile emissions -- meaning your car itself can put out over 6 tons of C02 a year -- enough for two people.",
+      "tags": [
+        "FREQUENCY",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "U.S.",
+          "start": 7,
+          "end": 11,
+          "confidence": 0.5477493405342102
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "average",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.591951847076416
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "average",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.6976842284202576
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20 tons per year",
+          "start": 27,
+          "end": 43,
+          "confidence": 0.942753791809082
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.5103486180305481
+        },
+        {
+          "tag": "CAUSE",
+          "text": "automobile emissions",
+          "start": 79,
+          "end": 99,
+          "confidence": 0.9900220036506653
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 tons",
+          "start": 144,
+          "end": 150,
+          "confidence": 0.864364743232727
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "a year",
+          "start": 158,
+          "end": 164,
+          "confidence": 0.5886611342430115
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "U.S.",
+          "start": 7,
+          "end": 11,
+          "confidence": 0.975902259349823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "automobile emissions",
+          "start": 79,
+          "end": 99,
+          "confidence": 0.4550793468952179
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "car",
+          "start": 116,
+          "end": 119,
+          "confidence": 0.8588049411773682
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "C02",
+          "start": 154,
+          "end": 157,
+          "confidence": 0.6004802584648132
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.994175136089325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9939034581184387,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9912477135658264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B10",
+          "confidence": 0.9895200729370117,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 45
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "So what exactly is a carbon footprint?",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "carbon footprint",
+          "start": 21,
+          "end": 37,
+          "confidence": 0.48076295852661133
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 21,
+          "end": 37,
+          "confidence": 0.9974326491355896
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9948793649673462,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9933879375457764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.992313802242279,
+          "semantic_score": 0.5251691341400146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9914869070053101,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9450840950012207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8274463415145874,
+          "semantic_score": 0.7090479135513306,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "In simplest terms, carbon footprint is the total amount of greenhouse gases produced by various human activities within a given time frame.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "simplest terms",
+          "start": 3,
+          "end": 17,
+          "confidence": 0.6579234600067139
+        },
+        {
+          "tag": "RESULT",
+          "text": "carbon footprint",
+          "start": 19,
+          "end": 35,
+          "confidence": 0.48353439569473267
+        },
+        {
+          "tag": "CAUSE",
+          "text": "human activities",
+          "start": 96,
+          "end": 112,
+          "confidence": 0.7813431620597839
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "given time frame",
+          "start": 122,
+          "end": 138,
+          "confidence": 0.9606641530990601
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 19,
+          "end": 35,
+          "confidence": 0.9909732937812805
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "greenhouse gases",
+          "start": 59,
+          "end": 75,
+          "confidence": 0.9251934885978699
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "human activities",
+          "start": 96,
+          "end": 112,
+          "confidence": 0.9268553256988525
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9874716401100159,
+          "semantic_score": 0.6567397117614746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9681180119514465,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9653982520103455,
+          "semantic_score": 0.6567397117614746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9577963948249817,
+          "semantic_score": 0.8488499522209167,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Carbon footprint is usually measured in tons of carbon dioxide (CO2) released into the atmosphere.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "tons",
+          "start": 40,
+          "end": 44,
+          "confidence": 0.91538006067276
+        },
+        {
+          "tag": "CAUSE",
+          "text": "carbon dioxide",
+          "start": 48,
+          "end": 62,
+          "confidence": 0.5796299576759338
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Carbon footprint",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9673040509223938
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon dioxide",
+          "start": 48,
+          "end": 62,
+          "confidence": 0.6788764595985413
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "atmosphere",
+          "start": 87,
+          "end": 97,
+          "confidence": 0.955112099647522
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9935060739517212,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.991127073764801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.985255241394043,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.981755256652832,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Your home has a carbon footprint if you use oil, coal or gas to heat it.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "home",
+          "start": 5,
+          "end": 9,
+          "confidence": 0.4590722918510437
+        },
+        {
+          "tag": "NEGATION",
+          "text": "carbon footprint",
+          "start": 16,
+          "end": 32,
+          "confidence": 0.9527949690818787
+        },
+        {
+          "tag": "RESULT",
+          "text": "carbon footprint",
+          "start": 16,
+          "end": 32,
+          "confidence": 0.9416212439537048
+        },
+        {
+          "tag": "CAUSE",
+          "text": "oil",
+          "start": 44,
+          "end": 47,
+          "confidence": 0.9890708923339844
+        },
+        {
+          "tag": "CAUSE",
+          "text": "coal",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.9806911945343018
+        },
+        {
+          "tag": "CAUSE",
+          "text": "gas",
+          "start": 57,
+          "end": 60,
+          "confidence": 0.9673278331756592
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home",
+          "start": 5,
+          "end": 9,
+          "confidence": 0.9922338724136353
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oil",
+          "start": 44,
+          "end": 47,
+          "confidence": 0.7617983222007751
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "coal",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.836618185043335
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gas",
+          "start": 57,
+          "end": 60,
+          "confidence": 0.7018944025039673
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9949132204055786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948793649673462,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9938170313835144,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9935060739517212,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9652494192123413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9541445374488831,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9354367852210999,
+          "semantic_score": 0.6508391499519348,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8274463415145874,
+          "semantic_score": 0.7090479135513306,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "That cheeseburger at your favorite restaurant has a carbon footprint: raising the beef and wheat and operating the restaurant all involves greenhouse gases.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "carbon footprint",
+          "start": 52,
+          "end": 68,
+          "confidence": 0.9583998918533325
+        },
+        {
+          "tag": "CAUSE",
+          "text": "greenhouse gases",
+          "start": 139,
+          "end": 155,
+          "confidence": 0.8578677177429199
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cheeseburger",
+          "start": 5,
+          "end": 17,
+          "confidence": 0.9305233955383301
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 52,
+          "end": 68,
+          "confidence": 0.6403926014900208
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beef",
+          "start": 82,
+          "end": 86,
+          "confidence": 0.9523923397064209
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wheat",
+          "start": 91,
+          "end": 96,
+          "confidence": 0.9755359292030334
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "restaurant",
+          "start": 115,
+          "end": 125,
+          "confidence": 0.9601259827613831
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "greenhouse gases",
+          "start": 139,
+          "end": 155,
+          "confidence": 0.8591995239257812
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9938170313835144,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9934390187263489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9919946193695068,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9916794896125793,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9723595380783081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9695134162902832,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9652880430221558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9652494192123413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9622673392295837,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9450840950012207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.6406353712081909,
+          "semantic_score": 0.5785093903541565,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Your car has a carbon footprint, dependent on the vehicle\u2019s fuel consumption and driving distance.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "carbon footprint",
+          "start": 15,
+          "end": 31,
+          "confidence": 0.7053163051605225
+        },
+        {
+          "tag": "NEGATION",
+          "text": "carbon footprint",
+          "start": 15,
+          "end": 31,
+          "confidence": 0.47303506731987
+        },
+        {
+          "tag": "RESULT",
+          "text": "carbon footprint",
+          "start": 15,
+          "end": 31,
+          "confidence": 0.8449106812477112
+        },
+        {
+          "tag": "CONDITION",
+          "text": "fuel consumption",
+          "start": 60,
+          "end": 76,
+          "confidence": 0.8773910999298096
+        },
+        {
+          "tag": "CONDITION",
+          "text": "driving distance",
+          "start": 81,
+          "end": 97,
+          "confidence": 0.9307522773742676
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "car",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.9789571166038513
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon footprint",
+          "start": 15,
+          "end": 31,
+          "confidence": 0.923700749874115
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vehicle",
+          "start": 50,
+          "end": 57,
+          "confidence": 0.9207553863525391
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fuel consumption",
+          "start": 60,
+          "end": 76,
+          "confidence": 0.9854243397712708
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "driving distance",
+          "start": 81,
+          "end": 97,
+          "confidence": 0.990272581577301
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9949132204055786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9939034581184387,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9937936067581177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9916794896125793,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9652880430221558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9541445374488831,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9390753507614136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.881226099998457,
+      "neighbor_search": 11.457295599990175,
+      "relation_candidate_build": 0.0005302999925334007,
+      "relation_inference": 14.625459200004116
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 15,
+    "relation_candidate_count": 123,
+    "visible_relation_count": 60,
+    "internal_relation_count": 24
+  }
+}

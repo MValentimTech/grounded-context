@@ -1,0 +1,1532 @@
+{
+  "case_id": "12344",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "7d1f34b5a595e749",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "A main sewer line directs all wastewater to a septic system or municipal sewer system and is an essential component of every building\u2019s plumbing.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "main sewer line",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.6513585448265076
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "main sewer line",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.9860931634902954
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "septic system",
+          "start": 46,
+          "end": 59,
+          "confidence": 0.978365421295166
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "municipal sewer system",
+          "start": 63,
+          "end": 85,
+          "confidence": 0.9822967648506165
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "building\u2019s plumbing",
+          "start": 125,
+          "end": 144,
+          "confidence": 0.658436119556427
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9946474432945251,
+          "semantic_score": 0.4731210768222809,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9944337010383606,
+          "semantic_score": 0.6114956140518188,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9920119643211365,
+          "semantic_score": 0.4357367157936096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9616015553474426,
+          "semantic_score": 0.6114956140518188,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9904982447624207,
+          "semantic_score": 0.6114956140518188,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9735468029975891,
+          "semantic_score": 0.4357367157936096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.969666600227356,
+          "semantic_score": 0.4731210768222809,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Installing and replacing sewer lines is a significant project that should be completed by a qualified professional.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "sewer lines",
+          "start": 25,
+          "end": 36,
+          "confidence": 0.5604357123374939
+        },
+        {
+          "tag": "CONDITION",
+          "text": "qualified professional",
+          "start": 92,
+          "end": 114,
+          "confidence": 0.8349618911743164
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sewer lines",
+          "start": 25,
+          "end": 36,
+          "confidence": 0.8245117664337158
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "qualified professional",
+          "start": 92,
+          "end": 114,
+          "confidence": 0.9094427227973938
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9963311553001404,
+          "semantic_score": 0.7010130286216736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9944337010383606,
+          "semantic_score": 0.6114956140518188,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9930402040481567,
+          "semantic_score": 0.5922939777374268,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9908776879310608,
+          "semantic_score": 0.06812821328639984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9904982447624207,
+          "semantic_score": 0.6114956140518188,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9762659072875977,
+          "semantic_score": 0.17887458205223083,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8628377914428711,
+          "semantic_score": 0.7010130286216736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.7930532693862915,
+          "semantic_score": 0.06812821328639984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Having a sewer line repaired is fairly easy.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "fairly easy",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.5559669137001038
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967387318611145,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965233206748962,
+          "semantic_score": 0.14981725811958313,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9963311553001404,
+          "semantic_score": 0.7010130286216736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9959917664527893,
+          "semantic_score": 0.7073025703430176,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9886845946311951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.982689619064331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.969666600227356,
+          "semantic_score": 0.4731210768222809,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8628377914428711,
+          "semantic_score": 0.7010130286216736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.6823070049285889,
+          "semantic_score": 0.14981725811958313,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "All you need to do is call a reputable plumbing company to do it for you.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971755743026733,
+          "semantic_score": 0.5727884769439697,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967681169509888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967387318611145,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9950860142707825,
+          "semantic_score": 0.47351518273353577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9886845946311951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.982689619064331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9703109860420227,
+          "semantic_score": 0.10000951588153839,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.957643985748291,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9173439741134644,
+          "semantic_score": 0.5727884769439697,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8940423727035522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8619504570960999,
+          "semantic_score": 0.47351518273353577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The cost will depend on the extent of the damage.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "cost",
+          "start": 4,
+          "end": 8,
+          "confidence": 0.796398937702179
+        },
+        {
+          "tag": "CONDITION",
+          "text": "extent of the damage",
+          "start": 28,
+          "end": 48,
+          "confidence": 0.9287896752357483
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cost",
+          "start": 4,
+          "end": 8,
+          "confidence": 0.5236201286315918
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967681169509888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9960801005363464,
+          "semantic_score": 0.45457905530929565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959946870803833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9947177767753601,
+          "semantic_score": 0.39718955755233765,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.957643985748291,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8940423727035522,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Sometimes you may even need pipe replacement which will be a bit more expensive.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "pipe replacement",
+          "start": 28,
+          "end": 44,
+          "confidence": 0.613315999507904
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pipe replacement",
+          "start": 28,
+          "end": 44,
+          "confidence": 0.9175739884376526
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9971755743026733,
+          "semantic_score": 0.5727884769439697,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968487620353699,
+          "semantic_score": 0.12783671915531158,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9959964752197266,
+          "semantic_score": 0.5491951704025269,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959946870803833,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9173439741134644,
+          "semantic_score": 0.5727884769439697,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "A pipe camera inspection to find out what\u2019s wrong and what sewer line repair is required could easily cost you from $250 to $500.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "pipe camera",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.5571182370185852
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$250",
+          "start": 116,
+          "end": 120,
+          "confidence": 0.9960364699363708
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$500",
+          "start": 124,
+          "end": 128,
+          "confidence": 0.996220052242279
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pipe camera inspection",
+          "start": 2,
+          "end": 24,
+          "confidence": 0.7392416596412659
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sewer line repair",
+          "start": 59,
+          "end": 76,
+          "confidence": 0.7974238395690918
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959964752197266,
+          "semantic_score": 0.5491951704025269,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950860142707825,
+          "semantic_score": 0.47351518273353577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949592351913452,
+          "semantic_score": 0.7861433029174805,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943829774856567,
+          "semantic_score": 0.8436007499694824,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8619504570960999,
+          "semantic_score": 0.47351518273353577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Sewer line repair, depending on the kind of damage, the location of the pipe or the accessibility could cost from $50 per foot to almost double the price or more.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Sewer line repair",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.6083217263221741
+        },
+        {
+          "tag": "CONDITION",
+          "text": "location of the pipe",
+          "start": 56,
+          "end": 76,
+          "confidence": 0.7673280835151672
+        },
+        {
+          "tag": "CONDITION",
+          "text": "accessibility",
+          "start": 84,
+          "end": 97,
+          "confidence": 0.7829132676124573
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$50 per foot",
+          "start": 114,
+          "end": 126,
+          "confidence": 0.9284728169441223
+        },
+        {
+          "tag": "RESULT",
+          "text": "double the price or more",
+          "start": 137,
+          "end": 161,
+          "confidence": 0.6398929953575134
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sewer line repair",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.607258141040802
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pipe",
+          "start": 72,
+          "end": 76,
+          "confidence": 0.9001443386077881
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "accessibility",
+          "start": 84,
+          "end": 97,
+          "confidence": 0.8479662537574768
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964364767074585,
+          "semantic_score": 0.8516831398010254,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960801005363464,
+          "semantic_score": 0.45457905530929565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9952940344810486,
+          "semantic_score": 0.6670610904693604,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948573112487793,
+          "semantic_score": 0.7674509882926941,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "If a section of the pipe is beyond repair then it needs pipe replacement, maybe not only of the damaged section but of the entire sewer line that could easily cost you from $3,000 to around $12,000, quite a drain in your resources.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "section of the pipe",
+          "start": 5,
+          "end": 24,
+          "confidence": 0.49577274918556213
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pipe replacement",
+          "start": 56,
+          "end": 72,
+          "confidence": 0.5035766363143921
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$3,000",
+          "start": 173,
+          "end": 179,
+          "confidence": 0.9969936609268188
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$12,000",
+          "start": 190,
+          "end": 197,
+          "confidence": 0.9957447648048401
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pipe",
+          "start": 56,
+          "end": 60,
+          "confidence": 0.7925027012825012
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sewer line",
+          "start": 130,
+          "end": 140,
+          "confidence": 0.8260535001754761
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9964364767074585,
+          "semantic_score": 0.8516831398010254,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9958804845809937,
+          "semantic_score": 0.5719024538993835,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9949592351913452,
+          "semantic_score": 0.7861433029174805,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9947949051856995,
+          "semantic_score": 0.6864911317825317,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 52
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The cost of a sewer line repair or worst a sewer line replacement could break the bank.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "sewer line repair",
+          "start": 14,
+          "end": 31,
+          "confidence": 0.7028322219848633
+        },
+        {
+          "tag": "CAUSE",
+          "text": "sewer line replacement",
+          "start": 43,
+          "end": 65,
+          "confidence": 0.5689170956611633
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sewer line repair",
+          "start": 14,
+          "end": 31,
+          "confidence": 0.9546282887458801
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sewer line replacement",
+          "start": 43,
+          "end": 65,
+          "confidence": 0.948577880859375
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9959917664527893,
+          "semantic_score": 0.7073025703430176,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9956915974617004,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9956040382385254,
+          "semantic_score": 0.4357367157936096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9949122071266174,
+          "semantic_score": 0.6864911317825317,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9735468029975891,
+          "semantic_score": 0.4357367157936096,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Ask Your Question.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9968487620353699,
+          "semantic_score": 0.12783671915531158,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9965233206748962,
+          "semantic_score": 0.14981725811958313,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956915974617004,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9906516075134277,
+          "semantic_score": 0.1002872958779335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9760105013847351,
+          "semantic_score": 0.1002872958779335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.96758633852005,
+          "semantic_score": 0.1002872958779335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6823070049285889,
+          "semantic_score": 0.14981725811958313,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Angie's List Answers is the trusted spot to ask home improvement and health questions and get answers from service companies, health providers and consumers.",
+      "tags": [
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "home improvement",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.5137971043586731
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "service companies",
+          "start": 107,
+          "end": 124,
+          "confidence": 0.8053981065750122
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "health providers",
+          "start": 126,
+          "end": 142,
+          "confidence": 0.7593240141868591
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "consumers",
+          "start": 147,
+          "end": 156,
+          "confidence": 0.789417028427124
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Angie's List Answers",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.9044985175132751
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Angie's List Answers",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.7895467877388
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "home improvement",
+          "start": 48,
+          "end": 64,
+          "confidence": 0.85010826587677
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "health questions",
+          "start": 69,
+          "end": 85,
+          "confidence": 0.747910737991333
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "service companies",
+          "start": 107,
+          "end": 124,
+          "confidence": 0.9117586612701416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "health providers",
+          "start": 126,
+          "end": 142,
+          "confidence": 0.9192004799842834
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "consumers",
+          "start": 147,
+          "end": 156,
+          "confidence": 0.9548953771591187
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9907562136650085,
+          "semantic_score": 0.17118582129478455,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9906516075134277,
+          "semantic_score": 0.1002872958779335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9893071055412292,
+          "semantic_score": 0.17887458205223083,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9882932305335999,
+          "semantic_score": 0.5689678192138672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9848522543907166,
+          "semantic_score": 0.5689678192138672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9762659072875977,
+          "semantic_score": 0.17887458205223083,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9760105013847351,
+          "semantic_score": 0.1002872958779335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.96758633852005,
+          "semantic_score": 0.1002872958779335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "For ratings and reviews on companies in your area, search Angie's List.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "ratings",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.4642753005027771
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "reviews",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.5901733040809631
+        },
+        {
+          "tag": "RESULT",
+          "text": "reviews",
+          "start": 16,
+          "end": 23,
+          "confidence": 0.47687461972236633
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Angie's List",
+          "start": 58,
+          "end": 70,
+          "confidence": 0.7338582277297974
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Angie's List",
+          "start": 58,
+          "end": 70,
+          "confidence": 0.9747425317764282
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Angie's List",
+          "start": 58,
+          "end": 70,
+          "confidence": 0.9560334086418152
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9949691891670227,
+          "semantic_score": 0.10000951588153839,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9882932305335999,
+          "semantic_score": 0.5689678192138672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9855397939682007,
+          "semantic_score": 0.06812821328639984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9848522543907166,
+          "semantic_score": 0.5689678192138672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9703109860420227,
+          "semantic_score": 0.10000951588153839,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.7930532693862915,
+          "semantic_score": 0.06812821328639984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.933629599996493,
+      "neighbor_search": 11.468711800000165,
+      "relation_candidate_build": 0.00025969999842345715,
+      "relation_inference": 11.954564100000425
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 13,
+    "relation_candidate_count": 50,
+    "visible_relation_count": 51,
+    "internal_relation_count": 34
+  }
+}

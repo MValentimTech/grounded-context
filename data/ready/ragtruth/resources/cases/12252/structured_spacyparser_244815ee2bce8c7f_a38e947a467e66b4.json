@@ -1,0 +1,1037 @@
+{
+  "case_id": "12252",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "a38e947a467e66b4",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Talk to a lawyer about work laws.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "work laws",
+          "start": 23,
+          "end": 32,
+          "confidence": 0.6914013028144836
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lawyer",
+          "start": 10,
+          "end": 16,
+          "confidence": 0.9985918402671814
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "work laws",
+          "start": 23,
+          "end": 32,
+          "confidence": 0.6321960687637329
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948738217353821,
+          "semantic_score": 0.4059281349182129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9910955429077148,
+          "semantic_score": 0.3895617127418518,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9904650449752808,
+          "semantic_score": 0.5397907495498657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9860396385192871,
+          "semantic_score": 0.4059281349182129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7904990911483765,
+          "semantic_score": 0.4059281349182129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "In general, you have to pay overtime if you schedule an employee more than 40 hours per week.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "overtime",
+          "start": 28,
+          "end": 36,
+          "confidence": 0.7591891884803772
+        },
+        {
+          "tag": "RESULT",
+          "text": "overtime",
+          "start": 28,
+          "end": 36,
+          "confidence": 0.895759642124176
+        },
+        {
+          "tag": "CONDITION",
+          "text": "40 hours per week",
+          "start": 75,
+          "end": 92,
+          "confidence": 0.501573383808136
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "40 hours",
+          "start": 75,
+          "end": 83,
+          "confidence": 0.8407632112503052
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "overtime",
+          "start": 28,
+          "end": 36,
+          "confidence": 0.9297226071357727
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employee",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.9819905161857605
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9950302839279175,
+          "semantic_score": 0.43842995166778564,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9928262233734131,
+          "semantic_score": 0.4021092653274536,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9910955429077148,
+          "semantic_score": 0.3895617127418518,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9903655052185059,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "There may be other laws that you have to follow, such as restrictions when your employees are younger than age 18.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "employees are younger than age 18",
+          "start": 80,
+          "end": 113,
+          "confidence": 0.8215944170951843
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "18",
+          "start": 111,
+          "end": 113,
+          "confidence": 0.7765104174613953
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "laws",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.5125813484191895
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.9490914940834045
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "age 18",
+          "start": 107,
+          "end": 113,
+          "confidence": 0.632142186164856
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9941860437393188,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9912890195846558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9910252094268799,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9910187721252441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "You can make an employee schedule using scheduling software, a simple word processing program or a sheet of paper.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employee schedule",
+          "start": 16,
+          "end": 33,
+          "confidence": 0.9760299921035767
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "scheduling software",
+          "start": 40,
+          "end": 59,
+          "confidence": 0.47487059235572815
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sheet of paper",
+          "start": 99,
+          "end": 113,
+          "confidence": 0.5079066753387451
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9931100606918335,
+          "semantic_score": 0.5437911152839661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9912942051887512,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9910187721252441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9898785352706909,
+          "semantic_score": 0.3294004797935486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7134989500045776,
+          "semantic_score": 0.3294004797935486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Here's what to do: 1 Make a list of all your employees and the duties they can perform [source: Coleman 2 ].",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 19,
+          "end": 20,
+          "confidence": 0.7526593208312988
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Coleman 2",
+          "start": 96,
+          "end": 105,
+          "confidence": 0.7983811497688293
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 45,
+          "end": 54,
+          "confidence": 0.9313151836395264
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "duties",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.6360529661178589
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Coleman 2",
+          "start": 96,
+          "end": 105,
+          "confidence": 0.9992579817771912
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9948738217353821,
+          "semantic_score": 0.4059281349182129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9936137795448303,
+          "semantic_score": 0.5778771042823792,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9923869371414185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9912942051887512,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9834672808647156,
+          "semantic_score": 0.5778771042823792,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9692322015762329,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9668942093849182,
+          "semantic_score": 0.46304765343666077,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7904990911483765,
+          "semantic_score": 0.4059281349182129,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Make a chart of the work days and the hours for each day.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "chart",
+          "start": 7,
+          "end": 12,
+          "confidence": 0.6857405304908752
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "work days",
+          "start": 20,
+          "end": 29,
+          "confidence": 0.8541443347930908
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "hours",
+          "start": 38,
+          "end": 43,
+          "confidence": 0.8676857352256775
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "each day",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.6502360105514526
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chart",
+          "start": 7,
+          "end": 12,
+          "confidence": 0.8521625399589539
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "work days",
+          "start": 20,
+          "end": 29,
+          "confidence": 0.9779415130615234
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hours",
+          "start": 38,
+          "end": 43,
+          "confidence": 0.9712697267532349
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "each day",
+          "start": 48,
+          "end": 56,
+          "confidence": 0.608192503452301
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9950302839279175,
+          "semantic_score": 0.43842995166778564,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9945250749588013,
+          "semantic_score": 0.4938672184944153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9931100606918335,
+          "semantic_score": 0.5437911152839661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9923869371414185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9692322015762329,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9666767120361328,
+          "semantic_score": 0.4938672184944153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9049168229103088,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Print out copies for employees or send schedules to employee email accounts.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 21,
+          "end": 30,
+          "confidence": 0.9908605813980103
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employee email accounts",
+          "start": 52,
+          "end": 75,
+          "confidence": 0.9809003472328186
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9941860437393188,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9936137795448303,
+          "semantic_score": 0.5778771042823792,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9896342754364014,
+          "semantic_score": 0.5515141487121582,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9895321130752563,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9834672808647156,
+          "semantic_score": 0.5778771042823792,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9049168229103088,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8889453411102295,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8832094669342041,
+          "semantic_score": 0.5515141487121582,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Keep a master schedule for to make any changes.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "master schedule",
+          "start": 7,
+          "end": 22,
+          "confidence": 0.7860042452812195
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9898785352706909,
+          "semantic_score": 0.3294004797935486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9895003437995911,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9886915683746338,
+          "semantic_score": 0.32293394207954407,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9849882125854492,
+          "semantic_score": 0.3679748773574829,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9735133647918701,
+          "semantic_score": 0.32293394207954407,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8889453411102295,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7134989500045776,
+          "semantic_score": 0.3294004797935486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Microsoft Excel allows you to create a work schedule for multiple employees so you can continue to use the schedule template as your business grows.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Microsoft Excel",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.8377216458320618
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Microsoft Excel",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.47221997380256653
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employees",
+          "start": 66,
+          "end": 75,
+          "confidence": 0.6780139207839966
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "business",
+          "start": 133,
+          "end": 141,
+          "confidence": 0.956287682056427
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945250749588013,
+          "semantic_score": 0.4938672184944153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9928262233734131,
+          "semantic_score": 0.4021092653274536,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9910252094268799,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9907310605049133,
+          "semantic_score": 0.46304765343666077,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9735133647918701,
+          "semantic_score": 0.32293394207954407,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9668942093849182,
+          "semantic_score": 0.46304765343666077,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9666767120361328,
+          "semantic_score": 0.4938672184944153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8832094669342041,
+          "semantic_score": 0.5515141487121582,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.811006999996607,
+      "neighbor_search": 11.441500800006907,
+      "relation_candidate_build": 0.0001486000110162422,
+      "relation_inference": 11.618661300002714
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 9,
+    "relation_candidate_count": 45,
+    "visible_relation_count": 36,
+    "internal_relation_count": 20
+  }
+}

@@ -1,0 +1,2032 @@
+{
+  "case_id": "14468",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "366aa01e00ec8f51",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Directions.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Directions",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.7331113815307617
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9966660141944885,
+          "semantic_score": 0.4097278416156769,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9958676099777222,
+          "semantic_score": 0.4108511209487915,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.995663583278656,
+          "semantic_score": 0.3752339780330658,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.993341863155365,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.976502001285553,
+          "semantic_score": 0.4097278416156769,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.933617889881134,
+          "semantic_score": 0.3752339780330658,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Prep.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9973459243774414,
+          "semantic_score": 0.30457207560539246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9945216178894043,
+          "semantic_score": 0.24636632204055786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9939427971839905,
+          "semantic_score": 0.3893229067325592,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.993341863155365,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.984683096408844,
+          "semantic_score": 0.30457207560539246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Cook.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970077872276306,
+          "semantic_score": 0.33292967081069946,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9969889521598816,
+          "semantic_score": 0.4213273823261261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9939427971839905,
+          "semantic_score": 0.3893229067325592,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.991360604763031,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9191769957542419,
+          "semantic_score": 0.4213273823261261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Ready",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971258044242859,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9945216178894043,
+          "semantic_score": 0.24636632204055786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9927432537078857,
+          "semantic_score": 0.23848560452461243,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.991360604763031,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.874968409538269,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "In. 1 Place eggs into a saucepan and pour in cold water to cover; place over high heat.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 4,
+          "end": 5,
+          "confidence": 0.9681581258773804
+        },
+        {
+          "tag": "CAUSE",
+          "text": "eggs",
+          "start": 12,
+          "end": 16,
+          "confidence": 0.6876586079597473
+        },
+        {
+          "tag": "CONDITION",
+          "text": "high heat",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.5983519554138184
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "high heat",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.5778942704200745
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 12,
+          "end": 16,
+          "confidence": 0.9605121612548828
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saucepan",
+          "start": 24,
+          "end": 32,
+          "confidence": 0.9306755661964417
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 50,
+          "end": 55,
+          "confidence": 0.9376662373542786
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9973883032798767,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9973459243774414,
+          "semantic_score": 0.30457207560539246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9973113536834717,
+          "semantic_score": 0.5097485780715942,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9972387552261353,
+          "semantic_score": 0.7166646718978882,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.984683096408844,
+          "semantic_score": 0.30457207560539246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.976502001285553,
+          "semantic_score": 0.4097278416156769,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9464161992073059,
+          "semantic_score": 0.5277717113494873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.916040301322937,
+          "semantic_score": 0.5097485780715942,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9074322581291199,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.874968409538269,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8234156370162964,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.7831307053565979,
+          "semantic_score": 0.5277717113494873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.7081539034843445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968384504318237,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9964470267295837,
+          "semantic_score": 0.32675862312316895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9944138526916504,
+          "semantic_score": 0.28820186853408813,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9933720827102661,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8234156370162964,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "When the water just starts to simmer, turn off heat, cover pan with a lid, and let stand for 17 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "17 minutes",
+          "start": 93,
+          "end": 103,
+          "confidence": 0.8972246050834656
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "17 minutes",
+          "start": 93,
+          "end": 103,
+          "confidence": 0.48697495460510254
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 9,
+          "end": 14,
+          "confidence": 0.8850813508033752
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pan",
+          "start": 59,
+          "end": 62,
+          "confidence": 0.8778365850448608
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lid",
+          "start": 70,
+          "end": 73,
+          "confidence": 0.6604407429695129
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.997260570526123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9971126317977905,
+          "semantic_score": 0.6410894393920898,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969639182090759,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.996732234954834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "3 Don't peek.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.988531231880188
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "Don't peek",
+          "start": 2,
+          "end": 12,
+          "confidence": 0.8688340187072754
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Don't peek",
+          "start": 2,
+          "end": 12,
+          "confidence": 0.8869497776031494
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9974230527877808,
+          "semantic_score": 0.2712808847427368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9972186088562012,
+          "semantic_score": 0.2532424032688141,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9965336322784424,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963029623031616,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "4 Pour out the hot water and pour cold water over eggs. 1",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9704616069793701
+        },
+        {
+          "tag": "CAUSE",
+          "text": "hot water",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.9117603302001953
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cold water",
+          "start": 34,
+          "end": 44,
+          "confidence": 0.7448896765708923
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cold water",
+          "start": 34,
+          "end": 44,
+          "confidence": 0.5028098225593567
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1",
+          "start": 56,
+          "end": 57,
+          "confidence": 0.4637393057346344
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hot water",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.7914928197860718
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cold water",
+          "start": 34,
+          "end": 44,
+          "confidence": 0.6947321891784668
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 50,
+          "end": 54,
+          "confidence": 0.9284718036651611
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972387552261353,
+          "semantic_score": 0.7166646718978882,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971655011177063,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9969698786735535,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9964501857757568,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "If you're not particular about how pretty your peeled eggs are, you can skip the refrigerator and start peeling them right after chilling them.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.996944010257721,
+          "semantic_score": 0.46792519092559814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9967566132545471,
+          "semantic_score": 0.6340508460998535,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9965261816978455,
+          "semantic_score": 0.5794168710708618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964501857757568,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "2 To test whether an egg is hard-boiled without breaking it, whirl it on a table.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9198665618896484
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "egg",
+          "start": 21,
+          "end": 24,
+          "confidence": 0.986263632774353
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "table",
+          "start": 75,
+          "end": 80,
+          "confidence": 0.968024492263794
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9966122508049011,
+          "semantic_score": 0.6007305383682251,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9960533380508423,
+          "semantic_score": 0.35506054759025574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9957226514816284,
+          "semantic_score": 0.5871466398239136,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9956399202346802,
+          "semantic_score": 0.5297903418540955,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "3 If it spins fast and easy, it is hard boiled.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9354007244110107
+        },
+        {
+          "tag": "CONDITION",
+          "text": "spins fast and easy",
+          "start": 8,
+          "end": 27,
+          "confidence": 0.5588556528091431
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "fast",
+          "start": 14,
+          "end": 18,
+          "confidence": 0.5032005906105042
+        },
+        {
+          "tag": "RESULT",
+          "text": "hard boiled",
+          "start": 35,
+          "end": 46,
+          "confidence": 0.9750438928604126
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 5,
+          "end": 7,
+          "confidence": 0.998976469039917
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973077774047852,
+          "semantic_score": 0.4560183882713318,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972186088562012,
+          "semantic_score": 0.2532424032688141,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970077872276306,
+          "semantic_score": 0.33292967081069946,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966122508049011,
+          "semantic_score": 0.6007305383682251,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "4 If it wobbles, it needs more time.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9652324914932251
+        },
+        {
+          "tag": "CONDITION",
+          "text": "wobbles",
+          "start": 8,
+          "end": 15,
+          "confidence": 0.8595041036605835
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "more time",
+          "start": 26,
+          "end": 35,
+          "confidence": 0.921766996383667
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 5,
+          "end": 7,
+          "confidence": 0.9956856966018677
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9974230527877808,
+          "semantic_score": 0.2712808847427368,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9973077774047852,
+          "semantic_score": 0.4560183882713318,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971655011177063,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9966849684715271,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "There are two main problems when it comes to hard-boiled eggs: green-gray yolks and shells that just won\u2019t peel off.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "green-gray yolks",
+          "start": 63,
+          "end": 79,
+          "confidence": 0.7119114398956299
+        },
+        {
+          "tag": "NEGATION",
+          "text": "shells",
+          "start": 84,
+          "end": 90,
+          "confidence": 0.45277559757232666
+        },
+        {
+          "tag": "RESULT",
+          "text": "won\u2019t peel off",
+          "start": 101,
+          "end": 115,
+          "confidence": 0.6497960090637207
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hard-boiled eggs",
+          "start": 45,
+          "end": 61,
+          "confidence": 0.969623327255249
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "green-gray yolks",
+          "start": 63,
+          "end": 79,
+          "confidence": 0.9478793144226074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shells",
+          "start": 84,
+          "end": 90,
+          "confidence": 0.9717663526535034
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9966849684715271,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9965261816978455,
+          "semantic_score": 0.5794168710708618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.996306300163269,
+          "semantic_score": 0.4736773669719696,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9956148862838745,
+          "semantic_score": 0.54543536901474,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Make hard-boiled eggs headache-free by following this easy method.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "hard-boiled eggs",
+          "start": 5,
+          "end": 21,
+          "confidence": 0.5613946914672852
+        },
+        {
+          "tag": "RESULT",
+          "text": "headache-free",
+          "start": 22,
+          "end": 35,
+          "confidence": 0.9769275188446045
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hard-boiled eggs",
+          "start": 5,
+          "end": 21,
+          "confidence": 0.9999188184738159
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9956148862838745,
+          "semantic_score": 0.54543536901474,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9954212307929993,
+          "semantic_score": 0.4583359956741333,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9951079487800598,
+          "semantic_score": 0.46452659368515015,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9929429888725281,
+          "semantic_score": 0.54543536901474,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.8986009359359741,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "First, place the cold eggs in a single layer in a pan with enough cold water to cover them by about 1 inch.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 inch",
+          "start": 100,
+          "end": 106,
+          "confidence": 0.942347526550293
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 22,
+          "end": 26,
+          "confidence": 0.916934072971344
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pan",
+          "start": 50,
+          "end": 53,
+          "confidence": 0.9001346826553345
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 71,
+          "end": 76,
+          "confidence": 0.8886631727218628
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9974472522735596,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9970740079879761,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9970223307609558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969406127929688,
+          "semantic_score": 0.7013485431671143,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9830325245857239,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.8986009359359741,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.7439634799957275,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Then, place the pan on the stove over high heat.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "high heat",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.7029358148574829
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9973113536834717,
+          "semantic_score": 0.5097485780715942,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9971809387207031,
+          "semantic_score": 0.7264186143875122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9971126317977905,
+          "semantic_score": 0.6410894393920898,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9970740079879761,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9830325245857239,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9804353713989258,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.933617889881134,
+          "semantic_score": 0.3752339780330658,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9191769957542419,
+          "semantic_score": 0.4213273823261261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.916040301322937,
+          "semantic_score": 0.5097485780715942,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.7439634799957275,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7081539034843445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.6389020681381226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Shutterstock.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shutterstock",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9925457835197449
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Shutterstock",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9898778796195984
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9966264963150024,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9953633546829224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.994638979434967,
+          "semantic_score": 0.147597998380661,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B19",
+          "confidence": 0.9861555695533752,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9804353713989258,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.6389020681381226,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "As soon as the water comes to a boil turn the heat off, cover the pan, and remove it from the heat.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "water",
+          "start": 15,
+          "end": 20,
+          "confidence": 0.46225520968437195
+        },
+        {
+          "tag": "RESULT",
+          "text": "turn the heat off",
+          "start": 37,
+          "end": 54,
+          "confidence": 0.476803183555603
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heat",
+          "start": 46,
+          "end": 50,
+          "confidence": 0.512805700302124
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 15,
+          "end": 20,
+          "confidence": 0.9708856344223022
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pan",
+          "start": 66,
+          "end": 69,
+          "confidence": 0.9681545495986938
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heat",
+          "start": 94,
+          "end": 98,
+          "confidence": 0.8846153020858765
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9973998069763184,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972311854362488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9971809387207031,
+          "semantic_score": 0.7264186143875122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9970223307609558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9074322581291199,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Allow the eggs to sit in the water until they are cooked; about 9 minutes for a medium egg, 12 minutes for a large egg, and 15 minutes for an extra-large egg.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "cooked",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.45977723598480225
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "9 minutes",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.919087290763855
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "9 minutes",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.9207387566566467
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "medium egg",
+          "start": 80,
+          "end": 90,
+          "confidence": 0.9468082189559937
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "12 minutes",
+          "start": 92,
+          "end": 102,
+          "confidence": 0.9739140272140503
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "12 minutes",
+          "start": 92,
+          "end": 102,
+          "confidence": 0.9020770788192749
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "large egg",
+          "start": 109,
+          "end": 118,
+          "confidence": 0.9483943581581116
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "15 minutes",
+          "start": 124,
+          "end": 134,
+          "confidence": 0.9746571779251099
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "15 minutes",
+          "start": 124,
+          "end": 134,
+          "confidence": 0.9350579977035522
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "extra-large egg",
+          "start": 142,
+          "end": 157,
+          "confidence": 0.934870719909668
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eggs",
+          "start": 10,
+          "end": 14,
+          "confidence": 0.8677903413772583
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 29,
+          "end": 34,
+          "confidence": 0.805233895778656
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "medium egg",
+          "start": 80,
+          "end": 90,
+          "confidence": 0.8861314654350281
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "large egg",
+          "start": 109,
+          "end": 118,
+          "confidence": 0.8879668116569519
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "extra-large egg",
+          "start": 142,
+          "end": 157,
+          "confidence": 0.8804646134376526
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9974472522735596,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9973998069763184,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9973883032798767,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997260570526123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9464161992073059,
+          "semantic_score": 0.5277717113494873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7831307053565979,
+          "semantic_score": 0.5277717113494873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 38
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.713281300006201,
+      "neighbor_search": 11.582583899988094,
+      "relation_candidate_build": 0.0006982000049902126,
+      "relation_inference": 14.355057600012515
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 20,
+    "relation_candidate_count": 106,
+    "visible_relation_count": 80,
+    "internal_relation_count": 32
+  }
+}

@@ -1,0 +1,2026 @@
+{
+  "case_id": "15371",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "572603066cb3593c",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "More common than death by stone is the affirmation of a Holy Being as the \u201crock of one\u2019s salvation.\u201d",
+      "tags": [
+        "FREQUENCY",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "More common",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.835996150970459
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Holy Being",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.6386786103248596
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "death by stone",
+          "start": 17,
+          "end": 31,
+          "confidence": 0.7036065459251404
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Holy Being",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.9983304142951965
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969921112060547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9953718781471252,
+          "semantic_score": 0.5241994857788086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9948604702949524,
+          "semantic_score": 0.47738927602767944,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9914447665214539,
+          "semantic_score": 0.4905288815498352,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "This sense highlights a central difference between the words.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9971610307693481,
+          "semantic_score": 0.5052729249000549,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971610307693481,
+          "semantic_score": 0.5052729249000549,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969921112060547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9969910383224487,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "People often use rock to refer to something solid, large, grounded, substantial, something to base your faith upon, such as a mountain or palisade.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "MODAL_UNCERTAINTY",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "solid",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.6777252554893494
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "substantial",
+          "start": 68,
+          "end": 79,
+          "confidence": 0.6155303120613098
+        },
+        {
+          "tag": "CAUSE",
+          "text": "faith",
+          "start": 104,
+          "end": 109,
+          "confidence": 0.4987632930278778
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "mountain",
+          "start": 126,
+          "end": 134,
+          "confidence": 0.630581259727478
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rock",
+          "start": 17,
+          "end": 21,
+          "confidence": 0.959443986415863
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mountain",
+          "start": 126,
+          "end": 134,
+          "confidence": 0.9944624304771423
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "palisade",
+          "start": 138,
+          "end": 146,
+          "confidence": 0.9972667694091797
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969910383224487,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9958205223083496,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9958205223083496,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9952854514122009,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "refer to the two icons of that theater, The Rock and Stone Cold Steve Austin.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Steve Austin",
+          "start": 64,
+          "end": 76,
+          "confidence": 0.9914838671684265
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.995177149772644,
+          "semantic_score": 0.32517194747924805,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.995177149772644,
+          "semantic_score": 0.32517194747924805,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9951457381248474,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950096607208252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Surely these two men illustrate the differences between the two words.",
+      "tags": [
+        "CONTRAST",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "two men",
+          "start": 13,
+          "end": 20,
+          "confidence": 0.5439940690994263
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "differences",
+          "start": 36,
+          "end": 47,
+          "confidence": 0.7104717493057251
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "two words",
+          "start": 60,
+          "end": 69,
+          "confidence": 0.6782639026641846
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "men",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9148879647254944
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951457381248474,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948157668113708,
+          "semantic_score": 0.5152705311775208,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9948157668113708,
+          "semantic_score": 0.5152705311775208,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9932460188865662,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Ultimately, I have concluded that there is some difference between the terms.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 12,
+          "end": 13,
+          "confidence": 0.5446820259094238
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "I",
+          "start": 12,
+          "end": 13,
+          "confidence": 0.9142603874206543
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9970867037773132,
+          "semantic_score": 0.31173062324523926,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9956961870193481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9936296343803406,
+          "semantic_score": 0.48008137941360474,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9932460188865662,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "I agree with Thorson that stone more often implies some sort of human use.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "stone",
+          "start": 26,
+          "end": 31,
+          "confidence": 0.4590103030204773
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "more often",
+          "start": 32,
+          "end": 42,
+          "confidence": 0.846572995185852
+        },
+        {
+          "tag": "CONDITION",
+          "text": "human use",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.5865617394447327
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Thorson",
+          "start": 13,
+          "end": 20,
+          "confidence": 0.9863783121109009
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stone",
+          "start": 26,
+          "end": 31,
+          "confidence": 0.9659239649772644
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "human use",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.6353996992111206
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9975960850715637,
+          "semantic_score": 0.6308716535568237,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9972744584083557,
+          "semantic_score": 0.6517326235771179,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959366321563721,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9958353042602539,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Rocks vs Stones.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9674729704856873
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Stones",
+          "start": 9,
+          "end": 15,
+          "confidence": 0.9625971913337708
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9977109432220459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9973753690719604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9968208074569702,
+          "semantic_score": 0.7230110168457031,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9968208074569702,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Although most of us confuse rocks and stones and consider them as the same, there exists a clear difference between rocks and stones.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 28,
+          "end": 33,
+          "confidence": 0.996927797794342
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stones",
+          "start": 38,
+          "end": 44,
+          "confidence": 0.9962672591209412
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9971168041229248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9971099495887756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9963188171386719,
+          "semantic_score": 0.8216267824172974,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9963188171386719,
+          "semantic_score": 0.8216267824172974,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "First let us define the two words.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971610307693481,
+          "semantic_score": 0.5052729249000549,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949129819869995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948157668113708,
+          "semantic_score": 0.5152705311775208,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9936296343803406,
+          "semantic_score": 0.48008137941360474,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "A rock is the hard material of the earth\u2019s crust.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "rock",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.5627322196960449
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rock",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.9887291193008423
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "earth\u2019s crust",
+          "start": 35,
+          "end": 48,
+          "confidence": 0.7822461724281311
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9963251948356628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9963251948356628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9956289529800415,
+          "semantic_score": 0.6596106290817261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9956289529800415,
+          "semantic_score": 0.6596106290817261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "It is normally exposed on the surface of the earth or sometimes underlying the soil.ocks vs Stones.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "underlying the soil",
+          "start": 64,
+          "end": 83,
+          "confidence": 0.47369319200515747
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "earth",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.6760525107383728
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ocks",
+          "start": 84,
+          "end": 88,
+          "confidence": 0.7986624240875244
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "ocks",
+          "start": 84,
+          "end": 88,
+          "confidence": 0.8151810765266418
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Stones",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.9294250011444092
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.997403085231781,
+          "semantic_score": 0.40957123041152954,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.996967613697052,
+          "semantic_score": 0.40794193744659424,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9957510232925415,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9957510232925415,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Although most of us confuse rocks and stones and consider them as the same, there exists a clear difference between rocks and stones.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 28,
+          "end": 33,
+          "confidence": 0.996927797794342
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stones",
+          "start": 38,
+          "end": 44,
+          "confidence": 0.9962672591209412
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9971168041229248,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9971099495887756,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9963188171386719,
+          "semantic_score": 0.8216267824172974,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9963188171386719,
+          "semantic_score": 0.8216267824172974,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "First let us define the two words.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971610307693481,
+          "semantic_score": 0.5052729249000549,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9949129819869995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9948157668113708,
+          "semantic_score": 0.5152705311775208,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9926741719245911,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "A rock is the hard material of the earth\u2019s crust.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "rock",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.5627322196960449
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rock",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.9887291193008423
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "earth\u2019s crust",
+          "start": 35,
+          "end": 48,
+          "confidence": 0.7822461724281311
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9963251948356628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9963251948356628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9956289529800415,
+          "semantic_score": 0.6596106290817261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9956289529800415,
+          "semantic_score": 0.6596106290817261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "It is normally exposed on the surface of the earth or sometimes underlying the soil.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "underlying the soil",
+          "start": 64,
+          "end": 83,
+          "confidence": 0.5367494225502014
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "earth",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.9869837760925293
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soil",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.9817267656326294
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9948316812515259,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.994592010974884,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9932401180267334,
+          "semantic_score": 0.3277311623096466,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9887406229972839,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Summary.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970867037773132,
+          "semantic_score": 0.31173062324523926,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969486594200134,
+          "semantic_score": 0.29599738121032715,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.994592010974884,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9930777549743652,
+          "semantic_score": 0.2878369688987732,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9961366057395935,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.989791989326477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9857857823371887,
+          "semantic_score": 0.25171297788619995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.948147177696228,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Rocks are made of smaller stones and stones are made from rocks.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.6340644359588623
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8316212892532349
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "stones",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.4535515010356903
+        },
+        {
+          "tag": "CAUSE",
+          "text": "stones",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.7843820452690125
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9928761720657349
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stones",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.991310715675354
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9977810978889465,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9975734353065491,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9968938827514648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968208074569702,
+          "semantic_score": 0.7230110168457031,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "2. Rock can be described as a large piece of stone that is difficult to be carried in the hand.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rock",
+          "start": 3,
+          "end": 7,
+          "confidence": 0.9885242581367493
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stone",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.9377743005752563
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9978481531143188,
+          "semantic_score": 0.7631948590278625,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9975906610488892,
+          "semantic_score": 0.7207372188568115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9968938827514648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9963251948356628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "On the other hand, stone is just a small piece or pebble that can be carried in the hand.3.The stones can be pelted easily but one cannot do so with rocks..",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "pelted easily",
+          "start": 109,
+          "end": 122,
+          "confidence": 0.45186564326286316
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stone",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.9353272914886475
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pebble",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.7777245044708252
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 149,
+          "end": 154,
+          "confidence": 0.8163405060768127
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9979662895202637,
+          "semantic_score": 0.856562077999115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9978481531143188,
+          "semantic_score": 0.7631948590278625,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9978481531143188,
+          "semantic_score": 0.7631948590278625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9977810978889465,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Rocks are made of smaller stones and stones are made from rocks.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.6340644359588623
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8316212892532349
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "stones",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.4535515010356903
+        },
+        {
+          "tag": "CAUSE",
+          "text": "stones",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.7843820452690125
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rocks",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9928761720657349
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stones",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.991310715675354
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9977810978889465,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9975734353065491,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9968938827514648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968208074569702,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "2. Rock can be described as a large piece of stone that is difficult to be carried in the hand.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rock",
+          "start": 3,
+          "end": 7,
+          "confidence": 0.9885242581367493
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stone",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.9377743005752563
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9978481531143188,
+          "semantic_score": 0.7631948590278625,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9975906610488892,
+          "semantic_score": 0.7207372188568115,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9968938827514648,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9963251948356628,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "On the other hand, stone is just a small piece or pebble that can be carried in the hand.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "stone",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.4860852360725403
+        },
+        {
+          "tag": "NEGATION",
+          "text": "stone",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.49271076917648315
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "pebble",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.4817729890346527
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stone",
+          "start": 19,
+          "end": 24,
+          "confidence": 0.989984393119812
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pebble",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.9654155969619751
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9976187348365784,
+          "semantic_score": 0.8950215578079224,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9975906610488892,
+          "semantic_score": 0.7207372188568115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9975906610488892,
+          "semantic_score": 0.7207372188568115,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9973546266555786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "3.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9973546266555786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.997327446937561,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9955659508705139,
+          "semantic_score": 0.21357093751430511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9930777549743652,
+          "semantic_score": 0.2878369688987732,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B26",
+      "title": "",
+      "text": "The stones can be pelted easily but one cannot do so with rocks.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "stones",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.6645058393478394
+        },
+        {
+          "tag": "NEGATION",
+          "text": "rocks",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.6310269832611084
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stones",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9988862872123718
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.998974084854126
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9979662895202637,
+          "semantic_score": 0.856562077999115,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9975734353065491,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9975734353065491,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973753690719604,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.28919440000027,
+      "neighbor_search": 11.525393799995072,
+      "relation_candidate_build": 0.0006132999988039955,
+      "relation_inference": 16.31754460000957
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 26,
+    "relation_candidate_count": 170,
+    "visible_relation_count": 104,
+    "internal_relation_count": 0
+  }
+}

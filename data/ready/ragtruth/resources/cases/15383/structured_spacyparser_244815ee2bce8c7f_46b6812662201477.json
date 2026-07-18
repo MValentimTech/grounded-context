@@ -1,0 +1,1728 @@
+{
+  "case_id": "15383",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "46b6812662201477",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Love your neighbour as yourself (Matthew 22:39).",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Love your neighbour as yourself",
+          "start": 0,
+          "end": 31,
+          "confidence": 0.6517117619514465
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Matthew 22:39",
+          "start": 33,
+          "end": 46,
+          "confidence": 0.46845999360084534
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Love your neighbour as yourself",
+          "start": 0,
+          "end": 31,
+          "confidence": 0.7211107015609741
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Matthew 22:39",
+          "start": 33,
+          "end": 46,
+          "confidence": 0.9240735769271851
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9841148853302002,
+          "semantic_score": 0.40923023223876953,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9544943571090698,
+          "semantic_score": 0.5174263715744019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.7690114974975586,
+          "semantic_score": 0.5174263715744019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.5929388403892517,
+          "semantic_score": 0.49327775835990906,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The Christian life is one of service to others, where we show love and kindness to everyone, even to those who do not treat us well.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Christian life",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.9218692183494568
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.733952522277832
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "everyone",
+          "start": 83,
+          "end": 91,
+          "confidence": 0.9338672161102295
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9961211085319519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9953832030296326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9892709255218506,
+          "semantic_score": 0.5571045875549316,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9427725076675415,
+          "semantic_score": 0.49327775835990906,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "We can serve others in many ways, and we should ensure that we use every opportunity that we can.Relationships.he spirit of service should be seen in all aspects of our work.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 13,
+          "end": 19,
+          "confidence": 0.5177223682403564
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Relationships",
+          "start": 97,
+          "end": 110,
+          "confidence": 0.5881940126419067
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spirit of service",
+          "start": 114,
+          "end": 131,
+          "confidence": 0.5765221118927002
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9973188042640686,
+          "semantic_score": 0.6049726009368896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9959624409675598,
+          "semantic_score": 0.5692800283432007,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9868152737617493,
+          "semantic_score": 0.5789562463760376,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B15",
+          "confidence": 0.9798101186752319,
+          "semantic_score": 0.5692800283432007,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6127639412879944,
+          "semantic_score": 0.5789562463760376,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "By providing a Second Mile Service, meaning that we go the extra mile for our customers and employers, we can serve others and help them in ways which they appreciate and find useful.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 78,
+          "end": 87,
+          "confidence": 0.9951249957084656
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "employers",
+          "start": 92,
+          "end": 101,
+          "confidence": 0.998660683631897
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 116,
+          "end": 122,
+          "confidence": 0.9885955452919006
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9965596795082092,
+          "semantic_score": 0.3879944682121277,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9964283108711243,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959288239479065,
+          "semantic_score": 0.5829898715019226,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9893209934234619,
+          "semantic_score": 0.5829898715019226,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "If anyone forces you to go one mile, go with them two miles.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "one mile",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.8516948819160461
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "one mile",
+          "start": 27,
+          "end": 35,
+          "confidence": 0.8691330552101135
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two miles",
+          "start": 50,
+          "end": 59,
+          "confidence": 0.9080116152763367
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "anyone",
+          "start": 3,
+          "end": 9,
+          "confidence": 0.8808662295341492
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.5475687980651855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "them",
+          "start": 45,
+          "end": 49,
+          "confidence": 0.6574256420135498
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9973682761192322,
+          "semantic_score": 0.1995970755815506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9966464638710022,
+          "semantic_score": 0.1963006854057312,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964869022369385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959288239479065,
+          "semantic_score": 0.5829898715019226,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Question: Why should I want to serve God?.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 37,
+          "end": 40,
+          "confidence": 0.9423822164535522
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 37,
+          "end": 40,
+          "confidence": 0.9998788833618164
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964869022369385,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9956209063529968,
+          "semantic_score": 0.6698234677314758,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9941900968551636,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9938958287239075,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9688168168067932,
+          "semantic_score": 0.8202622532844543,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Answer: The fact that we should serve God is obvious in Scripture (see Luke 4:8).",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 38,
+          "end": 41,
+          "confidence": 0.8721179962158203
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Scripture",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.6899824142456055
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 38,
+          "end": 41,
+          "confidence": 0.9997596144676208
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Scripture",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.9997277855873108
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Luke 4:8",
+          "start": 71,
+          "end": 79,
+          "confidence": 0.8973531723022461
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9923973679542542,
+          "semantic_score": 0.6475791335105896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9922255277633667,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B06",
+          "confidence": 0.9911419153213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9856569766998291,
+          "semantic_score": 0.6975852251052856,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Why we should want to serve God is a more difficult question.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.9683136940002441
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 28,
+          "end": 31,
+          "confidence": 0.9998866319656372
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9937830567359924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9932634234428406,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9922313690185547,
+          "semantic_score": 0.8512293100357056,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9911149740219116,
+          "semantic_score": 0.8458901047706604,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9302226901054382,
+          "semantic_score": 0.8512293100357056,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Every Christian asked might have a different reason for serving God; different people are motivated by different things.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 64,
+          "end": 67,
+          "confidence": 0.5619220733642578
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Christian",
+          "start": 6,
+          "end": 15,
+          "confidence": 0.644751250743866
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 64,
+          "end": 67,
+          "confidence": 0.9745211601257324
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.5617478489875793
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9958125948905945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9956209063529968,
+          "semantic_score": 0.6698234677314758,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9949681162834167,
+          "semantic_score": 0.6592029929161072,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9936957955360413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "However, the Bible does make clear that, when a person is in a real relationship with God, he will serve God.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Bible",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.7761892676353455
+        },
+        {
+          "tag": "CONDITION",
+          "text": "real relationship with God",
+          "start": 63,
+          "end": 89,
+          "confidence": 0.7833948731422424
+        },
+        {
+          "tag": "RESULT",
+          "text": "serve God",
+          "start": 99,
+          "end": 108,
+          "confidence": 0.9595378637313843
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 105,
+          "end": 108,
+          "confidence": 0.5555500984191895
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Bible",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.9999852180480957
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 105,
+          "end": 108,
+          "confidence": 0.999998927116394
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9964595437049866,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9958125948905945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9956110119819641,
+          "semantic_score": 0.5265563726425171,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9953688383102417,
+          "semantic_score": 0.6020012497901917,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "We should want to serve God because we know Him; an inherent part of knowing Him is a desire to serve Him.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 24,
+          "end": 27,
+          "confidence": 0.9148707389831543
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 24,
+          "end": 27,
+          "confidence": 0.9989296793937683
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Him",
+          "start": 102,
+          "end": 105,
+          "confidence": 0.971088707447052
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9964595437049866,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9956573247909546,
+          "semantic_score": 0.5994056463241577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949681162834167,
+          "semantic_score": 0.6592029929161072,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9942654967308044,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9688168168067932,
+          "semantic_score": 0.8202622532844543,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9302226901054382,
+          "semantic_score": 0.8512293100357056,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9290541410446167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.8798167705535889,
+          "semantic_score": 0.5994056463241577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6127639412879944,
+          "semantic_score": 0.5789562463760376,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "It\u2019s always been God\u2019s intention to make us like His Son, Jesus (Romans 8:29).f you want to want to serve God, the key is to get to know Him!",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9069250822067261
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9994708895683289
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jesus",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.9997360110282898
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Romans",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.9901609420776367
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9953688383102417,
+          "semantic_score": 0.6020012497901917,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9941900968551636,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9936957955360413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9908319115638733,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9290541410446167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Ask the Holy Spirit to reveal more of God to you (John 16:13).",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 38,
+          "end": 41,
+          "confidence": 0.7026306390762329
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "John 16:13",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.7716531753540039
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Holy Spirit",
+          "start": 8,
+          "end": 19,
+          "confidence": 0.997829020023346
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 38,
+          "end": 41,
+          "confidence": 0.9992496371269226
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "John 16:13",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.9943694472312927
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948902130126953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9942654967308044,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9924006462097168,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9903207421302795,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "When we truly know God, who is love (1 John 4:8), our natural response is a desire to love and serve Him in return.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "God",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.7754281163215637
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 John 4:8",
+          "start": 37,
+          "end": 47,
+          "confidence": 0.6697524189949036
+        },
+        {
+          "tag": "CAUSE",
+          "text": "love",
+          "start": 86,
+          "end": 90,
+          "confidence": 0.6790570616722107
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "God",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.9999673366546631
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1 John 4:8",
+          "start": 37,
+          "end": 47,
+          "confidence": 0.9993313550949097
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956110119819641,
+          "semantic_score": 0.5265563726425171,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9954379200935364,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9916609525680542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9914633631706238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "If we are serving others for those reasons, we are not serving or loving properly.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "those reasons",
+          "start": 29,
+          "end": 42,
+          "confidence": 0.6948188543319702
+        },
+        {
+          "tag": "NEGATION",
+          "text": "not serving or loving properly",
+          "start": 51,
+          "end": 81,
+          "confidence": 0.5917541980743408
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 18,
+          "end": 24,
+          "confidence": 0.9983941912651062
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9973616003990173,
+          "semantic_score": 0.7407127022743225,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9971932768821716,
+          "semantic_score": 0.6570467948913574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9969021081924438,
+          "semantic_score": 0.5638189315795898,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9966464638710022,
+          "semantic_score": 0.1963006854057312,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Instead, we are serving others as a way to serve ourselves.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.9860123991966248
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ourselves",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.9673131108283997
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9973616003990173,
+          "semantic_score": 0.7407127022743225,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973188042640686,
+          "semantic_score": 0.6049726009368896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9968360662460327,
+          "semantic_score": 0.6911280155181885,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965596795082092,
+          "semantic_score": 0.3879944682121277,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "This doesn\u2019t mean we shouldn\u2019t choose to serve if we feel it is the right thing to do in a given situation or to build and strengthen our character muscles.hen we learn to serve in this way our rewards are so much greater than if we were to serve with self-serving motives.",
+      "tags": [
+        "CONDITION",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "given situation",
+          "start": 91,
+          "end": 106,
+          "confidence": 0.6835623383522034
+        },
+        {
+          "tag": "RESULT",
+          "text": "rewards",
+          "start": 194,
+          "end": 201,
+          "confidence": 0.9598878622055054
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "self-serving motives",
+          "start": 252,
+          "end": 272,
+          "confidence": 0.48754042387008667
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "character muscles",
+          "start": 138,
+          "end": 155,
+          "confidence": 0.6514438986778259
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "we",
+          "start": 160,
+          "end": 162,
+          "confidence": 0.7815980911254883
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rewards",
+          "start": 194,
+          "end": 201,
+          "confidence": 0.9299685955047607
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "self-serving motives",
+          "start": 252,
+          "end": 272,
+          "confidence": 0.7734181880950928
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9976702332496643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9973682761192322,
+          "semantic_score": 0.1995970755815506,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9971932768821716,
+          "semantic_score": 0.6570467948913574,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968360662460327,
+          "semantic_score": 0.6911280155181885,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8798167705535889,
+          "semantic_score": 0.5994056463241577,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 61
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Because we serve out of love with no stipulations or expectations of anything in return, it no longer matters what we get out of it.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "serve out of love",
+          "start": 11,
+          "end": 28,
+          "confidence": 0.5915342569351196
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stipulations",
+          "start": 37,
+          "end": 49,
+          "confidence": 0.6025511026382446
+        },
+        {
+          "tag": "CONDITION",
+          "text": "expectations",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.6248853206634521
+        },
+        {
+          "tag": "RESULT",
+          "text": "what we get out of it",
+          "start": 110,
+          "end": 131,
+          "confidence": 0.9255499243736267
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "love",
+          "start": 24,
+          "end": 28,
+          "confidence": 0.7974108457565308
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "return",
+          "start": 81,
+          "end": 87,
+          "confidence": 0.4890616834163666
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "we",
+          "start": 115,
+          "end": 117,
+          "confidence": 0.794348955154419
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9976702332496643,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9969021081924438,
+          "semantic_score": 0.5638189315795898,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9814857840538025,
+          "semantic_score": 0.45559585094451904,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9526467323303223,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.31380089999584,
+      "neighbor_search": 11.551786900003208,
+      "relation_candidate_build": 0.0005095000087749213,
+      "relation_inference": 14.98041380000359
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 18,
+    "relation_candidate_count": 116,
+    "visible_relation_count": 72,
+    "internal_relation_count": 10
+  }
+}

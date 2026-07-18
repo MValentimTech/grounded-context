@@ -1,0 +1,1013 @@
+{
+  "case_id": "15388",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "6c61ec6f33f2a345",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Today\u2019s and tonight\u2019s Bucharest, Romania weather forecast, weather conditions and Doppler radar from The Weather Channel and Weather.com Today\u2019s and tonight\u2019s Bucharest, Romania weather forecast, weather conditions and Doppler radar from The Weather Channel and Weather.com Connection restored!",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Today",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.5370602607727051
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Weather Channel",
+          "start": 105,
+          "end": 120,
+          "confidence": 0.6673468947410583
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "tonight",
+          "start": 149,
+          "end": 156,
+          "confidence": 0.5979660749435425
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "tonight",
+          "start": 149,
+          "end": 156,
+          "confidence": 0.8215922713279724
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Bucharest, Romania",
+          "start": 159,
+          "end": 177,
+          "confidence": 0.4870029389858246
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Weather.com",
+          "start": 262,
+          "end": 273,
+          "confidence": 0.5572001338005066
+        },
+        {
+          "tag": "RESULT",
+          "text": "restored",
+          "start": 285,
+          "end": 293,
+          "confidence": 0.7417507171630859
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bucharest",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.9359982013702393
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Romania",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.9090725779533386
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Doppler radar",
+          "start": 82,
+          "end": 95,
+          "confidence": 0.4989455044269562
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Weather.com",
+          "start": 125,
+          "end": 136,
+          "confidence": 0.9932965636253357
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Weather Channel",
+          "start": 242,
+          "end": 257,
+          "confidence": 0.9885990619659424
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9852610230445862,
+          "semantic_score": 0.2331121563911438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.8925331830978394,
+          "semantic_score": 0.403043270111084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.7878201603889465,
+          "semantic_score": 0.403043270111084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9953022003173828,
+          "semantic_score": 0.6987162828445435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9920827150344849,
+          "semantic_score": 0.403043270111084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9857414960861206,
+          "semantic_score": 0.6987162828445435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9753467440605164,
+          "semantic_score": 0.2331121563911438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 55
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Show me the weather in... city, zip, or place UK Weather Warnings Map; UK Flood Warnings Map; Current Weather; Highway Conditions; Highway Forecast; Lightning; Current & Future Radar; Past & Future Radar (Precipitation) Traffic Cameras; Traffic Flow; US Highway Forecast; Satellite (Cloud Cover) CLIMATE: AVERAGE MONTHLY WEATHER IN Bucharest, Romania.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "MONTHLY",
+          "start": 313,
+          "end": 320,
+          "confidence": 0.45467686653137207
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "MONTHLY",
+          "start": 313,
+          "end": 320,
+          "confidence": 0.5065619945526123
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UK Weather Warnings Map",
+          "start": 46,
+          "end": 69,
+          "confidence": 0.9320909380912781
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "UK Flood Warnings Map",
+          "start": 71,
+          "end": 92,
+          "confidence": 0.49220797419548035
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "UK Flood Warnings Map",
+          "start": 71,
+          "end": 92,
+          "confidence": 0.904161810874939
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Current Weather",
+          "start": 94,
+          "end": 109,
+          "confidence": 0.7156410217285156
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Current Weather",
+          "start": 94,
+          "end": 109,
+          "confidence": 0.7109934687614441
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Highway Conditions",
+          "start": 111,
+          "end": 129,
+          "confidence": 0.7506352066993713
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Highway Conditions",
+          "start": 111,
+          "end": 129,
+          "confidence": 0.753955602645874
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Highway Forecast",
+          "start": 131,
+          "end": 147,
+          "confidence": 0.6308035850524902
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Highway Forecast",
+          "start": 131,
+          "end": 147,
+          "confidence": 0.7807031869888306
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lightning",
+          "start": 149,
+          "end": 158,
+          "confidence": 0.7891924381256104
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Lightning",
+          "start": 149,
+          "end": 158,
+          "confidence": 0.7032933831214905
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Current & Future Radar",
+          "start": 160,
+          "end": 182,
+          "confidence": 0.8061126470565796
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Traffic Flow",
+          "start": 237,
+          "end": 249,
+          "confidence": 0.6930571794509888
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Traffic Flow",
+          "start": 237,
+          "end": 249,
+          "confidence": 0.6549779772758484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US Highway Forecast",
+          "start": 251,
+          "end": 270,
+          "confidence": 0.4748033881187439
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "US Highway Forecast",
+          "start": 251,
+          "end": 270,
+          "confidence": 0.8388904333114624
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Satellite (Cloud Cover)",
+          "start": 272,
+          "end": 295,
+          "confidence": 0.6374062299728394
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bucharest",
+          "start": 332,
+          "end": 341,
+          "confidence": 0.8923915028572083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Romania",
+          "start": 343,
+          "end": 350,
+          "confidence": 0.7434174418449402
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9941616654396057,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9907143115997314,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9887282848358154,
+          "semantic_score": 0.6987162828445435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9814822673797607,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9953022003173828,
+          "semantic_score": 0.6987162828445435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9931818842887878,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9906935095787048,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9876415729522705,
+          "semantic_score": 0.25507622957229614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9857414960861206,
+          "semantic_score": 0.6987162828445435,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9334790706634521,
+          "semantic_score": 0.25507622957229614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 70
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Bucharest has a humid continental climate.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "humid continental climate",
+          "start": 16,
+          "end": 41,
+          "confidence": 0.9295792579650879
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.995262622833252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9941616654396057,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9937957525253296,
+          "semantic_score": 0.30872008204460144,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9909924268722534,
+          "semantic_score": 0.28997603058815,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9931818842887878,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9920827150344849,
+          "semantic_score": 0.403043270111084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9906935095787048,
+          "semantic_score": 0.5326446294784546,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Winters can get windy and temperatures often dip below 0 \u00b0Celsius (32 \u00b0Fahrenheit), sometimes even dropping to minus 20 \u00b0C (4 \u00b0F).",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Winters",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8032739758491516
+        },
+        {
+          "tag": "CONDITION",
+          "text": "temperatures",
+          "start": 26,
+          "end": 38,
+          "confidence": 0.46252721548080444
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "0 \u00b0Celsius",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.9981604218482971
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "32 \u00b0Fahrenheit",
+          "start": 67,
+          "end": 81,
+          "confidence": 0.9977378845214844
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20 \u00b0C",
+          "start": 117,
+          "end": 122,
+          "confidence": 0.895670473575592
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "4 \u00b0F",
+          "start": 124,
+          "end": 128,
+          "confidence": 0.9982060194015503
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Winters",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8563187122344971
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "temperatures",
+          "start": 26,
+          "end": 38,
+          "confidence": 0.9300333857536316
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9961735606193542,
+          "semantic_score": 0.4540034532546997,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959749579429626,
+          "semantic_score": 0.631853461265564,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.995262622833252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9904272556304932,
+          "semantic_score": 0.25507622957229614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9876415729522705,
+          "semantic_score": 0.25507622957229614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9753467440605164,
+          "semantic_score": 0.2331121563911438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9334790706634521,
+          "semantic_score": 0.25507622957229614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "In summer (July and August), the average temperature is around 23 \u00b0C (73 \u00b0F).",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "summer",
+          "start": 3,
+          "end": 9,
+          "confidence": 0.8753297328948975
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "summer",
+          "start": 3,
+          "end": 9,
+          "confidence": 0.5129605531692505
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "July",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.5843607187271118
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "July",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.7274122834205627
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "August",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.495675265789032
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "August",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.7940423488616943
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "23 \u00b0C",
+          "start": 63,
+          "end": 68,
+          "confidence": 0.9942286014556885
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "73 \u00b0F",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.9954349398612976
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "summer",
+          "start": 3,
+          "end": 9,
+          "confidence": 0.8079051375389099
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "July",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.8090266585350037
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "August",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.7977921962738037
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "temperature",
+          "start": 41,
+          "end": 52,
+          "confidence": 0.6746479868888855
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9961735606193542,
+          "semantic_score": 0.4540034532546997,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959695339202881,
+          "semantic_score": 0.7182999849319458,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937957525253296,
+          "semantic_score": 0.30872008204460144,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9628294110298157,
+          "semantic_score": 0.30872008204460144,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Temperatures often reach 35 \u00b0C (95 \u00b0F) to 40 \u00b0C (104 \u00b0F) in mid-summer.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "35 \u00b0C",
+          "start": 25,
+          "end": 30,
+          "confidence": 0.997882068157196
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "95 \u00b0F",
+          "start": 32,
+          "end": 37,
+          "confidence": 0.9971534013748169
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "40 \u00b0C",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.9963942170143127
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "104 \u00b0F",
+          "start": 49,
+          "end": 55,
+          "confidence": 0.9986513257026672
+        },
+        {
+          "tag": "CONDITION",
+          "text": "mid-summer",
+          "start": 60,
+          "end": 70,
+          "confidence": 0.7563331723213196
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "mid-summer",
+          "start": 60,
+          "end": 70,
+          "confidence": 0.9615165591239929
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Temperatures",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.7435601949691772
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mid-summer",
+          "start": 60,
+          "end": 70,
+          "confidence": 0.6170191168785095
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959749579429626,
+          "semantic_score": 0.631853461265564,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959695339202881,
+          "semantic_score": 0.7182999849319458,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9909924268722534,
+          "semantic_score": 0.28997603058815,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.6198009252548218,
+          "semantic_score": 0.631853461265564,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.583061400000588,
+      "neighbor_search": 11.476914400001988,
+      "relation_candidate_build": 0.00021430000197142363,
+      "relation_inference": 10.897206100009498
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 6,
+    "relation_candidate_count": 20,
+    "visible_relation_count": 23,
+    "internal_relation_count": 16
+  }
+}

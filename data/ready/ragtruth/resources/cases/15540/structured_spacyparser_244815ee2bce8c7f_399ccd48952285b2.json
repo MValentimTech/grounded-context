@@ -1,0 +1,1388 @@
+{
+  "case_id": "15540",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "399ccd48952285b2",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The word \u201cGemini\u201d is a Latin word for twins and it is one of the constellations that actually look like its name would suggest.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini",
+          "start": 10,
+          "end": 16,
+          "confidence": 0.9723924398422241
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Latin",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.7077623009681702
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "twins",
+          "start": 38,
+          "end": 43,
+          "confidence": 0.480165034532547
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "constellations",
+          "start": 65,
+          "end": 79,
+          "confidence": 0.8850210309028625
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963930249214172,
+          "semantic_score": 0.6572027206420898,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9917723536491394,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9901809692382812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9898925423622131,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The first known reference of the Gemini constellation was in Aristotle\u2019s Meteorologica, over 300 years BC.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Gemini",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.6895257830619812
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Meteorologica",
+          "start": 73,
+          "end": 86,
+          "confidence": 0.5524255633354187
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "over 300 years BC",
+          "start": 88,
+          "end": 105,
+          "confidence": 0.4668445885181427
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "300 years BC",
+          "start": 93,
+          "end": 105,
+          "confidence": 0.7607796788215637
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini constellation",
+          "start": 33,
+          "end": 53,
+          "confidence": 0.9616658091545105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Aristotle",
+          "start": 61,
+          "end": 70,
+          "confidence": 0.9224189519882202
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Meteorologica",
+          "start": 73,
+          "end": 86,
+          "confidence": 0.991588294506073
+        }
+      ],
+      "relations": [
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9910928606987,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9873731732368469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9855148792266846,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9821513891220093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "He mentions that he observed an occulting a star in Gemini and speaks of observing Jupiter in conjunction with it.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "He",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.47312018275260925
+        },
+        {
+          "tag": "CAUSE",
+          "text": "occulting",
+          "start": 32,
+          "end": 41,
+          "confidence": 0.5015600919723511
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Gemini",
+          "start": 52,
+          "end": 58,
+          "confidence": 0.7407082915306091
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Jupiter",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.8139585256576538
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "he",
+          "start": 17,
+          "end": 19,
+          "confidence": 0.9855443835258484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "star",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.6749295592308044
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini",
+          "start": 52,
+          "end": 58,
+          "confidence": 0.969547688961029
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jupiter",
+          "start": 83,
+          "end": 90,
+          "confidence": 0.9927016496658325
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9976696372032166,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9944438338279724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9920201897621155,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9917723536491394,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9643237590789795,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Gemini History.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.8536091446876526
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Gemini History",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.8933947086334229
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964563250541687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9944438338279724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9898925423622131,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.989130973815918,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The History of Gemini.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Gemini",
+          "start": 15,
+          "end": 21,
+          "confidence": 0.5605115294456482
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini",
+          "start": 15,
+          "end": 21,
+          "confidence": 0.9994668364524841
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9962475895881653,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9920201897621155,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9885295033454895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9817337989807129,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "As other signs in the zodiac, Gemini is not in the same position as the constellation of Gemini.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Gemini",
+          "start": 30,
+          "end": 36,
+          "confidence": 0.9160144329071045
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zodiac",
+          "start": 22,
+          "end": 28,
+          "confidence": 0.7428165078163147
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini",
+          "start": 30,
+          "end": 36,
+          "confidence": 0.9926776885986328
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "constellation",
+          "start": 72,
+          "end": 85,
+          "confidence": 0.5120108127593994
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9976696372032166,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9975572824478149,
+          "semantic_score": 0.6291261911392212,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964563250541687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9963930249214172,
+          "semantic_score": 0.6572027206420898,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "In the zodiac, it follows Taurus and takes the third 30 degrees of the zodiacal circle.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "zodiac",
+          "start": 7,
+          "end": 13,
+          "confidence": 0.49770069122314453
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "Taurus",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.517560601234436
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "30 degrees",
+          "start": 53,
+          "end": 63,
+          "confidence": 0.8674300312995911
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zodiac",
+          "start": 7,
+          "end": 13,
+          "confidence": 0.8201459050178528
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Taurus",
+          "start": 26,
+          "end": 32,
+          "confidence": 0.9868432879447937
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zodiacal circle",
+          "start": 71,
+          "end": 86,
+          "confidence": 0.8139061331748962
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.996278703212738,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9895341992378235,
+          "semantic_score": 0.401372492313385,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.7884196043014526,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.6204938888549805,
+          "semantic_score": 0.401372492313385,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Gemini is a mutable sign that is preceding the summer, and as such, it announces change while ruling the time of year when Taurus spring has ended, and life on Earth is about to change.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "mutable",
+          "start": 12,
+          "end": 19,
+          "confidence": 0.6777150630950928
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "summer",
+          "start": 47,
+          "end": 53,
+          "confidence": 0.9081339836120605
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "time of year",
+          "start": 105,
+          "end": 117,
+          "confidence": 0.5370935201644897
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Taurus spring",
+          "start": 123,
+          "end": 136,
+          "confidence": 0.553074300289154
+        },
+        {
+          "tag": "RESULT",
+          "text": "change",
+          "start": 178,
+          "end": 184,
+          "confidence": 0.8512113094329834
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7772499918937683
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Taurus",
+          "start": 123,
+          "end": 129,
+          "confidence": 0.9020453691482544
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Earth",
+          "start": 160,
+          "end": 165,
+          "confidence": 0.921313464641571
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9975572824478149,
+          "semantic_score": 0.6291261911392212,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B03",
+          "confidence": 0.9935594797134399,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9931990504264832,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9912475943565369,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9643237590789795,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Gemini Mythology The Story Behind the Gemini Zodiac Sign.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Gemini",
+          "start": 38,
+          "end": 44,
+          "confidence": 0.9248672723770142
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Gemini Mythology",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9873801469802856
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini Zodiac Sign",
+          "start": 38,
+          "end": 56,
+          "confidence": 0.9795939922332764
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960676431655884,
+          "semantic_score": 0.6684336066246033,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9883713126182556,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9824260473251343,
+          "semantic_score": 0.7361586093902588,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9710540771484375,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The origins of some constellation myths are heavily debated.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "constellation myths",
+          "start": 20,
+          "end": 39,
+          "confidence": 0.9812581539154053
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9866443276405334,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9415472745895386,
+          "semantic_score": 0.5403746962547302,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9314940571784973,
+          "semantic_score": 0.5094660520553589,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Gemini mythology, luckily, is pretty straightforward.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Gemini",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.5813165307044983
+        },
+        {
+          "tag": "NEGATION",
+          "text": "straightforward",
+          "start": 37,
+          "end": 52,
+          "confidence": 0.48639243841171265
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gemini mythology",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9422063231468201
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.990131139755249,
+          "semantic_score": 0.33992284536361694,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.989273726940155,
+          "semantic_score": 0.43169206380844116,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9866443276405334,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9779542684555054,
+          "semantic_score": 0.43169206380844116,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9853797554969788,
+          "semantic_score": 0.33992284536361694,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "By all accounts, the twins represented in Gemini mythology are Castor and Pollux of Greek mythology.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Gemini mythology",
+          "start": 42,
+          "end": 58,
+          "confidence": 0.466136634349823
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Greek mythology",
+          "start": 84,
+          "end": 99,
+          "confidence": 0.7361127734184265
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Gemini mythology",
+          "start": 42,
+          "end": 58,
+          "confidence": 0.9977613687515259
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Castor",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.9996709823608398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Pollux",
+          "start": 74,
+          "end": 80,
+          "confidence": 0.9998061060905457
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Greek mythology",
+          "start": 84,
+          "end": 99,
+          "confidence": 0.7613148093223572
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Greek mythology",
+          "start": 84,
+          "end": 99,
+          "confidence": 0.9889112710952759
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9916734099388123,
+          "semantic_score": 0.41401153802871704,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B14",
+          "confidence": 0.9890222549438477,
+          "semantic_score": 0.4397752285003662,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9889824986457825,
+          "semantic_score": 0.6875194907188416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.986710250377655,
+          "semantic_score": 0.4397752285003662,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9834308624267578,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "They share the same mother, Leda (Greek mythology), but have different fathers.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leda",
+          "start": 28,
+          "end": 32,
+          "confidence": 0.999722421169281
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Greek mythology",
+          "start": 34,
+          "end": 49,
+          "confidence": 0.9976215958595276
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9949669241905212,
+          "semantic_score": 0.5858965516090393,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9916734099388123,
+          "semantic_score": 0.41401153802871704,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.990131139755249,
+          "semantic_score": 0.33992284536361694,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9832082390785217,
+          "semantic_score": 0.5858965516090393,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9853797554969788,
+          "semantic_score": 0.33992284536361694,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9834308624267578,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9287206530570984,
+          "semantic_score": 0.5858965516090393,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Castor's father is Tyndarus, the King of Sparta, and Leda's husband.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Castor",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7953380942344666
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Leda",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.5266842246055603
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Castor",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9372145533561707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tyndarus",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.996859073638916
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sparta",
+          "start": 41,
+          "end": 47,
+          "confidence": 0.8447687029838562
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Leda",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.9969710111618042
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9949669241905212,
+          "semantic_score": 0.5858965516090393,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B12",
+          "confidence": 0.9910666346549988,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.986710250377655,
+          "semantic_score": 0.4397752285003662,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9681169986724854,
+          "semantic_score": 0.19268834590911865,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9287206530570984,
+          "semantic_score": 0.5858965516090393,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.110297800012631,
+      "neighbor_search": 11.662667399999918,
+      "relation_candidate_build": 0.00035680001019500196,
+      "relation_inference": 12.716587200004142
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 14,
+    "relation_candidate_count": 76,
+    "visible_relation_count": 55,
+    "internal_relation_count": 8
+  }
+}

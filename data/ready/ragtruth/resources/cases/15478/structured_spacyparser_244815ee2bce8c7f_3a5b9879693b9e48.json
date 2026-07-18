@@ -1,0 +1,1279 @@
+{
+  "case_id": "15478",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "3a5b9879693b9e48",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Outdoor hiking has a myriad of benefits for both the body and the mind.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Outdoor hiking",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.9614733457565308
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Outdoor hiking",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.9919959306716919
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.997132420539856
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mind",
+          "start": 66,
+          "end": 70,
+          "confidence": 0.99649977684021
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9957849383354187,
+          "semantic_score": 0.5938310623168945,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.989513099193573,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9802226424217224,
+          "semantic_score": 0.7220381498336792,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9695640206336975,
+          "semantic_score": 0.6664745211601257,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9760145545005798,
+          "semantic_score": 0.6664745211601257,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9539827704429626,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8328030109405518,
+          "semantic_score": 0.7220381498336792,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.5915128588676453,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Hiking is inexpensive and easy to start, so you can participate no matter how fit you currently are.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Hiking",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.4997677803039551
+        },
+        {
+          "tag": "NEGATION",
+          "text": "inexpensive",
+          "start": 10,
+          "end": 21,
+          "confidence": 0.47316691279411316
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "easy",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.450740247964859
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hiking",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9649878144264221
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971848130226135,
+          "semantic_score": 0.6474332809448242,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9961232542991638,
+          "semantic_score": 0.5486822724342346,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.989513099193573,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.987672746181488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9950803518295288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9781507253646851,
+          "semantic_score": 0.5486822724342346,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9728814363479614,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9539827704429626,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9527660012245178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8681085109710693,
+          "semantic_score": 0.6687543392181396,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.5915128588676453,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Most people live within driving distance of wonderful hiking spots and discovering these places is a good way of getting to know an area.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "driving distance",
+          "start": 24,
+          "end": 40,
+          "confidence": 0.7153380513191223
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hiking spots",
+          "start": 54,
+          "end": 66,
+          "confidence": 0.9855188131332397
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "area",
+          "start": 132,
+          "end": 136,
+          "confidence": 0.972029983997345
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9961232542991638,
+          "semantic_score": 0.5486822724342346,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.979937732219696,
+          "semantic_score": 0.5486822724342346,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9772442579269409,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9653430581092834,
+          "semantic_score": 0.5373516082763672,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9781507253646851,
+          "semantic_score": 0.5486822724342346,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Here's a look at some of the benefits of hiking.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "hiking",
+          "start": 41,
+          "end": 47,
+          "confidence": 0.8918864727020264
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hiking",
+          "start": 41,
+          "end": 47,
+          "confidence": 0.9971563816070557
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9902291893959045,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B05",
+          "confidence": 0.9766975045204163,
+          "semantic_score": 0.6039958000183105,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9757281541824341,
+          "semantic_score": 0.6687543392181396,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9321295022964478,
+          "semantic_score": 0.6039958000183105,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9686227440834045,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8955093622207642,
+          "semantic_score": 0.6442371010780334,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8681085109710693,
+          "semantic_score": 0.6687543392181396,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Outdoor Hiking Promotes Mental Health.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Outdoor Hiking",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.988654375076294
+        },
+        {
+          "tag": "RESULT",
+          "text": "Mental Health",
+          "start": 24,
+          "end": 37,
+          "confidence": 0.9163899421691895
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Outdoor Hiking",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.9617087841033936
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Outdoor Hiking",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.5548655390739441
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mental Health",
+          "start": 24,
+          "end": 37,
+          "confidence": 0.98111891746521
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.99491286277771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B08",
+          "confidence": 0.9818611145019531,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9802226424217224,
+          "semantic_score": 0.7220381498336792,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9716154336929321,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9839972257614136,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8328030109405518,
+          "semantic_score": 0.7220381498336792,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6156501770019531,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Hiking is much more varied than many other types of exercise, particularly those undertaken in a gym.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "gym",
+          "start": 97,
+          "end": 100,
+          "confidence": 0.6944384574890137
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hiking",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9914557337760925
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "exercise",
+          "start": 52,
+          "end": 60,
+          "confidence": 0.6440380811691284
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gym",
+          "start": 97,
+          "end": 100,
+          "confidence": 0.9876134395599365
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971848130226135,
+          "semantic_score": 0.6474332809448242,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957849383354187,
+          "semantic_score": 0.5938310623168945,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9953899383544922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.99491286277771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9262255430221558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Being exposed to sunshine will also increase your levels of vitamin D. Hiking is a cardiovascular activity, depending on how hard you push yourself during a hike, and thus has benefits for your cardiovascular system, such as reducing the chances of heart disease, and increasing your overall fitness.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "sunshine",
+          "start": 17,
+          "end": 25,
+          "confidence": 0.9651055932044983
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Hiking",
+          "start": 71,
+          "end": 77,
+          "confidence": 0.8223534226417542
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cardiovascular activity",
+          "start": 83,
+          "end": 106,
+          "confidence": 0.6139088273048401
+        },
+        {
+          "tag": "CONDITION",
+          "text": "heart disease",
+          "start": 249,
+          "end": 262,
+          "confidence": 0.6103742122650146
+        },
+        {
+          "tag": "RESULT",
+          "text": "overall fitness",
+          "start": 284,
+          "end": 299,
+          "confidence": 0.5634194016456604
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sunshine",
+          "start": 17,
+          "end": 25,
+          "confidence": 0.8955594897270203
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vitamin D",
+          "start": 60,
+          "end": 69,
+          "confidence": 0.96673184633255
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hiking",
+          "start": 71,
+          "end": 77,
+          "confidence": 0.8008502721786499
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cardiovascular activity",
+          "start": 83,
+          "end": 106,
+          "confidence": 0.8920377492904663
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cardiovascular system",
+          "start": 194,
+          "end": 215,
+          "confidence": 0.927491307258606
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heart disease",
+          "start": 249,
+          "end": 262,
+          "confidence": 0.9734256863594055
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fitness",
+          "start": 292,
+          "end": 299,
+          "confidence": 0.9098268151283264
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9953899383544922,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9870272278785706,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9868170619010925,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B08",
+          "confidence": 0.9866634607315063,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9760145545005798,
+          "semantic_score": 0.6664745211601257,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9728814363479614,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9527660012245178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9262255430221558,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9204616546630859,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8955093622207642,
+          "semantic_score": 0.6442371010780334,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8889331817626953,
+          "semantic_score": 0.6231416463851929,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 54
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Research shows that hiking has a positive impact on combating the symptoms of stress and anxiety, says Gregory A. Miller, PhD, president of the American Hiking Society.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Research",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.5435996055603027
+        },
+        {
+          "tag": "RESULT",
+          "text": "positive impact",
+          "start": 33,
+          "end": 48,
+          "confidence": 0.8670608401298523
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stress",
+          "start": 78,
+          "end": 84,
+          "confidence": 0.9985843896865845
+        },
+        {
+          "tag": "CONDITION",
+          "text": "anxiety",
+          "start": 89,
+          "end": 96,
+          "confidence": 0.9993268251419067
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "PhD",
+          "start": 122,
+          "end": 125,
+          "confidence": 0.9067165851593018
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Hiking",
+          "start": 153,
+          "end": 159,
+          "confidence": 0.9987980127334595
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Research",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.46520116925239563
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Gregory A. Miller",
+          "start": 103,
+          "end": 120,
+          "confidence": 0.8394403457641602
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Gregory A. Miller",
+          "start": 103,
+          "end": 120,
+          "confidence": 0.5073061585426331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "American Hiking Society",
+          "start": 144,
+          "end": 167,
+          "confidence": 0.8763272166252136
+        }
+      ],
+      "relations": [
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B05",
+          "confidence": 0.9938212633132935,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B09",
+          "confidence": 0.991692841053009,
+          "semantic_score": 0.22697365283966064,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B04",
+          "confidence": 0.9905699491500854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9899932742118835,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9950803518295288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9839972257614136,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9686227440834045,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9459366798400879,
+          "semantic_score": 0.22697365283966064,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9204616546630859,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8889331817626953,
+          "semantic_score": 0.6231416463851929,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6156501770019531,
+          "semantic_score": 0.6842957735061646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Being in nature is ingrained in our DNA, and we sometimes forget that.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Being in nature",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.690123438835144
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 36,
+          "end": 39,
+          "confidence": 0.9976133108139038
+        }
+      ],
+      "relations": [
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B08",
+          "confidence": 0.9906377792358398,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9558401703834534,
+          "semantic_score": 0.22697365283966064,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.8959806561470032,
+          "semantic_score": 0.3223889470100403,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.7884340286254883,
+          "semantic_score": 0.23271065950393677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9459366798400879,
+          "semantic_score": 0.22697365283966064,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.111619899995276,
+      "neighbor_search": 11.648739399999613,
+      "relation_candidate_build": 0.00024649999977555126,
+      "relation_inference": 11.596922700002324
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 9,
+    "relation_candidate_count": 43,
+    "visible_relation_count": 36,
+    "internal_relation_count": 34
+  }
+}

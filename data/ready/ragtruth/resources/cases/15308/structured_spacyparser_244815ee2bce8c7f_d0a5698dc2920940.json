@@ -1,0 +1,1856 @@
+{
+  "case_id": "15308",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "d0a5698dc2920940",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "In fact, homemade texture or decorative paint rollers can work better than the commercial variety because many faux finishes rely on applying a random pattern of texture to your walls, and commercial texture rollers apply paint with a set pattern.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "commercial variety",
+          "start": 79,
+          "end": 97,
+          "confidence": 0.83176189661026
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "homemade texture",
+          "start": 9,
+          "end": 25,
+          "confidence": 0.7947648763656616
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paint",
+          "start": 40,
+          "end": 45,
+          "confidence": 0.8225119709968567
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "commercial variety",
+          "start": 79,
+          "end": 97,
+          "confidence": 0.7533186078071594
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "faux finishes",
+          "start": 111,
+          "end": 124,
+          "confidence": 0.8308930993080139
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "walls",
+          "start": 178,
+          "end": 183,
+          "confidence": 0.827174723148346
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "commercial texture rollers",
+          "start": 189,
+          "end": 215,
+          "confidence": 0.57905513048172
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "set pattern",
+          "start": 235,
+          "end": 246,
+          "confidence": 0.48016557097435
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970625042915344,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9969561100006104,
+          "semantic_score": 0.505317211151123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9968621730804443,
+          "semantic_score": 0.6349585652351379,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967526793479919,
+          "semantic_score": 0.24305333197116852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9831682443618774,
+          "semantic_score": 0.505317211151123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.979500412940979,
+          "semantic_score": 0.6349585652351379,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9712259769439697,
+          "semantic_score": 0.24305333197116852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9653563499450684,
+          "semantic_score": 0.6349585652351379,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9623813033103943,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9448360800743103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "I have been using the Dermaroller for a couple of months now",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "couple of months",
+          "start": 40,
+          "end": 56,
+          "confidence": 0.5971137285232544
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "couple of months",
+          "start": 40,
+          "end": 56,
+          "confidence": 0.8364911079406738
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9975526928901672,
+          "semantic_score": 0.35570967197418213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997076153755188,
+          "semantic_score": 0.3149113655090332,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970625042915344,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9947503209114075,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.981446385383606,
+          "semantic_score": 0.3149113655090332,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9623813033103943,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9448360800743103,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8527715802192688,
+          "semantic_score": 0.35570967197418213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "and I think it does make a difference in my skin.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "it",
+          "start": 12,
+          "end": 14,
+          "confidence": 0.7682631015777588
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 4,
+          "end": 5,
+          "confidence": 0.7036352157592773
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "I",
+          "start": 4,
+          "end": 5,
+          "confidence": 0.605049192905426
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.6696829199790955
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966915845870972,
+          "semantic_score": 0.5733360052108765,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9960327744483948,
+          "semantic_score": 0.6177205443382263,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955945611000061,
+          "semantic_score": 0.28605419397354126,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9954496026039124,
+          "semantic_score": 0.33035510778427124,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9145136475563049,
+          "semantic_score": 0.33035510778427124,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8334404230117798,
+          "semantic_score": 0.5733360052108765,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "I have been using the 1mm",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1mm",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.9999542236328125
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963313937187195,
+          "semantic_score": 0.5918163061141968,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.994175136089325,
+          "semantic_score": 0.3809443712234497,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9924449324607849,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9754143357276917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "and it seems like it works better on my face than my neck and chest.",
+      "tags": [
+        "CONDITION",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "neck",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.4540836215019226
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "neck",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.510250449180603
+        },
+        {
+          "tag": "CONDITION",
+          "text": "chest",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.49513110518455505
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "chest",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.5466849207878113
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "face",
+          "start": 40,
+          "end": 44,
+          "confidence": 0.9848233461380005
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "neck",
+          "start": 53,
+          "end": 57,
+          "confidence": 0.9847307205200195
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chest",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.9870815873146057
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9977120161056519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9975631237030029,
+          "semantic_score": 0.3570229113101959,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9975526928901672,
+          "semantic_score": 0.35570967197418213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974452257156372,
+          "semantic_score": 0.4577139914035797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9637546539306641,
+          "semantic_score": 0.4577139914035797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9394991993904114,
+          "semantic_score": 0.3570229113101959,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8527715802192688,
+          "semantic_score": 0.35570967197418213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "When I tried the 1mm on those areas, they got super red, so I stopped.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1mm",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9985617995262146
+        },
+        {
+          "tag": "RESULT",
+          "text": "super red",
+          "start": 46,
+          "end": 55,
+          "confidence": 0.5850079655647278
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "red",
+          "start": 52,
+          "end": 55,
+          "confidence": 0.5029125213623047
+        },
+        {
+          "tag": "NEGATION",
+          "text": "red",
+          "start": 52,
+          "end": 55,
+          "confidence": 0.6289511919021606
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "1mm",
+          "start": 17,
+          "end": 20,
+          "confidence": 0.9317085146903992
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "areas",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.5137901306152344
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9979554414749146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9977120161056519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9975641965866089,
+          "semantic_score": 0.22222216427326202,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9963313937187195,
+          "semantic_score": 0.5918163061141968,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "It seems like it is stimulating my skin and it looks younger and I have noticed that it has more of a healthy glow as well.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "younger",
+          "start": 53,
+          "end": 60,
+          "confidence": 0.6549327373504639
+        },
+        {
+          "tag": "RESULT",
+          "text": "healthy glow",
+          "start": 102,
+          "end": 114,
+          "confidence": 0.9629961252212524
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 35,
+          "end": 39,
+          "confidence": 0.8935213685035706
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "glow",
+          "start": 110,
+          "end": 114,
+          "confidence": 0.6251831650733948
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9979554414749146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9974452257156372,
+          "semantic_score": 0.4577139914035797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9972834587097168,
+          "semantic_score": 0.3647228181362152,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.997076153755188,
+          "semantic_score": 0.3149113655090332,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9835767149925232,
+          "semantic_score": 0.3647228181362152,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.981446385383606,
+          "semantic_score": 0.3149113655090332,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9812331199645996,
+          "semantic_score": 0.3304614722728729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9760439991950989,
+          "semantic_score": 0.3647228181362152,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9637546539306641,
+          "semantic_score": 0.4577139914035797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8334404230117798,
+          "semantic_score": 0.5733360052108765,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.5731222629547119,
+          "semantic_score": 0.3304614722728729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "We have so many before and after pictures on our site, so I can see that it does work as well.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "our site",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.7159426212310791
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969327449798584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969202280044556,
+          "semantic_score": 0.27877411246299744,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9884157180786133,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9839613437652588,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "I have found that they do work best with the serums or moisturizers used right after.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "work best",
+          "start": 26,
+          "end": 35,
+          "confidence": 0.4639485776424408
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "I",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.6065154671669006
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "I",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.7857506275177002
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "serums",
+          "start": 45,
+          "end": 51,
+          "confidence": 0.830184817314148
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "moisturizers",
+          "start": 55,
+          "end": 67,
+          "confidence": 0.8653576970100403
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9975641965866089,
+          "semantic_score": 0.22222216427326202,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9975631237030029,
+          "semantic_score": 0.3570229113101959,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968228340148926,
+          "semantic_score": 0.3304614722728729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963789582252502,
+          "semantic_score": 0.28791892528533936,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9812331199645996,
+          "semantic_score": 0.3304614722728729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9577513337135315,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9394991993904114,
+          "semantic_score": 0.3570229113101959,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9145136475563049,
+          "semantic_score": 0.33035510778427124,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.5731222629547119,
+          "semantic_score": 0.3304614722728729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "We do have a great kit that is perfect for anti-aging.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "anti-aging",
+          "start": 43,
+          "end": 53,
+          "confidence": 0.5663201808929443
+        },
+        {
+          "tag": "CONDITION",
+          "text": "anti-aging",
+          "start": 43,
+          "end": 53,
+          "confidence": 0.7776809334754944
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kit",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.9509704113006592
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "anti-aging",
+          "start": 43,
+          "end": 53,
+          "confidence": 0.45692527294158936
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972834587097168,
+          "semantic_score": 0.3647228181362152,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963789582252502,
+          "semantic_score": 0.28791892528533936,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.995600700378418,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9955945611000061,
+          "semantic_score": 0.28605419397354126,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9835767149925232,
+          "semantic_score": 0.3647228181362152,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9760439991950989,
+          "semantic_score": 0.3647228181362152,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9577513337135315,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Basic Texture Roller.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969561100006104,
+          "semantic_score": 0.505317211151123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9967760443687439,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9961626529693604,
+          "semantic_score": 0.4428561329841614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995600700378418,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9878723621368408,
+          "semantic_score": 0.5970126390457153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9831682443618774,
+          "semantic_score": 0.505317211151123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8335012197494507,
+          "semantic_score": 0.5970126390457153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Place a roller pad with 1-inch or thicker nap (padding) on a roller frame.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1-inch",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.9939127564430237
+        },
+        {
+          "tag": "NEGATION",
+          "text": "nap",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.7442327737808228
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roller pad",
+          "start": 8,
+          "end": 18,
+          "confidence": 0.9750613570213318
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nap",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.7991864085197449
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roller frame",
+          "start": 61,
+          "end": 73,
+          "confidence": 0.9374241232872009
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9970675110816956,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967760443687439,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967526793479919,
+          "semantic_score": 0.24305333197116852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9955999851226807,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9931873083114624,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9881921410560608,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9712259769439697,
+          "semantic_score": 0.24305333197116852,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9620605707168579,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9514473676681519,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "An old pad that has been used and not thoroughly cleaned (so some of the tufts clump together) works best for this.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "tufts",
+          "start": 73,
+          "end": 78,
+          "confidence": 0.605177640914917
+        },
+        {
+          "tag": "RESULT",
+          "text": "clump together",
+          "start": 79,
+          "end": 93,
+          "confidence": 0.7594834566116333
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970675110816956,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9955142140388489,
+          "semantic_score": 0.6071804761886597,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.993419349193573,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9905896186828613,
+          "semantic_score": 0.2697408199310303,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9931873083114624,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9620605707168579,
+          "semantic_score": 0.49847304821014404,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Stretch and twist rubber bands around the pad at a variety of angles, creating clumps and random patterns with tufts and lines.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "clumps",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.7151467204093933
+        },
+        {
+          "tag": "RESULT",
+          "text": "clumps",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.7805674076080322
+        },
+        {
+          "tag": "NEGATION",
+          "text": "random patterns",
+          "start": 90,
+          "end": 105,
+          "confidence": 0.5855222344398499
+        },
+        {
+          "tag": "RESULT",
+          "text": "random patterns",
+          "start": 90,
+          "end": 105,
+          "confidence": 0.6472591757774353
+        },
+        {
+          "tag": "NEGATION",
+          "text": "tufts",
+          "start": 111,
+          "end": 116,
+          "confidence": 0.8149402141571045
+        },
+        {
+          "tag": "RESULT",
+          "text": "tufts",
+          "start": 111,
+          "end": 116,
+          "confidence": 0.6365503072738647
+        },
+        {
+          "tag": "NEGATION",
+          "text": "lines",
+          "start": 121,
+          "end": 126,
+          "confidence": 0.7748926281929016
+        },
+        {
+          "tag": "RESULT",
+          "text": "lines",
+          "start": 121,
+          "end": 126,
+          "confidence": 0.5961496829986572
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rubber bands",
+          "start": 18,
+          "end": 30,
+          "confidence": 0.9503030180931091
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pad",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.9558081030845642
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9961626529693604,
+          "semantic_score": 0.4428561329841614,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9955142140388489,
+          "semantic_score": 0.6071804761886597,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.995134174823761,
+          "semantic_score": 0.3460312485694885,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B15",
+          "confidence": 0.9877755641937256,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Apply paint to your walls with this roller as you would with any roller, but slightly adjust the rubber bands periodically as you work to renew the texture.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "roller",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.547184944152832
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "periodically",
+          "start": 110,
+          "end": 122,
+          "confidence": 0.9451007843017578
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "periodically",
+          "start": 110,
+          "end": 122,
+          "confidence": 0.5464262366294861
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paint",
+          "start": 6,
+          "end": 11,
+          "confidence": 0.7942712306976318
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "walls",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.8487043976783752
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "roller",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.9190750122070312
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rubber bands",
+          "start": 97,
+          "end": 109,
+          "confidence": 0.8864785432815552
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "texture",
+          "start": 148,
+          "end": 155,
+          "confidence": 0.6800064444541931
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9968621730804443,
+          "semantic_score": 0.6349585652351379,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9955999851226807,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.995134174823761,
+          "semantic_score": 0.3460312485694885,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B12",
+          "confidence": 0.994941771030426,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9881921410560608,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9878723621368408,
+          "semantic_score": 0.5970126390457153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.979500412940979,
+          "semantic_score": 0.6349585652351379,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9653563499450684,
+          "semantic_score": 0.6349585652351379,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9514473676681519,
+          "semantic_score": 0.36217665672302246,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8335012197494507,
+          "semantic_score": 0.5970126390457153,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.522510599999805,
+      "neighbor_search": 11.706555099997786,
+      "relation_candidate_build": 0.0004959000070812181,
+      "relation_inference": 12.258356200007256
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 15,
+    "relation_candidate_count": 64,
+    "visible_relation_count": 60,
+    "internal_relation_count": 46
+  }
+}

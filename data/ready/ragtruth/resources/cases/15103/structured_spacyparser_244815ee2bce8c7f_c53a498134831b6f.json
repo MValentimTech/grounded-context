@@ -1,0 +1,1558 @@
+{
+  "case_id": "15103",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "c53a498134831b6f",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "A bar graph, also known as a bar chart, is a graph that uses rectangular bars to represent different values to show comparisons among categories, such as the amount of rainfall that occurred during different months of a year, or the average salary in different states.ollect your data.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "EXCEPTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "bar graph",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.5729737877845764
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "bar chart",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.49725332856178284
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "categories",
+          "start": 134,
+          "end": 144,
+          "confidence": 0.7874449491500854
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "amount of rainfall",
+          "start": 158,
+          "end": 176,
+          "confidence": 0.8555896282196045
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "months of a year",
+          "start": 208,
+          "end": 224,
+          "confidence": 0.8553948998451233
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "average salary",
+          "start": 233,
+          "end": 247,
+          "confidence": 0.9609184861183167
+        },
+        {
+          "tag": "CONDITION",
+          "text": "states",
+          "start": 261,
+          "end": 267,
+          "confidence": 0.5932510495185852
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "ollect your data",
+          "start": 268,
+          "end": 284,
+          "confidence": 0.4804474115371704
+        },
+        {
+          "tag": "NEGATION",
+          "text": "ollect your data",
+          "start": 268,
+          "end": 284,
+          "confidence": 0.8651031255722046
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bar graph",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.6704451441764832
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rainfall",
+          "start": 168,
+          "end": 176,
+          "confidence": 0.9198150038719177
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "months of a year",
+          "start": 208,
+          "end": 224,
+          "confidence": 0.6216216087341309
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "average salary",
+          "start": 233,
+          "end": 247,
+          "confidence": 0.8679981231689453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "states",
+          "start": 261,
+          "end": 267,
+          "confidence": 0.7033933401107788
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9845584034919739,
+          "semantic_score": 0.8283662796020508,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9175737500190735,
+          "semantic_score": 0.46030664443969727,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.8687613010406494,
+          "semantic_score": 0.3123592138290405,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONDITIONS",
+          "target_block_id": "B04",
+          "confidence": 0.646959662437439,
+          "semantic_score": 0.3123592138290405,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 55
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The first thing you have to do is to collect all of your data.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "data",
+          "start": 57,
+          "end": 61,
+          "confidence": 0.9068025946617126
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9762317538261414,
+          "semantic_score": 0.2611975371837616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.7417786121368408,
+          "semantic_score": 0.20754069089889526,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.619529664516449,
+          "semantic_score": 0.4301299750804901,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Remember that a bar graph should show a comparison among categories.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bar graph",
+          "start": 16,
+          "end": 25,
+          "confidence": 0.9702078104019165
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "categories",
+          "start": 57,
+          "end": 67,
+          "confidence": 0.8673681616783142
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.6274669170379639,
+          "semantic_score": 0.4804525673389435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Let's say your goal is to organize data on how many inches of rainfall a city received between the months of February 2005 and February 2006.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "inches",
+          "start": 52,
+          "end": 58,
+          "confidence": 0.8233063817024231
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "February 2005",
+          "start": 109,
+          "end": 122,
+          "confidence": 0.4721575081348419
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "February 2006",
+          "start": 127,
+          "end": 140,
+          "confidence": 0.6195039749145508
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "city",
+          "start": 73,
+          "end": 77,
+          "confidence": 0.9710490107536316
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9897873401641846,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9820937514305115,
+          "semantic_score": 0.23392921686172485,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9762317538261414,
+          "semantic_score": 0.2611975371837616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9699686765670776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9483029246330261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "And now we'll learn how to make a graph.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "graph",
+          "start": 34,
+          "end": 39,
+          "confidence": 0.9726656675338745
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9962695837020874,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9962691068649292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9951257109642029,
+          "semantic_score": 0.6682843565940857,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9933974742889404,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9483029246330261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9115266799926758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.7860286831855774,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "In science, graphs normally show comparisons of two or more things.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "comparisons",
+          "start": 33,
+          "end": 44,
+          "confidence": 0.628631055355072
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "science",
+          "start": 3,
+          "end": 10,
+          "confidence": 0.8266454339027405
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "graphs",
+          "start": 12,
+          "end": 18,
+          "confidence": 0.9300286173820496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "comparisons",
+          "start": 33,
+          "end": 44,
+          "confidence": 0.5080954432487488
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "things",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.5021703839302063
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.990458607673645,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9763076305389404,
+          "semantic_score": 0.6318379640579224,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Two types of graphs that are often used in science fair projects are bar graphs and line graphs.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "bar graphs",
+          "start": 69,
+          "end": 79,
+          "confidence": 0.877522885799408
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "line graphs",
+          "start": 84,
+          "end": 95,
+          "confidence": 0.8841623663902283
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "science fair projects",
+          "start": 43,
+          "end": 64,
+          "confidence": 0.9704795479774475
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9310851693153381,
+          "semantic_score": 0.6757231950759888,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9064201712608337,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "If you want, you may use graph paper to help you make a great graph you can be proud of.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "great graph",
+          "start": 56,
+          "end": 67,
+          "confidence": 0.5437787771224976
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9951257109642029,
+          "semantic_score": 0.6682843565940857,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9930425882339478,
+          "semantic_score": 0.6506701707839966,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9918872714042664,
+          "semantic_score": 0.6087490320205688,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9860705733299255,
+          "semantic_score": 0.6476643085479736,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Let's go over how to make a graph both ways.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955568909645081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.993950366973877,
+          "semantic_score": 0.6544187664985657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9938163757324219,
+          "semantic_score": 0.6886081695556641,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9911205172538757,
+          "semantic_score": 0.6630553007125854,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Bar graph.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9955568909645081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9845584034919739,
+          "semantic_score": 0.8283662796020508,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9310851693153381,
+          "semantic_score": 0.6757231950759888,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Normally used to compare groups or types, a really nice bar graph will give great visual visual representation of your information and add color to your display.",
+      "tags": [
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "bar graph",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.7942196726799011
+        },
+        {
+          "tag": "RESULT",
+          "text": "visual visual representation",
+          "start": 82,
+          "end": 110,
+          "confidence": 0.6985519528388977
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "information",
+          "start": 119,
+          "end": 130,
+          "confidence": 0.7002724409103394
+        },
+        {
+          "tag": "RESULT",
+          "text": "color",
+          "start": 139,
+          "end": 144,
+          "confidence": 0.8398334980010986
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "groups",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.681692361831665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "types",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.6358525156974792
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bar graph",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.957758367061615
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "information",
+          "start": 119,
+          "end": 130,
+          "confidence": 0.896345317363739
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "color",
+          "start": 139,
+          "end": 144,
+          "confidence": 0.7147908806800842
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "display",
+          "start": 153,
+          "end": 160,
+          "confidence": 0.9190768003463745
+        }
+      ],
+      "relations": [],
+      "token_count": 29
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Here's how to make one... 1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "one",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.6545955538749695
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.993222713470459,
+          "semantic_score": 0.3054559826850891,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9876171946525574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9875913858413696,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.760009229183197,
+          "semantic_score": 0.3054559826850891,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "First, you'll need to title it and find out how high your graph needs to go.ar graph.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "graph",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.5343263745307922
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "graph",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.5479865074157715
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ar graph",
+          "start": 76,
+          "end": 84,
+          "confidence": 0.610275149345398
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "ar graph",
+          "start": 76,
+          "end": 84,
+          "confidence": 0.8447778820991516
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9962695837020874,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9942951798439026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.993950366973877,
+          "semantic_score": 0.6544187664985657,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9919394850730896,
+          "semantic_score": 0.9133254289627075,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7860286831855774,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Normally used to compare groups or types, a really nice bar graph will give great visual visual representation of your information and add color to your display.",
+      "tags": [
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "bar graph",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.7942196726799011
+        },
+        {
+          "tag": "RESULT",
+          "text": "visual visual representation",
+          "start": 82,
+          "end": 110,
+          "confidence": 0.6985519528388977
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "information",
+          "start": 119,
+          "end": 130,
+          "confidence": 0.7002724409103394
+        },
+        {
+          "tag": "RESULT",
+          "text": "color",
+          "start": 139,
+          "end": 144,
+          "confidence": 0.8398334980010986
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "groups",
+          "start": 25,
+          "end": 31,
+          "confidence": 0.681692361831665
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "types",
+          "start": 35,
+          "end": 40,
+          "confidence": 0.6358525156974792
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bar graph",
+          "start": 56,
+          "end": 65,
+          "confidence": 0.957758367061615
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "information",
+          "start": 119,
+          "end": 130,
+          "confidence": 0.896345317363739
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "color",
+          "start": 139,
+          "end": 144,
+          "confidence": 0.7147908806800842
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "display",
+          "start": 153,
+          "end": 160,
+          "confidence": 0.9190768003463745
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9707598686218262,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Here's how to make one... 1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "one",
+          "start": 19,
+          "end": 22,
+          "confidence": 0.6545955538749695
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.993222713470459,
+          "semantic_score": 0.3054559826850891,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.989274799823761,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9875913858413696,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.760009229183197,
+          "semantic_score": 0.3054559826850891,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "First, you'll need to title it and find out how high your graph needs to go.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "high",
+          "start": 48,
+          "end": 52,
+          "confidence": 0.6787132620811462
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 28,
+          "end": 30,
+          "confidence": 0.6700606942176819
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "graph",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.7980201244354248
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9962691068649292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9941640496253967,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9938163757324219,
+          "semantic_score": 0.6886081695556641,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9930425882339478,
+          "semantic_score": 0.6506701707839966,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9757521748542786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9115266799926758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "If you still think the story of the data is unclear, you can always use the pie chart as your backup.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "story of the data",
+          "start": 23,
+          "end": 40,
+          "confidence": 0.6814060211181641
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "unclear",
+          "start": 44,
+          "end": 51,
+          "confidence": 0.9524652361869812
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "data",
+          "start": 36,
+          "end": 40,
+          "confidence": 0.7875671982765198
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pie chart",
+          "start": 76,
+          "end": 85,
+          "confidence": 0.7779326438903809
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.990996241569519,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.967007577419281,
+          "semantic_score": 0.5017080903053284,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.9555118680000305,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B16",
+          "confidence": 0.7109783291816711,
+          "semantic_score": 0.38494622707366943,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9757521748542786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "With that said, here are a few cases when pie charts work best: 1 When you have only a few data points to display, and each one is substantially different in scale.he y-axis will have a scale, and each bar\u2019s height should be proportionate to the size of the category it represents.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 64,
+          "end": 65,
+          "confidence": 0.9266777038574219
+        },
+        {
+          "tag": "CONDITION",
+          "text": "data points",
+          "start": 91,
+          "end": 102,
+          "confidence": 0.45212969183921814
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pie charts",
+          "start": 42,
+          "end": 52,
+          "confidence": 0.7890356183052063
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "data points",
+          "start": 91,
+          "end": 102,
+          "confidence": 0.8562459349632263
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "y-axis",
+          "start": 167,
+          "end": 173,
+          "confidence": 0.8705039024353027
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "scale",
+          "start": 186,
+          "end": 191,
+          "confidence": 0.7653933763504028
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bar\u2019s height",
+          "start": 202,
+          "end": 214,
+          "confidence": 0.5217065215110779
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "category",
+          "start": 258,
+          "end": 266,
+          "confidence": 0.8881077766418457
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.978340208530426,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.967007577419281,
+          "semantic_score": 0.5017080903053284,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9175737500190735,
+          "semantic_score": 0.46030664443969727,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.6274669170379639,
+          "semantic_score": 0.4804525673389435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 63
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "This can create a problem if you have very disproportionate responses that impact the scale of your graph, so keep that in mind when formatting.",
+      "tags": [
+        "FREQUENCY"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "disproportionate",
+          "start": 43,
+          "end": 59,
+          "confidence": 0.803539514541626
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "graph",
+          "start": 100,
+          "end": 105,
+          "confidence": 0.8185672760009766
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9942951798439026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9941640496253967,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9933974742889404,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.9875641465187073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.828042199995252,
+      "neighbor_search": 11.71551080000063,
+      "relation_candidate_build": 0.0004847999953199178,
+      "relation_inference": 14.618165599997155
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 19,
+    "relation_candidate_count": 96,
+    "visible_relation_count": 60,
+    "internal_relation_count": 8
+  }
+}

@@ -1,0 +1,1076 @@
+{
+  "case_id": "12228",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "59c68aad867d78c5",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Page 1 of 2 Compliments of: Bob Bartelme Backwoods Tin & Copper, LLC Creating a Pattern to make a Cone (Frustum of a Cone) Step By Step Instructions Step Visual Aid 1.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 10,
+          "end": 11,
+          "confidence": 0.93668133020401
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bob Bartelme",
+          "start": 28,
+          "end": 40,
+          "confidence": 0.8364230990409851
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Bob Bartelme",
+          "start": 28,
+          "end": 40,
+          "confidence": 0.4871426522731781
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Backwoods Tin & Copper, LLC",
+          "start": 41,
+          "end": 68,
+          "confidence": 0.9691558480262756
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9950405955314636,
+          "semantic_score": 0.49198251962661743,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9949092268943787,
+          "semantic_score": 0.47243016958236694,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9930682182312012,
+          "semantic_score": 0.3280634880065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9922013282775879,
+          "semantic_score": 0.47281330823898315,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9080923795700073,
+          "semantic_score": 0.49198251962661743,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Draw the shape you want to make.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.996427595615387,
+          "semantic_score": 0.4022636115550995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955596923828125,
+          "semantic_score": 0.46586769819259644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9949092268943787,
+          "semantic_score": 0.47243016958236694,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9932208061218262,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Example:",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": ".",
+          "start": 8,
+          "end": 9,
+          "confidence": 0.5749843120574951
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9932208061218262,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9905654191970825,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9870520830154419,
+          "semantic_score": 0.22097724676132202,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9653123617172241,
+          "semantic_score": 0.18353474140167236,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "A cone with a 6\u201d diameter base, a height of 5 inches and a top diameter of 3.50 inches.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "6\u201d",
+          "start": 14,
+          "end": 16,
+          "confidence": 0.9778960943222046
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "5 inches",
+          "start": 44,
+          "end": 52,
+          "confidence": 0.9948543906211853
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3.50 inches",
+          "start": 75,
+          "end": 86,
+          "confidence": 0.9966841340065002
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cone",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.9616580009460449
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "base",
+          "start": 26,
+          "end": 30,
+          "confidence": 0.7126405835151672
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "height",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.6985346674919128
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "top diameter",
+          "start": 59,
+          "end": 71,
+          "confidence": 0.5261467695236206
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961942434310913,
+          "semantic_score": 0.45178765058517456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9947336912155151,
+          "semantic_score": 0.49024873971939087,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9929087162017822,
+          "semantic_score": 0.6753971576690674,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9905654191970825,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The truncated cone is a lot like a lampshade.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "truncated cone",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.999238133430481
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lampshade",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.9986805319786072
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9963353872299194,
+          "semantic_score": 0.5993212461471558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9950405955314636,
+          "semantic_score": 0.49198251962661743,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9947336912155151,
+          "semantic_score": 0.49024873971939087,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9946880340576172,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9080923795700073,
+          "semantic_score": 0.49198251962661743,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "I've drawn one below with some helping lines labelled t, b, h and w :",
+      "tags": [
+        "NUMERIC",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "t",
+          "start": 54,
+          "end": 55,
+          "confidence": 0.8426862359046936
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "b",
+          "start": 57,
+          "end": 58,
+          "confidence": 0.5151570439338684
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "b",
+          "start": 57,
+          "end": 58,
+          "confidence": 0.9269075393676758
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "h",
+          "start": 60,
+          "end": 61,
+          "confidence": 0.9145349264144897
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "w",
+          "start": 66,
+          "end": 67,
+          "confidence": 0.8550947904586792
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "t",
+          "start": 54,
+          "end": 55,
+          "confidence": 0.816123902797699
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "b",
+          "start": 57,
+          "end": 58,
+          "confidence": 0.9082472324371338
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "h",
+          "start": 60,
+          "end": 61,
+          "confidence": 0.9044206142425537
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "w",
+          "start": 66,
+          "end": 67,
+          "confidence": 0.8217421770095825
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996427595615387,
+          "semantic_score": 0.4022636115550995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9963451027870178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9946880340576172,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9930682182312012,
+          "semantic_score": 0.3280634880065918,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "So t is the diameter of the circular top of the cone, b is the diameter of the circular bottom, h is the height of the cone and w is the diagonal width.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "t",
+          "start": 3,
+          "end": 4,
+          "confidence": 0.9976779818534851
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "b",
+          "start": 54,
+          "end": 55,
+          "confidence": 0.9964057207107544
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "h",
+          "start": 96,
+          "end": 97,
+          "confidence": 0.9948462247848511
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "w",
+          "start": 128,
+          "end": 129,
+          "confidence": 0.9980177879333496
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "t",
+          "start": 3,
+          "end": 4,
+          "confidence": 0.9142963886260986
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circular top",
+          "start": 28,
+          "end": 40,
+          "confidence": 0.7230673432350159
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cone",
+          "start": 48,
+          "end": 52,
+          "confidence": 0.9583335518836975
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "b",
+          "start": 54,
+          "end": 55,
+          "confidence": 0.8851993680000305
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circular bottom",
+          "start": 79,
+          "end": 94,
+          "confidence": 0.8525446653366089
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "h",
+          "start": 96,
+          "end": 97,
+          "confidence": 0.8961293697357178
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "w",
+          "start": 128,
+          "end": 129,
+          "confidence": 0.8950046300888062
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diagonal width",
+          "start": 137,
+          "end": 151,
+          "confidence": 0.7924520969390869
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9950087070465088,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9937427639961243,
+          "semantic_score": 0.4789300560951233,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9932233095169067,
+          "semantic_score": 0.5685192346572876,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9929087162017822,
+          "semantic_score": 0.6753971576690674,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "You have measurements for all these except w. The diameter of the base will be 2 inches and the diameter of the top will be .25 inches.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "w",
+          "start": 43,
+          "end": 44,
+          "confidence": 0.984877347946167
+        },
+        {
+          "tag": "NEGATION",
+          "text": "w",
+          "start": 43,
+          "end": 44,
+          "confidence": 0.8171713352203369
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 inches",
+          "start": 79,
+          "end": 87,
+          "confidence": 0.9753501415252686
+        },
+        {
+          "tag": "NUMERIC",
+          "text": ".25 inches",
+          "start": 124,
+          "end": 134,
+          "confidence": 0.9788995385169983
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "w",
+          "start": 43,
+          "end": 44,
+          "confidence": 0.5732141733169556
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "w",
+          "start": 43,
+          "end": 44,
+          "confidence": 0.695762574672699
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "base",
+          "start": 66,
+          "end": 70,
+          "confidence": 0.7758443355560303
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "top",
+          "start": 112,
+          "end": 115,
+          "confidence": 0.717999279499054
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996870219707489,
+          "semantic_score": 0.3593766689300537,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9963451027870178,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9950087070465088,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9899253845214844,
+          "semantic_score": 0.5384318828582764,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The height will be 7 inches.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "7 inches",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.8203197121620178
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.996870219707489,
+          "semantic_score": 0.3593766689300537,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9961942434310913,
+          "semantic_score": 0.45178765058517456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955039620399475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9905142784118652,
+          "semantic_score": 0.3261021673679352,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "As before, think about extending the conical figure up to a point and put it Paula's numbers.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Paula's numbers",
+          "start": 77,
+          "end": 92,
+          "confidence": 0.9850917458534241
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Paula",
+          "start": 77,
+          "end": 82,
+          "confidence": 0.9953472018241882
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9955596923828125,
+          "semantic_score": 0.46586769819259644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9955039620399475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9929565191268921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9922013282775879,
+          "semantic_score": 0.47281330823898315,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "That is, this pedestal is formed by cutting off a cone with a base having a diameter of .25 inches.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "pedestal",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.5278396606445312
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cutting off a cone",
+          "start": 36,
+          "end": 54,
+          "confidence": 0.5887549519538879
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "diameter",
+          "start": 76,
+          "end": 84,
+          "confidence": 0.5282835960388184
+        },
+        {
+          "tag": "NUMERIC",
+          "text": ".25 inches",
+          "start": 88,
+          "end": 98,
+          "confidence": 0.95881587266922
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pedestal",
+          "start": 14,
+          "end": 22,
+          "confidence": 0.9891334176063538
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cone",
+          "start": 50,
+          "end": 54,
+          "confidence": 0.9143244624137878
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "base",
+          "start": 62,
+          "end": 66,
+          "confidence": 0.9612211585044861
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9963353872299194,
+          "semantic_score": 0.5993212461471558,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9932233095169067,
+          "semantic_score": 0.5685192346572876,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9929565191268921,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9805026650428772,
+          "semantic_score": 0.5097465515136719,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.727584899999783,
+      "neighbor_search": 11.437965300006908,
+      "relation_candidate_build": 0.000255000006291084,
+      "relation_inference": 11.981594299999415
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 49,
+    "visible_relation_count": 44,
+    "internal_relation_count": 2
+  }
+}

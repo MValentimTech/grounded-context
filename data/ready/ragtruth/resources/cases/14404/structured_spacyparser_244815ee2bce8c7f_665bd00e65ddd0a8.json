@@ -1,0 +1,1196 @@
+{
+  "case_id": "14404",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "665bd00e65ddd0a8",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The Systems.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Systems",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.8730941414833069
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.991651713848114,
+          "semantic_score": 0.488061785697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9810768365859985,
+          "semantic_score": 0.48220017552375793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.6733878254890442,
+          "semantic_score": 0.45228248834609985,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9251186847686768,
+          "semantic_score": 0.48220017552375793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Several systems in the human body work together to help keep it functioning normally.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "human body",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.9978271126747131
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9810768365859985,
+          "semantic_score": 0.48220017552375793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9608721733093262,
+          "semantic_score": 0.5448123216629028,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9251186847686768,
+          "semantic_score": 0.48220017552375793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "These systems are the skeletal, muscular, digestive, respiratory, circulatory, urinary, endocrine, lymphatic, immune, reproductive and the nervous.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skeletal",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.9908088445663452
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscular",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.988115668296814
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "digestive",
+          "start": 42,
+          "end": 51,
+          "confidence": 0.9954518675804138
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "respiratory",
+          "start": 53,
+          "end": 64,
+          "confidence": 0.9971898198127747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circulatory",
+          "start": 66,
+          "end": 77,
+          "confidence": 0.9988270401954651
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urinary",
+          "start": 79,
+          "end": 86,
+          "confidence": 0.9974185228347778
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "endocrine",
+          "start": 88,
+          "end": 97,
+          "confidence": 0.9927216172218323
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lymphatic",
+          "start": 99,
+          "end": 108,
+          "confidence": 0.9903331398963928
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "immune",
+          "start": 110,
+          "end": 116,
+          "confidence": 0.9952392578125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "reproductive",
+          "start": 118,
+          "end": 130,
+          "confidence": 0.9951460957527161
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nervous",
+          "start": 139,
+          "end": 146,
+          "confidence": 0.9933337569236755
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.8877565860748291,
+          "semantic_score": 0.5652629137039185,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.8442069888114929,
+          "semantic_score": 0.5652629137039185,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.7000550627708435,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.6733878254890442,
+          "semantic_score": 0.45228248834609985,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The urinary system also works closely with all other systems of the body.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urinary system",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.9842864871025085
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 68,
+          "end": 72,
+          "confidence": 0.7708539962768555
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.8045328259468079,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9832528829574585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.976963460445404,
+          "semantic_score": 0.6940682530403137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.6048462390899658,
+          "semantic_score": 0.7505180239677429,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "It is used to clean blood from the body.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "blood",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.544837236404419
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.7856006622314453
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 35,
+          "end": 39,
+          "confidence": 0.7998053431510925
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9927818775177002,
+          "semantic_score": 0.3191547393798828,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9922773838043213,
+          "semantic_score": 0.5927168130874634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9888112545013428,
+          "semantic_score": 0.5492859482765198,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.896169126033783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9839743971824646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9832528829574585,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8820577263832092,
+          "semantic_score": 0.5492859482765198,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6255936622619629,
+          "semantic_score": 0.3191547393798828,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "This system cleans waste products from the skeletal, muscular, digestive, respiratory, circulatory and nervous systems.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "skeletal",
+          "start": 43,
+          "end": 51,
+          "confidence": 0.6930732727050781
+        },
+        {
+          "tag": "CONDITION",
+          "text": "skeletal",
+          "start": 43,
+          "end": 51,
+          "confidence": 0.7628762125968933
+        },
+        {
+          "tag": "CAUSE",
+          "text": "muscular",
+          "start": 53,
+          "end": 61,
+          "confidence": 0.731113851070404
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscular",
+          "start": 53,
+          "end": 61,
+          "confidence": 0.7720323204994202
+        },
+        {
+          "tag": "CAUSE",
+          "text": "digestive",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.7363982200622559
+        },
+        {
+          "tag": "CONDITION",
+          "text": "digestive",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.7749325633049011
+        },
+        {
+          "tag": "CAUSE",
+          "text": "respiratory",
+          "start": 74,
+          "end": 85,
+          "confidence": 0.7298910021781921
+        },
+        {
+          "tag": "CONDITION",
+          "text": "respiratory",
+          "start": 74,
+          "end": 85,
+          "confidence": 0.8134820461273193
+        },
+        {
+          "tag": "CAUSE",
+          "text": "circulatory",
+          "start": 87,
+          "end": 98,
+          "confidence": 0.7613199949264526
+        },
+        {
+          "tag": "CONDITION",
+          "text": "circulatory",
+          "start": 87,
+          "end": 98,
+          "confidence": 0.7653000950813293
+        },
+        {
+          "tag": "CAUSE",
+          "text": "nervous",
+          "start": 103,
+          "end": 110,
+          "confidence": 0.5528799891471863
+        },
+        {
+          "tag": "CONDITION",
+          "text": "nervous",
+          "start": 103,
+          "end": 110,
+          "confidence": 0.7309609055519104
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skeletal",
+          "start": 43,
+          "end": 51,
+          "confidence": 0.9936541318893433
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscular",
+          "start": 53,
+          "end": 61,
+          "confidence": 0.9973324537277222
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "digestive",
+          "start": 63,
+          "end": 72,
+          "confidence": 0.9984493255615234
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "respiratory",
+          "start": 74,
+          "end": 85,
+          "confidence": 0.9987959861755371
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circulatory",
+          "start": 87,
+          "end": 98,
+          "confidence": 0.9986504912376404
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nervous",
+          "start": 103,
+          "end": 110,
+          "confidence": 0.9812583923339844
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9888112545013428,
+          "semantic_score": 0.5492859482765198,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9841220378875732,
+          "semantic_score": 0.5492691397666931,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9453260898590088,
+          "semantic_score": 0.5492859482765198,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9418045878410339,
+          "semantic_score": 0.7145822644233704,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8820577263832092,
+          "semantic_score": 0.5492859482765198,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The system includes the kidneys and lower intestines.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "system",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.7617164850234985
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kidneys",
+          "start": 24,
+          "end": 31,
+          "confidence": 0.9856570959091187
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lower intestines",
+          "start": 36,
+          "end": 52,
+          "confidence": 0.9931880235671997
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.991651713848114,
+          "semantic_score": 0.488061785697937,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9841220378875732,
+          "semantic_score": 0.5492691397666931,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.976963460445404,
+          "semantic_score": 0.6940682530403137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9709175229072571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The respiratory system also works closely with all other systems of the body.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "respiratory system",
+          "start": 4,
+          "end": 22,
+          "confidence": 0.9833356142044067
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 72,
+          "end": 76,
+          "confidence": 0.7570122480392456
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.896169126033783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9839743971824646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9709175229072571,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8773548603057861,
+          "semantic_score": 0.8140957355499268,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.6048462390899658,
+          "semantic_score": 0.7505180239677429,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The respiratory system provides oxygen for all body parts.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "respiratory system",
+          "start": 4,
+          "end": 22,
+          "confidence": 0.8344428539276123
+        },
+        {
+          "tag": "NEGATION",
+          "text": "oxygen",
+          "start": 32,
+          "end": 38,
+          "confidence": 0.6129529476165771
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "respiratory system",
+          "start": 4,
+          "end": 22,
+          "confidence": 0.9776402711868286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oxygen",
+          "start": 32,
+          "end": 38,
+          "confidence": 0.9232996106147766
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body parts",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.9548498392105103
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9927818775177002,
+          "semantic_score": 0.3191547393798828,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9887871146202087,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9608721733093262,
+          "semantic_score": 0.5448123216629028,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.6776106953620911,
+          "semantic_score": 0.6479229927062988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8773548603057861,
+          "semantic_score": 0.8140957355499268,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6255936622619629,
+          "semantic_score": 0.3191547393798828,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "It also removes carbon dioxide from the muscular, digestive, skeletal, circulatory, urinary and nervous systems.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "carbon dioxide",
+          "start": 16,
+          "end": 30,
+          "confidence": 0.928477942943573
+        },
+        {
+          "tag": "NEGATION",
+          "text": "carbon dioxide",
+          "start": 16,
+          "end": 30,
+          "confidence": 0.4714307188987732
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscular",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.9801301956176758
+        },
+        {
+          "tag": "CONDITION",
+          "text": "digestive",
+          "start": 50,
+          "end": 59,
+          "confidence": 0.9778615832328796
+        },
+        {
+          "tag": "CONDITION",
+          "text": "skeletal",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.9846428632736206
+        },
+        {
+          "tag": "CONDITION",
+          "text": "circulatory",
+          "start": 71,
+          "end": 82,
+          "confidence": 0.9769209027290344
+        },
+        {
+          "tag": "CONDITION",
+          "text": "urinary",
+          "start": 84,
+          "end": 91,
+          "confidence": 0.9722780585289001
+        },
+        {
+          "tag": "CONDITION",
+          "text": "nervous",
+          "start": 96,
+          "end": 103,
+          "confidence": 0.9298300743103027
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "carbon dioxide",
+          "start": 16,
+          "end": 30,
+          "confidence": 0.8751537799835205
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscular",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.9969629645347595
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "digestive",
+          "start": 50,
+          "end": 59,
+          "confidence": 0.998275637626648
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skeletal",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.9991647005081177
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "circulatory",
+          "start": 71,
+          "end": 82,
+          "confidence": 0.9987742304801941
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urinary",
+          "start": 84,
+          "end": 91,
+          "confidence": 0.9980108141899109
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nervous",
+          "start": 96,
+          "end": 103,
+          "confidence": 0.980762779712677
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9922773838043213,
+          "semantic_score": 0.5927168130874634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9887871146202087,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9716467261314392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.945896565914154,
+          "semantic_score": 0.5927168130874634,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "This system includes the nose, larynx, trachea and the lungs.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nose",
+          "start": 25,
+          "end": 29,
+          "confidence": 0.9981887936592102
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "larynx",
+          "start": 31,
+          "end": 37,
+          "confidence": 0.9985483288764954
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trachea",
+          "start": 39,
+          "end": 46,
+          "confidence": 0.9996882677078247
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lungs",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.9972047209739685
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9716467261314392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.6776106953620911,
+          "semantic_score": 0.6479229927062988,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.752359299993259,
+      "neighbor_search": 11.533703900000546,
+      "relation_candidate_build": 0.0003271999885328114,
+      "relation_inference": 12.250083100007032
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 52,
+    "visible_relation_count": 31,
+    "internal_relation_count": 18
+  }
+}

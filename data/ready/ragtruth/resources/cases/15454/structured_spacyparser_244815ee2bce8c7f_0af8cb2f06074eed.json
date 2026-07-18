@@ -1,0 +1,2311 @@
+{
+  "case_id": "15454",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "0af8cb2f06074eed",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Caldera.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Caldera",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.805945873260498
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9957903027534485,
+          "semantic_score": 0.7816064357757568,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9951150417327881,
+          "semantic_score": 0.5857312679290771,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9943799376487732,
+          "semantic_score": 0.20764847099781036,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9905129671096802,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "A large depression made because of volcanic activity is called a caldera.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "volcanic activity",
+          "start": 35,
+          "end": 52,
+          "confidence": 0.9998865127563477
+        },
+        {
+          "tag": "NEGATION",
+          "text": "caldera",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.6867149472236633
+        },
+        {
+          "tag": "RESULT",
+          "text": "caldera",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.9712837934494019
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcanic activity",
+          "start": 35,
+          "end": 52,
+          "confidence": 0.7145323157310486
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "caldera",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.9970248341560364
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9957358837127686,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9943035840988159,
+          "semantic_score": 0.8154503107070923,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9883610606193542,
+          "semantic_score": 0.6699105501174927,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9860198497772217,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "It is the result of a large cavity created underground when a chamber of magma and lava gets emptied.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "large cavity",
+          "start": 22,
+          "end": 34,
+          "confidence": 0.8584458827972412
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "underground",
+          "start": 43,
+          "end": 54,
+          "confidence": 0.8156632781028748
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chamber",
+          "start": 62,
+          "end": 69,
+          "confidence": 0.6191674470901489
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "magma",
+          "start": 73,
+          "end": 78,
+          "confidence": 0.9117522239685059
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 83,
+          "end": 87,
+          "confidence": 0.9517866969108582
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962208867073059,
+          "semantic_score": 0.6717150211334229,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9962208867073059,
+          "semantic_score": 0.6717150211334229,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959989786148071,
+          "semantic_score": 0.6025195121765137,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9959989786148071,
+          "semantic_score": 0.6025195121765137,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "This cavity creates pressure and the over ground rocks collapse to create a large depression.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "cavity",
+          "start": 5,
+          "end": 11,
+          "confidence": 0.7472200989723206
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pressure",
+          "start": 20,
+          "end": 28,
+          "confidence": 0.6483325958251953
+        },
+        {
+          "tag": "RESULT",
+          "text": "large depression",
+          "start": 76,
+          "end": 92,
+          "confidence": 0.9525715708732605
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cavity",
+          "start": 5,
+          "end": 11,
+          "confidence": 0.8425997495651245
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pressure",
+          "start": 20,
+          "end": 28,
+          "confidence": 0.50404953956604
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "over ground rocks",
+          "start": 37,
+          "end": 54,
+          "confidence": 0.8893908262252808
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "depression",
+          "start": 82,
+          "end": 92,
+          "confidence": 0.6705076694488525
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9958871006965637,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9958871006965637,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9958871006965637,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B07",
+          "confidence": 0.9954921007156372,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "This large depression is called a caldera.rater.",
+      "tags": [
+        "NEGATION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "caldera",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.49372726678848267
+        },
+        {
+          "tag": "NEGATION",
+          "text": "caldera",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.8725877404212952
+        },
+        {
+          "tag": "RESULT",
+          "text": "caldera",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.4634762108325958
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "caldera",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.9542797803878784
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rater",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.6869434118270874
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "rater",
+          "start": 42,
+          "end": 47,
+          "confidence": 0.7488982081413269
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.995389461517334,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9947191476821899,
+          "semantic_score": 0.5869619846343994,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9944887161254883,
+          "semantic_score": 0.6126080751419067,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9941613078117371,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "A volcanic crater is a bowl like structure at the top of a volcano around the opening that is used for eruption of magma and lava.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "volcano",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.5208645462989807
+        },
+        {
+          "tag": "CAUSE",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.6308165788650513
+        },
+        {
+          "tag": "RESULT",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.575137734413147
+        },
+        {
+          "tag": "CAUSE",
+          "text": "magma",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.5676543116569519
+        },
+        {
+          "tag": "CAUSE",
+          "text": "lava",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.5177520513534546
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcanic crater",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.9974483251571655
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcano",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.9922876358032227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "opening",
+          "start": 78,
+          "end": 85,
+          "confidence": 0.7689540982246399
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.7649508714675903
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "magma",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.9882838726043701
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.9900874495506287
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964419007301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9959989786148071,
+          "semantic_score": 0.6025195121765137,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9943192601203918,
+          "semantic_score": 0.6018747091293335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9936747550964355,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "This is a depression that is the result of sinking in of the rocks because of high pressure.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "depression",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9976861476898193
+        },
+        {
+          "tag": "CAUSE",
+          "text": "high pressure",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.9877544045448303
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "depression",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9563183188438416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.9652104377746582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "high pressure",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.7553533911705017
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970431923866272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964419007301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958871006965637,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B08",
+          "confidence": 0.9939861297607422,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Mostly it has the opening through which lava and ash flows upwards.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 40,
+          "end": 44,
+          "confidence": 0.9948806762695312
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ash",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.9944190382957458
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970431923866272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9962208867073059,
+          "semantic_score": 0.6717150211334229,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9951701760292053,
+          "semantic_score": 0.7986906170845032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.994976818561554,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "A great example is Crater Lake located in Oregon.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Crater Lake",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.5949474573135376
+        },
+        {
+          "tag": "RESULT",
+          "text": "Crater Lake",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.6036607623100281
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Oregon",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.7676002383232117
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Crater Lake",
+          "start": 19,
+          "end": 30,
+          "confidence": 0.9996291399002075
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oregon",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.9991070628166199
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995439350605011,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9949323534965515,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9932551383972168,
+          "semantic_score": 0.4393995404243469,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9932551383972168,
+          "semantic_score": 0.4393995404243469,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "This is actually a caldera.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "caldera",
+          "start": 19,
+          "end": 26,
+          "confidence": 0.9972953200340271
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9968578815460205,
+          "semantic_score": 0.6690101623535156,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957903027534485,
+          "semantic_score": 0.7816064357757568,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.995439350605011,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9948487877845764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Photo courtesy of Wikicommons.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Wikicommons",
+          "start": 18,
+          "end": 29,
+          "confidence": 0.8490665555000305
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Wikicommons",
+          "start": 18,
+          "end": 29,
+          "confidence": 0.9987094402313232
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9948487877845764,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9935245513916016,
+          "semantic_score": 0.4527836740016937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B10",
+          "confidence": 0.9663953185081482,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B12",
+          "confidence": 0.9597223997116089,
+          "semantic_score": 0.4527836740016937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Photographer: unknown.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "unknown",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.6957556009292603
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "unknown",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.7943893074989319
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "unknown",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.5169519186019897
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "unknown",
+          "start": 14,
+          "end": 21,
+          "confidence": 0.9648705720901489
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9961821436882019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9945250749588013,
+          "semantic_score": 0.21146684885025024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9943799376487732,
+          "semantic_score": 0.20764847099781036,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9935245513916016,
+          "semantic_score": 0.4527836740016937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The main difference between craters and calderas is how they are formed.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "craters",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.7413751482963562
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "calderas",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.5148813128471375
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "craters",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.9999808073043823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calderas",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.9999715089797974
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9961821436882019,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9837888479232788,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Craters are caused by impacts from meteorites, and can range in size from very small to several hundred km across.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "impacts from meteorites",
+          "start": 22,
+          "end": 45,
+          "confidence": 0.956214964389801
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "very small",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.9794048070907593
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "several hundred km across",
+          "start": 88,
+          "end": 113,
+          "confidence": 0.9384821057319641
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Craters",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9717935919761658
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "meteorites",
+          "start": 35,
+          "end": 45,
+          "confidence": 0.9776456356048584
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9932551383972168,
+          "semantic_score": 0.4393995404243469,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9919655323028564,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "According to the US Geological Survey, a caldera is a large (at least one km across), circular depression formed at the top of a volcano when the magma chamber collapses.hotographer: unknown.",
+      "tags": [
+        "NEGATION",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "US Geological Survey",
+          "start": 17,
+          "end": 37,
+          "confidence": 0.7125200629234314
+        },
+        {
+          "tag": "NEGATION",
+          "text": "caldera",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.6554006338119507
+        },
+        {
+          "tag": "RESULT",
+          "text": "caldera",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.6691332459449768
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "one km",
+          "start": 70,
+          "end": 76,
+          "confidence": 0.6581310629844666
+        },
+        {
+          "tag": "CAUSE",
+          "text": "magma chamber collapses",
+          "start": 146,
+          "end": 169,
+          "confidence": 0.8243849873542786
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "unknown",
+          "start": 183,
+          "end": 190,
+          "confidence": 0.932941734790802
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "unknown",
+          "start": 183,
+          "end": 190,
+          "confidence": 0.742591917514801
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "US Geological Survey",
+          "start": 17,
+          "end": 37,
+          "confidence": 0.9725658297538757
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "caldera",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.9451934695243835
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcano",
+          "start": 129,
+          "end": 136,
+          "confidence": 0.9805028438568115
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "magma chamber",
+          "start": 146,
+          "end": 159,
+          "confidence": 0.9396520256996155
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9974657297134399,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968578815460205,
+          "semantic_score": 0.6690101623535156,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9951150417327881,
+          "semantic_score": 0.5857312679290771,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9944887161254883,
+          "semantic_score": 0.6126080751419067,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 38
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "The main difference between craters and calderas is how they are formed.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "craters",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.7413751482963562
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "calderas",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.5148813128471375
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "craters",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.9999808073043823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calderas",
+          "start": 40,
+          "end": 48,
+          "confidence": 0.9999715089797974
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9974657297134399,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9837888479232788,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Craters are caused by impacts from meteorites, and can range in size from very small to several hundred km across.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "impacts from meteorites",
+          "start": 22,
+          "end": 45,
+          "confidence": 0.956214964389801
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "very small",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.9794048070907593
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "several hundred km across",
+          "start": 88,
+          "end": 113,
+          "confidence": 0.9384821057319641
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Craters",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9717935919761658
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "meteorites",
+          "start": 35,
+          "end": 45,
+          "confidence": 0.9776456356048584
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9976168870925903,
+          "semantic_score": 0.6894769668579102,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9932551383972168,
+          "semantic_score": 0.4393995404243469,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9932478666305542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Crater.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Crater",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.8846022486686707
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9945250749588013,
+          "semantic_score": 0.21146684885025024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9943192601203918,
+          "semantic_score": 0.6018747091293335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9943192601203918,
+          "semantic_score": 0.6018747091293335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9943192601203918,
+          "semantic_score": 0.6018747091293335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "A volcanic crater is a bowl like structure at the top of a volcano around the opening that is used for eruption of magma and lava.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "volcano",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.5208645462989807
+        },
+        {
+          "tag": "CAUSE",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.6308165788650513
+        },
+        {
+          "tag": "RESULT",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.575137734413147
+        },
+        {
+          "tag": "CAUSE",
+          "text": "magma",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.5676543116569519
+        },
+        {
+          "tag": "CAUSE",
+          "text": "lava",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.5177520513534546
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcanic crater",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.9974483251571655
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcano",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.9922876358032227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "opening",
+          "start": 78,
+          "end": 85,
+          "confidence": 0.7689540982246399
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.7649508714675903
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "magma",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.9882838726043701
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.9900874495506287
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9964419007301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9959989786148071,
+          "semantic_score": 0.6025195121765137,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9943192601203918,
+          "semantic_score": 0.6018747091293335,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9936747550964355,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "This is a depression that is the result of sinking in of the rocks because of high pressure.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "depression",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9976861476898193
+        },
+        {
+          "tag": "CAUSE",
+          "text": "high pressure",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.9877544045448303
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "depression",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9563183188438416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.9652104377746582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "high pressure",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.7553533911705017
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9969626069068909,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9964419007301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958871006965637,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B21",
+          "confidence": 0.9943338632583618,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Mostly it has the opening through which lava and ash flows upwards.rater.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 40,
+          "end": 44,
+          "confidence": 0.9338417649269104
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ash",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.9199432134628296
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rater",
+          "start": 67,
+          "end": 72,
+          "confidence": 0.7766819596290588
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "rater",
+          "start": 67,
+          "end": 72,
+          "confidence": 0.4992678165435791
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9969626069068909,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9959238767623901,
+          "semantic_score": 0.5190823078155518,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995389461517334,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9951701760292053,
+          "semantic_score": 0.7986906170845032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "A volcanic crater is a bowl like structure at the top of a volcano around the opening that is used for eruption of magma and lava.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "volcano",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.5208645462989807
+        },
+        {
+          "tag": "CAUSE",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.6308165788650513
+        },
+        {
+          "tag": "RESULT",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.575137734413147
+        },
+        {
+          "tag": "CAUSE",
+          "text": "magma",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.5676543116569519
+        },
+        {
+          "tag": "CAUSE",
+          "text": "lava",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.5177520513534546
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcanic crater",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.9974483251571655
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "volcano",
+          "start": 59,
+          "end": 66,
+          "confidence": 0.9922876358032227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "opening",
+          "start": 78,
+          "end": 85,
+          "confidence": 0.7689540982246399
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eruption",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.7649508714675903
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "magma",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.9882838726043701
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 125,
+          "end": 129,
+          "confidence": 0.9900874495506287
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9964419007301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9959989786148071,
+          "semantic_score": 0.6025195121765137,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9943192601203918,
+          "semantic_score": 0.6018747091293335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9936747550964355,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "This is a depression that is the result of sinking in of the rocks because of high pressure.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "depression",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9976861476898193
+        },
+        {
+          "tag": "CAUSE",
+          "text": "high pressure",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.9877544045448303
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "depression",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.9563183188438416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 61,
+          "end": 66,
+          "confidence": 0.9652104377746582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "high pressure",
+          "start": 78,
+          "end": 91,
+          "confidence": 0.7553533911705017
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9970431923866272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9964419007301331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958871006965637,
+          "semantic_score": 0.7497566342353821,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B24",
+          "confidence": 0.9939861297607422,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Mostly it has the opening through which lava and ash flows upwards.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lava",
+          "start": 40,
+          "end": 44,
+          "confidence": 0.9948806762695312
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ash",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.9944190382957458
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9970431923866272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9962208867073059,
+          "semantic_score": 0.6717150211334229,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9951701760292053,
+          "semantic_score": 0.7986906170845032,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.994976818561554,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.24078950000694,
+      "neighbor_search": 11.580246600002283,
+      "relation_candidate_build": 0.0006560000038007274,
+      "relation_inference": 15.447439799987478
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 24,
+    "relation_candidate_count": 140,
+    "visible_relation_count": 96,
+    "internal_relation_count": 0
+  }
+}

@@ -1,0 +1,1852 @@
+{
+  "case_id": "15438",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "16af25dac6b09ab7",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9963434338569641,
+          "semantic_score": 0.15278515219688416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9960460066795349,
+          "semantic_score": 0.14099404215812683,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9951123595237732,
+          "semantic_score": 0.1991206854581833,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Shine silver.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silver",
+          "start": 6,
+          "end": 12,
+          "confidence": 0.9094871282577515
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9973938465118408,
+          "semantic_score": 0.44986361265182495,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972698092460632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9971827268600464,
+          "semantic_score": 0.5522077083587646,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970707893371582,
+          "semantic_score": 0.5533274412155151,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8827968835830688,
+          "semantic_score": 0.5533274412155151,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Tarnish is the enemy, and here are your weapons: For items that are merely dull, filmy or starting to discolor, mix a few drops of mild dish soap with warm water and dip in a soft cloth.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Tarnish",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.802725613117218
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dull",
+          "start": 75,
+          "end": 79,
+          "confidence": 0.640945315361023
+        },
+        {
+          "tag": "RESULT",
+          "text": "dull",
+          "start": 75,
+          "end": 79,
+          "confidence": 0.828578770160675
+        },
+        {
+          "tag": "CONDITION",
+          "text": "filmy",
+          "start": 81,
+          "end": 86,
+          "confidence": 0.6954740881919861
+        },
+        {
+          "tag": "RESULT",
+          "text": "filmy",
+          "start": 81,
+          "end": 86,
+          "confidence": 0.7598282694816589
+        },
+        {
+          "tag": "CONDITION",
+          "text": "discolor",
+          "start": 102,
+          "end": 110,
+          "confidence": 0.5768269896507263
+        },
+        {
+          "tag": "RESULT",
+          "text": "discolor",
+          "start": 102,
+          "end": 110,
+          "confidence": 0.867600679397583
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "drops",
+          "start": 122,
+          "end": 127,
+          "confidence": 0.5236895680427551
+        },
+        {
+          "tag": "CAUSE",
+          "text": "dish soap",
+          "start": 136,
+          "end": 145,
+          "confidence": 0.5468101501464844
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "warm",
+          "start": 151,
+          "end": 155,
+          "confidence": 0.4881703555583954
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tarnish",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8229131698608398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "weapons",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.5857627391815186
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dish soap",
+          "start": 136,
+          "end": 145,
+          "confidence": 0.8418024778366089
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 156,
+          "end": 161,
+          "confidence": 0.8584497570991516
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cloth",
+          "start": 180,
+          "end": 185,
+          "confidence": 0.7218095064163208
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9972698092460632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971871972084045,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9969332218170166,
+          "semantic_score": 0.5639698505401611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9968468546867371,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9834883809089661,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9818534255027771,
+          "semantic_score": 0.5639698505401611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9645774364471436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9478265643119812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9319558143615723,
+          "semantic_score": 0.5639698505401611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9284893870353699,
+          "semantic_score": 0.5402745008468628,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9047041535377502,
+          "semantic_score": 0.5627673864364624,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7003393173217773,
+          "semantic_score": 0.45299065113067627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 42
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Rub the jewelry, then rinse in cool water and buff with a cloth until dry.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "jewelry",
+          "start": 8,
+          "end": 15,
+          "confidence": 0.9920194745063782
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 36,
+          "end": 41,
+          "confidence": 0.7053797841072083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cloth",
+          "start": 58,
+          "end": 63,
+          "confidence": 0.7752739787101746
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9973740577697754,
+          "semantic_score": 0.6924768686294556,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973674416542053,
+          "semantic_score": 0.6962647438049316,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9973536729812622,
+          "semantic_score": 0.593580961227417,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.997199296951294,
+          "semantic_score": 0.6515535116195679,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9840471148490906,
+          "semantic_score": 0.593580961227417,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9508388042449951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9284893870353699,
+          "semantic_score": 0.5402745008468628,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "For heavier tarnish, mix a paste of three parts baking soda to one part water.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "three parts",
+          "start": 36,
+          "end": 47,
+          "confidence": 0.9766438603401184
+        },
+        {
+          "tag": "CAUSE",
+          "text": "baking soda",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.7712610363960266
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "one part",
+          "start": 63,
+          "end": 71,
+          "confidence": 0.9701659679412842
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "baking soda",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.9954480528831482
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 72,
+          "end": 77,
+          "confidence": 0.995484471321106
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972609281539917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971978664398193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9971826076507568,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9971780776977539,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9758399128913879,
+          "semantic_score": 0.4523153007030487,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.969569742679596,
+          "semantic_score": 0.528541088104248,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9508388042449951,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9047041535377502,
+          "semantic_score": 0.5627673864364624,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8446069359779358,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8242244124412537,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Wet the silver and apply the cleaner with a soft, lint-free cloth (not paper towels, which can scratch).",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "silver",
+          "start": 8,
+          "end": 14,
+          "confidence": 0.7218726277351379
+        },
+        {
+          "tag": "NEGATION",
+          "text": "paper towels",
+          "start": 71,
+          "end": 83,
+          "confidence": 0.8161194920539856
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silver",
+          "start": 8,
+          "end": 14,
+          "confidence": 0.9906876683235168
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cleaner",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.9705228209495544
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paper towels",
+          "start": 71,
+          "end": 83,
+          "confidence": 0.5598691701889038
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9973938465118408,
+          "semantic_score": 0.44986361265182495,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9973025321960449,
+          "semantic_score": 0.7184573411941528,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997199296951294,
+          "semantic_score": 0.6515535116195679,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9971840977668762,
+          "semantic_score": 0.6427078247070312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.962302029132843,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9489785432815552,
+          "semantic_score": 0.7184573411941528,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9473254680633545,
+          "semantic_score": 0.6427078247070312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8446069359779358,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "The best way to clean a diamond is with warm soapy water and a soft-bristle brush or old toothbrush, says Loretta Castoro, vice president and international jewelry buyer for Jewelry Television.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "warm soapy water",
+          "start": 40,
+          "end": 56,
+          "confidence": 0.5316716432571411
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Loretta Castoro",
+          "start": 106,
+          "end": 121,
+          "confidence": 0.6709060668945312
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diamond",
+          "start": 24,
+          "end": 31,
+          "confidence": 0.6450325846672058
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Loretta Castoro",
+          "start": 106,
+          "end": 121,
+          "confidence": 0.967846691608429
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Jewelry Television",
+          "start": 174,
+          "end": 192,
+          "confidence": 0.9646669626235962
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963659048080444,
+          "semantic_score": 0.5979914665222168,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959470629692078,
+          "semantic_score": 0.690285325050354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955220222473145,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9952487349510193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.962302029132843,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 36
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Pat it dry with a soft cloth.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9974232912063599,
+          "semantic_score": 0.26573020219802856,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970843195915222,
+          "semantic_score": 0.6197559833526611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970788955688477,
+          "semantic_score": 0.574709415435791,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968245029449463,
+          "semantic_score": 0.45299065113067627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7003393173217773,
+          "semantic_score": 0.45299065113067627,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Pour two cups of hot water into a bowl.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two cups",
+          "start": 5,
+          "end": 13,
+          "confidence": 0.9907640218734741
+        },
+        {
+          "tag": "CAUSE",
+          "text": "hot water",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.7382798194885254
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.606381893157959
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bowl",
+          "start": 34,
+          "end": 38,
+          "confidence": 0.4730035364627838
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9974232912063599,
+          "semantic_score": 0.26573020219802856,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9974143505096436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997238039970398,
+          "semantic_score": 0.2572304606437683,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971978664398193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9834883809089661,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8242244124412537,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "You just need enough to cover the jewelry you're cleaning.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "enough",
+          "start": 14,
+          "end": 20,
+          "confidence": 0.7736690044403076
+        },
+        {
+          "tag": "CONDITION",
+          "text": "jewelry",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.5293022394180298
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997530996799469,
+          "semantic_score": 0.6489467620849609,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9974143505096436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.99718177318573,
+          "semantic_score": 0.44852781295776367,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970327615737915,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9704969525337219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9286844730377197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "This method works as a gentle cleanser that removes tarnish without abrading the silver.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "tarnish",
+          "start": 52,
+          "end": 59,
+          "confidence": 0.5074266791343689
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silver",
+          "start": 81,
+          "end": 87,
+          "confidence": 0.9908143877983093
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9973025321960449,
+          "semantic_score": 0.7184573411941528,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970707893371582,
+          "semantic_score": 0.5533274412155151,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970327615737915,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970308542251587,
+          "semantic_score": 0.528541088104248,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9818534255027771,
+          "semantic_score": 0.5639698505401611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9724804759025574,
+          "semantic_score": 0.7878744006156921,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9704969525337219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.969569742679596,
+          "semantic_score": 0.528541088104248,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9489785432815552,
+          "semantic_score": 0.7184573411941528,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9319558143615723,
+          "semantic_score": 0.5639698505401611,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9286844730377197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8827968835830688,
+          "semantic_score": 0.5533274412155151,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "If your silver is lightly tarnished, the salt bath should take the tarnish right off.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "lightly tarnished",
+          "start": 18,
+          "end": 35,
+          "confidence": 0.8733962774276733
+        },
+        {
+          "tag": "CAUSE",
+          "text": "salt bath",
+          "start": 41,
+          "end": 50,
+          "confidence": 0.8329885601997375
+        },
+        {
+          "tag": "RESULT",
+          "text": "tarnish",
+          "start": 67,
+          "end": 74,
+          "confidence": 0.7624041438102722
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "silver",
+          "start": 8,
+          "end": 14,
+          "confidence": 0.9992170333862305
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "salt",
+          "start": 41,
+          "end": 45,
+          "confidence": 0.713314414024353
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9973981380462646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971840977668762,
+          "semantic_score": 0.6427078247070312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9971827268600464,
+          "semantic_score": 0.5522077083587646,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9962958693504333,
+          "semantic_score": 0.7878744006156921,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9758399128913879,
+          "semantic_score": 0.4523153007030487,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9724804759025574,
+          "semantic_score": 0.7878744006156921,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9473254680633545,
+          "semantic_score": 0.6427078247070312,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.7464078068733215,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "If you're cleaning a lot of jewelry at once, you can use more water.",
+      "tags": [
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "at once",
+          "start": 36,
+          "end": 43,
+          "confidence": 0.9632493257522583
+        },
+        {
+          "tag": "RESULT",
+          "text": "more water",
+          "start": 57,
+          "end": 67,
+          "confidence": 0.6620802283287048
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "jewelry",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.9972257018089294
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.7539160251617432
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.997530996799469,
+          "semantic_score": 0.6489467620849609,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9973981380462646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.997397780418396,
+          "semantic_score": 0.8611127734184265,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973674416542053,
+          "semantic_score": 0.6962647438049316,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9781150221824646,
+          "semantic_score": 0.6334022879600525,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9645774364471436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7464078068733215,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "For just one piece of jewelry, use less water.",
+      "tags": [
+        "NEGATION",
+        "FREQUENCY"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "less",
+          "start": 35,
+          "end": 39,
+          "confidence": 0.5095306038856506
+        },
+        {
+          "tag": "NEGATION",
+          "text": "water",
+          "start": 40,
+          "end": 45,
+          "confidence": 0.5715917944908142
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "jewelry",
+          "start": 22,
+          "end": 29,
+          "confidence": 0.9526500105857849
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 40,
+          "end": 45,
+          "confidence": 0.8313125371932983
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.997397780418396,
+          "semantic_score": 0.8611127734184265,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973740577697754,
+          "semantic_score": 0.6924768686294556,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9972609281539917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9971871972084045,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9478265643119812,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9180200099945068,
+          "semantic_score": 0.6976908445358276,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "If your jewelry has gemstones, make sure they won't be affected by being submerged in a saltwater solution.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "affected",
+          "start": 55,
+          "end": 63,
+          "confidence": 0.6207069754600525
+        },
+        {
+          "tag": "CAUSE",
+          "text": "saltwater solution",
+          "start": 88,
+          "end": 106,
+          "confidence": 0.9427857995033264
+        },
+        {
+          "tag": "CONDITION",
+          "text": "saltwater solution",
+          "start": 88,
+          "end": 106,
+          "confidence": 0.6243548393249512
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "jewelry",
+          "start": 8,
+          "end": 15,
+          "confidence": 0.989799976348877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gemstones",
+          "start": 20,
+          "end": 29,
+          "confidence": 0.9847465753555298
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saltwater solution",
+          "start": 88,
+          "end": 106,
+          "confidence": 0.8357334136962891
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9973536729812622,
+          "semantic_score": 0.593580961227417,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9972203969955444,
+          "semantic_score": 0.6334022879600525,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9970104694366455,
+          "semantic_score": 0.6976908445358276,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B13",
+          "confidence": 0.994347870349884,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9840471148490906,
+          "semantic_score": 0.593580961227417,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9781150221824646,
+          "semantic_score": 0.6334022879600525,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9180200099945068,
+          "semantic_score": 0.6976908445358276,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.330375599995023,
+      "neighbor_search": 11.557930199996918,
+      "relation_candidate_build": 0.0006662999949185178,
+      "relation_inference": 13.51554340000439
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 15,
+    "relation_candidate_count": 84,
+    "visible_relation_count": 59,
+    "internal_relation_count": 48
+  }
+}

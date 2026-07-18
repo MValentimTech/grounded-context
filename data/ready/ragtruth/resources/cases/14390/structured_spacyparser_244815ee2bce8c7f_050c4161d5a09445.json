@@ -1,0 +1,1493 @@
+{
+  "case_id": "14390",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "050c4161d5a09445",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The cause of irritable bowel syndrome is currently unknown.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "irritable bowel syndrome",
+          "start": 13,
+          "end": 37,
+          "confidence": 0.7388930320739746
+        },
+        {
+          "tag": "CAUSE",
+          "text": "unknown",
+          "start": 51,
+          "end": 58,
+          "confidence": 0.5783242583274841
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "unknown",
+          "start": 51,
+          "end": 58,
+          "confidence": 0.6447248458862305
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "irritable bowel syndrome",
+          "start": 13,
+          "end": 37,
+          "confidence": 0.9684780240058899
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9940539002418518,
+          "semantic_score": 0.663007378578186,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9930714964866638,
+          "semantic_score": 0.48428064584732056,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9908275008201599,
+          "semantic_score": 0.5737417936325073,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9900598526000977,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9769496917724609,
+          "semantic_score": 0.49204814434051514,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "It is thought to result from a combination of abnormal gastrointestinal (GI) tract movements, increased awareness of bodily functions, and a disruption in the communication between the brain and the GI tract.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "abnormal gastrointestinal (GI) tract movements",
+          "start": 46,
+          "end": 92,
+          "confidence": 0.792233407497406
+        },
+        {
+          "tag": "CAUSE",
+          "text": "increased awareness of bodily functions",
+          "start": 94,
+          "end": 133,
+          "confidence": 0.6024706959724426
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gastrointestinal (GI) tract",
+          "start": 55,
+          "end": 82,
+          "confidence": 0.5037833452224731
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bodily functions",
+          "start": 117,
+          "end": 133,
+          "confidence": 0.5061262845993042
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "brain",
+          "start": 185,
+          "end": 190,
+          "confidence": 0.9219363927841187
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "GI tract",
+          "start": 199,
+          "end": 207,
+          "confidence": 0.8906806111335754
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9941666126251221,
+          "semantic_score": 0.3683616518974304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9921976923942566,
+          "semantic_score": 0.3683616518974304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9900598526000977,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9880841374397278,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9769496917724609,
+          "semantic_score": 0.49204814434051514,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.963325560092926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9604791402816772,
+          "semantic_score": 0.70281982421875,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8156334161758423,
+          "semantic_score": 0.5058170557022095,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "IBS-D is irritable bowel syndrome with diarrhea.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "IBS-D",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.5103460550308228
+        },
+        {
+          "tag": "CONDITION",
+          "text": "irritable bowel syndrome",
+          "start": 9,
+          "end": 33,
+          "confidence": 0.5397357940673828
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diarrhea",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.5442028045654297
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IBS-D",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8084088563919067
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "IBS-D",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9573807120323181
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "irritable bowel syndrome",
+          "start": 9,
+          "end": 33,
+          "confidence": 0.8850005865097046
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diarrhea",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.8654981255531311
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964998960494995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9941949248313904,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9940539002418518,
+          "semantic_score": 0.663007378578186,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9929099678993225,
+          "semantic_score": 0.6972998380661011,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.963325560092926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.944769024848938,
+          "semantic_score": 0.6618573069572449,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The exact cause of irritable bowel syndrome is unknown.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "irritable bowel syndrome",
+          "start": 19,
+          "end": 43,
+          "confidence": 0.792353093624115
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "unknown",
+          "start": 47,
+          "end": 54,
+          "confidence": 0.7153807878494263
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "irritable bowel syndrome",
+          "start": 19,
+          "end": 43,
+          "confidence": 0.9707279801368713
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "unknown",
+          "start": 47,
+          "end": 54,
+          "confidence": 0.5479633808135986
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963940978050232,
+          "semantic_score": 0.462739497423172,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9941949248313904,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9885048270225525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9791330695152283,
+          "semantic_score": 0.6052061319351196,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8156334161758423,
+          "semantic_score": 0.5058170557022095,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "It is believed to be due to a number of factors, including alteration in the gastrointestinal (GI) tract motility, abnormal nervous system signals, increased sensitivity to pain, and food intolerances.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "abnormal nervous system signals",
+          "start": 115,
+          "end": 146,
+          "confidence": 0.9895071387290955
+        },
+        {
+          "tag": "CAUSE",
+          "text": "increased sensitivity to pain",
+          "start": 148,
+          "end": 177,
+          "confidence": 0.9627054333686829
+        },
+        {
+          "tag": "CAUSE",
+          "text": "food intolerances",
+          "start": 183,
+          "end": 200,
+          "confidence": 0.9668606519699097
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gastrointestinal (GI) tract motility",
+          "start": 77,
+          "end": 113,
+          "confidence": 0.573783814907074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nervous system",
+          "start": 124,
+          "end": 138,
+          "confidence": 0.7412202954292297
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sensitivity to pain",
+          "start": 158,
+          "end": 177,
+          "confidence": 0.7811579704284668
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food intolerances",
+          "start": 183,
+          "end": 200,
+          "confidence": 0.8653051257133484
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.995535135269165,
+          "semantic_score": 0.35524481534957886,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B11",
+          "confidence": 0.9922364354133606,
+          "semantic_score": 0.35524481534957886,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9902764558792114,
+          "semantic_score": 0.35524481534957886,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B07",
+          "confidence": 0.9899114966392517,
+          "semantic_score": 0.5271016359329224,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9604791402816772,
+          "semantic_score": 0.70281982421875,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9092735052108765,
+          "semantic_score": 0.5660800933837891,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8439959287643433,
+          "semantic_score": 0.35524481534957886,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 37
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "The following are risk factors thought to cause IBS: 1 Abnormal movements of the colon and small intestines (too fast or slow, or too strong) 2 Hypersensitivity to pain from a full bowel or gas.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "IBS",
+          "start": 48,
+          "end": 51,
+          "confidence": 0.9468629360198975
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Abnormal movements of the colon and small intestines",
+          "start": 55,
+          "end": 107,
+          "confidence": 0.968496561050415
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "too fast",
+          "start": 109,
+          "end": 117,
+          "confidence": 0.47945094108581543
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "slow",
+          "start": 121,
+          "end": 125,
+          "confidence": 0.4994763731956482
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "too strong",
+          "start": 130,
+          "end": 140,
+          "confidence": 0.5465676784515381
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Hypersensitivity to pain",
+          "start": 144,
+          "end": 168,
+          "confidence": 0.5377945303916931
+        },
+        {
+          "tag": "CONDITION",
+          "text": "full bowel or gas",
+          "start": 176,
+          "end": 193,
+          "confidence": 0.5378725528717041
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IBS",
+          "start": 48,
+          "end": 51,
+          "confidence": 0.7012152671813965
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colon",
+          "start": 81,
+          "end": 86,
+          "confidence": 0.7122595310211182
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "small intestines",
+          "start": 91,
+          "end": 107,
+          "confidence": 0.6798205971717834
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "full bowel",
+          "start": 176,
+          "end": 186,
+          "confidence": 0.4890807867050171
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gas",
+          "start": 190,
+          "end": 193,
+          "confidence": 0.47000670433044434
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9929418563842773,
+          "semantic_score": 0.4826028347015381,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9880907535552979,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9858325719833374,
+          "semantic_score": 0.6618573069572449,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9824450612068176,
+          "semantic_score": 0.6039126515388489,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9681461453437805,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9553671479225159,
+          "semantic_score": 0.7586754560470581,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.944769024848938,
+          "semantic_score": 0.6618573069572449,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9092735052108765,
+          "semantic_score": 0.5660800933837891,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.803290605545044,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 40
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "3 Food sensitivities, possibly caused by poor absorption of sugars or acids in food.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9937026500701904
+        },
+        {
+          "tag": "RESULT",
+          "text": "Food sensitivities",
+          "start": 2,
+          "end": 20,
+          "confidence": 0.9286386966705322
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "possibly",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.7892141938209534
+        },
+        {
+          "tag": "CAUSE",
+          "text": "poor absorption of sugars or acids",
+          "start": 41,
+          "end": 75,
+          "confidence": 0.6652591824531555
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Food sensitivities",
+          "start": 2,
+          "end": 20,
+          "confidence": 0.9462553858757019
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sugars",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.9111030697822571
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "acids",
+          "start": 70,
+          "end": 75,
+          "confidence": 0.9334015846252441
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "food",
+          "start": 79,
+          "end": 83,
+          "confidence": 0.7258021831512451
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9950839877128601,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9915533661842346,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.990105926990509,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.988477885723114,
+          "semantic_score": 0.3479018807411194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8773682117462158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8751969933509827,
+          "semantic_score": 0.3479018807411194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.803290605545044,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "People with IBS have symptoms that can include: 1 Diarrhea (often described as violent episodes of diarrhea) 2 Constipation.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "IBS",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.9897382855415344
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 48,
+          "end": 49,
+          "confidence": 0.9731407165527344
+        },
+        {
+          "tag": "RESULT",
+          "text": "Diarrhea",
+          "start": 50,
+          "end": 58,
+          "confidence": 0.816676676273346
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 109,
+          "end": 110,
+          "confidence": 0.9932006001472473
+        },
+        {
+          "tag": "RESULT",
+          "text": "Constipation",
+          "start": 111,
+          "end": 123,
+          "confidence": 0.8774881958961487
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "IBS",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.9946566820144653
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961599111557007,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9930223822593689,
+          "semantic_score": 0.5435690879821777,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9929099678993225,
+          "semantic_score": 0.6972998380661011,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9908275008201599,
+          "semantic_score": 0.5737417936325073,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9553671479225159,
+          "semantic_score": 0.7586754560470581,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "3 Constipation alternating with diarrhea.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9802265167236328
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Constipation",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.561375617980957
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Constipation",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.908139705657959
+        },
+        {
+          "tag": "CONDITION",
+          "text": "diarrhea",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.9147753715515137
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Constipation",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.9510188102722168
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diarrhea",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.9473873376846313
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964998960494995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9963940978050232,
+          "semantic_score": 0.462739497423172,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9961599111557007,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955732822418213,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8773682117462158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Belly pains or cramps, usually in the lower half of the belly, that get worse after meals and feel better after a bowel 1 movement.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "lower half of the belly",
+          "start": 38,
+          "end": 61,
+          "confidence": 0.9317770600318909
+        },
+        {
+          "tag": "RESULT",
+          "text": "worse",
+          "start": 72,
+          "end": 77,
+          "confidence": 0.513134241104126
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "after meals",
+          "start": 78,
+          "end": 89,
+          "confidence": 0.6456543803215027
+        },
+        {
+          "tag": "CAUSE",
+          "text": "meals",
+          "start": 84,
+          "end": 89,
+          "confidence": 0.6325978636741638
+        },
+        {
+          "tag": "RESULT",
+          "text": "better",
+          "start": 99,
+          "end": 105,
+          "confidence": 0.6353753805160522
+        },
+        {
+          "tag": "CAUSE",
+          "text": "bowel 1 movement",
+          "start": 114,
+          "end": 130,
+          "confidence": 0.8621565103530884
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "bowel 1 movement",
+          "start": 114,
+          "end": 130,
+          "confidence": 0.503509521484375
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Belly pains",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9291144013404846
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cramps",
+          "start": 15,
+          "end": 21,
+          "confidence": 0.819493293762207
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "lower half of the belly",
+          "start": 38,
+          "end": 61,
+          "confidence": 0.765827476978302
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "meals",
+          "start": 84,
+          "end": 89,
+          "confidence": 0.8194003105163574
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bowel 1 movement",
+          "start": 114,
+          "end": 130,
+          "confidence": 0.8088277578353882
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9955732822418213,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9935981035232544,
+          "semantic_score": 0.38073715567588806,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9930714964866638,
+          "semantic_score": 0.48428064584732056,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9930223822593689,
+          "semantic_score": 0.5435690879821777,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "A lot of gas or bloating.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "gas",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.5671594142913818
+        },
+        {
+          "tag": "CONDITION",
+          "text": "gas",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.5886911153793335
+        },
+        {
+          "tag": "CONDITION",
+          "text": "bloating",
+          "start": 16,
+          "end": 24,
+          "confidence": 0.7431913018226624
+        },
+        {
+          "tag": "RESULT",
+          "text": "bloating",
+          "start": 16,
+          "end": 24,
+          "confidence": 0.7720575332641602
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gas",
+          "start": 9,
+          "end": 12,
+          "confidence": 0.9448530077934265
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bloating",
+          "start": 16,
+          "end": 24,
+          "confidence": 0.9672930240631104
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995535135269165,
+          "semantic_score": 0.35524481534957886,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9941666126251221,
+          "semantic_score": 0.3683616518974304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9935981035232544,
+          "semantic_score": 0.38073715567588806,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.988477885723114,
+          "semantic_score": 0.3479018807411194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9681461453437805,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8751969933509827,
+          "semantic_score": 0.3479018807411194,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8439959287643433,
+          "semantic_score": 0.35524481534957886,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.17485390001093,
+      "neighbor_search": 11.52475389999745,
+      "relation_candidate_build": 0.0003130999975837767,
+      "relation_inference": 12.482487999994191
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 52,
+    "visible_relation_count": 44,
+    "internal_relation_count": 24
+  }
+}

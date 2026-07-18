@@ -1,0 +1,147 @@
+{
+  "artifact_key": "post_struct_comp_10",
+  "summary_provider": "azure",
+  "summary_model": "gpt-5-mini",
+  "summary_text": "Block B01\n---------\n[Tags: ASSERTION]\n[Anchors: none]\n[Entities: Facebook, Facebook, beachbumlivin]\n[Relations: CONTRASTS_WITH->B02; CONTRASTS_WITH->B06; CONTRASTS_WITH->B03; SUPPORTS->B02]\n- Facebook \"beachbumlivin\" page has up-close pictures (http://www.facebook.com/beachbumlivin).\n\nBlock B02\n---------\n[Tags: CAUSE, RESULT]\n[Anchors: CAUSE=\"patina\"; CAUSE=\"stain/paint\"; CAUSE=\"distress\"; RESULT=\"antique/vintage look\"]\n[Entities: Furniture, patina]\n[Relations: CONTRASTS_WITH->B07; CONTRASTS_WITH->B01; CONTRASTS_WITH->B04; RESULTS_IN->B07]\n- Furniture patina: layer stain/paint and distress to create antique/vintage look;\n\nBlock B03\n---------\n[Tags: NEGATION, RESULT]\n[Anchors: NEGATION=\"very simple\"; RESULT=\"reproducible\"]\n[Entities: reproducible]\n[Relations: CONTRASTS_WITH->B01; CONTRASTS_WITH->B07; CONTRASTS_WITH->B02; CONTRASTS_WITH->B04]\ncalled \"very simple\" and reproducible;\n\nBlock B04\n---------\n[Tags: NUMERIC, CAUSE]\n[Anchors: NUMERIC=\"1:1\"; CAUSE=\"charcoal\"]\n[Entities: burnt sienna]\n[Relations: CONTRASTS_WITH->B02; CONTRASTS_WITH->B05; CONTRASTS_WITH->B06; CONTRASTS_WITH->B07]\nsteps: basecoat (flat/satin), glaze (paint two shades darker 1:1 with glaze), apply with crumpled rag/plastic, distress. - Textured/embossed finish: apply molding paste (dries white), mix rust/dull colors (yellow ochre/Payne\u2019s grey), spread with palette knife, stencil embossing, add blue paint + acrylic gel medium, thin burnt sienna wash, dab off excess, dry. - Grill tips: charcoal\u2014dump coals, arrange double layer far side, single center layer, keep near side coal-free, replace grate;\n\nBlock B05\n---------\n[Tags: ASSERTION]\n[Anchors: none]\n[Entities: gas]\n[Relations: CONTRASTS_WITH->B06; CONTRASTS_WITH->B07; CONTRASTS_WITH->B04; RESULTS_IN->B04]\ngas\u2014set three-zone grilling;\n\nBlock B06\n---------\n[Tags: CONDITION]\n[Anchors: CONDITION=\"hot\"; CONDITION=\"clean\"; CONDITION=\"lubricate\"]\n[Entities: grate, grill brush, oil, paper towel]\n[Relations: CONTRASTS_WITH->B05; CONTRASTS_WITH->B01; CONTRASTS_WITH->B07; CONTRASTS_WITH->B04]\nkeep grate hot, clean, lubricate (grill brush, oil on paper towel).\n\nBlock B07\n---------\n[Tags: ASSERTION]\n[Anchors: none]\n[Entities: Porterhouse steak, man\u2019s steak]\n[Relations: CONTRASTS_WITH->B05; CONTRASTS_WITH->B02; CONTRASTS_WITH->B06; CONTRASTS_WITH->B04]\n- Porterhouse steak = NY Strip + filet separated by bone; bone adds flavor; called \"a man\u2019s steak.\"",
+  "diagnostics": {
+    "mode": "global_corpus_summary",
+    "summary_provider": "azure",
+    "summary_model": "gpt-5-mini",
+    "summary_target_ratio": 0.1,
+    "summary_input_mode": "post_structured_summary_artifact",
+    "timings_s": {
+      "summary": 0.33075510000344366,
+      "total": 13.164747200033162,
+      "post_structuring": 12.503237000026274
+    },
+    "selected_strategy": "recursive_global_summary",
+    "summary_status": "completed",
+    "summary_stop_reason": "non_compressive_step",
+    "effective_summary_depth": 3,
+    "summary_input_token_estimate": 622,
+    "summary_output_token_estimate": 207,
+    "summary_target_token_estimate": 62,
+    "summary_achieved_ratio": 0.3327974276527331,
+    "summary_generation": {
+      "summary_status": "completed",
+      "summary_stop_reason": "non_compressive_step",
+      "effective_summary_depth": 3,
+      "summary_input_token_estimate": 622,
+      "summary_output_token_estimate": 207,
+      "summary_target_ratio": 0.1,
+      "summary_target_token_estimate": 62,
+      "summary_achieved_ratio": 0.3327974276527331,
+      "summary_provider": "azure",
+      "summary_model": "gpt-5-mini",
+      "depths": [
+        {
+          "depth": 1,
+          "input_unit_count": 43,
+          "input_token_estimate": 623,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 239,
+          "batch_timings_s": [
+            3.4999975468963385e-06
+          ]
+        },
+        {
+          "depth": 2,
+          "input_unit_count": 1,
+          "input_token_estimate": 239,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 222,
+          "batch_timings_s": [
+            1.1999800335615873e-06
+          ]
+        },
+        {
+          "depth": 3,
+          "input_unit_count": 1,
+          "input_token_estimate": 222,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 207,
+          "batch_timings_s": [
+            8.999777492135763e-07
+          ]
+        },
+        {
+          "depth": 4,
+          "input_unit_count": 1,
+          "input_token_estimate": 207,
+          "batch_count": 1,
+          "batch_target_tokens": 64,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 209,
+          "batch_timings_s": [
+            3.00002284348011e-07
+          ]
+        }
+      ]
+    },
+    "summary_variant": "post_struct",
+    "summary_artifact_key": "post_struct_comp_10",
+    "source_case_count": 2,
+    "source_case_ids": [
+      "15369",
+      "14323"
+    ],
+    "source_token_estimate": 622,
+    "prepared_resource_store": {
+      "reused": false,
+      "path": "C:\\Users\\ALVES\\projects\\uem-datascience-tfm-project\\grounded-context\\data\\ready\\ragtruth\\resources\\corpora\\summaries\\no_struct\\corpus_43ef8c97b1a728e0\\comp_10__azure__gpt-5-mini__cfg_ddc42beaa5a87472.json"
+    },
+    "reused_from_frozen_artifact": false,
+    "source_summary_artifact_key": "no_struct_comp_10",
+    "post_structuring": {
+      "runtime": {
+        "accelerator": {
+          "torch_available": true,
+          "requested_device": "cuda",
+          "preferred_device": "cuda",
+          "cuda_available": true,
+          "cuda_device_count": 1,
+          "cuda_devices": [
+            "NVIDIA GeForce RTX 3060 Laptop GPU"
+          ]
+        },
+        "annotation": {
+          "model": "fastino/gliner2-base-v1",
+          "device": "cuda:0",
+          "batch_size": 8
+        },
+        "semantic_neighbors": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "device": "cuda:0"
+        },
+        "relations": {
+          "model": "cross-encoder/nli-deberta-v3-base",
+          "device": "cuda:0"
+        },
+        "sentence_parser": {
+          "backend": "spacyparser",
+          "model": "en_core_web_sm",
+          "mode": "dependency_parser"
+        }
+      },
+      "timings_s": {
+        "local_annotation": 4.698547100008,
+        "neighbor_search": 3.136495399987325,
+        "relation_candidate_build": 0.00015659999917261302,
+        "relation_inference": 4.667941200023051,
+        "render": 9.670000872574747e-05,
+        "total": 12.503237000026274
+      },
+      "long_sentence_split_count": 1,
+      "block_count": 7,
+      "relation_candidate_count": 25,
+      "visible_relation_count": 28,
+      "internal_relation_count": 10
+    }
+  }
+}

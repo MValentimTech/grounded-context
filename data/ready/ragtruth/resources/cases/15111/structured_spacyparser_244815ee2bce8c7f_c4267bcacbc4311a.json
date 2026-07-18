@@ -1,0 +1,1064 @@
+{
+  "case_id": "15111",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "c4267bcacbc4311a",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The physiological benefits of hugging.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "hugging",
+          "start": 30,
+          "end": 37,
+          "confidence": 0.9904937148094177
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hugging",
+          "start": 30,
+          "end": 37,
+          "confidence": 0.9738072156906128
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9872943758964539,
+          "semantic_score": 0.6848900318145752,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9864662289619446,
+          "semantic_score": 0.15180762112140656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.984230101108551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9828687906265259,
+          "semantic_score": 0.7588269114494324,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Hugs make you feel good for a reason and it's not just the loving embrace that gives us that warm feeling in our hearts.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Hugs",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8509007096290588
+        },
+        {
+          "tag": "RESULT",
+          "text": "warm feeling",
+          "start": 93,
+          "end": 105,
+          "confidence": 0.9328998327255249
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hugs",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8169932961463928
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 10,
+          "end": 13,
+          "confidence": 0.6175416707992554
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "loving embrace",
+          "start": 59,
+          "end": 73,
+          "confidence": 0.5912374258041382
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9955819249153137,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.994337260723114,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9920395612716675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.99162358045578,
+          "semantic_score": 0.6151577234268188,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "It's much more.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9957420229911804,
+          "semantic_score": 0.16422133147716522,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9955819249153137,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9954841136932373,
+          "semantic_score": 0.2471785694360733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9944936037063599,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "It affects the entire body to such an extent that many scientists claim it is equivalent to the effect of many different drugs operating on the body simultaneously.",
+      "tags": [
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "scientists",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.565382719039917
+        },
+        {
+          "tag": "CAUSE",
+          "text": "it",
+          "start": 72,
+          "end": 74,
+          "confidence": 0.6486449241638184
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "equivalent",
+          "start": 78,
+          "end": 88,
+          "confidence": 0.5243937373161316
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 22,
+          "end": 26,
+          "confidence": 0.5655731558799744
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "scientists",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.8313941359519958
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "scientists",
+          "start": 55,
+          "end": 65,
+          "confidence": 0.6670454144477844
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "drugs",
+          "start": 121,
+          "end": 126,
+          "confidence": 0.819608747959137
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9944936037063599,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.992580235004425,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9512442946434021,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.859966516494751,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8615768551826477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Empathy and Listening Skills.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Empathy",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9592111110687256
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Listening Skills",
+          "start": 12,
+          "end": 28,
+          "confidence": 0.9198923707008362
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.992580235004425,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9905993342399597,
+          "semantic_score": 0.4098014235496521,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9821982979774475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9516063332557678,
+          "semantic_score": 0.6913930773735046,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8615768551826477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8528632521629333,
+          "semantic_score": 0.4098014235496521,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "and.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9954841136932373,
+          "semantic_score": 0.2471785694360733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9842244386672974,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9821982979774475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.8377168774604797,
+          "semantic_score": 0.2471785694360733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Psychological Hugs.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Psychological Hugs",
+          "start": 0,
+          "end": 18,
+          "confidence": 0.8615514636039734
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9921759963035583,
+          "semantic_score": 0.6904155015945435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9911742210388184,
+          "semantic_score": 0.7090038061141968,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9906628131866455,
+          "semantic_score": 0.717020571231842,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9842244386672974,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9674603939056396,
+          "semantic_score": 0.6904155015945435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The use of empathy and listening skills--empathic listening--sometimes leads to good relationships, emotional intimacy, and happy marriages.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "empathy",
+          "start": 11,
+          "end": 18,
+          "confidence": 0.8313273191452026
+        },
+        {
+          "tag": "CAUSE",
+          "text": "listening skills",
+          "start": 23,
+          "end": 39,
+          "confidence": 0.5542464256286621
+        },
+        {
+          "tag": "CAUSE",
+          "text": "empathic listening",
+          "start": 41,
+          "end": 59,
+          "confidence": 0.8146175146102905
+        },
+        {
+          "tag": "RESULT",
+          "text": "good relationships",
+          "start": 80,
+          "end": 98,
+          "confidence": 0.990871250629425
+        },
+        {
+          "tag": "RESULT",
+          "text": "emotional intimacy",
+          "start": 100,
+          "end": 118,
+          "confidence": 0.9958972930908203
+        },
+        {
+          "tag": "RESULT",
+          "text": "happy marriages",
+          "start": 124,
+          "end": 139,
+          "confidence": 0.996157705783844
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "empathy",
+          "start": 11,
+          "end": 18,
+          "confidence": 0.9831889867782593
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "listening skills",
+          "start": 23,
+          "end": 39,
+          "confidence": 0.9489986300468445
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "relationships",
+          "start": 85,
+          "end": 98,
+          "confidence": 0.9834291934967041
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "emotional intimacy",
+          "start": 100,
+          "end": 118,
+          "confidence": 0.9883620142936707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "marriages",
+          "start": 130,
+          "end": 139,
+          "confidence": 0.9118558764457703
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9875237345695496,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9574711918830872,
+          "semantic_score": 0.5316349267959595,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9516063332557678,
+          "semantic_score": 0.6913930773735046,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B07",
+          "confidence": 0.9465303421020508,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Their use may also lead to a conversation partner feeling like she or he is receiving a hug--a psychological hug..",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Their use",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5526780486106873
+        },
+        {
+          "tag": "CONDITION",
+          "text": "psychological hug",
+          "start": 95,
+          "end": 112,
+          "confidence": 0.6086655855178833
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "psychological",
+          "start": 95,
+          "end": 108,
+          "confidence": 0.5067123174667358
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "conversation partner",
+          "start": 29,
+          "end": 49,
+          "confidence": 0.999354898929596
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9957420229911804,
+          "semantic_score": 0.16422133147716522,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.99162358045578,
+          "semantic_score": 0.6151577234268188,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9906628131866455,
+          "semantic_score": 0.717020571231842,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9905993342399597,
+          "semantic_score": 0.4098014235496521,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8528632521629333,
+          "semantic_score": 0.4098014235496521,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "In a study on fears and self-esteem, research published in the journal Psychological Science revealed that hugs and touch significantly reduce worry of mortality.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "hugs and touch",
+          "start": 107,
+          "end": 121,
+          "confidence": 0.8880774974822998
+        },
+        {
+          "tag": "RESULT",
+          "text": "reduce worry of mortality",
+          "start": 136,
+          "end": 161,
+          "confidence": 0.5929980278015137
+        },
+        {
+          "tag": "CONDITION",
+          "text": "mortality",
+          "start": 152,
+          "end": 161,
+          "confidence": 0.7539048194885254
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "research",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.48620039224624634
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Psychological Science",
+          "start": 71,
+          "end": 92,
+          "confidence": 0.7218419313430786
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hugs",
+          "start": 107,
+          "end": 111,
+          "confidence": 0.4820273518562317
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mortality",
+          "start": 152,
+          "end": 161,
+          "confidence": 0.8850357532501221
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9920395612716675,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9913968443870544,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9880871772766113,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9860215783119202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The studies found that hugging -- even if it was just an inanimate object like a teddy bear -- helps soothe individuals' existential fears.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "studies",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.6632524728775024
+        },
+        {
+          "tag": "CAUSE",
+          "text": "hugging",
+          "start": 23,
+          "end": 30,
+          "confidence": 0.9883025288581848
+        },
+        {
+          "tag": "RESULT",
+          "text": "soothe",
+          "start": 101,
+          "end": 107,
+          "confidence": 0.6881921291351318
+        },
+        {
+          "tag": "CONDITION",
+          "text": "existential fears",
+          "start": 121,
+          "end": 138,
+          "confidence": 0.7552860975265503
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "studies",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.978207528591156
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "teddy bear",
+          "start": 81,
+          "end": 91,
+          "confidence": 0.8417865037918091
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "individuals",
+          "start": 108,
+          "end": 119,
+          "confidence": 0.9565332531929016
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9921759963035583,
+          "semantic_score": 0.6904155015945435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9837276935577393,
+          "semantic_score": 0.7195361852645874,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9828687906265259,
+          "semantic_score": 0.7588269114494324,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9818971157073975,
+          "semantic_score": 0.7195361852645874,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9674603939056396,
+          "semantic_score": 0.6904155015945435,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.892630499991355,
+      "neighbor_search": 11.539938400004758,
+      "relation_candidate_build": 0.00022869999520480633,
+      "relation_inference": 11.657522800000152
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 48,
+    "visible_relation_count": 44,
+    "internal_relation_count": 6
+  }
+}

@@ -1,0 +1,2812 @@
+{
+  "case_id": "15243",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "0ef892aeecbdaa2c",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Osteoporosis can be a silent disease, but many patients suffer symptoms such as pain and height loss.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Osteoporosis",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9534698724746704
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "silent",
+          "start": 22,
+          "end": 28,
+          "confidence": 0.5161793828010559
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain",
+          "start": 80,
+          "end": 84,
+          "confidence": 0.9923996329307556
+        },
+        {
+          "tag": "RESULT",
+          "text": "height loss",
+          "start": 89,
+          "end": 100,
+          "confidence": 0.9873602986335754
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Osteoporosis",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9681260585784912
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "disease",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.4823702573776245
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "patients",
+          "start": 47,
+          "end": 55,
+          "confidence": 0.7988699078559875
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "symptoms",
+          "start": 63,
+          "end": 71,
+          "confidence": 0.7892917990684509
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pain",
+          "start": 80,
+          "end": 84,
+          "confidence": 0.972022294998169
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "height loss",
+          "start": 89,
+          "end": 100,
+          "confidence": 0.9582376480102539
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.992774486541748,
+          "semantic_score": 0.8019711971282959,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9874975681304932,
+          "semantic_score": 0.5768218636512756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9870339632034302,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9811761975288391,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9043207764625549,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Read a brief description of osteoporosis symptoms.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "osteoporosis symptoms",
+          "start": 28,
+          "end": 49,
+          "confidence": 0.9037391543388367
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "osteoporosis symptoms",
+          "start": 28,
+          "end": 49,
+          "confidence": 0.9087539911270142
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9920399188995361,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9848743081092834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B15",
+          "confidence": 0.9791194796562195,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9788591861724854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9621462821960449,
+          "semantic_score": 0.6711858510971069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.848347544670105,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Compression Fractures of the Back.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Compression Fractures",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.49984025955200195
+        },
+        {
+          "tag": "RESULT",
+          "text": "Compression Fractures",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.7053769826889038
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9942675232887268,
+          "semantic_score": 0.5740547180175781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9907722473144531,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.990721583366394,
+          "semantic_score": 0.6178411245346069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9865555763244629,
+          "semantic_score": 0.03327036648988724,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Sudden, severe back pain, especially in older women, often signifies a spinal compression fracture -- a sign of weak bones.steoporosis can be a silent disease, but many patients suffer symptoms such as pain and height loss.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Sudden",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7750409245491028
+        },
+        {
+          "tag": "CONDITION",
+          "text": "back pain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.5414361357688904
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain",
+          "start": 20,
+          "end": 24,
+          "confidence": 0.9104720950126648
+        },
+        {
+          "tag": "CONDITION",
+          "text": "older women",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.6677635908126831
+        },
+        {
+          "tag": "CAUSE",
+          "text": "spinal compression fracture",
+          "start": 71,
+          "end": 98,
+          "confidence": 0.9453511238098145
+        },
+        {
+          "tag": "CONDITION",
+          "text": "weak bones",
+          "start": 112,
+          "end": 122,
+          "confidence": 0.6129476428031921
+        },
+        {
+          "tag": "CONDITION",
+          "text": "steoporosis",
+          "start": 123,
+          "end": 134,
+          "confidence": 0.5488462448120117
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "silent disease",
+          "start": 144,
+          "end": 158,
+          "confidence": 0.5086852312088013
+        },
+        {
+          "tag": "RESULT",
+          "text": "symptoms",
+          "start": 185,
+          "end": 193,
+          "confidence": 0.5514834523200989
+        },
+        {
+          "tag": "RESULT",
+          "text": "height loss",
+          "start": 211,
+          "end": 222,
+          "confidence": 0.8980887532234192
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "back pain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.7925736904144287
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "older women",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.8573729991912842
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spinal compression fracture",
+          "start": 71,
+          "end": 98,
+          "confidence": 0.5897342562675476
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "weak bones",
+          "start": 112,
+          "end": 122,
+          "confidence": 0.6502115726470947
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "steoporosis",
+          "start": 123,
+          "end": 134,
+          "confidence": 0.6308474540710449
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "patients",
+          "start": 169,
+          "end": 177,
+          "confidence": 0.9058270454406738
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "symptoms",
+          "start": 185,
+          "end": 193,
+          "confidence": 0.5057039856910706
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pain",
+          "start": 202,
+          "end": 206,
+          "confidence": 0.6475206613540649
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "height loss",
+          "start": 211,
+          "end": 222,
+          "confidence": 0.7463886141777039
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9920027256011963,
+          "semantic_score": 0.5779098272323608,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9903653264045715,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B10",
+          "confidence": 0.9899892807006836,
+          "semantic_score": 0.5779098272323608,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9860414862632751,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.953292191028595,
+          "semantic_score": 0.9119870662689209,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9476406574249268,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.8829577565193176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8262578845024109,
+          "semantic_score": 0.9119870662689209,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Read a brief description of osteoporosis symptoms.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "osteoporosis symptoms",
+          "start": 28,
+          "end": 49,
+          "confidence": 0.9037391543388367
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "osteoporosis symptoms",
+          "start": 28,
+          "end": 49,
+          "confidence": 0.9087539911270142
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9920399188995361,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9848743081092834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9843884706497192,
+          "semantic_score": 0.15928536653518677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9827086925506592,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9759231805801392,
+          "semantic_score": 0.15928536653518677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9621462821960449,
+          "semantic_score": 0.6711858510971069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9021708369255066,
+          "semantic_score": 0.5460259318351746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.848347544670105,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Compression Fractures of the Back.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Compression Fractures",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.49984025955200195
+        },
+        {
+          "tag": "RESULT",
+          "text": "Compression Fractures",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.7053769826889038
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9942675232887268,
+          "semantic_score": 0.5740547180175781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9907722473144531,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.990721583366394,
+          "semantic_score": 0.6178411245346069,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.986681342124939,
+          "semantic_score": 0.5066297054290771,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Sudden, severe back pain, especially in older women, often signifies a spinal compression fracture -- a sign of weak bones.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Sudden",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7158641815185547
+        },
+        {
+          "tag": "CONDITION",
+          "text": "back pain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.6216468811035156
+        },
+        {
+          "tag": "CONDITION",
+          "text": "older women",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.8136159777641296
+        },
+        {
+          "tag": "CAUSE",
+          "text": "spinal compression fracture",
+          "start": 71,
+          "end": 98,
+          "confidence": 0.8993209004402161
+        },
+        {
+          "tag": "RESULT",
+          "text": "spinal compression fracture",
+          "start": 71,
+          "end": 98,
+          "confidence": 0.45427364110946655
+        },
+        {
+          "tag": "CONDITION",
+          "text": "weak bones",
+          "start": 112,
+          "end": 122,
+          "confidence": 0.6746396422386169
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "back pain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.8870322108268738
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "older women",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.9691677093505859
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spinal compression fracture",
+          "start": 71,
+          "end": 98,
+          "confidence": 0.7551642656326294
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "weak bones",
+          "start": 112,
+          "end": 122,
+          "confidence": 0.8332675695419312
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9950147271156311,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.9927929639816284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9924728870391846,
+          "semantic_score": 0.5617159008979797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.990721583366394,
+          "semantic_score": 0.6178411245346069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.953292191028595,
+          "semantic_score": 0.9119870662689209,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8899310827255249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8262578845024109,
+          "semantic_score": 0.9119870662689209,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7631497383117676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The most common cause of osteoporosis pain is a spinal compression fracture.",
+      "tags": [
+        "FREQUENCY",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "most common",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.6084014177322388
+        },
+        {
+          "tag": "RESULT",
+          "text": "osteoporosis pain",
+          "start": 25,
+          "end": 42,
+          "confidence": 0.8875372409820557
+        },
+        {
+          "tag": "CAUSE",
+          "text": "spinal compression fracture",
+          "start": 48,
+          "end": 75,
+          "confidence": 0.9990115165710449
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "osteoporosis pain",
+          "start": 25,
+          "end": 42,
+          "confidence": 0.9795072674751282
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spinal compression fracture",
+          "start": 48,
+          "end": 75,
+          "confidence": 0.9890545606613159
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9947768449783325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9908581376075745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9888626337051392,
+          "semantic_score": 0.5443470478057861,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.983077347278595,
+          "semantic_score": 0.6227730512619019,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9377293586730957,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "If you have been diagnosed with osteoporosis, or if you have several risk factors for osteoporosis, these symptoms may indicate a compression fracture 1 :",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "osteoporosis",
+          "start": 32,
+          "end": 44,
+          "confidence": 0.996503472328186
+        },
+        {
+          "tag": "CAUSE",
+          "text": "risk factors",
+          "start": 69,
+          "end": 81,
+          "confidence": 0.6450417637825012
+        },
+        {
+          "tag": "CONDITION",
+          "text": "compression fracture",
+          "start": 130,
+          "end": 150,
+          "confidence": 0.5673860311508179
+        },
+        {
+          "tag": "RESULT",
+          "text": "compression fracture",
+          "start": 130,
+          "end": 150,
+          "confidence": 0.9500467777252197
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 151,
+          "end": 152,
+          "confidence": 0.7750660181045532
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "osteoporosis",
+          "start": 32,
+          "end": 44,
+          "confidence": 0.9441688656806946
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compression fracture",
+          "start": 130,
+          "end": 150,
+          "confidence": 0.8483436703681946
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9935552477836609,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.991407036781311,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.9876399636268616,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9864592552185059,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.988646924495697,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9808633327484131,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.980782151222229,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9799047708511353,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9767160415649414,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9621462821960449,
+          "semantic_score": 0.6711858510971069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9621462821960449,
+          "semantic_score": 0.6711858510971069,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9465187788009644,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.8838508129119873,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8316317796707153,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Sudden, severe back pain that gets worse when you are standing or walking.2 Some pain relief when lying down.edication to Relieve Osteoporosis Pain.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "back pain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.8660841584205627
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "standing",
+          "start": 54,
+          "end": 62,
+          "confidence": 0.6284599304199219
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "walking",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.4651060402393341
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "walking",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.6479924917221069
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 74,
+          "end": 75,
+          "confidence": 0.6446412205696106
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain relief",
+          "start": 81,
+          "end": 92,
+          "confidence": 0.8333914279937744
+        },
+        {
+          "tag": "CONDITION",
+          "text": "lying down",
+          "start": 98,
+          "end": 108,
+          "confidence": 0.5608844757080078
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "lying down",
+          "start": 98,
+          "end": 108,
+          "confidence": 0.49493852257728577
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Osteoporosis Pain",
+          "start": 130,
+          "end": 147,
+          "confidence": 0.8643575310707092
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "back pain",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.9589958190917969
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Osteoporosis Pain",
+          "start": 130,
+          "end": 147,
+          "confidence": 0.9730780124664307
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9955875873565674,
+          "semantic_score": 0.22085276246070862,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9950147271156311,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9947768449783325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9947564601898193,
+          "semantic_score": 0.3663008511066437,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9860056638717651,
+          "semantic_score": 0.5220832824707031,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.980782151222229,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9643295407295227,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.950420618057251,
+          "semantic_score": 0.22085276246070862,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9476406574249268,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9465187788009644,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9377293586730957,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9002718329429626,
+          "semantic_score": 0.3663008511066437,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8899310827255249,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.8829577565193176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.7631497383117676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Medication is the most popular way to manage osteoporosis pain.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Medication",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.5512819290161133
+        },
+        {
+          "tag": "CONDITION",
+          "text": "osteoporosis pain",
+          "start": 45,
+          "end": 62,
+          "confidence": 0.9913672804832458
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Medication",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9704013466835022
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "osteoporosis pain",
+          "start": 45,
+          "end": 62,
+          "confidence": 0.9831308126449585
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.994687557220459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9908581376075745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9891585111618042,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9874975681304932,
+          "semantic_score": 0.5768218636512756,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9860056638717651,
+          "semantic_score": 0.5220832824707031,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9643295407295227,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.963539183139801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9021708369255066,
+          "semantic_score": 0.5460259318351746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.8912736773490906,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Drugs include: 1 Over-the-counter pain medications like acetaminophen, aspirin, ibuprofen, and naproxen are safe pain relievers for most people.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 15,
+          "end": 16,
+          "confidence": 0.9897575378417969
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Drugs",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.45598259568214417
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "aspirin",
+          "start": 71,
+          "end": 78,
+          "confidence": 0.5605309009552002
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ibuprofen",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.5675301551818848
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9951058626174927,
+          "semantic_score": 0.23736652731895447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9947564601898193,
+          "semantic_score": 0.3663008511066437,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9946752786636353,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9907190203666687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9808633327484131,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9767160415649414,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9666332006454468,
+          "semantic_score": 0.23736652731895447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.963539183139801,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9002718329429626,
+          "semantic_score": 0.3663008511066437,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8912736773490906,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.7122340798377991,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9933872818946838,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9865555763244629,
+          "semantic_score": 0.03327036648988724,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9865555763244629,
+          "semantic_score": 0.03327036648988724,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9845678806304932,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9598242044448853,
+          "semantic_score": 0.09779830276966095,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8346733450889587,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "These may cause stomach irritation and bleeding or liver problems.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "stomach irritation",
+          "start": 16,
+          "end": 34,
+          "confidence": 0.7696176171302795
+        },
+        {
+          "tag": "RESULT",
+          "text": "stomach irritation",
+          "start": 16,
+          "end": 34,
+          "confidence": 0.7171213626861572
+        },
+        {
+          "tag": "RESULT",
+          "text": "bleeding",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.9968947172164917
+        },
+        {
+          "tag": "CONDITION",
+          "text": "liver problems",
+          "start": 51,
+          "end": 65,
+          "confidence": 0.8758453726768494
+        },
+        {
+          "tag": "RESULT",
+          "text": "liver problems",
+          "start": 51,
+          "end": 65,
+          "confidence": 0.9372369647026062
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stomach irritation",
+          "start": 16,
+          "end": 34,
+          "confidence": 0.9930335283279419
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bleeding",
+          "start": 39,
+          "end": 47,
+          "confidence": 0.98972088098526
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "liver problems",
+          "start": 51,
+          "end": 65,
+          "confidence": 0.9859941005706787
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955875873565674,
+          "semantic_score": 0.22085276246070862,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9951646327972412,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9951058626174927,
+          "semantic_score": 0.23736652731895447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9933872818946838,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9759231805801392,
+          "semantic_score": 0.15928536653518677,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9701169729232788,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9666332006454468,
+          "semantic_score": 0.23736652731895447,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.950420618057251,
+          "semantic_score": 0.22085276246070862,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8823764324188232,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.8346733450889587,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Osteoporosis is a condition that has virtually no symptoms until severe bone damage has already occurred.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Osteoporosis",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9938850998878479
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "virtually no symptoms",
+          "start": 37,
+          "end": 58,
+          "confidence": 0.6133754253387451
+        },
+        {
+          "tag": "CAUSE",
+          "text": "severe bone damage",
+          "start": 65,
+          "end": 83,
+          "confidence": 0.9900779724121094
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Osteoporosis",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9877752065658569
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9951646327972412,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.992774486541748,
+          "semantic_score": 0.8019711971282959,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9920399188995361,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9920399188995361,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.988646924495697,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9725118279457092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9701169729232788,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9694643020629883,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8823764324188232,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.848347544670105,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.848347544670105,
+          "semantic_score": 0.7266548871994019,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8316317796707153,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.5843743085861206,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Once the bones have been weakened by bone density loss, symptoms may include: 1 Back pain.2 Loss of height over time with stooped posture.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "bone density loss",
+          "start": 37,
+          "end": 54,
+          "confidence": 0.9876158833503723
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 78,
+          "end": 79,
+          "confidence": 0.9760079979896545
+        },
+        {
+          "tag": "RESULT",
+          "text": "Back pain",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.9952343106269836
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 90,
+          "end": 91,
+          "confidence": 0.9593288898468018
+        },
+        {
+          "tag": "RESULT",
+          "text": "Loss of height",
+          "start": 92,
+          "end": 106,
+          "confidence": 0.9857128858566284
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "time",
+          "start": 112,
+          "end": 116,
+          "confidence": 0.7912915349006653
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stooped posture",
+          "start": 122,
+          "end": 137,
+          "confidence": 0.7049674391746521
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bones",
+          "start": 9,
+          "end": 14,
+          "confidence": 0.60849928855896
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Back pain",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.8129295110702515
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "height",
+          "start": 100,
+          "end": 106,
+          "confidence": 0.8116924166679382
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stooped posture",
+          "start": 122,
+          "end": 137,
+          "confidence": 0.6706591248512268
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9946752786636353,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B17",
+          "confidence": 0.9933698177337646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9931291937828064,
+          "semantic_score": 0.5753024816513062,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B17",
+          "confidence": 0.9927546381950378,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9537574648857117,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8838508129119873,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7122340798377991,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.5843743085861206,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "3 Fractures of the vertebrae, wrists, hips or other bones.ithout treatment, a person with osteoporosis is likely to have fractures, most often in the spine or hips (which support the body's weight) or in the wrists from bracing against a fall.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9415249824523926
+        },
+        {
+          "tag": "RESULT",
+          "text": "Fractures",
+          "start": 2,
+          "end": 11,
+          "confidence": 0.9702180624008179
+        },
+        {
+          "tag": "CONDITION",
+          "text": "osteoporosis",
+          "start": 90,
+          "end": 102,
+          "confidence": 0.9792796969413757
+        },
+        {
+          "tag": "CAUSE",
+          "text": "bracing against a fall",
+          "start": 220,
+          "end": 242,
+          "confidence": 0.948969304561615
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wrists",
+          "start": 30,
+          "end": 36,
+          "confidence": 0.6489678621292114
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hips",
+          "start": 38,
+          "end": 42,
+          "confidence": 0.7884528040885925
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 78,
+          "end": 84,
+          "confidence": 0.5107001066207886
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "osteoporosis",
+          "start": 90,
+          "end": 102,
+          "confidence": 0.8318914771080017
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body's weight",
+          "start": 183,
+          "end": 196,
+          "confidence": 0.5953784584999084
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fall",
+          "start": 238,
+          "end": 242,
+          "confidence": 0.5552513003349304
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B16",
+          "confidence": 0.9951339364051819,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B16",
+          "confidence": 0.9941760301589966,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9925056099891663,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9912896156311035,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9799047708511353,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9725118279457092,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9694643020629883,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9598242044448853,
+          "semantic_score": 0.09779830276966095,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9537574648857117,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9043207764625549,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 52
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Fractures of the spine can happen even without a fall or an injury.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Fractures of the spine",
+          "start": 0,
+          "end": 22,
+          "confidence": 0.8357527852058411
+        },
+        {
+          "tag": "CAUSE",
+          "text": "fall",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.5185130834579468
+        },
+        {
+          "tag": "CONDITION",
+          "text": "fall",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.5756925940513611
+        },
+        {
+          "tag": "CONDITION",
+          "text": "injury",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.7794730067253113
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "spine",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.9285650253295898
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fall",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.9413906931877136
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "injury",
+          "start": 60,
+          "end": 66,
+          "confidence": 0.9584308862686157
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9942675232887268,
+          "semantic_score": 0.5740547180175781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942675232887268,
+          "semantic_score": 0.5740547180175781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9935264587402344,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9362452626228333,
+          "semantic_score": 0.6849484443664551,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "The bones of the spine become so weak that they start to compress.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "weak",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.4860535264015198
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "weak",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.4797339141368866
+        },
+        {
+          "tag": "RESULT",
+          "text": "compress",
+          "start": 57,
+          "end": 65,
+          "confidence": 0.9568817019462585
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9935264587402344,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9924728870391846,
+          "semantic_score": 0.5617159008979797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9888626337051392,
+          "semantic_score": 0.5443470478057861,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.986681342124939,
+          "semantic_score": 0.5066297054290771,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.448577100003604,
+      "neighbor_search": 11.556991499994183,
+      "relation_candidate_build": 0.000566999995498918,
+      "relation_inference": 15.28051479998976
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 19,
+    "relation_candidate_count": 107,
+    "visible_relation_count": 76,
+    "internal_relation_count": 76
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "case_id": "12273",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "9fb7bd6c03d478f3",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Stay as close as possible to a tall, skilled shooter when you guard him near the three-point line.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "three-point line",
+          "start": 81,
+          "end": 97,
+          "confidence": 0.7504113912582397
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tall, skilled shooter",
+          "start": 31,
+          "end": 52,
+          "confidence": 0.9722235202789307
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "three-point line",
+          "start": 81,
+          "end": 97,
+          "confidence": 0.7815517783164978
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967935681343079,
+          "semantic_score": 0.4231245517730713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9962626099586487,
+          "semantic_score": 0.5862202644348145,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.995222270488739,
+          "semantic_score": 0.6585429310798645,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9942474365234375,
+          "semantic_score": 0.6241984963417053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9962433576583862,
+          "semantic_score": 0.6241984963417053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9937235713005066,
+          "semantic_score": 0.6585429310798645,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9922428727149963,
+          "semantic_score": 0.5862202644348145,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9916048049926758,
+          "semantic_score": 0.4231245517730713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Actively slide your feet from side to side to stay near your opponent and minimize shot opportunities.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "shot opportunities",
+          "start": 83,
+          "end": 101,
+          "confidence": 0.49569693207740784
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "opponent",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.9987672567367554
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shot opportunities",
+          "start": 83,
+          "end": 101,
+          "confidence": 0.8711295127868652
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9962626099586487,
+          "semantic_score": 0.5862202644348145,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9954645037651062,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9950893521308899,
+          "semantic_score": 0.5925595760345459,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9946364760398865,
+          "semantic_score": 0.1465342491865158,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9922428727149963,
+          "semantic_score": 0.5862202644348145,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9910227060317993,
+          "semantic_score": 0.5229469537734985,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9185014963150024,
+          "semantic_score": 0.5925595760345459,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8151246905326843,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Other people are tall compared to non-basketball players, but undersized for their positions.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "tall",
+          "start": 17,
+          "end": 21,
+          "confidence": 0.7073656916618347
+        },
+        {
+          "tag": "NEGATION",
+          "text": "undersized",
+          "start": 62,
+          "end": 72,
+          "confidence": 0.6822611093521118
+        },
+        {
+          "tag": "CONDITION",
+          "text": "positions",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.5221973061561584
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "non-basketball players",
+          "start": 34,
+          "end": 56,
+          "confidence": 0.9686431884765625
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "positions",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.8875668048858643
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972520470619202,
+          "semantic_score": 0.5008922815322876,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9954645037651062,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9943243265151978,
+          "semantic_score": 0.500937819480896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.993818461894989,
+          "semantic_score": 0.5536623597145081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9844978451728821,
+          "semantic_score": 0.5008922815322876,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9578285813331604,
+          "semantic_score": 0.5536623597145081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.8257352709770203,
+          "semantic_score": 0.500937819480896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8151246905326843,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.5718070268630981,
+          "semantic_score": 0.5536623597145081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "You\u2019ve got to go with the cards you are dealt, said Kareem Abdul Jabbar Jr., a 6\u20196 guard\u2014tall, but not as tall as his dad, Lakers great Kareem Abdul Jabbar, a 7\u20192 center.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "6\u20196",
+          "start": 79,
+          "end": 82,
+          "confidence": 0.998583197593689
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "7\u20192",
+          "start": 159,
+          "end": 162,
+          "confidence": 0.998904824256897
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Kareem Abdul Jabbar",
+          "start": 52,
+          "end": 71,
+          "confidence": 0.9995219707489014
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Kareem Abdul Jabbar Jr.",
+          "start": 52,
+          "end": 75,
+          "confidence": 0.9441767334938049
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Lakers",
+          "start": 123,
+          "end": 129,
+          "confidence": 0.7891908884048462
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972520470619202,
+          "semantic_score": 0.5008922815322876,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9967935681343079,
+          "semantic_score": 0.4231245517730713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9966423511505127,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9944447875022888,
+          "semantic_score": 0.4441072940826416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9924259185791016,
+          "semantic_score": 0.4441072940826416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9916048049926758,
+          "semantic_score": 0.4231245517730713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9844978451728821,
+          "semantic_score": 0.5008922815322876,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9665164351463318,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 47
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Uploaded on Sep 26, 2008.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966423511505127,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9946364760398865,
+          "semantic_score": 0.1465342491865158,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9927552342414856,
+          "semantic_score": 0.09643803536891937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9875532388687134,
+          "semantic_score": 0.18947160243988037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9760441184043884,
+          "semantic_score": 0.18947160243988037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9665164351463318,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.8534432649612427,
+          "semantic_score": 0.09643803536891937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "To defend against a tall player in basketball, keep a wedge between the basket and the offensive player.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "wedge",
+          "start": 54,
+          "end": 59,
+          "confidence": 0.49861955642700195
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tall player",
+          "start": 20,
+          "end": 31,
+          "confidence": 0.9841976761817932
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basketball",
+          "start": 35,
+          "end": 45,
+          "confidence": 0.9848974347114563
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basket",
+          "start": 72,
+          "end": 78,
+          "confidence": 0.9604766368865967
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "offensive player",
+          "start": 87,
+          "end": 103,
+          "confidence": 0.9979127049446106
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.995222270488739,
+          "semantic_score": 0.6585429310798645,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9950893521308899,
+          "semantic_score": 0.5925595760345459,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9943243265151978,
+          "semantic_score": 0.500937819480896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9927552342414856,
+          "semantic_score": 0.09643803536891937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9937235713005066,
+          "semantic_score": 0.6585429310798645,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.991701066493988,
+          "semantic_score": 0.7487940788269043,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9185014963150024,
+          "semantic_score": 0.5925595760345459,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8534432649612427,
+          "semantic_score": 0.09643803536891937,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8257352709770203,
+          "semantic_score": 0.500937819480896,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Defend against a tall player with tips from an experienced basketball player in this free video on basketball defense.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tall player",
+          "start": 17,
+          "end": 28,
+          "confidence": 0.9458675384521484
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basketball player",
+          "start": 59,
+          "end": 76,
+          "confidence": 0.9032915234565735
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "basketball defense",
+          "start": 99,
+          "end": 117,
+          "confidence": 0.5773857831954956
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9944447875022888,
+          "semantic_score": 0.4441072940826416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9942474365234375,
+          "semantic_score": 0.6241984963417053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.993818461894989,
+          "semantic_score": 0.5536623597145081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B01",
+          "confidence": 0.9906953573226929,
+          "semantic_score": 0.6241984963417053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9962433576583862,
+          "semantic_score": 0.6241984963417053,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9924259185791016,
+          "semantic_score": 0.4441072940826416,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.991701066493988,
+          "semantic_score": 0.7487940788269043,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9910227060317993,
+          "semantic_score": 0.5229469537734985,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9760441184043884,
+          "semantic_score": 0.18947160243988037,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9578285813331604,
+          "semantic_score": 0.5536623597145081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.5718070268630981,
+          "semantic_score": 0.5536623597145081,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.87039470000309,
+      "neighbor_search": 11.801994000008563,
+      "relation_candidate_build": 0.0002505000011296943,
+      "relation_inference": 10.937584600003902
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 7,
+    "relation_candidate_count": 26,
+    "visible_relation_count": 28,
+    "internal_relation_count": 32
+  }
+}

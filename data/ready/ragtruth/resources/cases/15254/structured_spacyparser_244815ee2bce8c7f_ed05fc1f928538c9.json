@@ -1,0 +1,942 @@
+{
+  "case_id": "15254",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "ed05fc1f928538c9",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "An adverb clause is a dependent clause that modifies a verb, adjective or another adverb.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adverb clause",
+          "start": 3,
+          "end": 16,
+          "confidence": 0.6455336809158325
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "verb",
+          "start": 55,
+          "end": 59,
+          "confidence": 0.7012785077095032
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adjective",
+          "start": 61,
+          "end": 70,
+          "confidence": 0.5942856669425964
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adverb",
+          "start": 82,
+          "end": 88,
+          "confidence": 0.46839290857315063
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.991303563117981,
+          "semantic_score": 0.7335655093193054,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9907143115997314,
+          "semantic_score": 0.7115563750267029,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9858778715133667,
+          "semantic_score": 0.6767028570175171,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9779179096221924,
+          "semantic_score": 0.46037954092025757,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "It usually modifies the verb.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9924976229667664,
+          "semantic_score": 0.48201146721839905,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.991540253162384,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9913148283958435,
+          "semantic_score": 0.38917994499206543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9779179096221924,
+          "semantic_score": 0.46037954092025757,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Adverb clauses are introduced by subordinate conjunctions including after, although, as, as if, before, because, if, since, so that, than, though, unless, until, when, where, and while.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "after",
+          "start": 68,
+          "end": 73,
+          "confidence": 0.5239518880844116
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "after",
+          "start": 68,
+          "end": 73,
+          "confidence": 0.5173729062080383
+        },
+        {
+          "tag": "CONDITION",
+          "text": "as",
+          "start": 85,
+          "end": 87,
+          "confidence": 0.529916524887085
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "as",
+          "start": 85,
+          "end": 87,
+          "confidence": 0.6219005584716797
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "if",
+          "start": 92,
+          "end": 94,
+          "confidence": 0.7484184503555298
+        },
+        {
+          "tag": "CONDITION",
+          "text": "before",
+          "start": 96,
+          "end": 102,
+          "confidence": 0.5537337064743042
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "before",
+          "start": 96,
+          "end": 102,
+          "confidence": 0.694495677947998
+        },
+        {
+          "tag": "CAUSE",
+          "text": "because",
+          "start": 104,
+          "end": 111,
+          "confidence": 0.8251488208770752
+        },
+        {
+          "tag": "CONDITION",
+          "text": "if",
+          "start": 113,
+          "end": 115,
+          "confidence": 0.7633237242698669
+        },
+        {
+          "tag": "CONDITION",
+          "text": "since",
+          "start": 117,
+          "end": 122,
+          "confidence": 0.625449538230896
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "since",
+          "start": 117,
+          "end": 122,
+          "confidence": 0.6805625557899475
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "so that",
+          "start": 124,
+          "end": 131,
+          "confidence": 0.511568009853363
+        },
+        {
+          "tag": "CONDITION",
+          "text": "than",
+          "start": 133,
+          "end": 137,
+          "confidence": 0.56259685754776
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "than",
+          "start": 133,
+          "end": 137,
+          "confidence": 0.7253091335296631
+        },
+        {
+          "tag": "CONDITION",
+          "text": "though",
+          "start": 139,
+          "end": 145,
+          "confidence": 0.4787507951259613
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "though",
+          "start": 139,
+          "end": 145,
+          "confidence": 0.7004844546318054
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "unless",
+          "start": 147,
+          "end": 153,
+          "confidence": 0.787921667098999
+        },
+        {
+          "tag": "NEGATION",
+          "text": "unless",
+          "start": 147,
+          "end": 153,
+          "confidence": 0.7219433784484863
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "until",
+          "start": 155,
+          "end": 160,
+          "confidence": 0.5263668298721313
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "until",
+          "start": 155,
+          "end": 160,
+          "confidence": 0.457635760307312
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "until",
+          "start": 155,
+          "end": 160,
+          "confidence": 0.8365574479103088
+        },
+        {
+          "tag": "CONDITION",
+          "text": "when",
+          "start": 162,
+          "end": 166,
+          "confidence": 0.452239066362381
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "when",
+          "start": 162,
+          "end": 166,
+          "confidence": 0.7597391605377197
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "where",
+          "start": 168,
+          "end": 173,
+          "confidence": 0.4515574872493744
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "where",
+          "start": 168,
+          "end": 173,
+          "confidence": 0.6572431325912476
+        },
+        {
+          "tag": "CONDITION",
+          "text": "while",
+          "start": 179,
+          "end": 184,
+          "confidence": 0.5191578269004822
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "while",
+          "start": 179,
+          "end": 184,
+          "confidence": 0.8404350876808167
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950331449508667,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9923933744430542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.991540253162384,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9693454504013062,
+          "semantic_score": 0.48108118772506714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 43
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Parts of the Sentence - Adjective, Adverb, and Noun Clauses.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950331449508667,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.99400395154953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9919160008430481,
+          "semantic_score": 0.7666012644767761,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9917833805084229,
+          "semantic_score": 0.6809666156768799,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The adjective clause is used to modify a noun or a pronoun.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.99400395154953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9924976229667664,
+          "semantic_score": 0.48201146721839905,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9909895658493042,
+          "semantic_score": 0.7704755067825317,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9905081987380981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "It will begin with a relative pronoun (who, whose, whom, which, and that) or a subordinate conjunction (when and where).",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "relative pronoun",
+          "start": 21,
+          "end": 37,
+          "confidence": 0.5078657865524292
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "when",
+          "start": 104,
+          "end": 108,
+          "confidence": 0.9442539811134338
+        },
+        {
+          "tag": "CONDITION",
+          "text": "where",
+          "start": 113,
+          "end": 118,
+          "confidence": 0.5961312055587769
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "who",
+          "start": 39,
+          "end": 42,
+          "confidence": 0.9423858523368835
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "whose",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.8481686115264893
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "whom",
+          "start": 51,
+          "end": 55,
+          "confidence": 0.9164986610412598
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "which",
+          "start": 57,
+          "end": 62,
+          "confidence": 0.6655315160751343
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "that",
+          "start": 68,
+          "end": 72,
+          "confidence": 0.6480895280838013
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "when",
+          "start": 104,
+          "end": 108,
+          "confidence": 0.6852828860282898
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "where",
+          "start": 113,
+          "end": 118,
+          "confidence": 0.607437789440155
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9923933744430542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9905081987380981,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9905001521110535,
+          "semantic_score": 0.4220791757106781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.988197386264801,
+          "semantic_score": 0.3715580999851227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 28
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Those are the only words that can be used to introduce an adjective clause.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adjective clause",
+          "start": 58,
+          "end": 74,
+          "confidence": 0.8737539649009705
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.970529317855835,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9682857394218445,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9669066071510315,
+          "semantic_score": 0.7179984450340271,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.8830341696739197,
+          "semantic_score": 0.7078551054000854,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Adjective Clauses.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9919160008430481,
+          "semantic_score": 0.7666012644767761,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9913148283958435,
+          "semantic_score": 0.38917994499206543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9909895658493042,
+          "semantic_score": 0.7704755067825317,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.988197386264801,
+          "semantic_score": 0.3715580999851227,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Adjective clauses are dependent clauses that modify nouns or pronouns.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Adjective clauses",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.5052827000617981
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dependent clauses",
+          "start": 22,
+          "end": 39,
+          "confidence": 0.6228355765342712
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Adjective clauses",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9028220176696777
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nouns",
+          "start": 52,
+          "end": 57,
+          "confidence": 0.9503995180130005
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pronouns",
+          "start": 61,
+          "end": 69,
+          "confidence": 0.910943865776062
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9917833805084229,
+          "semantic_score": 0.6809666156768799,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.991303563117981,
+          "semantic_score": 0.7335655093193054,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9905001521110535,
+          "semantic_score": 0.4220791757106781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9799804091453552,
+          "semantic_score": 0.8756721019744873,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Much like adverbial clauses, students who are trying to identify adjective clauses should try to determine what kinds of questions the clause in questions answers.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "students",
+          "start": 29,
+          "end": 37,
+          "confidence": 0.9399192333221436
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "questions",
+          "start": 121,
+          "end": 130,
+          "confidence": 0.5678449869155884
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "questions",
+          "start": 121,
+          "end": 130,
+          "confidence": 0.69466233253479
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9718718528747559,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.5749109387397766,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.661311699994258,
+      "neighbor_search": 11.452840800004196,
+      "relation_candidate_build": 0.00022289999469649047,
+      "relation_inference": 11.394788100005826
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 43,
+    "visible_relation_count": 38,
+    "internal_relation_count": 0
+  }
+}

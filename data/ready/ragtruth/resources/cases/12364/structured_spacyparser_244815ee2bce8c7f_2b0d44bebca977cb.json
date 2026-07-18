@@ -1,0 +1,1554 @@
+{
+  "case_id": "12364",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "2b0d44bebca977cb",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Pour cold ice cream mix into an ice cream maker, turn on the machine, and churn according to manufacturer's directions, 20 to 25 minutes.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9768187999725342
+        },
+        {
+          "tag": "RESULT",
+          "text": "churn",
+          "start": 76,
+          "end": 81,
+          "confidence": 0.5774585008621216
+        },
+        {
+          "tag": "CONDITION",
+          "text": "manufacturer's directions",
+          "start": 95,
+          "end": 120,
+          "confidence": 0.6095597743988037
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20 to 25 minutes",
+          "start": 122,
+          "end": 138,
+          "confidence": 0.7305615544319153
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "20 to 25 minutes",
+          "start": 122,
+          "end": 138,
+          "confidence": 0.9862896800041199
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ice cream maker",
+          "start": 34,
+          "end": 49,
+          "confidence": 0.5585432052612305
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9977185726165771,
+          "semantic_score": 0.4316219985485077,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969546794891357,
+          "semantic_score": 0.5301956534385681,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.996554970741272,
+          "semantic_score": 0.5156213045120239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965546131134033,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9904298186302185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9847221970558167,
+          "semantic_score": 0.5301956534385681,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9755352139472961,
+          "semantic_score": 0.5506213307380676,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9741439819335938,
+          "semantic_score": 0.4316219985485077,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9675076007843018,
+          "semantic_score": 0.4112946391105652,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9527208209037781,
+          "semantic_score": 0.7039449214935303,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.947035551071167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.939805805683136,
+          "semantic_score": 0.4112946391105652,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9351620078086853,
+          "semantic_score": 0.5156213045120239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995768666267395,
+          "semantic_score": 0.10648731887340546,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9951914548873901,
+          "semantic_score": 0.1575033962726593,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9944532513618469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9935266971588135,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.947035551071167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "When ice cream is softly frozen, serve immediately or place a piece of plastic wrap directly on the ice cream and place in freezer to ripen, 2 to 3 hours.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "immediately",
+          "start": 39,
+          "end": 50,
+          "confidence": 0.8650417327880859
+        },
+        {
+          "tag": "CONDITION",
+          "text": "freezer",
+          "start": 123,
+          "end": 130,
+          "confidence": 0.7074354887008667
+        },
+        {
+          "tag": "RESULT",
+          "text": "ripen",
+          "start": 134,
+          "end": 139,
+          "confidence": 0.8993724584579468
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 to 3 hours",
+          "start": 141,
+          "end": 153,
+          "confidence": 0.9692552089691162
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plastic wrap",
+          "start": 71,
+          "end": 83,
+          "confidence": 0.8050897717475891
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ice cream",
+          "start": 100,
+          "end": 109,
+          "confidence": 0.9969071745872498
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "freezer",
+          "start": 123,
+          "end": 130,
+          "confidence": 0.9616974592208862
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9977771639823914,
+          "semantic_score": 0.4177635908126831,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.99654620885849,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964834451675415,
+          "semantic_score": 0.7039449214935303,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.996475875377655,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9726805090904236,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9527208209037781,
+          "semantic_score": 0.7039449214935303,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "1 Stir sugar, cream, and milk into a saucepan over low heat until sugar has dissolved.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9743198156356812
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "low heat",
+          "start": 51,
+          "end": 59,
+          "confidence": 0.6946924328804016
+        },
+        {
+          "tag": "RESULT",
+          "text": "dissolved",
+          "start": 76,
+          "end": 85,
+          "confidence": 0.7969954013824463
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sugar",
+          "start": 7,
+          "end": 12,
+          "confidence": 0.9694632887840271
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cream",
+          "start": 14,
+          "end": 19,
+          "confidence": 0.9636945128440857
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "milk",
+          "start": 25,
+          "end": 29,
+          "confidence": 0.9683919548988342
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saucepan",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.7227060794830322
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9975169897079468,
+          "semantic_score": 0.465073823928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.997383177280426,
+          "semantic_score": 0.5164680480957031,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968383312225342,
+          "semantic_score": 0.4813964366912842,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9965546131134033,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9904298186302185,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9781519770622253,
+          "semantic_score": 0.4813964366912842,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9726805090904236,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8886789679527283,
+          "semantic_score": 0.465073823928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6386656761169434,
+          "semantic_score": 0.465073823928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "2 Heat just until mix is hot and a small ring of foam appears around the edge.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9670699238777161
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Heat",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.6532917022705078
+        },
+        {
+          "tag": "CONDITION",
+          "text": "mix is hot",
+          "start": 18,
+          "end": 28,
+          "confidence": 0.5716795325279236
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mix",
+          "start": 18,
+          "end": 21,
+          "confidence": 0.7974118590354919
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9974601864814758,
+          "semantic_score": 0.5464385151863098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9974414110183716,
+          "semantic_score": 0.4046540856361389,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997383177280426,
+          "semantic_score": 0.5164680480957031,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973189234733582,
+          "semantic_score": 0.3609856069087982,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9272600412368774,
+          "semantic_score": 0.4046540856361389,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9144615530967712,
+          "semantic_score": 0.3609856069087982,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8362303376197815,
+          "semantic_score": 0.5464385151863098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.834193229675293,
+          "semantic_score": 0.5464385151863098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6256061792373657,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "3 Transfer cream mixture to a pourable container such as a large measuring cup.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9934549927711487
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cream mixture",
+          "start": 11,
+          "end": 24,
+          "confidence": 0.8235721588134766
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cream mixture",
+          "start": 11,
+          "end": 24,
+          "confidence": 0.9280697107315063
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pourable container",
+          "start": 30,
+          "end": 48,
+          "confidence": 0.7428415417671204
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "large measuring cup",
+          "start": 59,
+          "end": 78,
+          "confidence": 0.7370213866233826
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975169897079468,
+          "semantic_score": 0.465073823928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9974414110183716,
+          "semantic_score": 0.4046540856361389,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9973971843719482,
+          "semantic_score": 0.3268115818500519,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972947239875793,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9787617921829224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9675076007843018,
+          "semantic_score": 0.4112946391105652,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9531380534172058,
+          "semantic_score": 0.4146835207939148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.939805805683136,
+          "semantic_score": 0.4112946391105652,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9337590336799622,
+          "semantic_score": 0.3268115818500519,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9272600412368774,
+          "semantic_score": 0.4046540856361389,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8886789679527283,
+          "semantic_score": 0.465073823928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8727591037750244,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6386656761169434,
+          "semantic_score": 0.465073823928833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6256061792373657,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "4 Stir in vanilla extract and chill mix thoroughly, at least 2 hours.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9963852167129517
+        },
+        {
+          "tag": "CAUSE",
+          "text": "vanilla extract",
+          "start": 10,
+          "end": 25,
+          "confidence": 0.9293035864830017
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2 hours",
+          "start": 61,
+          "end": 68,
+          "confidence": 0.7357457280158997
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2 hours",
+          "start": 61,
+          "end": 68,
+          "confidence": 0.9964849948883057
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vanilla extract",
+          "start": 10,
+          "end": 25,
+          "confidence": 0.9809750318527222
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9974601864814758,
+          "semantic_score": 0.5464385151863098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9972947239875793,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970139265060425,
+          "semantic_score": 0.36201319098472595,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969546794891357,
+          "semantic_score": 0.5301956534385681,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9847221970558167,
+          "semantic_score": 0.5301956534385681,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9843504428863525,
+          "semantic_score": 0.36201319098472595,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9787617921829224,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9781519770622253,
+          "semantic_score": 0.4813964366912842,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8727591037750244,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.8362303376197815,
+          "semantic_score": 0.5464385151863098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.834193229675293,
+          "semantic_score": 0.5464385151863098,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Mix your base.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9973971843719482,
+          "semantic_score": 0.3268115818500519,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9973189234733582,
+          "semantic_score": 0.3609856069087982,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970139265060425,
+          "semantic_score": 0.36201319098472595,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9969525337219238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9843504428863525,
+          "semantic_score": 0.36201319098472595,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9481172561645508,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9337590336799622,
+          "semantic_score": 0.3268115818500519,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9144615530967712,
+          "semantic_score": 0.3609856069087982,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "It's easy to make a wide variety of ice cream flavors by starting with a good vanilla ice cream base.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "vanilla ice cream base",
+          "start": 78,
+          "end": 100,
+          "confidence": 0.8146589398384094
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ice cream flavors",
+          "start": 36,
+          "end": 53,
+          "confidence": 0.5745633840560913
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vanilla ice cream base",
+          "start": 78,
+          "end": 100,
+          "confidence": 0.8436546921730042
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9977713823318481,
+          "semantic_score": 0.6004457473754883,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9969525337219238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966599941253662,
+          "semantic_score": 0.5188924074172974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.996127188205719,
+          "semantic_score": 0.5506213307380676,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9755352139472961,
+          "semantic_score": 0.5506213307380676,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9486418962478638,
+          "semantic_score": 0.5188924074172974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9481172561645508,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Cream-based ice cream is a bit icier and lighter than custard-based ice cream.",
+      "tags": [
+        "RESULT",
+        "CONTRAST",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CONTRAST",
+          "text": "icier",
+          "start": 31,
+          "end": 36,
+          "confidence": 0.732082188129425
+        },
+        {
+          "tag": "RESULT",
+          "text": "icier",
+          "start": 31,
+          "end": 36,
+          "confidence": 0.5725375413894653
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "lighter",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.5390375256538391
+        },
+        {
+          "tag": "RESULT",
+          "text": "lighter",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.7046920657157898
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "custard-based ice cream",
+          "start": 54,
+          "end": 77,
+          "confidence": 0.5706818699836731
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cream-based ice cream",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9889519810676575
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "custard-based ice cream",
+          "start": 54,
+          "end": 77,
+          "confidence": 0.9861389994621277
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9979477524757385,
+          "semantic_score": 0.43082594871520996,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9977771639823914,
+          "semantic_score": 0.4177635908126831,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9977713823318481,
+          "semantic_score": 0.6004457473754883,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9977185726165771,
+          "semantic_score": 0.4316219985485077,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9751485586166382,
+          "semantic_score": 0.43082594871520996,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9741439819335938,
+          "semantic_score": 0.4316219985485077,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "This recipe will make one quart of ice cream, so double it if you want more.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "quart",
+          "start": 26,
+          "end": 31,
+          "confidence": 0.7484134435653687
+        },
+        {
+          "tag": "RESULT",
+          "text": "double it",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.853739857673645
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "recipe",
+          "start": 5,
+          "end": 11,
+          "confidence": 0.825022280216217
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ice cream",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.9533319473266602
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9979477524757385,
+          "semantic_score": 0.43082594871520996,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969726800918579,
+          "semantic_score": 0.4146835207939148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966599941253662,
+          "semantic_score": 0.5188924074172974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.996554970741272,
+          "semantic_score": 0.5156213045120239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9751485586166382,
+          "semantic_score": 0.43082594871520996,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9531380534172058,
+          "semantic_score": 0.4146835207939148,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9486418962478638,
+          "semantic_score": 0.5188924074172974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9351620078086853,
+          "semantic_score": 0.5156213045120239,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.873852400007308,
+      "neighbor_search": 11.452475900005084,
+      "relation_candidate_build": 0.0002381000085733831,
+      "relation_inference": 11.717022000011639
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 11,
+    "relation_candidate_count": 49,
+    "visible_relation_count": 44,
+    "internal_relation_count": 52
+  }
+}

@@ -1,0 +1,1463 @@
+{
+  "case_id": "15286",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "bd276e78a64e0580",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "For a modest sized pump, this might be 400 to 800 KWH a year if the pump runs all the time.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "400 to 800 KWH a year",
+          "start": 39,
+          "end": 60,
+          "confidence": 0.9448932409286499
+        },
+        {
+          "tag": "CONDITION",
+          "text": "runs all the time",
+          "start": 73,
+          "end": 90,
+          "confidence": 0.6878743171691895
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "runs all the time",
+          "start": 73,
+          "end": 90,
+          "confidence": 0.5372731685638428
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pump",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.9920235872268677
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9969195127487183,
+          "semantic_score": 0.2621866762638092,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.995936393737793,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9956795573234558,
+          "semantic_score": 0.24809972941875458,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9956440925598145,
+          "semantic_score": 0.24326211214065552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Heat loss from the pipe.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.995936393737793,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9951607584953308,
+          "semantic_score": 0.4792296588420868,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9929815530776978,
+          "semantic_score": 0.392619252204895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9911975264549255,
+          "semantic_score": 0.7844558358192444,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9866819381713867,
+          "semantic_score": 0.4792296588420868,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.8534395694732666,
+          "semantic_score": 0.392619252204895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Whenever the two pipes are hot, they will be losing heat.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "hot",
+          "start": 27,
+          "end": 30,
+          "confidence": 0.835220217704773
+        },
+        {
+          "tag": "RESULT",
+          "text": "losing heat",
+          "start": 45,
+          "end": 56,
+          "confidence": 0.9955429434776306
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967003464698792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9966098666191101,
+          "semantic_score": 0.4502577483654022,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964943528175354,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9962921142578125,
+          "semantic_score": 0.45353272557258606,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.98593670129776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9699933528900146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "This heat comes from the hot water tank, and the water heater must use more fuel to provide the heat.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "heat",
+          "start": 5,
+          "end": 9,
+          "confidence": 0.8870275616645813
+        },
+        {
+          "tag": "CAUSE",
+          "text": "hot water tank",
+          "start": 25,
+          "end": 39,
+          "confidence": 0.9472398161888123
+        },
+        {
+          "tag": "CONDITION",
+          "text": "water heater",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.6163808107376099
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "heat",
+          "start": 5,
+          "end": 9,
+          "confidence": 0.4794473350048065
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hot water tank",
+          "start": 25,
+          "end": 39,
+          "confidence": 0.9283729195594788
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "hot water tank",
+          "start": 25,
+          "end": 39,
+          "confidence": 0.5422316193580627
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water heater",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.9526452422142029
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "water heater",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.5584167838096619
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fuel",
+          "start": 76,
+          "end": 80,
+          "confidence": 0.8332732915878296
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "fuel",
+          "start": 76,
+          "end": 80,
+          "confidence": 0.47044265270233154
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967003464698792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9965477585792542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9964733719825745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9958673715591431,
+          "semantic_score": 0.5912954807281494,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9943591952323914,
+          "semantic_score": 0.5912954807281494,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9931899905204773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9929666519165039,
+          "semantic_score": 0.5856988430023193,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9915426969528198,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9866819381713867,
+          "semantic_score": 0.4792296588420868,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.98593670129776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9832434058189392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "When a homeowner turns on a faucet, the cooled water sitting in the pipes circulates to the faucet first, so the homeowner has to wait for hot water.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "cooled water",
+          "start": 40,
+          "end": 52,
+          "confidence": 0.6131733655929565
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "faucet",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.8865785002708435
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "wait",
+          "start": 130,
+          "end": 134,
+          "confidence": 0.8969112038612366
+        },
+        {
+          "tag": "CONDITION",
+          "text": "hot water",
+          "start": 139,
+          "end": 148,
+          "confidence": 0.4587039351463318
+        },
+        {
+          "tag": "RESULT",
+          "text": "hot water",
+          "start": 139,
+          "end": 148,
+          "confidence": 0.7721626162528992
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "homeowner",
+          "start": 7,
+          "end": 16,
+          "confidence": 0.9986814856529236
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pipes",
+          "start": 68,
+          "end": 73,
+          "confidence": 0.8114237785339355
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "faucet",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.9650851488113403
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9962921142578125,
+          "semantic_score": 0.45353272557258606,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9959779977798462,
+          "semantic_score": 0.45354145765304565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958315491676331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955549836158752,
+          "semantic_score": 0.5989568829536438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9915426969528198,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.981951892375946,
+          "semantic_score": 0.2486208826303482,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9678283929824829,
+          "semantic_score": 0.5989568829536438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9468754529953003,
+          "semantic_score": 0.45354145765304565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9255908131599426,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "A hot water circulation pump sends cool water in the pipes back to the water heater through a return line.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "hot water circulation pump",
+          "start": 2,
+          "end": 28,
+          "confidence": 0.950462818145752
+        },
+        {
+          "tag": "RESULT",
+          "text": "cool water",
+          "start": 35,
+          "end": 45,
+          "confidence": 0.9289031028747559
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hot water circulation pump",
+          "start": 2,
+          "end": 28,
+          "confidence": 0.9719707369804382
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pipes",
+          "start": 53,
+          "end": 58,
+          "confidence": 0.8560527563095093
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water heater",
+          "start": 71,
+          "end": 83,
+          "confidence": 0.9625089168548584
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "return line",
+          "start": 94,
+          "end": 105,
+          "confidence": 0.8782814145088196
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9974561333656311,
+          "semantic_score": 0.7302902340888977,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965477585792542,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9956795573234558,
+          "semantic_score": 0.24809972941875458,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953468441963196,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9931899905204773,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9743305444717407,
+          "semantic_score": 0.5637103319168091,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9531359076499939,
+          "semantic_score": 0.7302902340888977,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9502574801445007,
+          "semantic_score": 0.23769080638885498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9255908131599426,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8534395694732666,
+          "semantic_score": 0.392619252204895,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7393441200256348,
+          "semantic_score": 0.7541077733039856,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "A pump circulates this water through the water heater as needed to keep it hot.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "pump",
+          "start": 2,
+          "end": 6,
+          "confidence": 0.8740872144699097
+        },
+        {
+          "tag": "CONDITION",
+          "text": "hot",
+          "start": 75,
+          "end": 78,
+          "confidence": 0.5928549766540527
+        },
+        {
+          "tag": "RESULT",
+          "text": "hot",
+          "start": 75,
+          "end": 78,
+          "confidence": 0.6589686870574951
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967532753944397,
+          "semantic_score": 0.6052541732788086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964943528175354,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959779977798462,
+          "semantic_score": 0.45354145765304565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9956440925598145,
+          "semantic_score": 0.24326211214065552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9929666519165039,
+          "semantic_score": 0.5856988430023193,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9699933528900146,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9643478393554688,
+          "semantic_score": 0.6052541732788086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9468754529953003,
+          "semantic_score": 0.45354145765304565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9431411623954773,
+          "semantic_score": 0.6517759561538696,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7393441200256348,
+          "semantic_score": 0.7541077733039856,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "This continuous loop of water through the water heater ensures that hot water is always available.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "continuous loop of water",
+          "start": 5,
+          "end": 29,
+          "confidence": 0.5218777656555176
+        },
+        {
+          "tag": "RESULT",
+          "text": "hot water",
+          "start": 68,
+          "end": 77,
+          "confidence": 0.5604976415634155
+        },
+        {
+          "tag": "CONDITION",
+          "text": "always available",
+          "start": 81,
+          "end": 97,
+          "confidence": 0.6746209859848022
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 24,
+          "end": 29,
+          "confidence": 0.9415399432182312
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water heater",
+          "start": 42,
+          "end": 54,
+          "confidence": 0.950870931148529
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hot water",
+          "start": 68,
+          "end": 77,
+          "confidence": 0.9618526101112366
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966098666191101,
+          "semantic_score": 0.4502577483654022,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958673715591431,
+          "semantic_score": 0.5912954807281494,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9957868456840515,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955549836158752,
+          "semantic_score": 0.5989568829536438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9943591952323914,
+          "semantic_score": 0.5912954807281494,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9775264263153076,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9743305444717407,
+          "semantic_score": 0.5637103319168091,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9678283929824829,
+          "semantic_score": 0.5989568829536438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9431411623954773,
+          "semantic_score": 0.6517759561538696,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Instead, recirculating pumps rapidly pull hot water from a water heater, while simultanously send cool water from the hot water lines back to the water heater to be reheated and reused.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "simultanously",
+          "start": 79,
+          "end": 92,
+          "confidence": 0.6498342752456665
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cool water",
+          "start": 98,
+          "end": 108,
+          "confidence": 0.7154566645622253
+        },
+        {
+          "tag": "CAUSE",
+          "text": "hot water",
+          "start": 118,
+          "end": 127,
+          "confidence": 0.8709642887115479
+        },
+        {
+          "tag": "CAUSE",
+          "text": "water heater",
+          "start": 146,
+          "end": 158,
+          "confidence": 0.550341010093689
+        },
+        {
+          "tag": "RESULT",
+          "text": "reheated",
+          "start": 165,
+          "end": 173,
+          "confidence": 0.5664793848991394
+        },
+        {
+          "tag": "RESULT",
+          "text": "reused",
+          "start": 178,
+          "end": 184,
+          "confidence": 0.6300833225250244
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "recirculating pumps",
+          "start": 9,
+          "end": 28,
+          "confidence": 0.5592101812362671
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cool water",
+          "start": 98,
+          "end": 108,
+          "confidence": 0.7358087301254272
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hot water",
+          "start": 118,
+          "end": 127,
+          "confidence": 0.9312648177146912
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water heater",
+          "start": 146,
+          "end": 158,
+          "confidence": 0.9881545305252075
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9974561333656311,
+          "semantic_score": 0.7302902340888977,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969195127487183,
+          "semantic_score": 0.2621866762638092,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967532753944397,
+          "semantic_score": 0.6052541732788086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964733719825745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9832434058189392,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9775264263153076,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9662706255912781,
+          "semantic_score": 0.24230191111564636,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9643478393554688,
+          "semantic_score": 0.6052541732788086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9531359076499939,
+          "semantic_score": 0.7302902340888977,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Demand systems can be controlled by the push of a button, a timer, or motion sensor.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "push of a button",
+          "start": 40,
+          "end": 56,
+          "confidence": 0.7753893136978149
+        },
+        {
+          "tag": "CAUSE",
+          "text": "timer",
+          "start": 60,
+          "end": 65,
+          "confidence": 0.9297716617584229
+        },
+        {
+          "tag": "CAUSE",
+          "text": "motion sensor",
+          "start": 70,
+          "end": 83,
+          "confidence": 0.9541285037994385
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Demand systems",
+          "start": 0,
+          "end": 14,
+          "confidence": 0.9099287986755371
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "button",
+          "start": 50,
+          "end": 56,
+          "confidence": 0.9247249364852905
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "timer",
+          "start": 60,
+          "end": 65,
+          "confidence": 0.9696406722068787
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "motion sensor",
+          "start": 70,
+          "end": 83,
+          "confidence": 0.9681134223937988
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961297512054443,
+          "semantic_score": 0.24230191111564636,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9952924251556396,
+          "semantic_score": 0.2486208826303482,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9904711246490479,
+          "semantic_score": 0.23769080638885498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9452440738677979,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.981951892375946,
+          "semantic_score": 0.2486208826303482,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9662706255912781,
+          "semantic_score": 0.24230191111564636,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9502574801445007,
+          "semantic_score": 0.23769080638885498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.302932000005967,
+      "neighbor_search": 12.809546699994826,
+      "relation_candidate_build": 0.00028229999588802457,
+      "relation_inference": 12.13094529999944
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 46,
+    "visible_relation_count": 40,
+    "internal_relation_count": 42
+  }
+}

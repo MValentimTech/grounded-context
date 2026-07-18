@@ -1,0 +1,957 @@
+{
+  "case_id": "12236",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "c6ab1f4e11824b98",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Unless you are a competitive strongman, aerobic exercise, like running or cycling, is good for you.",
+      "tags": [
+        "EXCEPTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "competitive strongman",
+          "start": 17,
+          "end": 38,
+          "confidence": 0.9838773608207703
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "running",
+          "start": 63,
+          "end": 70,
+          "confidence": 0.5275440216064453
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "cycling",
+          "start": 74,
+          "end": 81,
+          "confidence": 0.5169507265090942
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "competitive strongman",
+          "start": 17,
+          "end": 38,
+          "confidence": 0.7983489036560059
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "aerobic exercise",
+          "start": 40,
+          "end": 56,
+          "confidence": 0.914378821849823
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "running",
+          "start": 63,
+          "end": 70,
+          "confidence": 0.9051450490951538
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cycling",
+          "start": 74,
+          "end": 81,
+          "confidence": 0.8976461291313171
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959254264831543,
+          "semantic_score": 0.4655252695083618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9954062700271606,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9937945604324341,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9928258657455444,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9905835390090942,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8965153694152832,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.889200747013092,
+          "semantic_score": 0.4655252695083618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.7825717329978943,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "You should look at a wide variety of physical endeavors as challenges to be accepted and find your fitness Zen. Cycling.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cycling",
+          "start": 112,
+          "end": 119,
+          "confidence": 0.8788864016532898
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9937945604324341,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9934146404266357,
+          "semantic_score": 0.5047818422317505,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9922112226486206,
+          "semantic_score": 0.5292290449142456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9860016107559204,
+          "semantic_score": 0.6750823855400085,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9495386481285095,
+          "semantic_score": 0.5292290449142456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.5504807233810425,
+          "semantic_score": 0.5292290449142456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Cycling is another type of aerobic exercise with wide appeal and value.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cycling",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9603614211082458
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "aerobic exercise",
+          "start": 27,
+          "end": 43,
+          "confidence": 0.7862717509269714
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9937548637390137,
+          "semantic_score": 0.510952889919281,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9929519295692444,
+          "semantic_score": 0.5983573794364929,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9928258657455444,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9923558235168457,
+          "semantic_score": 0.43674713373184204,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9930222630500793,
+          "semantic_score": 0.5654078722000122,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.8419942855834961,
+          "semantic_score": 0.43674713373184204,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.7825717329978943,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6383406519889832,
+          "semantic_score": 0.5654078722000122,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "You can use a stationary or regular bike.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967993497848511,
+          "semantic_score": 0.5137006044387817,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953572154045105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9950278401374817,
+          "semantic_score": 0.6114472150802612,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9937548637390137,
+          "semantic_score": 0.510952889919281,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9801313281059265,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7953268885612488,
+          "semantic_score": 0.5137006044387817,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Cycling may be ideal for individuals who, due to arthritic or other orthopedic problems, are unable to walk for an extended period of time without pain or difficulty.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "arthritic",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.7543385028839111
+        },
+        {
+          "tag": "CONDITION",
+          "text": "orthopedic problems",
+          "start": 68,
+          "end": 87,
+          "confidence": 0.6571053266525269
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "extended period of time",
+          "start": 115,
+          "end": 138,
+          "confidence": 0.9170802235603333
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain",
+          "start": 147,
+          "end": 151,
+          "confidence": 0.6176440119743347
+        },
+        {
+          "tag": "RESULT",
+          "text": "difficulty",
+          "start": 155,
+          "end": 165,
+          "confidence": 0.6849206686019897
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cycling",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.8332005143165588
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "individuals",
+          "start": 25,
+          "end": 36,
+          "confidence": 0.8667593598365784
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arthritic",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.8435951471328735
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "orthopedic problems",
+          "start": 68,
+          "end": 87,
+          "confidence": 0.789086639881134
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "walk",
+          "start": 103,
+          "end": 107,
+          "confidence": 0.518126368522644
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pain",
+          "start": 147,
+          "end": 151,
+          "confidence": 0.7153180837631226
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "difficulty",
+          "start": 155,
+          "end": 165,
+          "confidence": 0.6468085050582886
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9959048628807068,
+          "semantic_score": 0.5542727708816528,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9954062700271606,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9953572154045105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9922112226486206,
+          "semantic_score": 0.5292290449142456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9930222630500793,
+          "semantic_score": 0.5654078722000122,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9916701316833496,
+          "semantic_score": 0.5542727708816528,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9905835390090942,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9801313281059265,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9495386481285095,
+          "semantic_score": 0.5292290449142456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8965153694152832,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.6383406519889832,
+          "semantic_score": 0.5654078722000122,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.5504807233810425,
+          "semantic_score": 0.5292290449142456,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "The indoor exercise, or stationary, bike provides you with the lowest impact workout compared to the treadmill and rowing machine, according to WebMD.",
+      "tags": [
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "lowest impact workout",
+          "start": 63,
+          "end": 84,
+          "confidence": 0.969379186630249
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "treadmill",
+          "start": 101,
+          "end": 110,
+          "confidence": 0.7098686099052429
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "rowing machine",
+          "start": 115,
+          "end": 129,
+          "confidence": 0.6956921219825745
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "WebMD",
+          "start": 144,
+          "end": 149,
+          "confidence": 0.7978754639625549
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "WebMD",
+          "start": 144,
+          "end": 149,
+          "confidence": 0.4848964512348175
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "WebMD",
+          "start": 144,
+          "end": 149,
+          "confidence": 0.9862457513809204
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.99639493227005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9959254264831543,
+          "semantic_score": 0.4655252695083618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9959048628807068,
+          "semantic_score": 0.5542727708816528,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950278401374817,
+          "semantic_score": 0.6114472150802612,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9916701316833496,
+          "semantic_score": 0.5542727708816528,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.889200747013092,
+          "semantic_score": 0.4655252695083618,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7350800037384033,
+          "semantic_score": 0.5254607200622559,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.6251569986343384,
+          "semantic_score": 0.5254607200622559,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "This is because the bike supports the majority of your weight.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "majority of your weight",
+          "start": 38,
+          "end": 61,
+          "confidence": 0.4766123592853546
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9967993497848511,
+          "semantic_score": 0.5137006044387817,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.99639493227005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9923558235168457,
+          "semantic_score": 0.43674713373184204,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9509817361831665,
+          "semantic_score": 0.5137006044387817,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8419942855834961,
+          "semantic_score": 0.43674713373184204,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7953268885612488,
+          "semantic_score": 0.5137006044387817,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7350800037384033,
+          "semantic_score": 0.5254607200622559,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6251569986343384,
+          "semantic_score": 0.5254607200622559,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.811569600002258,
+      "neighbor_search": 12.295748799995636,
+      "relation_candidate_build": 0.00019459999748505652,
+      "relation_inference": 14.744733900006395
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 7,
+    "relation_candidate_count": 29,
+    "visible_relation_count": 28,
+    "internal_relation_count": 28
+  }
+}

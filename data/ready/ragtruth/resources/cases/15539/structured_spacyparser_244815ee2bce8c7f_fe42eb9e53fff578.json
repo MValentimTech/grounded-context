@@ -1,0 +1,1837 @@
+{
+  "case_id": "15539",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "fe42eb9e53fff578",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The difference between the two is that Porterhouse steaks are cut from further back on the sirloin and therefore contains a bit more of the tenderloin or fillet than T-Bone steaks and there\u2019s a corresponding price difference.-Bone and Porterhouse cuts of steaks are prepared in a similar way,",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Porterhouse steaks",
+          "start": 39,
+          "end": 57,
+          "confidence": 0.9001532196998596
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "sirloin",
+          "start": 91,
+          "end": 98,
+          "confidence": 0.5189743638038635
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "tenderloin",
+          "start": 140,
+          "end": 150,
+          "confidence": 0.537880003452301
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "fillet",
+          "start": 154,
+          "end": 160,
+          "confidence": 0.4514586329460144
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "T-Bone steaks",
+          "start": 166,
+          "end": 179,
+          "confidence": 0.695570707321167
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "price difference",
+          "start": 208,
+          "end": 224,
+          "confidence": 0.9426552653312683
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "steaks",
+          "start": 255,
+          "end": 261,
+          "confidence": 0.4718831479549408
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse steaks",
+          "start": 39,
+          "end": 57,
+          "confidence": 0.9768756628036499
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sirloin",
+          "start": 91,
+          "end": 98,
+          "confidence": 0.944017767906189
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tenderloin",
+          "start": 140,
+          "end": 150,
+          "confidence": 0.940801739692688
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fillet",
+          "start": 154,
+          "end": 160,
+          "confidence": 0.9601656198501587
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bone steaks",
+          "start": 166,
+          "end": 179,
+          "confidence": 0.9331590533256531
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "price difference",
+          "start": 208,
+          "end": 224,
+          "confidence": 0.46890345215797424
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse cuts",
+          "start": 235,
+          "end": 251,
+          "confidence": 0.4935910105705261
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "steaks",
+          "start": 255,
+          "end": 261,
+          "confidence": 0.7315306067466736
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970796704292297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970274567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970274567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970234036445618,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9735899567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9735899567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 55
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "involving a vertical cut that encompasses elements of both the fillet and front of the sirloin (what the Americans call the short loin) on either side of a distinctive T shaped bone.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "T shaped bone",
+          "start": 168,
+          "end": 181,
+          "confidence": 0.4641270339488983
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fillet",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.816752552986145
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sirloin",
+          "start": 87,
+          "end": 94,
+          "confidence": 0.8537018895149231
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Americans",
+          "start": 105,
+          "end": 114,
+          "confidence": 0.886350691318512
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "short loin",
+          "start": 124,
+          "end": 134,
+          "confidence": 0.7785565853118896
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T shaped bone",
+          "start": 168,
+          "end": 181,
+          "confidence": 0.7141635417938232
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964317083358765,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9956913590431213,
+          "semantic_score": 0.565410315990448,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9948949217796326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9945611357688904,
+          "semantic_score": 0.5253952145576477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.722754955291748,
+          "semantic_score": 0.5253952145576477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.619212806224823,
+          "semantic_score": 0.565410315990448,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "T-Bone Versus Porterhouse Steaks.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "Porterhouse Steaks",
+          "start": 14,
+          "end": 32,
+          "confidence": 0.712811291217804
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bone",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9876099824905396
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse Steaks",
+          "start": 14,
+          "end": 32,
+          "confidence": 0.9882301092147827
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9973227381706238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9973227381706238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9970788955688477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9970707893371582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6542257070541382,
+          "semantic_score": 0.8932338953018188,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6542257070541382,
+          "semantic_score": 0.8932338953018188,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.5957556962966919,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.5957556962966919,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "T-Bone steaks and Porterhouse steaks are the same.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "T-Bone steaks",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.5666243433952332
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Porterhouse steaks",
+          "start": 18,
+          "end": 36,
+          "confidence": 0.6896952986717224
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bone steaks",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.9998680353164673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse steaks",
+          "start": 18,
+          "end": 36,
+          "confidence": 0.9995458722114563
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970274567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9963228702545166,
+          "semantic_score": 0.8932338953018188,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9956366419792175,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9798399806022644,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9887391328811646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9856056571006775,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9735899567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9670604467391968,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6542257070541382,
+          "semantic_score": 0.8932338953018188,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The Porterhouse is just a larger version of the T-Bone because it is carved from the larger portion of the tenderloin.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.48139387369155884
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.6148946285247803
+        },
+        {
+          "tag": "CONDITION",
+          "text": "tenderloin",
+          "start": 107,
+          "end": 117,
+          "confidence": 0.46927207708358765
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.995755672454834
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bone",
+          "start": 48,
+          "end": 54,
+          "confidence": 0.9899362325668335
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tenderloin",
+          "start": 107,
+          "end": 117,
+          "confidence": 0.991378903388977
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973227381706238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970234036445618,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967165589332581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9962981343269348,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9887391328811646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9829584956169128,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9768710732460022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.82477205991745,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.7863889932632446,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.5957556962966919,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "A Porterhouse is the King of the T-Bones.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Porterhouse",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.6469984650611877
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.9947539567947388
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "King",
+          "start": 21,
+          "end": 25,
+          "confidence": 0.664353609085083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bones",
+          "start": 33,
+          "end": 40,
+          "confidence": 0.6547837853431702
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9962981343269348,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9962981343269348,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9961673617362976,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9959881901741028,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9593031406402588,
+          "semantic_score": 0.6795436143875122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.7863889932632446,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7863889932632446,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Diagram Showing Beef Cuts Both are cut from the short loin area of the beef.-Bone Versus Porterhouse Steaks.",
+      "tags": [
+        "CONDITION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "short loin area",
+          "start": 48,
+          "end": 63,
+          "confidence": 0.5858174562454224
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Bone",
+          "start": 77,
+          "end": 81,
+          "confidence": 0.49158620834350586
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Porterhouse Steaks",
+          "start": 89,
+          "end": 107,
+          "confidence": 0.5309047698974609
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Beef Cuts",
+          "start": 16,
+          "end": 25,
+          "confidence": 0.8616713881492615
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "short loin area",
+          "start": 48,
+          "end": 63,
+          "confidence": 0.8225460052490234
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "beef",
+          "start": 71,
+          "end": 75,
+          "confidence": 0.6110179424285889
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bone",
+          "start": 77,
+          "end": 81,
+          "confidence": 0.8248714804649353
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse Steaks",
+          "start": 89,
+          "end": 107,
+          "confidence": 0.922505795955658
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9961673617362976,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9956366419792175,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9956366419792175,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9943959712982178,
+          "semantic_score": 0.7799491882324219,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9856056571006775,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9856056571006775,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9731680154800415,
+          "semantic_score": 0.7799491882324219,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "T-Bone steaks and Porterhouse steaks are the same.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "T-Bone steaks",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.5666243433952332
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "Porterhouse steaks",
+          "start": 18,
+          "end": 36,
+          "confidence": 0.6896952986717224
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bone steaks",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.9998680353164673
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse steaks",
+          "start": 18,
+          "end": 36,
+          "confidence": 0.9995458722114563
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970274567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9963228702545166,
+          "semantic_score": 0.8932338953018188,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9956366419792175,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9798399806022644,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9887391328811646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9856056571006775,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9735899567604065,
+          "semantic_score": 0.8435634970664978,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9670604467391968,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9593031406402588,
+          "semantic_score": 0.6795436143875122,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6542257070541382,
+          "semantic_score": 0.8932338953018188,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The Porterhouse is just a larger version of the T-Bone because it is carved from the larger portion of the tenderloin.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.4813935458660126
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.6148938536643982
+        },
+        {
+          "tag": "CONDITION",
+          "text": "tenderloin",
+          "start": 107,
+          "end": 117,
+          "confidence": 0.4692729115486145
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Porterhouse",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.995755672454834
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-Bone",
+          "start": 48,
+          "end": 54,
+          "confidence": 0.989936113357544
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tenderloin",
+          "start": 107,
+          "end": 117,
+          "confidence": 0.991378903388977
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9973227381706238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970234036445618,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9967165589332581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9962981343269348,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.9887391328811646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9829584956169128,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9768710732460022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.82477205991745,
+          "semantic_score": 1.0000001192092896,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.7863889932632446,
+          "semantic_score": 0.7718626260757446,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.6880314946174622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.5957556962966919,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The sirloin steak is a steak cut from the back of the animal.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sirloin steak",
+          "start": 4,
+          "end": 17,
+          "confidence": 0.9889323711395264
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "animal",
+          "start": 54,
+          "end": 60,
+          "confidence": 0.8479317426681519
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9960320591926575,
+          "semantic_score": 0.6560131311416626,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9960209727287292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9958828687667847,
+          "semantic_score": 0.8700039982795715,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9951190948486328,
+          "semantic_score": 0.8466720581054688,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.722754955291748,
+          "semantic_score": 0.5253952145576477,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.6880314946174622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "In a common U.S. butchery, the steak is cut from the rear back portion of the animal, continuing off the short loin from which T-bone, porterhouse, and club steaks are cut.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "T-bone",
+          "start": 127,
+          "end": 133,
+          "confidence": 0.6707992553710938
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "porterhouse",
+          "start": 135,
+          "end": 146,
+          "confidence": 0.6892459988594055
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "club",
+          "start": 152,
+          "end": 156,
+          "confidence": 0.697845995426178
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "U.S.",
+          "start": 12,
+          "end": 16,
+          "confidence": 0.8950988054275513
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-bone",
+          "start": 127,
+          "end": 133,
+          "confidence": 0.6503291726112366
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "porterhouse",
+          "start": 135,
+          "end": 146,
+          "confidence": 0.6669738292694092
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "club",
+          "start": 152,
+          "end": 156,
+          "confidence": 0.5535513162612915
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970788955688477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967165589332581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967165589332581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9960320591926575,
+          "semantic_score": 0.6560131311416626,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9829584956169128,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9829584956169128,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9731680154800415,
+          "semantic_score": 0.7799491882324219,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "The sirloin is actually divided into several types of steak.n a common U.S. butchery, the steak is cut from the rear back portion of the animal, continuing off the short loin from which T-bone, porterhouse, and club steaks are cut.",
+      "tags": [
+        "CONDITION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "U.S. butchery",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.5878776907920837
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "porterhouse",
+          "start": 194,
+          "end": 205,
+          "confidence": 0.47348442673683167
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sirloin",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.6148273348808289
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "steak",
+          "start": 54,
+          "end": 59,
+          "confidence": 0.6380929350852966
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "U.S.",
+          "start": 71,
+          "end": 75,
+          "confidence": 0.750099241733551
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "animal",
+          "start": 137,
+          "end": 143,
+          "confidence": 0.5593847036361694
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "short loin",
+          "start": 164,
+          "end": 174,
+          "confidence": 0.6514774560928345
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-bone",
+          "start": 186,
+          "end": 192,
+          "confidence": 0.8034648299217224
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "porterhouse",
+          "start": 194,
+          "end": 205,
+          "confidence": 0.8056254982948303
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "club",
+          "start": 211,
+          "end": 215,
+          "confidence": 0.5043033361434937
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970796704292297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970707893371582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9961885809898376,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961885809898376,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9768710732460022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9768710732460022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.619212806224823,
+          "semantic_score": 0.565410315990448,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 52
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The sirloin is actually divided into several types of steak.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "sirloin",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.5303187370300293
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sirloin",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.9984310269355774
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "steak",
+          "start": 54,
+          "end": 59,
+          "confidence": 0.9974104762077332
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9963567852973938,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9951190948486328,
+          "semantic_score": 0.8466720581054688,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9950689077377319,
+          "semantic_score": 0.5500582456588745,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9948949217796326,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.215052599989576,
+      "neighbor_search": 11.56643669999903,
+      "relation_candidate_build": 0.00040260000969283283,
+      "relation_inference": 14.071499600002426
+    },
+    "long_sentence_split_count": 1,
+    "block_count": 13,
+    "relation_candidate_count": 86,
+    "visible_relation_count": 52,
+    "internal_relation_count": 46
+  }
+}

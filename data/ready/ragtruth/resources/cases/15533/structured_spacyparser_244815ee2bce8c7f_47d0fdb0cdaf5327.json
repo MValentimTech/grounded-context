@@ -1,0 +1,2644 @@
+{
+  "case_id": "15533",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "47d0fdb0cdaf5327",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Oily Skin Causes.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Oily Skin",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9965550899505615
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965425133705139,
+          "semantic_score": 0.6759606599807739,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.995231568813324,
+          "semantic_score": 0.7498741149902344,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.993980884552002,
+          "semantic_score": 0.7753029465675354,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.993980884552002,
+          "semantic_score": 0.7753029465675354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "People with oily skin often wonder what they're doing to cause the problem.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oily skin",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.975960373878479
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "wonder",
+          "start": 28,
+          "end": 34,
+          "confidence": 0.512913703918457
+        },
+        {
+          "tag": "CAUSE",
+          "text": "what they're doing",
+          "start": 35,
+          "end": 53,
+          "confidence": 0.8724277019500732
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "People",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.6415683031082153
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily skin",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.8069102168083191
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975207448005676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9974347949028015,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969893097877502,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965194463729858,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.989544153213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9863722920417786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7793376445770264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6620076894760132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.5613813996315002,
+          "semantic_score": 0.23724733293056488,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "They may blame it on the greasy pizza they ate last night, but the truth is they should probably blame their genes.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "greasy pizza",
+          "start": 25,
+          "end": 37,
+          "confidence": 0.681804895401001
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "last night",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.768619954586029
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "last night",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.899009644985199
+        },
+        {
+          "tag": "NEGATION",
+          "text": "truth",
+          "start": 67,
+          "end": 72,
+          "confidence": 0.5094256401062012
+        },
+        {
+          "tag": "CAUSE",
+          "text": "genes",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.49050506949424744
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pizza",
+          "start": 32,
+          "end": 37,
+          "confidence": 0.7744255065917969
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 38,
+          "end": 42,
+          "confidence": 0.5423973798751831
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genes",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.8283541798591614
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9974347949028015,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9974347949028015,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9971978664398193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970676302909851,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9863722920417786,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9863722920417786,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9770308136940002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.948441207408905,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9376189708709717,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.6620076894760132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Diet can aggravate acne, but it doesn't cause oily skin",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE",
+        "CONTRAST",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Diet",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9414425492286682
+        },
+        {
+          "tag": "CONDITION",
+          "text": "acne",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.6557203531265259
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "doesn't cause",
+          "start": 32,
+          "end": 45,
+          "confidence": 0.5686772465705872
+        },
+        {
+          "tag": "NEGATION",
+          "text": "doesn't cause",
+          "start": 32,
+          "end": 45,
+          "confidence": 0.45095086097717285
+        },
+        {
+          "tag": "CONDITION",
+          "text": "oily skin",
+          "start": 46,
+          "end": 55,
+          "confidence": 0.744701623916626
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "oily skin",
+          "start": 46,
+          "end": 55,
+          "confidence": 0.606189489364624
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Diet",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9650806188583374
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "acne",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.9834898710250854
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily skin",
+          "start": 46,
+          "end": 55,
+          "confidence": 0.9688616991043091
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9975207448005676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9975207448005676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.997428834438324,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972177743911743,
+          "semantic_score": 0.5864361524581909,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9770308136940002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9469740986824036,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "[source: WebMD ]",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "WebMD",
+          "start": 9,
+          "end": 14,
+          "confidence": 0.9999878406524658
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942877888679504,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9863004684448242,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9847493767738342,
+          "semantic_score": 0.23724733293056488,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B08",
+          "confidence": 0.9847493767738342,
+          "semantic_score": 0.23724733293056488,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9863926768302917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.5613813996315002,
+          "semantic_score": 0.23724733293056488,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.5613813996315002,
+          "semantic_score": 0.23724733293056488,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": ".Oily skin is hereditary -- you can change your diet or change your lifestyle, but if your mom or dad has oily skin, chances are you will, too.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Oily skin",
+          "start": 1,
+          "end": 10,
+          "confidence": 0.9750290513038635
+        },
+        {
+          "tag": "NEGATION",
+          "text": "hereditary",
+          "start": 14,
+          "end": 24,
+          "confidence": 0.6763241291046143
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "change your lifestyle",
+          "start": 56,
+          "end": 77,
+          "confidence": 0.5457056760787964
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mom",
+          "start": 91,
+          "end": 94,
+          "confidence": 0.9839062094688416
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dad",
+          "start": 98,
+          "end": 101,
+          "confidence": 0.989422619342804
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily skin",
+          "start": 106,
+          "end": 115,
+          "confidence": 0.8428025245666504
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997428834438324,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9969893097877502,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9969893097877502,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9969719648361206,
+          "semantic_score": 0.7020449638366699,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.989544153213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.989544153213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9863926768302917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.970473051071167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9676275253295898,
+          "semantic_score": 0.6803476214408875,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9469740986824036,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "However, if your oily skin comes and goes, it may have less to do with genes and more to do with hormonal shifts in your body.ily Skin Causes.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oily skin",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.9842423796653748
+        },
+        {
+          "tag": "NEGATION",
+          "text": "genes",
+          "start": 71,
+          "end": 76,
+          "confidence": 0.5153611302375793
+        },
+        {
+          "tag": "CAUSE",
+          "text": "hormonal shifts",
+          "start": 97,
+          "end": 112,
+          "confidence": 0.9312015175819397
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Skin",
+          "start": 130,
+          "end": 134,
+          "confidence": 0.5692071318626404
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily skin",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.8293552398681641
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genes",
+          "start": 71,
+          "end": 76,
+          "confidence": 0.8732401132583618
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hormonal shifts",
+          "start": 97,
+          "end": 112,
+          "confidence": 0.8820772171020508
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 121,
+          "end": 125,
+          "confidence": 0.8150933384895325
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ily Skin",
+          "start": 126,
+          "end": 134,
+          "confidence": 0.7562533020973206
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9972177743911743,
+          "semantic_score": 0.5864361524581909,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967954754829407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9967954754829407,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966788291931152,
+          "semantic_score": 0.6750682592391968,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9676275253295898,
+          "semantic_score": 0.6803476214408875,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7793376445770264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7793376445770264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "People with oily skin often wonder what they're doing to cause the problem.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oily skin",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.975960373878479
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "wonder",
+          "start": 28,
+          "end": 34,
+          "confidence": 0.512913703918457
+        },
+        {
+          "tag": "CAUSE",
+          "text": "what they're doing",
+          "start": 35,
+          "end": 53,
+          "confidence": 0.8724277019500732
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "People",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.6415683031082153
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily skin",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.8069102168083191
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975207448005676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9974347949028015,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9974347949028015,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969893097877502,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.989544153213501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9863722920417786,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9863722920417786,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7793376445770264,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.6620076894760132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.5613813996315002,
+          "semantic_score": 0.23724733293056488,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "They may blame it on the greasy pizza they ate last night, but the truth is they should probably blame their genes.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "greasy pizza",
+          "start": 25,
+          "end": 37,
+          "confidence": 0.6818050146102905
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "last night",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.7686198353767395
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "last night",
+          "start": 47,
+          "end": 57,
+          "confidence": 0.899009644985199
+        },
+        {
+          "tag": "NEGATION",
+          "text": "truth",
+          "start": 67,
+          "end": 72,
+          "confidence": 0.5094256401062012
+        },
+        {
+          "tag": "CAUSE",
+          "text": "genes",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.4905051290988922
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pizza",
+          "start": 32,
+          "end": 37,
+          "confidence": 0.7744256258010864
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 38,
+          "end": 42,
+          "confidence": 0.5423975586891174
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genes",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.8283544778823853
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9974347949028015,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9973596930503845,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970676302909851,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9969956874847412,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9863722920417786,
+          "semantic_score": 0.31365296244621277,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.948441207408905,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9376189708709717,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.6620076894760132,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Oily skin is a term commonly used to identify skin that feels \u2018oily\u2019 or appears \u2018shiny\u2019, especially the skin of the face.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oily",
+          "start": 63,
+          "end": 67,
+          "confidence": 0.4818412661552429
+        },
+        {
+          "tag": "CONDITION",
+          "text": "shiny",
+          "start": 81,
+          "end": 86,
+          "confidence": 0.4907964766025543
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Oily skin",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9671265482902527
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 104,
+          "end": 108,
+          "confidence": 0.9635833501815796
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "face",
+          "start": 116,
+          "end": 120,
+          "confidence": 0.7677463293075562
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9973596930503845,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969096779823303,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9962365031242371,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9958251714706421,
+          "semantic_score": 0.6641003489494324,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.970473051071167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Before investigating the cause of your oily skin, it is important to first identify if this \u2018oiliness\u2019 is a natural phenomenon or due to poor hygiene and topical applications.ontrary to popular belief, your diet has a limited effect on the oiliness of the skin.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE",
+        "CONTRAST",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "oily skin",
+          "start": 39,
+          "end": 48,
+          "confidence": 0.6850412487983704
+        },
+        {
+          "tag": "CAUSE",
+          "text": "natural phenomenon",
+          "start": 108,
+          "end": 126,
+          "confidence": 0.6554653644561768
+        },
+        {
+          "tag": "CAUSE",
+          "text": "poor hygiene and topical applications",
+          "start": 137,
+          "end": 174,
+          "confidence": 0.6768487095832825
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "popular belief",
+          "start": 186,
+          "end": 200,
+          "confidence": 0.631202757358551
+        },
+        {
+          "tag": "NEGATION",
+          "text": "popular belief",
+          "start": 186,
+          "end": 200,
+          "confidence": 0.4506646990776062
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "limited effect",
+          "start": 218,
+          "end": 232,
+          "confidence": 0.5221281051635742
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.7602301836013794
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "diet",
+          "start": 207,
+          "end": 211,
+          "confidence": 0.7140863537788391
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9969719648361206,
+          "semantic_score": 0.7020449638366699,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966788291931152,
+          "semantic_score": 0.6750682592391968,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9965194463729858,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9965194463729858,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 51
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "A common myth is that oily foods, especially foods like chocolates and peanut butter, may increase the oil production.",
+      "tags": [
+        "NEGATION",
+        "MODAL_UNCERTAINTY",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "myth",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.47987255454063416
+        },
+        {
+          "tag": "NEGATION",
+          "text": "myth",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.48040860891342163
+        },
+        {
+          "tag": "CAUSE",
+          "text": "oily foods",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.9775830507278442
+        },
+        {
+          "tag": "CAUSE",
+          "text": "chocolates",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.5329201817512512
+        },
+        {
+          "tag": "RESULT",
+          "text": "oil production",
+          "start": 103,
+          "end": 117,
+          "confidence": 0.8450444340705872
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily foods",
+          "start": 22,
+          "end": 32,
+          "confidence": 0.8227618932723999
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chocolates",
+          "start": 56,
+          "end": 66,
+          "confidence": 0.8486767411231995
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "peanut butter",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.9176729321479797
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oil production",
+          "start": 103,
+          "end": 117,
+          "confidence": 0.8826348781585693
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9958508014678955,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9912603497505188,
+          "semantic_score": 0.5214466452598572,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9901583790779114,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9797318577766418,
+          "semantic_score": 0.5240461230278015,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Alcohol is often thought to be responsible as well.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Alcohol",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.7706586718559265
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Alcohol",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.9933249354362488
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9969956874847412,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9969956874847412,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9901583790779114,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9826961755752563,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.948441207408905,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.948441207408905,
+          "semantic_score": 0.3377173840999603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Skin types include normal, oily, dry, and sensitive.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "normal",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.4995603859424591
+        },
+        {
+          "tag": "CONDITION",
+          "text": "normal",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.7778326272964478
+        },
+        {
+          "tag": "CONDITION",
+          "text": "oily",
+          "start": 27,
+          "end": 31,
+          "confidence": 0.790733277797699
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dry",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.8753398656845093
+        },
+        {
+          "tag": "CONDITION",
+          "text": "sensitive",
+          "start": 42,
+          "end": 51,
+          "confidence": 0.8760349750518799
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Skin types",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.7141290307044983
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "normal",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.8523806929588318
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "oily",
+          "start": 27,
+          "end": 31,
+          "confidence": 0.9686656594276428
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dry",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.983613133430481
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sensitive",
+          "start": 42,
+          "end": 51,
+          "confidence": 0.9521183371543884
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9963557720184326,
+          "semantic_score": 0.7655664086341858,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9926760792732239,
+          "semantic_score": 0.5857328772544861,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9881852865219116,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9826961755752563,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Some people also have a combination of skin types in different areas of their skin.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "combination of skin types",
+          "start": 24,
+          "end": 49,
+          "confidence": 0.7059658169746399
+        },
+        {
+          "tag": "CONDITION",
+          "text": "different areas of their skin",
+          "start": 53,
+          "end": 82,
+          "confidence": 0.48078709840774536
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 5,
+          "end": 11,
+          "confidence": 0.7076787948608398
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin types",
+          "start": 39,
+          "end": 49,
+          "confidence": 0.8020980954170227
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 78,
+          "end": 82,
+          "confidence": 0.645757257938385
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9964020252227783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9946919083595276,
+          "semantic_score": 0.6985337734222412,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9927048087120056,
+          "semantic_score": 0.4551237225532532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9912473559379578,
+          "semantic_score": 0.6135230660438538,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Your skin type can change over time.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "skin type",
+          "start": 5,
+          "end": 14,
+          "confidence": 0.7546435594558716
+        },
+        {
+          "tag": "NEGATION",
+          "text": "skin type",
+          "start": 5,
+          "end": 14,
+          "confidence": 0.5857672691345215
+        },
+        {
+          "tag": "RESULT",
+          "text": "change",
+          "start": 19,
+          "end": 25,
+          "confidence": 0.5114671587944031
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "over time",
+          "start": 26,
+          "end": 35,
+          "confidence": 0.9823317527770996
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin type",
+          "start": 5,
+          "end": 14,
+          "confidence": 0.9978882670402527
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9966489672660828,
+          "semantic_score": 0.603824257850647,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9889811277389526,
+          "semantic_score": 0.6401265859603882,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.98195481300354,
+          "semantic_score": 0.6472278833389282,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "For example, younger people are more likely than older people to have a normal skin type.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT",
+        "CONTRAST",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "younger people",
+          "start": 13,
+          "end": 27,
+          "confidence": 0.47663405537605286
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "younger people",
+          "start": 13,
+          "end": 27,
+          "confidence": 0.8172580599784851
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "more likely",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.5102307200431824
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "older people",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.8996250629425049
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "older people",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.8200651407241821
+        },
+        {
+          "tag": "CONDITION",
+          "text": "normal skin type",
+          "start": 72,
+          "end": 88,
+          "confidence": 0.7358477115631104
+        },
+        {
+          "tag": "RESULT",
+          "text": "normal skin type",
+          "start": 72,
+          "end": 88,
+          "confidence": 0.9135497808456421
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "younger people",
+          "start": 13,
+          "end": 27,
+          "confidence": 0.995964765548706
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "older people",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.9927443265914917
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "normal skin type",
+          "start": 72,
+          "end": 88,
+          "confidence": 0.6328725218772888
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9953511953353882,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9926760792732239,
+          "semantic_score": 0.5857328772544861,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9921687245368958,
+          "semantic_score": 0.6100549697875977,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9889811277389526,
+          "semantic_score": 0.6401265859603882,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "combination skin type can be dry or normal in some areas and oily in others, such as the T-zone (nose, forehead, and chin).",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "dry",
+          "start": 29,
+          "end": 32,
+          "confidence": 0.9000967144966125
+        },
+        {
+          "tag": "CONDITION",
+          "text": "normal",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.7851771116256714
+        },
+        {
+          "tag": "CONDITION",
+          "text": "oily",
+          "start": 61,
+          "end": 65,
+          "confidence": 0.9265106320381165
+        },
+        {
+          "tag": "RESULT",
+          "text": "oily",
+          "start": 61,
+          "end": 65,
+          "confidence": 0.4782017767429352
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "combination skin type",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9638100862503052
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "T-zone",
+          "start": 89,
+          "end": 95,
+          "confidence": 0.9145206212997437
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nose",
+          "start": 97,
+          "end": 101,
+          "confidence": 0.8404715061187744
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "forehead",
+          "start": 103,
+          "end": 111,
+          "confidence": 0.8017845749855042
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chin",
+          "start": 117,
+          "end": 121,
+          "confidence": 0.8452627062797546
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9966489672660828,
+          "semantic_score": 0.603824257850647,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9963680505752563,
+          "semantic_score": 0.6380939483642578,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9963557720184326,
+          "semantic_score": 0.7655664086341858,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9962365031242371,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Many people have combination skin, which may benefit from slightly different types of skin care in different areas.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Many people",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.5666443109512329
+        },
+        {
+          "tag": "CONDITION",
+          "text": "combination skin",
+          "start": 17,
+          "end": 33,
+          "confidence": 0.9678161144256592
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "combination skin",
+          "start": 17,
+          "end": 33,
+          "confidence": 0.9776907563209534
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin care",
+          "start": 86,
+          "end": 95,
+          "confidence": 0.8914874196052551
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9959996938705444,
+          "semantic_score": 0.5773807168006897,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9958784580230713,
+          "semantic_score": 0.6206622123718262,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9943947792053223,
+          "semantic_score": 0.4235166013240814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9921687245368958,
+          "semantic_score": 0.6100549697875977,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9581353068351746,
+          "semantic_score": 0.5773807168006897,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.8945179581642151,
+          "semantic_score": 0.4235166013240814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Combination skin can produce: 1 Overly dilated pores.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Combination skin",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.8118668794631958
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 30,
+          "end": 31,
+          "confidence": 0.9917279481887817
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Overly dilated pores",
+          "start": 32,
+          "end": 52,
+          "confidence": 0.5076395869255066
+        },
+        {
+          "tag": "RESULT",
+          "text": "Overly dilated pores",
+          "start": 32,
+          "end": 52,
+          "confidence": 0.8784946203231812
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Combination skin",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9765327572822571
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Overly dilated pores",
+          "start": 32,
+          "end": 52,
+          "confidence": 0.8186302185058594
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9967591166496277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9963680505752563,
+          "semantic_score": 0.6380939483642578,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9959996938705444,
+          "semantic_score": 0.5773807168006897,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9912473559379578,
+          "semantic_score": 0.6135230660438538,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9581353068351746,
+          "semantic_score": 0.5773807168006897,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "2 Blackheads. 3 Shiny skin.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "2",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9882197380065918
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 14,
+          "end": 15,
+          "confidence": 0.9940097332000732
+        },
+        {
+          "tag": "RESULT",
+          "text": "Shiny skin",
+          "start": 16,
+          "end": 26,
+          "confidence": 0.9710984826087952
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Blackheads",
+          "start": 2,
+          "end": 12,
+          "confidence": 0.7060211896896362
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shiny skin",
+          "start": 16,
+          "end": 26,
+          "confidence": 0.6793040633201599
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9967591166496277,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9943947792053223,
+          "semantic_score": 0.4235166013240814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9927048087120056,
+          "semantic_score": 0.4551237225532532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B20",
+          "confidence": 0.9912699460983276,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.8945179581642151,
+          "semantic_score": 0.4235166013240814,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.063147499997285,
+      "neighbor_search": 11.602445600001374,
+      "relation_candidate_build": 0.0006139000033726916,
+      "relation_inference": 15.106777299995883
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 21,
+    "relation_candidate_count": 130,
+    "visible_relation_count": 83,
+    "internal_relation_count": 42
+  }
+}

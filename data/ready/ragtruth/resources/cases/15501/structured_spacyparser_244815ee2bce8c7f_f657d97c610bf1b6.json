@@ -1,0 +1,2928 @@
+{
+  "case_id": "15501",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "f657d97c610bf1b6",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "\u00b7 just now.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.99604731798172,
+          "semantic_score": 0.34944605827331543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9953559637069702,
+          "semantic_score": 0.39194566011428833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9952651262283325,
+          "semantic_score": 0.4225752353668213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9950588941574097,
+          "semantic_score": 0.3539108633995056,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Report Abuse.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968570470809937,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9960756897926331,
+          "semantic_score": 0.34535837173461914,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9940688610076904,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.99324631690979,
+          "semantic_score": 0.48840296268463135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9709599018096924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "If you used third-party apps to get into snapchat and they warned you more them 4 times then yes your account is locked :(they warned me 3 times, I changed my password and it did unlock it but on the 4th time I tried and nothing.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4 times",
+          "start": 80,
+          "end": 87,
+          "confidence": 0.9514771699905396
+        },
+        {
+          "tag": "NEGATION",
+          "text": "yes",
+          "start": 93,
+          "end": 96,
+          "confidence": 0.4930562674999237
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3 times",
+          "start": 137,
+          "end": 144,
+          "confidence": 0.9852104783058167
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "4th time",
+          "start": 200,
+          "end": 208,
+          "confidence": 0.710824191570282
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "4th time",
+          "start": 200,
+          "end": 208,
+          "confidence": 0.7439524531364441
+        },
+        {
+          "tag": "RESULT",
+          "text": "nothing",
+          "start": 221,
+          "end": 228,
+          "confidence": 0.9616479277610779
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "snapchat",
+          "start": 41,
+          "end": 49,
+          "confidence": 0.9512159824371338
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9976816177368164,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9975464940071106,
+          "semantic_score": 0.6234574913978577,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.997524082660675,
+          "semantic_score": 0.8450968265533447,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997187077999115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9711092710494995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9709599018096924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.8901245594024658,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8537713885307312,
+          "semantic_score": 0.8450968265533447,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.8522411584854126,
+          "semantic_score": 0.6090713739395142,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.8100655674934387,
+          "semantic_score": 0.7094975709915161,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.7727680206298828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 51
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "I'm still waiting though.",
+      "tags": [
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "waiting",
+          "start": 10,
+          "end": 17,
+          "confidence": 0.5831811428070068
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.997187077999115,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964656829833984,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.99604731798172,
+          "semantic_score": 0.34944605827331543,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9931714534759521,
+          "semantic_score": 0.2053203284740448,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8901245594024658,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "nancy \u00b7 8 months ago.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "8 months ago",
+          "start": 8,
+          "end": 20,
+          "confidence": 0.9692345857620239
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "8 months ago",
+          "start": 8,
+          "end": 20,
+          "confidence": 0.7654255032539368
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nancy",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9981921315193176
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9964656829833984,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9952651262283325,
+          "semantic_score": 0.4225752353668213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9928292632102966,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9910396933555603,
+          "semantic_score": 0.28587573766708374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Thumbs up.eport Abuse.",
+      "tags": [
+        "NEGATION",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Thumbs up",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.55164635181427
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "eport Abuse",
+          "start": 10,
+          "end": 21,
+          "confidence": 0.5431007146835327
+        },
+        {
+          "tag": "NEGATION",
+          "text": "eport Abuse",
+          "start": 10,
+          "end": 21,
+          "confidence": 0.6414499282836914
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "eport",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.5349788665771484
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "eport",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.5913886427879333
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966129660606384,
+          "semantic_score": 0.5662716627120972,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9946399331092834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.99324631690979,
+          "semantic_score": 0.48840296268463135,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9929855465888977,
+          "semantic_score": 0.5129235982894897,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "My snaps from people started not to download so I logged out",
+      "tags": [
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "people",
+          "start": 14,
+          "end": 20,
+          "confidence": 0.5473108887672424
+        },
+        {
+          "tag": "CAUSE",
+          "text": "not to download",
+          "start": 29,
+          "end": 44,
+          "confidence": 0.47182735800743103
+        },
+        {
+          "tag": "RESULT",
+          "text": "logged out",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.9568666815757751
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 14,
+          "end": 20,
+          "confidence": 0.9964667558670044
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "people",
+          "start": 14,
+          "end": 20,
+          "confidence": 0.9904826879501343
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9969407916069031,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B25",
+          "confidence": 0.9951345324516296,
+          "semantic_score": 0.48841387033462524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9946399331092834,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9940356016159058,
+          "semantic_score": 0.49664071202278137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9899477958679199,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9788448214530945,
+          "semantic_score": 0.48841387033462524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9753801822662354,
+          "semantic_score": 0.49664071202278137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "I put my username and password in and it was saying I am using third party applications what is third party user and how do I get back into my account.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "third party applications",
+          "start": 63,
+          "end": 87,
+          "confidence": 0.622868537902832
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "username",
+          "start": 9,
+          "end": 17,
+          "confidence": 0.9539510011672974
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "password",
+          "start": 22,
+          "end": 30,
+          "confidence": 0.92469322681427
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "third party applications",
+          "start": 63,
+          "end": 87,
+          "confidence": 0.9347074627876282
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "third party user",
+          "start": 96,
+          "end": 112,
+          "confidence": 0.8904041647911072
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "account",
+          "start": 143,
+          "end": 150,
+          "confidence": 0.849693775177002
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9974163770675659,
+          "semantic_score": 0.40086448192596436,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970014691352844,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969407916069031,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9961110949516296,
+          "semantic_score": 0.5880314111709595,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9918801188468933,
+          "semantic_score": 0.40086448192596436,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9899477958679199,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9893646240234375,
+          "semantic_score": 0.5880314111709595,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.98691326379776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9773412346839905,
+          "semantic_score": 0.4431976079940796,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "nicole \u00b7 9 months ago.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "9 months ago",
+          "start": 9,
+          "end": 21,
+          "confidence": 0.9840564727783203
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "9 months ago",
+          "start": 9,
+          "end": 21,
+          "confidence": 0.792881965637207
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nicole",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9992715716362
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9970014691352844,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9953559637069702,
+          "semantic_score": 0.39194566011428833,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9949553608894348,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.990314781665802,
+          "semantic_score": 0.6877607107162476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.98691326379776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Thumbs up. 0.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9956947565078735,
+          "semantic_score": 0.30368226766586304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9956205487251282,
+          "semantic_score": 0.7060936093330383,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9949553608894348,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9933388829231262,
+          "semantic_score": 0.5801239013671875,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Thumbs down.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9966129660606384,
+          "semantic_score": 0.5662716627120972,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9960756897926331,
+          "semantic_score": 0.34535837173461914,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9956710338592529,
+          "semantic_score": 0.35670360922813416,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956205487251282,
+          "semantic_score": 0.7060936093330383,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "0. 1 comment.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9956710338592529,
+          "semantic_score": 0.35670360922813416,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9955185651779175,
+          "semantic_score": 0.31567662954330444,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9933388829231262,
+          "semantic_score": 0.5801239013671875,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9705444574356079,
+          "semantic_score": 0.35670360922813416,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Loading ...",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "...",
+          "start": 8,
+          "end": 11,
+          "confidence": 0.9723394513130188
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9966771602630615,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9956947565078735,
+          "semantic_score": 0.30368226766586304,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9955185651779175,
+          "semantic_score": 0.31567662954330444,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9950588941574097,
+          "semantic_score": 0.3539108633995056,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9836853742599487,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Snapchat cannot guarantee your security if you use these third party apps, so they may lock your Snapchat account.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Snapchat",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.6583242416381836
+        },
+        {
+          "tag": "NEGATION",
+          "text": "cannot guarantee",
+          "start": 9,
+          "end": 25,
+          "confidence": 0.451580286026001
+        },
+        {
+          "tag": "CONDITION",
+          "text": "third party apps",
+          "start": 57,
+          "end": 73,
+          "confidence": 0.7712035775184631
+        },
+        {
+          "tag": "RESULT",
+          "text": "lock your Snapchat account",
+          "start": 87,
+          "end": 113,
+          "confidence": 0.7570613026618958
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "third party apps",
+          "start": 57,
+          "end": 73,
+          "confidence": 0.8106695413589478
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat",
+          "start": 97,
+          "end": 105,
+          "confidence": 0.9874897599220276
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Snapchat",
+          "start": 97,
+          "end": 105,
+          "confidence": 0.7100636959075928
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.997524082660675,
+          "semantic_score": 0.8450968265533447,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9974163770675659,
+          "semantic_score": 0.40086448192596436,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9968114495277405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9967373013496399,
+          "semantic_score": 0.7298014760017395,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9918801188468933,
+          "semantic_score": 0.40086448192596436,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9836853742599487,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9773009419441223,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9767985343933105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9583912491798401,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9582449793815613,
+          "semantic_score": 0.564545750617981,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.8984480500221252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8537713885307312,
+          "semantic_score": 0.8450968265533447,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.8087624907493591,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "They will usually send you a message before they do so.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "message",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.7265255451202393
+        },
+        {
+          "tag": "CONDITION",
+          "text": "message",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.46175524592399597
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "before they do so",
+          "start": 37,
+          "end": 54,
+          "confidence": 0.4907708168029785
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.8596259951591492
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "message",
+          "start": 29,
+          "end": 36,
+          "confidence": 0.6865110993385315
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "they",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.9595694541931152
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "they",
+          "start": 44,
+          "end": 48,
+          "confidence": 0.9112220406532288
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.99607914686203,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9944444298744202,
+          "semantic_score": 0.3157722055912018,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9941864013671875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9941115975379944,
+          "semantic_score": 0.28094929456710815,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8984480500221252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "However, if you have been locked out of your account and don\u2019t know why, using third party apps may be a reason.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "locked out of your account",
+          "start": 26,
+          "end": 52,
+          "confidence": 0.9077549576759338
+        },
+        {
+          "tag": "CAUSE",
+          "text": "third party apps",
+          "start": 79,
+          "end": 95,
+          "confidence": 0.8804725408554077
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "account",
+          "start": 45,
+          "end": 52,
+          "confidence": 0.9343482851982117
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "third party apps",
+          "start": 79,
+          "end": 95,
+          "confidence": 0.9726226925849915
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9963351488113403,
+          "semantic_score": 0.5760565400123596,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9961110949516296,
+          "semantic_score": 0.5880314111709595,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9952451586723328,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9950907230377197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9893646240234375,
+          "semantic_score": 0.5880314111709595,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9807029962539673,
+          "semantic_score": 0.5238896012306213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9767985343933105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B26",
+          "confidence": 0.765164852142334,
+          "semantic_score": 0.5238896012306213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "If you are using third party apps, at the moment the only thing you can do is to uninstall that app and wait for an official Snapchat app to appear for the Windows Phone.ome people have come back to an old account to find it\u2019s been locked.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "moment",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.7346005439758301
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Windows Phone",
+          "start": 156,
+          "end": 169,
+          "confidence": 0.49645745754241943
+        },
+        {
+          "tag": "CONDITION",
+          "text": "old account",
+          "start": 202,
+          "end": 213,
+          "confidence": 0.5093088746070862
+        },
+        {
+          "tag": "RESULT",
+          "text": "locked",
+          "start": 232,
+          "end": 238,
+          "confidence": 0.8832547664642334
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "third party apps",
+          "start": 17,
+          "end": 33,
+          "confidence": 0.6477030515670776
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat app",
+          "start": 125,
+          "end": 137,
+          "confidence": 0.49651822447776794
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Windows Phone",
+          "start": 156,
+          "end": 169,
+          "confidence": 0.8688240051269531
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "old account",
+          "start": 202,
+          "end": 213,
+          "confidence": 0.6177144646644592
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970753192901611,
+          "semantic_score": 0.6090713739395142,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9967001080513,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9966752529144287,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9966455101966858,
+          "semantic_score": 0.5697394609451294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9829246401786804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.9774340987205505,
+          "semantic_score": 0.5697394609451294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9773009419441223,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8522411584854126,
+          "semantic_score": 0.6090713739395142,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 53
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Others have received an email from Snapchat warning them about third party apps, before being locked out.",
+      "tags": [
+        "NEGATION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "locked out",
+          "start": 94,
+          "end": 104,
+          "confidence": 0.578050434589386
+        },
+        {
+          "tag": "RESULT",
+          "text": "locked out",
+          "start": 94,
+          "end": 104,
+          "confidence": 0.9866346120834351
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.9796789884567261
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Snapchat",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.8483811020851135
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "third party apps",
+          "start": 63,
+          "end": 79,
+          "confidence": 0.5126424431800842
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968745708465576,
+          "semantic_score": 0.7094975709915161,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9967373013496399,
+          "semantic_score": 0.7298014760017395,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9967001080513,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9963626265525818,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9829246401786804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9828930497169495,
+          "semantic_score": 0.45434504747390747,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9816182255744934,
+          "semantic_score": 0.5292203426361084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9773412346839905,
+          "semantic_score": 0.4431976079940796,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9753801822662354,
+          "semantic_score": 0.49664071202278137,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.972417950630188,
+          "semantic_score": 0.5364454984664917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9315826892852783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8100655674934387,
+          "semantic_score": 0.7094975709915161,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.7013524174690247,
+          "semantic_score": 0.5364454984664917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Also see: How To Use Google Chrome Without Internet Connection.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Internet Connection",
+          "start": 43,
+          "end": 62,
+          "confidence": 0.9471571445465088
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Google Chrome",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.979112982749939
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Internet Connection",
+          "start": 43,
+          "end": 62,
+          "confidence": 0.5172988772392273
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9930275082588196,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9922657608985901,
+          "semantic_score": 0.34074878692626953,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.991209864616394,
+          "semantic_score": 0.24333801865577698,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B26",
+          "confidence": 0.9866869449615479,
+          "semantic_score": 0.24333801865577698,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "There are many reasons why people are getting locked out of Snapchat.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "locked out",
+          "start": 46,
+          "end": 56,
+          "confidence": 0.5152991414070129
+        },
+        {
+          "tag": "RESULT",
+          "text": "locked out",
+          "start": 46,
+          "end": 56,
+          "confidence": 0.8217271566390991
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Snapchat",
+          "start": 60,
+          "end": 68,
+          "confidence": 0.6008814573287964
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat",
+          "start": 60,
+          "end": 68,
+          "confidence": 0.9999315738677979
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9975464940071106,
+          "semantic_score": 0.6234574913978577,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9944208264350891,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9942508935928345,
+          "semantic_score": 0.6148248910903931,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9941406846046448,
+          "semantic_score": 0.5071901679039001,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9722713828086853,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "The Snapchat app is used on an iPhone.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat app",
+          "start": 4,
+          "end": 16,
+          "confidence": 0.8418591618537903
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone",
+          "start": 31,
+          "end": 37,
+          "confidence": 0.98372483253479
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9966455101966858,
+          "semantic_score": 0.5697394609451294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9962838292121887,
+          "semantic_score": 0.564545750617981,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9960915446281433,
+          "semantic_score": 0.5364454984664917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9938908815383911,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9774340987205505,
+          "semantic_score": 0.5697394609451294,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.972417950630188,
+          "semantic_score": 0.5364454984664917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9582449793815613,
+          "semantic_score": 0.564545750617981,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.7316074371337891,
+          "semantic_score": 0.5237699151039124,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.7013524174690247,
+          "semantic_score": 0.5364454984664917,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Snapchat allows users' messages to vanish after seconds.",
+      "tags": [
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "vanish",
+          "start": 35,
+          "end": 41,
+          "confidence": 0.6442639827728271
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "seconds",
+          "start": 48,
+          "end": 55,
+          "confidence": 0.9894105792045593
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9831499457359314
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9976816177368164,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9968114495277405,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9963626265525818,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.99595707654953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9833219051361084,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9828930497169495,
+          "semantic_score": 0.45434504747390747,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9711092710494995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9583912491798401,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B21",
+          "confidence": 0.7316074371337891,
+          "semantic_score": 0.5237699151039124,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "(Photo by Peter Macdiarmid/Getty Images)",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Peter Macdiarmid",
+          "start": 10,
+          "end": 26,
+          "confidence": 0.6777607202529907
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Peter Macdiarmid",
+          "start": 10,
+          "end": 26,
+          "confidence": 0.9848474860191345
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Getty Images",
+          "start": 27,
+          "end": 39,
+          "confidence": 0.985188364982605
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9955025315284729,
+          "semantic_score": 0.24549689888954163,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9936750531196594,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B25",
+          "confidence": 0.9918155074119568,
+          "semantic_score": 0.24549689888954163,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9798114895820618,
+          "semantic_score": 0.24337442219257355,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9815805554389954,
+          "semantic_score": 0.24549689888954163,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "| Peter Macdiarmid via Getty Images.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Peter Macdiarmid",
+          "start": 2,
+          "end": 18,
+          "confidence": 0.7737817168235779
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Getty Images",
+          "start": 23,
+          "end": 35,
+          "confidence": 0.45049068331718445
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Peter Macdiarmid",
+          "start": 2,
+          "end": 18,
+          "confidence": 0.9977194666862488
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Getty Images",
+          "start": 23,
+          "end": 35,
+          "confidence": 0.9964160919189453
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9963704347610474,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9930716156959534,
+          "semantic_score": 0.24392268061637878,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B25",
+          "confidence": 0.9917305111885071,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9910396933555603,
+          "semantic_score": 0.28587573766708374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9808145761489868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.9582330584526062,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "We've noticed that you're using a third-party application to access Snapchat, putting yourself (and possibly your friends) at risk.ast month, 200,000 private Snapchat photos were leaked via one of the photo messaging app's many third-party apps.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "ast month",
+          "start": 131,
+          "end": 140,
+          "confidence": 0.9298660755157471
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "200,000",
+          "start": 142,
+          "end": 149,
+          "confidence": 0.987187385559082
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "leaked",
+          "start": 179,
+          "end": 185,
+          "confidence": 0.5018823146820068
+        },
+        {
+          "tag": "RESULT",
+          "text": "leaked",
+          "start": 179,
+          "end": 185,
+          "confidence": 0.8601632714271545
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snapchat",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.9838857650756836
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "friends",
+          "start": 114,
+          "end": 121,
+          "confidence": 0.6095790266990662
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "photo messaging app",
+          "start": 201,
+          "end": 220,
+          "confidence": 0.545608639717102
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968306422233582,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9963704347610474,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.99595707654953,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B20",
+          "confidence": 0.9956791996955872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9877228736877441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B22",
+          "confidence": 0.9833219051361084,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9815805554389954,
+          "semantic_score": 0.24549689888954163,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9808145761489868,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9788448214530945,
+          "semantic_score": 0.48841387033462524,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9722713828086853,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.9582330584526062,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9315826892852783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.8087624907493591,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7727680206298828,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 55
+    },
+    {
+      "block_id": "B26",
+      "title": "",
+      "text": "Now, the company is taking steps to punish individuals who use those apps.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "punish",
+          "start": 36,
+          "end": 42,
+          "confidence": 0.6101306080818176
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "company",
+          "start": 9,
+          "end": 16,
+          "confidence": 0.9671032428741455
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "individuals",
+          "start": 43,
+          "end": 54,
+          "confidence": 0.9528891444206238
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "apps",
+          "start": 69,
+          "end": 73,
+          "confidence": 0.7500652074813843
+        }
+      ],
+      "relations": [
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B25",
+          "confidence": 0.9953513145446777,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9945294260978699,
+          "semantic_score": 0.5238896012306213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9943074584007263,
+          "semantic_score": 0.5292203426361084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9941115975379944,
+          "semantic_score": 0.28094929456710815,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9877228736877441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9816182255744934,
+          "semantic_score": 0.5292203426361084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9807029962539673,
+          "semantic_score": 0.5238896012306213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.765164852142334,
+          "semantic_score": 0.5238896012306213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.17123689998698,
+      "neighbor_search": 11.711626699994667,
+      "relation_candidate_build": 0.0005620000010821968,
+      "relation_inference": 14.998086300009163
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 26,
+    "relation_candidate_count": 134,
+    "visible_relation_count": 104,
+    "internal_relation_count": 74
+  }
+}

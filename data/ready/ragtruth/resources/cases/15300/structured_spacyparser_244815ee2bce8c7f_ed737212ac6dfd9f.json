@@ -1,0 +1,1539 @@
+{
+  "case_id": "15300",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "ed737212ac6dfd9f",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1 Hiring a remodeling contractor to build a second floor addition can run $100-$300 a square foot for the typical addition (2-3 bedrooms and a bath plus a flight of stairs),",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$100-$300",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.9761719703674316
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "remodeling contractor",
+          "start": 11,
+          "end": 32,
+          "confidence": 0.7948556542396545
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "second floor addition",
+          "start": 44,
+          "end": 65,
+          "confidence": 0.7687174677848816
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "typical addition",
+          "start": 106,
+          "end": 122,
+          "confidence": 0.5598110556602478
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "2-3 bedrooms",
+          "start": 124,
+          "end": 136,
+          "confidence": 0.4602214992046356
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bath",
+          "start": 143,
+          "end": 147,
+          "confidence": 0.5673860311508179
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "flight of stairs",
+          "start": 155,
+          "end": 171,
+          "confidence": 0.5824443101882935
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975454211235046,
+          "semantic_score": 0.4808596968650818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9959872364997864,
+          "semantic_score": 0.48477625846862793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9921107888221741,
+          "semantic_score": 0.6226273775100708,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9885126352310181,
+          "semantic_score": 0.6226273775100708,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 38
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "but can go as high as $400-$500 per square foot depending on complexity,",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$400-$500",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.9549683332443237
+        },
+        {
+          "tag": "CONDITION",
+          "text": "complexity",
+          "start": 61,
+          "end": 71,
+          "confidence": 0.6981869339942932
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9959872364997864,
+          "semantic_score": 0.48477625846862793,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9956068396568298,
+          "semantic_score": 0.475826621055603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9933292865753174,
+          "semantic_score": 0.3572852611541748,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9930093288421631,
+          "semantic_score": 0.6474581956863403,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "quality of materials and local labor rates.uilding a second floor (also called a second story) can added much-needed space,",
+      "tags": [
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "quality of materials",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.5109307765960693
+        },
+        {
+          "tag": "CONDITION",
+          "text": "second floor",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.6082239747047424
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "materials",
+          "start": 11,
+          "end": 20,
+          "confidence": 0.8565976023674011
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "local labor rates",
+          "start": 25,
+          "end": 42,
+          "confidence": 0.8906716108322144
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "second floor",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.9629398584365845
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "second story",
+          "start": 81,
+          "end": 93,
+          "confidence": 0.9275772571563721
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "space",
+          "start": 117,
+          "end": 122,
+          "confidence": 0.7123544812202454
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9974164962768555,
+          "semantic_score": 0.496123731136322,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9933292865753174,
+          "semantic_score": 0.3572852611541748,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9921107888221741,
+          "semantic_score": 0.6226273775100708,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9847815036773682,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9906885623931885,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "but costs at least 20 percent more than building the same square footage at ground level.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "20 percent",
+          "start": 19,
+          "end": 29,
+          "confidence": 0.9938619136810303
+        },
+        {
+          "tag": "CONDITION",
+          "text": "ground level",
+          "start": 76,
+          "end": 88,
+          "confidence": 0.9597007632255554
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "square footage",
+          "start": 58,
+          "end": 72,
+          "confidence": 0.9058451652526855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ground level",
+          "start": 76,
+          "end": 88,
+          "confidence": 0.8553483486175537
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9979245662689209,
+          "semantic_score": 0.5814791321754456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9979245662689209,
+          "semantic_score": 0.5814791321754456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9975454211235046,
+          "semantic_score": 0.4808596968650818,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9975273013114929,
+          "semantic_score": 0.5161008238792419,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "However.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971675276756287,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9971672892570496,
+          "semantic_score": 0.14189383387565613,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9968054294586182,
+          "semantic_score": 0.13100850582122803,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9968054294586182,
+          "semantic_score": 0.13100850582122803,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "if you don't have the land to build out it can make sense to go up.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "land to build out",
+          "start": 22,
+          "end": 39,
+          "confidence": 0.647317111492157
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "land",
+          "start": 22,
+          "end": 26,
+          "confidence": 0.9999493360519409
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9975273013114929,
+          "semantic_score": 0.5161008238792419,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971675276756287,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9968792200088501,
+          "semantic_score": 0.4585878849029541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9968792200088501,
+          "semantic_score": 0.4585878849029541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Typical costs: Our free calculator uses recent, trusted data to estimate costs for your Carpet Installation project.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "recent, trusted data",
+          "start": 40,
+          "end": 60,
+          "confidence": 0.6780802011489868
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "estimate costs",
+          "start": 64,
+          "end": 78,
+          "confidence": 0.49586841464042664
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "costs",
+          "start": 73,
+          "end": 78,
+          "confidence": 0.7619456052780151
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "calculator",
+          "start": 24,
+          "end": 34,
+          "confidence": 0.7722891569137573
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "calculator",
+          "start": 24,
+          "end": 34,
+          "confidence": 0.4925685524940491
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Carpet Installation project",
+          "start": 88,
+          "end": 115,
+          "confidence": 0.8731090426445007
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9934840798377991,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B06",
+          "confidence": 0.9834169745445251,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B06",
+          "confidence": 0.9832448959350586,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.981089174747467,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9867848753929138,
+          "semantic_score": 0.7744790315628052,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "For a basic 250 square feet project in zip code 47474, the benchmark cost to Install Carpet ranges between $3.74 - $4.83 per square foot* .",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "250 square feet",
+          "start": 12,
+          "end": 27,
+          "confidence": 0.9310722351074219
+        },
+        {
+          "tag": "CONDITION",
+          "text": "zip code 47474",
+          "start": 39,
+          "end": 53,
+          "confidence": 0.6994106769561768
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$3.74",
+          "start": 107,
+          "end": 112,
+          "confidence": 0.7072964310646057
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$4.83",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.5089590549468994
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zip code 47474",
+          "start": 39,
+          "end": 53,
+          "confidence": 0.7688078284263611
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Carpet",
+          "start": 85,
+          "end": 91,
+          "confidence": 0.5129717588424683
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9956068396568298,
+          "semantic_score": 0.475826621055603,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9930175542831421,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9877919554710388,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9792025685310364,
+          "semantic_score": 0.6249450445175171,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9874267578125,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "To estimate costs for your project:1.Set Project Zip Code Enter the Zip Code for the location where labor is hired and materials purchased.2.ur free calculator uses recent, trusted data to estimate costs for your Carpet Installation project.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Zip Code",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.5517320036888123
+        },
+        {
+          "tag": "CONDITION",
+          "text": "location where labor is hired and materials purchased",
+          "start": 85,
+          "end": 138,
+          "confidence": 0.7919940948486328
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Project",
+          "start": 41,
+          "end": 48,
+          "confidence": 0.7231081128120422
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Zip Code",
+          "start": 68,
+          "end": 76,
+          "confidence": 0.5365902185440063
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "labor",
+          "start": 100,
+          "end": 105,
+          "confidence": 0.8197231292724609
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "materials",
+          "start": 119,
+          "end": 128,
+          "confidence": 0.7570449709892273
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ur free calculator",
+          "start": 141,
+          "end": 159,
+          "confidence": 0.4586136043071747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Carpet Installation project",
+          "start": 213,
+          "end": 240,
+          "confidence": 0.7169609069824219
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9899241328239441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9877919554710388,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9877919554710388,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9847815036773682,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9907389879226685,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9906885623931885,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9874267578125,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9874267578125,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9867848753929138,
+          "semantic_score": 0.7744790315628052,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 47
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "For a basic 250 square feet project in zip code 47474, the benchmark cost to Install Carpet ranges between $3.74 - $4.83 per square foot* .",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "250 square feet",
+          "start": 12,
+          "end": 27,
+          "confidence": 0.9310726523399353
+        },
+        {
+          "tag": "CONDITION",
+          "text": "zip code 47474",
+          "start": 39,
+          "end": 53,
+          "confidence": 0.6994112133979797
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$3.74",
+          "start": 107,
+          "end": 112,
+          "confidence": 0.7072967290878296
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$4.83",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.5089594721794128
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "zip code 47474",
+          "start": 39,
+          "end": 53,
+          "confidence": 0.7688078284263611
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Carpet",
+          "start": 85,
+          "end": 91,
+          "confidence": 0.5129717588424683
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9930175542831421,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9915181994438171,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9877919554710388,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9805923700332642,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9874267578125,
+          "semantic_score": 0.6220568418502808,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 34
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "To estimate costs for your project: Ground-Level Decks.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Ground-Level Decks",
+          "start": 36,
+          "end": 54,
+          "confidence": 0.6283408403396606
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "project",
+          "start": 27,
+          "end": 34,
+          "confidence": 0.7242753505706787
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ground-Level Decks",
+          "start": 36,
+          "end": 54,
+          "confidence": 0.8597647547721863
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9930030703544617,
+          "semantic_score": 0.5772212743759155,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9915181994438171,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9899241328239441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9884900450706482,
+          "semantic_score": 0.7041956186294556,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9907389879226685,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.9846504926681519,
+          "semantic_score": 0.5772212743759155,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Cut the cost of a deck significantly by building it as close to the ground as possible.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Cut the cost of a deck significantly",
+          "start": 0,
+          "end": 36,
+          "confidence": 0.46894147992134094
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "deck",
+          "start": 18,
+          "end": 22,
+          "confidence": 0.9138705730438232
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ground",
+          "start": 68,
+          "end": 74,
+          "confidence": 0.9665038585662842
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9979245662689209,
+          "semantic_score": 0.5814791321754456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9968792200088501,
+          "semantic_score": 0.4585878849029541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968054294586182,
+          "semantic_score": 0.13100850582122803,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9962357878684998,
+          "semantic_score": 0.4585878849029541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "A 16 x 20-foot pressure-treated deck with no more than three or four stairs costs around $30 per square foot, or $9,539, according to a 2014 report by Remodeling magazine.round-Level Decks.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "16 x 20-foot",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.773026704788208
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pressure-treated deck",
+          "start": 15,
+          "end": 36,
+          "confidence": 0.7135712504386902
+        },
+        {
+          "tag": "CONDITION",
+          "text": "three or four stairs",
+          "start": 55,
+          "end": 75,
+          "confidence": 0.8211991190910339
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$30 per square foot",
+          "start": 89,
+          "end": 108,
+          "confidence": 0.9604970812797546
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$9,539",
+          "start": 113,
+          "end": 119,
+          "confidence": 0.9967701435089111
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2014",
+          "start": 136,
+          "end": 140,
+          "confidence": 0.7473569512367249
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Remodeling magazine.round-Level Decks",
+          "start": 151,
+          "end": 188,
+          "confidence": 0.5774617791175842
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.9957268238067627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9957268238067627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9940201044082642,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9940201044082642,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9846504926681519,
+          "semantic_score": 0.5772212743759155,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 46
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Cut the cost of a deck significantly by building it as close to the ground as possible.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Cut the cost of a deck significantly",
+          "start": 0,
+          "end": 36,
+          "confidence": 0.46894147992134094
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "deck",
+          "start": 18,
+          "end": 22,
+          "confidence": 0.9138705730438232
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ground",
+          "start": 68,
+          "end": 74,
+          "confidence": 0.9665038585662842
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9979245662689209,
+          "semantic_score": 0.5814791321754456,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9968792200088501,
+          "semantic_score": 0.4585878849029541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968054294586182,
+          "semantic_score": 0.13100850582122803,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9962357878684998,
+          "semantic_score": 0.4585878849029541,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "A 16 x 20-foot pressure-treated deck with no more than three or four stairs costs around $30 per square foot, or $9,539, according to a 2014 report by Remodeling magazine.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "16 x 20-foot",
+          "start": 2,
+          "end": 14,
+          "confidence": 0.7289127707481384
+        },
+        {
+          "tag": "CAUSE",
+          "text": "pressure-treated deck",
+          "start": 15,
+          "end": 36,
+          "confidence": 0.7217796444892883
+        },
+        {
+          "tag": "CONDITION",
+          "text": "three or four stairs",
+          "start": 55,
+          "end": 75,
+          "confidence": 0.7768943905830383
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$30 per square foot",
+          "start": 89,
+          "end": 108,
+          "confidence": 0.9611286520957947
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$9,539",
+          "start": 113,
+          "end": 119,
+          "confidence": 0.9969556331634521
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2014",
+          "start": 136,
+          "end": 140,
+          "confidence": 0.757258415222168
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Remodeling magazine",
+          "start": 151,
+          "end": 170,
+          "confidence": 0.9782466888427734
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9952505826950073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9941872358322144,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9937320351600647,
+          "semantic_score": 0.5461892485618591,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9827150702476501,
+          "semantic_score": 0.9882408380508423,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 41
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 10.8381204999896,
+      "neighbor_search": 12.012556100002257,
+      "relation_candidate_build": 0.00034410000080242753,
+      "relation_inference": 12.846440799999982
+    },
+    "long_sentence_split_count": 1,
+    "block_count": 15,
+    "relation_candidate_count": 62,
+    "visible_relation_count": 60,
+    "internal_relation_count": 12
+  }
+}

@@ -1,0 +1,1919 @@
+{
+  "case_id": "14319",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "03a520b126de6c8e",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Report Abuse.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9936360120773315,
+          "semantic_score": 0.10478906333446503,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9924167394638062,
+          "semantic_score": 0.16007812321186066,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9905372262001038,
+          "semantic_score": 0.08745664358139038,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9853463172912598,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Deoxyribonucleic acid (DNA) is a nucleic acid that contains the genetic instructions used in the development and functioning of all known living organisms and some viruses.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DNA",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.4635002315044403
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Deoxyribonucleic acid",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9176592826843262
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.6819008588790894
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nucleic acid",
+          "start": 33,
+          "end": 45,
+          "confidence": 0.6333841681480408
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genetic instructions",
+          "start": 64,
+          "end": 84,
+          "confidence": 0.6228333115577698
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "living organisms",
+          "start": 138,
+          "end": 154,
+          "confidence": 0.9539759159088135
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "viruses",
+          "start": 164,
+          "end": 171,
+          "confidence": 0.9689779877662659
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9853463172912598,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9852250218391418,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9790158271789551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.97783362865448,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.993066668510437,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9846044182777405,
+          "semantic_score": 0.7437307834625244,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The main role of DNA molecules is the long-term storage of information.eport Abuse.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL",
+        "CAUSE",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DNA molecules",
+          "start": 17,
+          "end": 30,
+          "confidence": 0.6163457036018372
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "long-term",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.6508432030677795
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "Abuse",
+          "start": 77,
+          "end": 82,
+          "confidence": 0.7896375060081482
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Abuse",
+          "start": 77,
+          "end": 82,
+          "confidence": 0.6682233214378357
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA molecules",
+          "start": 17,
+          "end": 30,
+          "confidence": 0.9909147024154663
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "information",
+          "start": 59,
+          "end": 70,
+          "confidence": 0.9459834694862366
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9924167394638062,
+          "semantic_score": 0.16007812321186066,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9771093726158142,
+          "semantic_score": 0.16007812321186066,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9760047793388367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9760047793388367,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Deoxyribonucleic acid (DNA) is a nucleic acid that contains the genetic instructions used in the development and functioning of all known living organisms and some viruses.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DNA",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.4635002315044403
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Deoxyribonucleic acid",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9176592826843262
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 23,
+          "end": 26,
+          "confidence": 0.6819008588790894
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nucleic acid",
+          "start": 33,
+          "end": 45,
+          "confidence": 0.6333841681480408
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genetic instructions",
+          "start": 64,
+          "end": 84,
+          "confidence": 0.6228333115577698
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "living organisms",
+          "start": 138,
+          "end": 154,
+          "confidence": 0.9539759159088135
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "viruses",
+          "start": 164,
+          "end": 171,
+          "confidence": 0.9689779877662659
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9852250218391418,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9812657237052917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9790158271789551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9763082265853882,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.993066668510437,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9846044182777405,
+          "semantic_score": 0.7437307834625244,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The main role of DNA molecules is the long-term storage of information.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DNA molecules",
+          "start": 17,
+          "end": 30,
+          "confidence": 0.6549575924873352
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "long-term",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.7773857116699219
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA molecules",
+          "start": 17,
+          "end": 30,
+          "confidence": 0.9991216063499451
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "information",
+          "start": 59,
+          "end": 70,
+          "confidence": 0.956261396408081
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9891419410705566,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9812657237052917,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9563755393028259,
+          "semantic_score": 0.9249964952468872,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.7574527859687805,
+          "semantic_score": 0.6094855070114136,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "DNA structure.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DNA structure",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.555557131767273
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA structure",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.8550094366073608
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9953195452690125,
+          "semantic_score": 0.5043483972549438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9905992150306702,
+          "semantic_score": 0.6733942031860352,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9905372262001038,
+          "semantic_score": 0.08745664358139038,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9891419410705566,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9738881587982178,
+          "semantic_score": 0.6352489590644836,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "DNA is made up of molecules called nucleotides.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.883253276348114
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9840589761734009
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nucleotides",
+          "start": 35,
+          "end": 46,
+          "confidence": 0.9717812538146973
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9930176734924316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9919486045837402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9817920327186584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9763082265853882,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9701067209243774,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Each nucleotide contains a phosphate group, a sugar group and a nitrogen base.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "phosphate group",
+          "start": 27,
+          "end": 42,
+          "confidence": 0.9983019828796387
+        },
+        {
+          "tag": "NEGATION",
+          "text": "sugar group",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.9977268576622009
+        },
+        {
+          "tag": "NEGATION",
+          "text": "nitrogen base",
+          "start": 64,
+          "end": 77,
+          "confidence": 0.9932326078414917
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nucleotide",
+          "start": 5,
+          "end": 15,
+          "confidence": 0.989507257938385
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phosphate group",
+          "start": 27,
+          "end": 42,
+          "confidence": 0.9795569181442261
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sugar group",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.9802032709121704
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nitrogen base",
+          "start": 64,
+          "end": 77,
+          "confidence": 0.9802364706993103
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9883031249046326,
+          "semantic_score": 0.6519308090209961,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9817920327186584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9751195311546326,
+          "semantic_score": 0.6056387424468994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9385252594947815,
+          "semantic_score": 1.000000238418579,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "The four types of nitrogen bases are adenine (A), thymine (T), guanine (G) and cytosine (C).The order of these bases is what determines DNA's instructions, or genetic code.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "A",
+          "start": 46,
+          "end": 47,
+          "confidence": 0.5967382788658142
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "T",
+          "start": 59,
+          "end": 60,
+          "confidence": 0.7741544842720032
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "G",
+          "start": 72,
+          "end": 73,
+          "confidence": 0.7478302717208862
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "C",
+          "start": 89,
+          "end": 90,
+          "confidence": 0.8583949208259583
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "order",
+          "start": 96,
+          "end": 101,
+          "confidence": 0.769830584526062
+        },
+        {
+          "tag": "RESULT",
+          "text": "genetic code",
+          "start": 159,
+          "end": 171,
+          "confidence": 0.7174983024597168
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 136,
+          "end": 139,
+          "confidence": 0.9010263085365295
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genetic code",
+          "start": 159,
+          "end": 171,
+          "confidence": 0.7634103298187256
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9642113447189331,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9600903391838074,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9493467211723328,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9250907301902771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 41
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Similar to the way the order of letters in the alphabet can be used to form a word, the order of nitrogen bases in a DNA sequence forms genes, which in the language of the cell, tells cells how to make proteins.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "order of letters",
+          "start": 23,
+          "end": 39,
+          "confidence": 0.563642144203186
+        },
+        {
+          "tag": "CAUSE",
+          "text": "genes",
+          "start": 136,
+          "end": 141,
+          "confidence": 0.5449962019920349
+        },
+        {
+          "tag": "RESULT",
+          "text": "proteins",
+          "start": 202,
+          "end": 210,
+          "confidence": 0.6130273938179016
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "alphabet",
+          "start": 47,
+          "end": 55,
+          "confidence": 0.7508940100669861
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "word",
+          "start": 78,
+          "end": 82,
+          "confidence": 0.6245654821395874
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nitrogen bases",
+          "start": 97,
+          "end": 111,
+          "confidence": 0.46005892753601074
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA sequence",
+          "start": 117,
+          "end": 129,
+          "confidence": 0.8306090235710144
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "genes",
+          "start": 136,
+          "end": 141,
+          "confidence": 0.7692974805831909
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cell",
+          "start": 172,
+          "end": 176,
+          "confidence": 0.953066885471344
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cells",
+          "start": 184,
+          "end": 189,
+          "confidence": 0.7051880359649658
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "proteins",
+          "start": 202,
+          "end": 210,
+          "confidence": 0.8865472078323364
+        }
+      ],
+      "relations": [
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9801105260848999,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 46
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "NA structure.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9953195452690125,
+          "semantic_score": 0.5043483972549438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9936360120773315,
+          "semantic_score": 0.10478906333446503,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9935235977172852,
+          "semantic_score": 0.3100597560405731,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9919400811195374,
+          "semantic_score": 0.3137131929397583,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "DNA is made up of molecules called nucleotides.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.883253276348114
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9840589761734009
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nucleotides",
+          "start": 35,
+          "end": 46,
+          "confidence": 0.9717812538146973
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9930176734924316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9919486045837402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9860469698905945,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9817920327186584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9701067209243774,
+          "semantic_score": 0.5804972052574158,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Each nucleotide contains a phosphate group, a sugar group and a nitrogen base.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "phosphate group",
+          "start": 27,
+          "end": 42,
+          "confidence": 0.9983019828796387
+        },
+        {
+          "tag": "NEGATION",
+          "text": "sugar group",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.9977268576622009
+        },
+        {
+          "tag": "NEGATION",
+          "text": "nitrogen base",
+          "start": 64,
+          "end": 77,
+          "confidence": 0.9932326078414917
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nucleotide",
+          "start": 5,
+          "end": 15,
+          "confidence": 0.989507257938385
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phosphate group",
+          "start": 27,
+          "end": 42,
+          "confidence": 0.9795569181442261
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sugar group",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.9802032709121704
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nitrogen base",
+          "start": 64,
+          "end": 77,
+          "confidence": 0.9802364706993103
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9935235977172852,
+          "semantic_score": 0.3100597560405731,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9883031249046326,
+          "semantic_score": 0.6519308090209961,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9817920327186584,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9781330823898315,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "The four types of nitrogen bases are adenine (A), thymine (T), guanine (G) and cytosine (C).",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "A",
+          "start": 46,
+          "end": 47,
+          "confidence": 0.8210772275924683
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "T",
+          "start": 59,
+          "end": 60,
+          "confidence": 0.8988441824913025
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "G",
+          "start": 72,
+          "end": 73,
+          "confidence": 0.9094465970993042
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "C",
+          "start": 89,
+          "end": 90,
+          "confidence": 0.9263395071029663
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "adenine",
+          "start": 37,
+          "end": 44,
+          "confidence": 0.8655588030815125
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "thymine",
+          "start": 50,
+          "end": 57,
+          "confidence": 0.8587077856063843
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "guanine",
+          "start": 63,
+          "end": 70,
+          "confidence": 0.8900957107543945
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cytosine",
+          "start": 79,
+          "end": 87,
+          "confidence": 0.8455404043197632
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9919400811195374,
+          "semantic_score": 0.3137131929397583,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9860985279083252,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9781330823898315,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9751195311546326,
+          "semantic_score": 0.6056387424468994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "DNA is a double helix formed by base pairs attached to a sugar-phosphate backbone.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "double helix",
+          "start": 9,
+          "end": 21,
+          "confidence": 0.490329384803772
+        },
+        {
+          "tag": "CAUSE",
+          "text": "sugar-phosphate backbone",
+          "start": 57,
+          "end": 81,
+          "confidence": 0.5393862128257751
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9783266186714172
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "base pairs",
+          "start": 32,
+          "end": 42,
+          "confidence": 0.45054078102111816
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sugar-phosphate backbone",
+          "start": 57,
+          "end": 81,
+          "confidence": 0.538902223110199
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9939695596694946,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9905992150306702,
+          "semantic_score": 0.6733942031860352,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9883031249046326,
+          "semantic_score": 0.6519308090209961,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9883031249046326,
+          "semantic_score": 0.6519308090209961,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.976060688495636,
+          "semantic_score": 0.7589729428291321,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "DNA, or deoxyribonucleic acid, is the hereditary material in humans and almost all other organisms.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.6676664352416992
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.8374226689338684
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "deoxyribonucleic acid",
+          "start": 8,
+          "end": 29,
+          "confidence": 0.5192031264305115
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "humans",
+          "start": 61,
+          "end": 67,
+          "confidence": 0.9786615371704102
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "organisms",
+          "start": 89,
+          "end": 98,
+          "confidence": 0.9542174935340881
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9730536341667175,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9440722465515137,
+          "semantic_score": 0.6078280210494995,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9918476343154907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9846044182777405,
+          "semantic_score": 0.7437307834625244,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9846044182777405,
+          "semantic_score": 0.7437307834625244,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Nearly every cell in a person\u2019s body has the same DNA.he structure of the double helix is somewhat like a ladder, with the base pairs forming the ladder\u2019s rungs and the sugar and phosphate molecules forming the vertical sidepieces of the ladder.",
+      "tags": [
+        "ABSOLUTE_SCOPE"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "double helix",
+          "start": 74,
+          "end": 86,
+          "confidence": 0.685989260673523
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cell",
+          "start": 13,
+          "end": 17,
+          "confidence": 0.9148539900779724
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.612932562828064
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 50,
+          "end": 53,
+          "confidence": 0.8580110669136047
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "double helix",
+          "start": 74,
+          "end": 86,
+          "confidence": 0.8728837966918945
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "base pairs",
+          "start": 123,
+          "end": 133,
+          "confidence": 0.7826475501060486
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ladder",
+          "start": 146,
+          "end": 152,
+          "confidence": 0.8906293511390686
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sugar",
+          "start": 169,
+          "end": 174,
+          "confidence": 0.7303186655044556
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "phosphate",
+          "start": 179,
+          "end": 188,
+          "confidence": 0.5577139258384705
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vertical sidepieces",
+          "start": 211,
+          "end": 230,
+          "confidence": 0.5853477120399475
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9919486045837402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9919486045837402,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9888015985488892,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9877342581748962,
+          "semantic_score": 0.7589729428291321,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.993066668510437,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.993066668510437,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9918476343154907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.988419771194458,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9801105260848999,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.976060688495636,
+          "semantic_score": 0.7589729428291321,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9738881587982178,
+          "semantic_score": 0.6352489590644836,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9701067209243774,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.9701067209243774,
+          "semantic_score": 0.5804972052574158,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 50
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "An important property of DNA is that it can replicate, or make copies of itself.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "replicate",
+          "start": 44,
+          "end": 53,
+          "confidence": 0.7756790518760681
+        },
+        {
+          "tag": "RESULT",
+          "text": "make copies",
+          "start": 58,
+          "end": 69,
+          "confidence": 0.4506615996360779
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DNA",
+          "start": 25,
+          "end": 28,
+          "confidence": 0.9990866184234619
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9939695596694946,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9930176734924316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9930176734924316,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9888015985488892,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.988419771194458,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.329617300012615,
+      "neighbor_search": 11.592770099989139,
+      "relation_candidate_build": 0.0005850000015925616,
+      "relation_inference": 15.762340200002654
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 18,
+    "relation_candidate_count": 133,
+    "visible_relation_count": 66,
+    "internal_relation_count": 22
+  }
+}

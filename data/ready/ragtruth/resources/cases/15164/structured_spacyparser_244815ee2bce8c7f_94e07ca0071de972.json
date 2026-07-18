@@ -1,0 +1,2209 @@
+{
+  "case_id": "15164",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "94e07ca0071de972",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "The highest monthly average temperature in Sausalito for September is 58 degrees.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito",
+          "start": 43,
+          "end": 52,
+          "confidence": 0.8518492579460144
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "September",
+          "start": 57,
+          "end": 66,
+          "confidence": 0.9916607737541199
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "58 degrees",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.988290548324585
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 43,
+          "end": 52,
+          "confidence": 0.9983090162277222
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969350099563599,
+          "semantic_score": 0.4730727970600128,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969081282615662,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9961976408958435,
+          "semantic_score": 0.6937845945358276,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9960261583328247,
+          "semantic_score": 0.35098499059677124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The lowest monthly average temperature in Sausalito for December is 50 degrees.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito",
+          "start": 42,
+          "end": 51,
+          "confidence": 0.9047769904136658
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "December",
+          "start": 56,
+          "end": 64,
+          "confidence": 0.9909544587135315
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "50 degrees",
+          "start": 68,
+          "end": 78,
+          "confidence": 0.9878060221672058
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 42,
+          "end": 51,
+          "confidence": 0.9986648559570312
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968898892402649,
+          "semantic_score": 0.4647166132926941,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996889054775238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9961976408958435,
+          "semantic_score": 0.6937845945358276,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9960417747497559,
+          "semantic_score": 0.4623956084251404,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The most monthly precipitation in Sausalito occurs in January with 0 inches.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "monthly",
+          "start": 9,
+          "end": 16,
+          "confidence": 0.7821810841560364
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito",
+          "start": 34,
+          "end": 43,
+          "confidence": 0.9192083477973938
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "January",
+          "start": 54,
+          "end": 61,
+          "confidence": 0.9710823893547058
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "0 inches",
+          "start": 67,
+          "end": 75,
+          "confidence": 0.9575686454772949
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 34,
+          "end": 43,
+          "confidence": 0.9997376799583435
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.996782660484314,
+          "semantic_score": 0.5822609663009644,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9963259100914001,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9959861636161804,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9948664903640747,
+          "semantic_score": 0.41191840171813965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "The air quality index in Sausalito is 13% better than the national average.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "RESULT",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "13%",
+          "start": 38,
+          "end": 41,
+          "confidence": 0.9791002869606018
+        },
+        {
+          "tag": "RESULT",
+          "text": "better",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.751725971698761
+        },
+        {
+          "tag": "CONDITION",
+          "text": "national average",
+          "start": 58,
+          "end": 74,
+          "confidence": 0.5224524140357971
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "national average",
+          "start": 58,
+          "end": 74,
+          "confidence": 0.6367343068122864
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "air quality index",
+          "start": 4,
+          "end": 21,
+          "confidence": 0.7332216501235962
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.9914420247077942
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "national average",
+          "start": 58,
+          "end": 74,
+          "confidence": 0.8270830512046814
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "national average",
+          "start": 58,
+          "end": 74,
+          "confidence": 0.5649260878562927
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.997285008430481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969350099563599,
+          "semantic_score": 0.4730727970600128,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996889054775238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.996833860874176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The pollution index in Sausalito is 61% worse than the national average.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "pollution index",
+          "start": 4,
+          "end": 19,
+          "confidence": 0.6237845420837402
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito",
+          "start": 23,
+          "end": 32,
+          "confidence": 0.49143800139427185
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "61%",
+          "start": 36,
+          "end": 39,
+          "confidence": 0.9777960181236267
+        },
+        {
+          "tag": "RESULT",
+          "text": "worse",
+          "start": 40,
+          "end": 45,
+          "confidence": 0.7031014561653137
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pollution index",
+          "start": 4,
+          "end": 19,
+          "confidence": 0.6059815883636475
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 23,
+          "end": 32,
+          "confidence": 0.9911571741104126
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "national average",
+          "start": 55,
+          "end": 71,
+          "confidence": 0.7810524702072144
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9971555471420288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9969081282615662,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9968898892402649,
+          "semantic_score": 0.4647166132926941,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.996846616268158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "CLIMATE OVERVIEW :",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9952989220619202,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9889985918998718,
+          "semantic_score": 0.3739652633666992,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9866389036178589,
+          "semantic_score": 0.38465017080307007,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.975162148475647,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Sausalito, California, gets 34 inches of rain per year.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito, California",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.5050033926963806
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "34 inches",
+          "start": 28,
+          "end": 37,
+          "confidence": 0.8007728457450867
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "per year",
+          "start": 46,
+          "end": 54,
+          "confidence": 0.8101574778556824
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 46,
+          "end": 54,
+          "confidence": 0.9488989114761353
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.802983283996582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "California",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.7750835418701172
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.997285008430481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9971555471420288,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9971401691436768,
+          "semantic_score": 0.4125153124332428,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9968273043632507,
+          "semantic_score": 0.5326601266860962,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "The US average is 39.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US",
+          "start": 4,
+          "end": 6,
+          "confidence": 0.8791241645812988
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9965445399284363,
+          "semantic_score": 0.43145790696144104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.996504545211792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9962156414985657,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9959471821784973,
+          "semantic_score": 0.3735724985599518,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Snowfall is 0 inches.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Snowfall",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8354701995849609
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "0 inches",
+          "start": 12,
+          "end": 20,
+          "confidence": 0.8618273138999939
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Snowfall",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9589099884033203
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9973528385162354,
+          "semantic_score": 0.5953015089035034,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9971401691436768,
+          "semantic_score": 0.4125153124332428,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.996504545211792,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9942219853401184,
+          "semantic_score": 0.5264953970909119,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The average US city gets 26 inches of snow per year.",
+      "tags": [
+        "FREQUENCY",
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "average",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.6524074077606201
+        },
+        {
+          "tag": "CONDITION",
+          "text": "US city",
+          "start": 12,
+          "end": 19,
+          "confidence": 0.6399700045585632
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "26 inches",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.9033494591712952
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "per year",
+          "start": 43,
+          "end": 51,
+          "confidence": 0.6384650468826294
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 43,
+          "end": 51,
+          "confidence": 0.8935678005218506
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "US city",
+          "start": 12,
+          "end": 19,
+          "confidence": 0.999042809009552
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9973528385162354,
+          "semantic_score": 0.5953015089035034,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968273043632507,
+          "semantic_score": 0.5326601266860962,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9965445399284363,
+          "semantic_score": 0.43145790696144104,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9962232112884521,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The number of days with any measurable precipitation is 56.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "days",
+          "start": 14,
+          "end": 18,
+          "confidence": 0.4651646316051483
+        },
+        {
+          "tag": "CONDITION",
+          "text": "precipitation",
+          "start": 39,
+          "end": 52,
+          "confidence": 0.554745078086853
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "56",
+          "start": 56,
+          "end": 58,
+          "confidence": 0.9954451322555542
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9962232112884521,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9954020977020264,
+          "semantic_score": 0.4394264221191406,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9948664903640747,
+          "semantic_score": 0.41191840171813965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9948617815971375,
+          "semantic_score": 0.40556347370147705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "On average, there are 256 sunny days per year in Sausalito, California.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "256",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.9234189987182617
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "per year",
+          "start": 37,
+          "end": 45,
+          "confidence": 0.8323783278465271
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito, California",
+          "start": 49,
+          "end": 70,
+          "confidence": 0.7208273410797119
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 49,
+          "end": 58,
+          "confidence": 0.9174075722694397
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "California",
+          "start": 60,
+          "end": 70,
+          "confidence": 0.891191303730011
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996846616268158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996833860874176,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9955736398696899,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9952014684677124,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The July high is around 69 degrees.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "July",
+          "start": 4,
+          "end": 8,
+          "confidence": 0.5256441831588745
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "high",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.5417068004608154
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "69 degrees",
+          "start": 24,
+          "end": 34,
+          "confidence": 0.8884830474853516
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "July",
+          "start": 4,
+          "end": 8,
+          "confidence": 0.8566333651542664
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9965853691101074,
+          "semantic_score": 0.5105950832366943,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9960261583328247,
+          "semantic_score": 0.35098499059677124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9945111274719238,
+          "semantic_score": 0.3515484631061554,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B14",
+          "confidence": 0.9880136251449585,
+          "semantic_score": 0.5105950832366943,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "The January low is 43.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "January low",
+          "start": 4,
+          "end": 15,
+          "confidence": 0.8410326242446899
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "43",
+          "start": 19,
+          "end": 21,
+          "confidence": 0.9992528557777405
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "January",
+          "start": 4,
+          "end": 11,
+          "confidence": 0.6773862838745117
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9965853691101074,
+          "semantic_score": 0.5105950832366943,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9960417747497559,
+          "semantic_score": 0.4623956084251404,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9960024952888489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959471821784973,
+          "semantic_score": 0.3735724985599518,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Sperling's comfort index for Sausalito is a 84 out of 100, where a higher score indicates a more comfortable year-around climate.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Sausalito",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.9323950409889221
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "84",
+          "start": 44,
+          "end": 46,
+          "confidence": 0.7930749654769897
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "100",
+          "start": 54,
+          "end": 57,
+          "confidence": 0.8759300708770752
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "year-around",
+          "start": 109,
+          "end": 120,
+          "confidence": 0.6680322885513306
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Sperling's comfort index",
+          "start": 0,
+          "end": 24,
+          "confidence": 0.8222797513008118
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Sausalito",
+          "start": 29,
+          "end": 38,
+          "confidence": 0.9906520843505859
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968420267105103,
+          "semantic_score": 0.45261502265930176,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9965417981147766,
+          "semantic_score": 0.5134138464927673,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9960840940475464,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9960024952888489,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "The US average for the comfort index is 54.",
+      "tags": [
+        "NUMERIC",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "US average",
+          "start": 4,
+          "end": 14,
+          "confidence": 0.5177647471427917
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "54",
+          "start": 40,
+          "end": 42,
+          "confidence": 0.9988429546356201
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "US average",
+          "start": 4,
+          "end": 14,
+          "confidence": 0.8124123811721802
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "comfort index",
+          "start": 23,
+          "end": 36,
+          "confidence": 0.9133561253547668
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.995998740196228,
+          "semantic_score": 0.4660801887512207,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943776726722717,
+          "semantic_score": 0.5866824388504028,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9934424161911011,
+          "semantic_score": 0.11081326007843018,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9933215975761414,
+          "semantic_score": 0.5079566240310669,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Our index is based on the total number of days annually within the comfort range of 70-80 degrees, and we also applied a penalty for days of excessive humidity.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "index",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.547930121421814
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "total number of days annually",
+          "start": 26,
+          "end": 55,
+          "confidence": 0.7086328268051147
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "annually",
+          "start": 47,
+          "end": 55,
+          "confidence": 0.5305781960487366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "70-80 degrees",
+          "start": 84,
+          "end": 97,
+          "confidence": 0.7160202860832214
+        },
+        {
+          "tag": "RESULT",
+          "text": "penalty",
+          "start": 121,
+          "end": 128,
+          "confidence": 0.9863538146018982
+        },
+        {
+          "tag": "CONDITION",
+          "text": "excessive humidity",
+          "start": 141,
+          "end": 159,
+          "confidence": 0.7898181676864624
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "index",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.8445336818695068
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "index",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.5326202511787415
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "humidity",
+          "start": 151,
+          "end": 159,
+          "confidence": 0.7379977703094482
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9948968291282654,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9948617815971375,
+          "semantic_score": 0.40556347370147705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9937379360198975,
+          "semantic_score": 0.4053596258163452,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9933215975761414,
+          "semantic_score": 0.5079566240310669,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 33
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Weather.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Weather",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.5347065329551697
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Weather",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.4812079668045044
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9948968291282654,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9943739175796509,
+          "semantic_score": 0.3780708909034729,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9939500093460083,
+          "semantic_score": 0.3698686957359314,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9918708801269531,
+          "semantic_score": 0.29894667863845825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Today's Forecast; Hourly Forecast; 10 Day Forecast; National Forecast; Get Notifications; Maps.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Hourly Forecast",
+          "start": 18,
+          "end": 33,
+          "confidence": 0.5484136939048767
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Hourly Forecast",
+          "start": 18,
+          "end": 33,
+          "confidence": 0.5464068651199341
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "10 Day Forecast",
+          "start": 35,
+          "end": 50,
+          "confidence": 0.8767568469047546
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "National Forecast",
+          "start": 52,
+          "end": 69,
+          "confidence": 0.654575526714325
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Maps",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.7069429755210876
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Today's Forecast",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9112263917922974
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Today's Forecast",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.9358416795730591
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hourly Forecast",
+          "start": 18,
+          "end": 33,
+          "confidence": 0.9300336837768555
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Hourly Forecast",
+          "start": 18,
+          "end": 33,
+          "confidence": 0.8121426701545715
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "10 Day Forecast",
+          "start": 35,
+          "end": 50,
+          "confidence": 0.9478550553321838
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "10 Day Forecast",
+          "start": 35,
+          "end": 50,
+          "confidence": 0.7762929201126099
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "National Forecast",
+          "start": 52,
+          "end": 69,
+          "confidence": 0.9351255297660828
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "National Forecast",
+          "start": 52,
+          "end": 69,
+          "confidence": 0.8897416591644287
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Get Notifications",
+          "start": 71,
+          "end": 88,
+          "confidence": 0.8475266695022583
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Get Notifications",
+          "start": 71,
+          "end": 88,
+          "confidence": 0.878691554069519
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Maps",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.8856685757637024
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Maps",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.7934661507606506
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9903364181518555,
+          "semantic_score": 0.5893211364746094,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9895464777946472,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9889904260635376,
+          "semantic_score": 0.48120275139808655,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B22",
+          "confidence": 0.9666160345077515,
+          "semantic_score": 0.48120275139808655,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Weather in Motion\u00ae Radar Maps; Classic Weather Maps; Regional Satellite; Driving Difficulty Map; Traffic and Radar NEW!",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "NEW!",
+          "start": 115,
+          "end": 119,
+          "confidence": 0.5210007429122925
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Weather in Motion",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.5110979080200195
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Weather in Motion",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.7121213674545288
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Radar Maps",
+          "start": 19,
+          "end": 29,
+          "confidence": 0.6617658138275146
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Weather Maps",
+          "start": 39,
+          "end": 51,
+          "confidence": 0.7655901312828064
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Regional Satellite",
+          "start": 53,
+          "end": 71,
+          "confidence": 0.7569359540939331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Driving Difficulty Map",
+          "start": 73,
+          "end": 95,
+          "confidence": 0.8174687027931213
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Traffic and Radar",
+          "start": 97,
+          "end": 114,
+          "confidence": 0.8068289160728455
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9938774704933167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9906157851219177,
+          "semantic_score": 0.509924590587616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9903364181518555,
+          "semantic_score": 0.5893211364746094,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9889985918998718,
+          "semantic_score": 0.3739652633666992,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Severe.",
+      "tags": [
+        "NEGATION",
+        "RESULT",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EXCEPTION",
+          "text": "Severe",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.5707765221595764
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Severe",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7767056226730347
+        },
+        {
+          "tag": "RESULT",
+          "text": "Severe",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.5320133566856384
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9938774704933167,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9934424161911011,
+          "semantic_score": 0.11081326007843018,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9918708801269531,
+          "semantic_score": 0.29894667863845825,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9777446389198303,
+          "semantic_score": 0.15903019905090332,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Severe Alerts; Hurricane Central; Tornado Central; Local Severe Storm Risk; Winter Storm Central; Responding by Storm; Safety and Preparedness",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Hurricane",
+          "start": 15,
+          "end": 24,
+          "confidence": 0.8129553198814392
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Tornado",
+          "start": 34,
+          "end": 41,
+          "confidence": 0.8166921138763428
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Local Severe Storm Risk",
+          "start": 51,
+          "end": 74,
+          "confidence": 0.9367119669914246
+        },
+        {
+          "tag": "RESULT",
+          "text": "Local Severe Storm Risk",
+          "start": 51,
+          "end": 74,
+          "confidence": 0.6090595126152039
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Winter Storm",
+          "start": 76,
+          "end": 88,
+          "confidence": 0.8944940567016602
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Severe Alerts",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.5760537385940552
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Hurricane Central",
+          "start": 15,
+          "end": 32,
+          "confidence": 0.715065598487854
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Hurricane Central",
+          "start": 15,
+          "end": 32,
+          "confidence": 0.6440780758857727
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tornado Central",
+          "start": 34,
+          "end": 49,
+          "confidence": 0.755608856678009
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Tornado Central",
+          "start": 34,
+          "end": 49,
+          "confidence": 0.596903920173645
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Local Severe Storm Risk",
+          "start": 51,
+          "end": 74,
+          "confidence": 0.7274625897407532
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Winter Storm Central",
+          "start": 76,
+          "end": 96,
+          "confidence": 0.7585476040840149
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Winter Storm Central",
+          "start": 76,
+          "end": 96,
+          "confidence": 0.7291112542152405
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Responding by Storm",
+          "start": 98,
+          "end": 117,
+          "confidence": 0.7496786117553711
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Safety and Preparedness",
+          "start": 119,
+          "end": 142,
+          "confidence": 0.6770567893981934
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9906157851219177,
+          "semantic_score": 0.509924590587616,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B21",
+          "confidence": 0.9894864559173584,
+          "semantic_score": 0.15903019905090332,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9889904260635376,
+          "semantic_score": 0.48120275139808655,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B21",
+          "confidence": 0.9829870462417603,
+          "semantic_score": 0.15903019905090332,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.204252900002757,
+      "neighbor_search": 11.594508800000767,
+      "relation_candidate_build": 0.0005874999915249646,
+      "relation_inference": 14.243476800009375
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 22,
+    "relation_candidate_count": 125,
+    "visible_relation_count": 88,
+    "internal_relation_count": 0
+  }
+}

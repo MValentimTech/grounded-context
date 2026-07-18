@@ -1,0 +1,828 @@
+{
+  "case_id": "12307",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "24b76def3793059b",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Seeing red urine is typically a sign that there is blood in the urine, a little blood can produce a dramatic color change, and can be a sign of something serious, like an infection or cancer, and it warrants a visit to your doctor or urologist.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "blood",
+          "start": 51,
+          "end": 56,
+          "confidence": 0.6827664375305176
+        },
+        {
+          "tag": "RESULT",
+          "text": "dramatic color change",
+          "start": 100,
+          "end": 121,
+          "confidence": 0.8997246623039246
+        },
+        {
+          "tag": "CONDITION",
+          "text": "infection",
+          "start": 171,
+          "end": 180,
+          "confidence": 0.8366543650627136
+        },
+        {
+          "tag": "CONDITION",
+          "text": "cancer",
+          "start": 184,
+          "end": 190,
+          "confidence": 0.8519915342330933
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urine",
+          "start": 11,
+          "end": 16,
+          "confidence": 0.9218317270278931
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood",
+          "start": 51,
+          "end": 56,
+          "confidence": 0.9550923705101013
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "color change",
+          "start": 109,
+          "end": 121,
+          "confidence": 0.5891579985618591
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "infection",
+          "start": 171,
+          "end": 180,
+          "confidence": 0.9561347365379333
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cancer",
+          "start": 184,
+          "end": 190,
+          "confidence": 0.9837023019790649
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "doctor",
+          "start": 224,
+          "end": 230,
+          "confidence": 0.9640957713127136
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urologist",
+          "start": 234,
+          "end": 243,
+          "confidence": 0.9754192233085632
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970512390136719,
+          "semantic_score": 0.6222062110900879,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964654445648193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.994407057762146,
+          "semantic_score": 0.6066307425498962,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9943284392356873,
+          "semantic_score": 0.45621272921562195,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9861267805099487,
+          "semantic_score": 0.6222062110900879,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9761172533035278,
+          "semantic_score": 0.6066307425498962,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9759953618049622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9669044613838196,
+          "semantic_score": 0.45621272921562195,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 51
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Deep purple urine is an identifying characteristic of porphyria, a rare, inherited disorder of red blood cells.",
+      "tags": [
+        "NEGATION",
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Deep purple urine",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.780322253704071
+        },
+        {
+          "tag": "CONDITION",
+          "text": "porphyria",
+          "start": 54,
+          "end": 63,
+          "confidence": 0.5296363234519958
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "porphyria",
+          "start": 54,
+          "end": 63,
+          "confidence": 0.45492902398109436
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "rare",
+          "start": 67,
+          "end": 71,
+          "confidence": 0.7031568288803101
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "rare",
+          "start": 67,
+          "end": 71,
+          "confidence": 0.6549878120422363
+        },
+        {
+          "tag": "CONDITION",
+          "text": "red blood cells",
+          "start": 95,
+          "end": 110,
+          "confidence": 0.564871072769165
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Deep purple urine",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.892438530921936
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "porphyria",
+          "start": 54,
+          "end": 63,
+          "confidence": 0.9960950016975403
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "red blood cells",
+          "start": 95,
+          "end": 110,
+          "confidence": 0.972709059715271
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996418833732605,
+          "semantic_score": 0.4845196008682251,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9947981834411621,
+          "semantic_score": 0.45623481273651123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9943284392356873,
+          "semantic_score": 0.45621272921562195,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9927322268486023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9669044613838196,
+          "semantic_score": 0.45621272921562195,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Pigments and other compounds in certain foods and medications may change your urine color.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Pigments and other compounds",
+          "start": 0,
+          "end": 28,
+          "confidence": 0.6177108883857727
+        },
+        {
+          "tag": "CAUSE",
+          "text": "medications",
+          "start": 50,
+          "end": 61,
+          "confidence": 0.5569539666175842
+        },
+        {
+          "tag": "RESULT",
+          "text": "change your urine color",
+          "start": 66,
+          "end": 89,
+          "confidence": 0.7081121206283569
+        },
+        {
+          "tag": "CONDITION",
+          "text": "urine color",
+          "start": 78,
+          "end": 89,
+          "confidence": 0.6970713138580322
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Pigments",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.908378541469574
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compounds",
+          "start": 19,
+          "end": 28,
+          "confidence": 0.8195447325706482
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "foods",
+          "start": 40,
+          "end": 45,
+          "confidence": 0.9198607802391052
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "medications",
+          "start": 50,
+          "end": 61,
+          "confidence": 0.94971764087677
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urine color",
+          "start": 78,
+          "end": 89,
+          "confidence": 0.9586739540100098
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969637989997864,
+          "semantic_score": 0.7153132557868958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948775172233582,
+          "semantic_score": 0.7333870530128479,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.994407057762146,
+          "semantic_score": 0.6066307425498962,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9927322268486023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9788175225257874,
+          "semantic_score": 0.7153132557868958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9761172533035278,
+          "semantic_score": 0.6066307425498962,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Beets, berries and fava beans are among the foods most likely to affect urine color.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "foods",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.4676811099052429
+        },
+        {
+          "tag": "RESULT",
+          "text": "urine color",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.8958020210266113
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Beets",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9123936295509338
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "berries",
+          "start": 7,
+          "end": 14,
+          "confidence": 0.9582237601280212
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "fava beans",
+          "start": 19,
+          "end": 29,
+          "confidence": 0.9547909498214722
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urine color",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.9463645815849304
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9958323836326599,
+          "semantic_score": 0.6112987995147705,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9932742118835449,
+          "semantic_score": 0.6378766298294067,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9699919819831848,
+          "semantic_score": 0.754973292350769,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B05",
+          "confidence": 0.69651859998703,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "The normal color of urine is pale yellow, and this color is due to the pigment urochrome.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "pale yellow",
+          "start": 29,
+          "end": 40,
+          "confidence": 0.9795324206352234
+        },
+        {
+          "tag": "CAUSE",
+          "text": "urochrome",
+          "start": 79,
+          "end": 88,
+          "confidence": 0.8715154528617859
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urine",
+          "start": 20,
+          "end": 25,
+          "confidence": 0.8793008327484131
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urochrome",
+          "start": 79,
+          "end": 88,
+          "confidence": 0.8486753702163696
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9970888495445251,
+          "semantic_score": 0.6994071006774902,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970512390136719,
+          "semantic_score": 0.6222062110900879,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9969637989997864,
+          "semantic_score": 0.7153132557868958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996418833732605,
+          "semantic_score": 0.4845196008682251,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9861267805099487,
+          "semantic_score": 0.6222062110900879,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9788175225257874,
+          "semantic_score": 0.7153132557868958,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "However, this pale color of urine is sometimes altered when, in cases of kidney diseases, the filtration and selective re-absorption stages of urine production are malfunctioning.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "kidney diseases",
+          "start": 73,
+          "end": 88,
+          "confidence": 0.975146472454071
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "kidney diseases",
+          "start": 73,
+          "end": 88,
+          "confidence": 0.9179781079292297
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "filtration",
+          "start": 94,
+          "end": 104,
+          "confidence": 0.6535601615905762
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "selective re-absorption",
+          "start": 109,
+          "end": 132,
+          "confidence": 0.5939891338348389
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "urine",
+          "start": 143,
+          "end": 148,
+          "confidence": 0.9290870428085327
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970888495445251,
+          "semantic_score": 0.6994071006774902,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9964654445648193,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9948775172233582,
+          "semantic_score": 0.7333870530128479,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9947981834411621,
+          "semantic_score": 0.45623481273651123,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9759953618049622,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 32
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.778681499999948,
+      "neighbor_search": 11.586392900004284,
+      "relation_candidate_build": 0.00016179999511223286,
+      "relation_inference": 10.908899699992617
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 6,
+    "relation_candidate_count": 23,
+    "visible_relation_count": 24,
+    "internal_relation_count": 10
+  }
+}

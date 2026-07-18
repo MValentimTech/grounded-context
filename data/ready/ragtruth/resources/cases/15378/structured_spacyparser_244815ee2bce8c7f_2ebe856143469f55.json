@@ -1,0 +1,1662 @@
+{
+  "case_id": "15378",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "2ebe856143469f55",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "DMSO is dimethyl sulfoxide, a by-product in converting trees to paper.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.6306326389312744
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.6427955031394958
+        },
+        {
+          "tag": "NEGATION",
+          "text": "dimethyl sulfoxide",
+          "start": 8,
+          "end": 26,
+          "confidence": 0.4872038662433624
+        },
+        {
+          "tag": "CAUSE",
+          "text": "converting trees to paper",
+          "start": 44,
+          "end": 69,
+          "confidence": 0.7988157868385315
+        },
+        {
+          "tag": "RESULT",
+          "text": "paper",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.4522491693496704
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8027917146682739
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dimethyl sulfoxide",
+          "start": 8,
+          "end": 26,
+          "confidence": 0.7827404737472534
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trees",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.7688760161399841
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paper",
+          "start": 64,
+          "end": 69,
+          "confidence": 0.7987406253814697
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9938780665397644,
+          "semantic_score": 0.5400865077972412,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.993775486946106,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9923467636108398,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9921579360961914,
+          "semantic_score": 0.540722131729126,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9286351203918457,
+          "semantic_score": 0.5400865077972412,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9260972142219543,
+          "semantic_score": 0.540722131729126,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B08",
+          "confidence": 0.8814998269081116,
+          "semantic_score": 0.5400865077972412,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "It has industrial uses as an antifreeze and as a solvent for a wide range of chemicals.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "antifreeze",
+          "start": 29,
+          "end": 39,
+          "confidence": 0.6086811423301697
+        },
+        {
+          "tag": "NEGATION",
+          "text": "solvent",
+          "start": 49,
+          "end": 56,
+          "confidence": 0.5416512489318848
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "antifreeze",
+          "start": 29,
+          "end": 39,
+          "confidence": 0.9839207530021667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "solvent",
+          "start": 49,
+          "end": 56,
+          "confidence": 0.9268954992294312
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "chemicals",
+          "start": 77,
+          "end": 86,
+          "confidence": 0.9523593783378601
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9961718916893005,
+          "semantic_score": 0.3649088740348816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.993775486946106,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.989054799079895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9871233701705933,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9718248844146729,
+          "semantic_score": 0.3649088740348816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "There are also a wide range of medical uses.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "medical uses",
+          "start": 31,
+          "end": 43,
+          "confidence": 0.971895158290863
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.989054799079895,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9876089096069336,
+          "semantic_score": 0.6926137208938599,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9857265949249268,
+          "semantic_score": 0.4298720955848694,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "It has a remarkable capacity to penetrate skin and tissue and enter the bloodstream.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.5414929986000061
+        },
+        {
+          "tag": "CONDITION",
+          "text": "skin",
+          "start": 42,
+          "end": 46,
+          "confidence": 0.5245619416236877
+        },
+        {
+          "tag": "CONDITION",
+          "text": "tissue",
+          "start": 51,
+          "end": 57,
+          "confidence": 0.5235004425048828
+        },
+        {
+          "tag": "CONDITION",
+          "text": "bloodstream",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.5599932074546814
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.6255851984024048
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 42,
+          "end": 46,
+          "confidence": 0.9535600543022156
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tissue",
+          "start": 51,
+          "end": 57,
+          "confidence": 0.9669317603111267
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "bloodstream",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.9493737816810608
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9957916736602783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9943576455116272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9881021976470947,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9876704216003418,
+          "semantic_score": 0.4032248854637146,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9842478036880493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9675301313400269,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "DMSO relieves pain, reduces swelling, inflammation and much more.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8324198126792908
+        },
+        {
+          "tag": "RESULT",
+          "text": "relieves pain",
+          "start": 5,
+          "end": 18,
+          "confidence": 0.7395816445350647
+        },
+        {
+          "tag": "CONDITION",
+          "text": "pain",
+          "start": 14,
+          "end": 18,
+          "confidence": 0.8662254810333252
+        },
+        {
+          "tag": "RESULT",
+          "text": "reduces swelling",
+          "start": 20,
+          "end": 36,
+          "confidence": 0.6696857213973999
+        },
+        {
+          "tag": "CONDITION",
+          "text": "swelling",
+          "start": 28,
+          "end": 36,
+          "confidence": 0.7982961535453796
+        },
+        {
+          "tag": "CONDITION",
+          "text": "inflammation",
+          "start": 38,
+          "end": 50,
+          "confidence": 0.7947020530700684
+        },
+        {
+          "tag": "RESULT",
+          "text": "inflammation",
+          "start": 38,
+          "end": 50,
+          "confidence": 0.5475618243217468
+        },
+        {
+          "tag": "RESULT",
+          "text": "much more",
+          "start": 55,
+          "end": 64,
+          "confidence": 0.5375329256057739
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9502438306808472
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.9818342328071594
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pain",
+          "start": 14,
+          "end": 18,
+          "confidence": 0.5170255303382874
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9957916736602783,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9928073883056641,
+          "semantic_score": 0.8250483274459839,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9921579360961914,
+          "semantic_score": 0.540722131729126,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9882213473320007,
+          "semantic_score": 0.540722131729126,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9914577603340149,
+          "semantic_score": 0.8777356743812561,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9845053553581238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9842478036880493,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9820200800895691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9260972142219543,
+          "semantic_score": 0.540722131729126,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "See 30 DMSO uses, from burns to scleroderma, plus directions, side effects, safety.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "30",
+          "start": 4,
+          "end": 6,
+          "confidence": 0.9387310743331909
+        },
+        {
+          "tag": "CONDITION",
+          "text": "burns",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.9446991086006165
+        },
+        {
+          "tag": "CONDITION",
+          "text": "scleroderma",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.9690757989883423
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "directions",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.8436288237571716
+        },
+        {
+          "tag": "RESULT",
+          "text": "side effects",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.918781042098999
+        },
+        {
+          "tag": "NEGATION",
+          "text": "safety",
+          "start": 76,
+          "end": 82,
+          "confidence": 0.48025745153427124
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 7,
+          "end": 11,
+          "confidence": 0.6296758055686951
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DMSO",
+          "start": 7,
+          "end": 11,
+          "confidence": 0.5675784945487976
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "burns",
+          "start": 23,
+          "end": 28,
+          "confidence": 0.8879132270812988
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "scleroderma",
+          "start": 32,
+          "end": 43,
+          "confidence": 0.9511843323707581
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "directions",
+          "start": 50,
+          "end": 60,
+          "confidence": 0.49472612142562866
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "side effects",
+          "start": 62,
+          "end": 74,
+          "confidence": 0.749074399471283
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "safety",
+          "start": 76,
+          "end": 82,
+          "confidence": 0.7422308325767517
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9904634356498718,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9873255491256714,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9848740100860596,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9801637530326843,
+          "semantic_score": 0.45839622616767883,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9845053553581238,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "DMSO pain relief is most frequently for muscles and joints.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.4839645028114319
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain relief",
+          "start": 5,
+          "end": 16,
+          "confidence": 0.6864191889762878
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "most frequently",
+          "start": 20,
+          "end": 35,
+          "confidence": 0.9088712334632874
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscles and joints",
+          "start": 40,
+          "end": 58,
+          "confidence": 0.7083678841590881
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.6904849410057068
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DMSO",
+          "start": 0,
+          "end": 4,
+          "confidence": 0.8896748423576355
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscles",
+          "start": 40,
+          "end": 47,
+          "confidence": 0.6954292058944702
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "joints",
+          "start": 52,
+          "end": 58,
+          "confidence": 0.6902048587799072
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9948033690452576,
+          "semantic_score": 0.7861807346343994,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9928073883056641,
+          "semantic_score": 0.8250483274459839,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9923467636108398,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9916602969169617,
+          "semantic_score": 0.6619224548339844,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7339041233062744,
+          "semantic_score": 0.7861807346343994,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Applied to the skin, DMSO is an excellent anti-inflammatory and has many uses as a general pain reliever.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DMSO",
+          "start": 21,
+          "end": 25,
+          "confidence": 0.49594974517822266
+        },
+        {
+          "tag": "CAUSE",
+          "text": "anti-inflammatory",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.5864230394363403
+        },
+        {
+          "tag": "RESULT",
+          "text": "anti-inflammatory",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.6130924224853516
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain reliever",
+          "start": 91,
+          "end": 104,
+          "confidence": 0.8552872538566589
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin",
+          "start": 15,
+          "end": 19,
+          "confidence": 0.64766925573349
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 21,
+          "end": 25,
+          "confidence": 0.9093528389930725
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DMSO",
+          "start": 21,
+          "end": 25,
+          "confidence": 0.6112654209136963
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "anti-inflammatory",
+          "start": 42,
+          "end": 59,
+          "confidence": 0.502476155757904
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "pain reliever",
+          "start": 91,
+          "end": 104,
+          "confidence": 0.6157515645027161
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9948033690452576,
+          "semantic_score": 0.7861807346343994,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9943193197250366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9938780665397644,
+          "semantic_score": 0.5400865077972412,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9857476353645325,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9914577603340149,
+          "semantic_score": 0.8777356743812561,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9286351203918457,
+          "semantic_score": 0.5400865077972412,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.8814998269081116,
+          "semantic_score": 0.5400865077972412,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.7717525959014893,
+          "semantic_score": 0.7512614130973816,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.7339041233062744,
+          "semantic_score": 0.7861807346343994,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "It has been used with varying degrees of success in a great variety of medical ailments.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "varying degrees of success",
+          "start": 22,
+          "end": 48,
+          "confidence": 0.6691051721572876
+        },
+        {
+          "tag": "CONDITION",
+          "text": "medical ailments",
+          "start": 71,
+          "end": 87,
+          "confidence": 0.951069176197052
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.7046112418174744
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.4799236059188843
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "medical ailments",
+          "start": 71,
+          "end": 87,
+          "confidence": 0.7068448066711426
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9961718916893005,
+          "semantic_score": 0.3649088740348816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9952594637870789,
+          "semantic_score": 0.47310686111450195,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943193197250366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9933926463127136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9718248844146729,
+          "semantic_score": 0.3649088740348816,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Possible applications include: DMSO as long been used to promote healing.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DMSO",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.928962767124176
+        },
+        {
+          "tag": "RESULT",
+          "text": "healing",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.5212239623069763
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 31,
+          "end": 35,
+          "confidence": 0.9514550566673279
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9933926463127136,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9899762272834778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9878217577934265,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9827665090560913,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9820200800895691,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "People who have it on hand often use it for minor cuts and burns and report that recovery is speedy.",
+      "tags": [
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "recovery",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.8984792232513428
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "speedy",
+          "start": 93,
+          "end": 99,
+          "confidence": 0.9540475606918335
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "People",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.7271087169647217
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "it",
+          "start": 37,
+          "end": 39,
+          "confidence": 0.7416649460792542
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "report",
+          "start": 69,
+          "end": 75,
+          "confidence": 0.7299514412879944
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "recovery",
+          "start": 81,
+          "end": 89,
+          "confidence": 0.4513222873210907
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9952594637870789,
+          "semantic_score": 0.47310686111450195,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9943576455116272,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9899762272834778,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B12",
+          "confidence": 0.9873185753822327,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9675301313400269,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Several studies have documented DMSO use with soft tissue damage, local tissue death, skin ulcers, and burns.18-21.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "studies",
+          "start": 8,
+          "end": 15,
+          "confidence": 0.5220696330070496
+        },
+        {
+          "tag": "CAUSE",
+          "text": "DMSO use",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.979925811290741
+        },
+        {
+          "tag": "CONDITION",
+          "text": "soft tissue damage",
+          "start": 46,
+          "end": 64,
+          "confidence": 0.5043581128120422
+        },
+        {
+          "tag": "RESULT",
+          "text": "soft tissue damage",
+          "start": 46,
+          "end": 64,
+          "confidence": 0.9511375427246094
+        },
+        {
+          "tag": "CONDITION",
+          "text": "local tissue death",
+          "start": 66,
+          "end": 84,
+          "confidence": 0.6485539078712463
+        },
+        {
+          "tag": "RESULT",
+          "text": "local tissue death",
+          "start": 66,
+          "end": 84,
+          "confidence": 0.9241536259651184
+        },
+        {
+          "tag": "CONDITION",
+          "text": "skin ulcers",
+          "start": 86,
+          "end": 97,
+          "confidence": 0.6750063896179199
+        },
+        {
+          "tag": "RESULT",
+          "text": "skin ulcers",
+          "start": 86,
+          "end": 97,
+          "confidence": 0.8939895629882812
+        },
+        {
+          "tag": "RESULT",
+          "text": "burns",
+          "start": 103,
+          "end": 108,
+          "confidence": 0.9859862327575684
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "18-21",
+          "start": 109,
+          "end": 114,
+          "confidence": 0.9396719932556152
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "studies",
+          "start": 8,
+          "end": 15,
+          "confidence": 0.8266506791114807
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DMSO",
+          "start": 32,
+          "end": 36,
+          "confidence": 0.797112226486206
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soft tissue damage",
+          "start": 46,
+          "end": 64,
+          "confidence": 0.803669810295105
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "local tissue death",
+          "start": 66,
+          "end": 84,
+          "confidence": 0.8247908353805542
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "skin ulcers",
+          "start": 86,
+          "end": 97,
+          "confidence": 0.8654032349586487
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "burns",
+          "start": 103,
+          "end": 108,
+          "confidence": 0.8681414723396301
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9924184083938599,
+          "semantic_score": 0.7397837042808533,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B01",
+          "confidence": 0.9920984506607056,
+          "semantic_score": 0.5230362415313721,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B05",
+          "confidence": 0.99173903465271,
+          "semantic_score": 0.7397837042808533,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9916602969169617,
+          "semantic_score": 0.6619224548339844,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7717525959014893,
+          "semantic_score": 0.7512614130973816,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.031092300007003,
+      "neighbor_search": 11.422724500007462,
+      "relation_candidate_build": 0.00035539999953471124,
+      "relation_inference": 12.449377999990247
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 74,
+    "visible_relation_count": 47,
+    "internal_relation_count": 22
+  }
+}

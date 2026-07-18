@@ -1,0 +1,136 @@
+{
+  "artifact_key": "pre_post_struct_comp_10",
+  "summary_provider": "azure",
+  "summary_model": "gpt-5-mini",
+  "summary_text": "Block B01\n---------\n[Tags: NEGATION, NUMERIC]\n[Anchors: NUMERIC=\"$100\u2013$300\"; NUMERIC=\"S001\"; NUMERIC=\"$400\u2013$500\"; NEGATION=\"complexity\"; NUMERIC=\"S002\"; NEGATION=\"quality of materials\"; NUMERIC=\"S003\"]\n[Entities: Second-floor addition, remodeling contractor, S001, complexity, S002, quality of materials, local labor rates, S003]\n[Relations: CONTRASTS_WITH->B03; CONTRASTS_WITH->B02; CONTRASTS_WITH->B04; RESULTS_IN->B04]\n- Second-floor addition costs: hiring a remodeling contractor to build a typical second-floor addition (2\u20133 bedrooms, a bath, a flight of stairs) can run $100\u2013$300 per sq ft (S001); costs can go as high as $400\u2013$500 per sq ft depending on complexity (S002) and on quality of materials and local labor rates (S003).\n\nBlock B02\n---------\n[Tags: NUMERIC, CONDITION, CAUSE, RESULT]\n[Anchors: CAUSE=\"adds much-needed space\"; NUMERIC=\"S003\"; CONDITION=\"lack land to build out\"; RESULT=\"it can make sense to go up\"; NUMERIC=\"S006\"]\n[Entities: second floor, land]\n[Relations: CONTRASTS_WITH->B03; CONTRASTS_WITH->B01; RESULTS_IN->B04; CONTRASTS_WITH->B04]\n- Building a second floor \u201cadds much-needed space\u201d (S003) and, if you lack land to build out, \u201cit can make sense to go up\u201d (S006).\n\nBlock B03\n---------\n[Tags: NUMERIC, CONDITION]\n[Anchors: NUMERIC=\"20%\"; CONDITION=\"ground level\"]\n[Entities: second floor, square footage, ground level, S004]\n[Relations: CONTRASTS_WITH->B01; CONTRASTS_WITH->B04; CONTRASTS_WITH->B02; RESULTS_IN->B04]\n- Adding a second floor costs at least 20% more than building the same square footage at ground level (S004).\n\nBlock B04\n---------\n[Tags: NUMERIC, CONDITION, CAUSE, EVIDENCE_ATTRIBUTION]\n[Anchors: CAUSE=\"build as close to the ground as possible\"; CONDITION=\"\u22643\u20134 stairs\"; NUMERIC=\"$30 per sq ft\"; NUMERIC=\"$9,539\"; EVIDENCE_ATTRIBUTION=\"Remodeling magazine, 2014\"]\n[Entities: ground, Remodeling magazine]\n[Relations: CONTRASTS_WITH->B03; RESULTS_IN->B03; RESULTS_IN->B02; RESULTS_IN->B01]\n- Deck cost note: to cut deck cost, build as close to the ground as possible (S012/S014); example: a 16x20 ft pressure-treated deck with \u22643\u20134 stairs \u2248 $30 per sq ft or $9,539 (Remodeling magazine, 2014)\n\nBlock B05\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S013/S015\"]\n[Entities: S013/S015]\n[Relations: CONTRASTS_WITH->B06; RESULTS_IN->B04; CONTRASTS_WITH->B04; CONTRASTS_WITH->B13]\n(S013/S015).\n\nBlock B06\n---------\n[Tags: ASSERTION]\n[Anchors: none]\n[Entities: Graphing basics, Graphing basics, intro]\n[Relations: CONTRASTS_WITH->B07; CONTRASTS_WITH->B05; CONTRASTS_WITH->B13; CONTRASTS_WITH->B09]\n- Graphing basics (intro): \u201cAnd now we'll learn how to make a graph.\u201d\n\nBlock B07\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S020\"]\n[Relations: CONTRASTS_WITH->B06; CONTRASTS_WITH->B13; PRECEDES->B06; CONTRASTS_WITH->B05]\n(S020).\n\nBlock B08\n---------\n[Tags: NUMERIC, COMPARISON]\n[Anchors: COMPARISON=\"comparisons\"; NUMERIC=\"S021\"]\n[Entities: science, science, graphs]\n[Relations: CONTRASTS_WITH->B10; CONTRASTS_WITH->B07; CONTRASTS_WITH->B05; CONTRASTS_WITH->B06]\nIn science, graphs normally show comparisons of two or more things (S021).\n\nBlock B09\n---------\n[Tags: ABSOLUTE_SCOPE, NUMERIC, EXCEPTION, COMPARISON]\n[Anchors: ABSOLUTE_SCOPE=\"bar graphs\"; COMPARISON=\"bar graphs\"; ABSOLUTE_SCOPE=\"line graphs\"; EXCEPTION=\"S022\"; NUMERIC=\"S022\"]\n[Entities: science fair projects, S022]\n[Relations: CONTRASTS_WITH->B06]\nTwo types often used in science fair projects are bar graphs and line graphs (S022).\n\nBlock B10\n---------\n[Tags: NUMERIC, RESULT, EVIDENCE_ATTRIBUTION, EXCEPTION, COMPARISON]\n[Anchors: COMPARISON=\"Bar graphs\"; RESULT=\"visual representation\"; EVIDENCE_ATTRIBUTION=\"information\"; RESULT=\"color\"; EXCEPTION=\"S026/S029\"; NUMERIC=\"S026/S029\"]\n[Entities: Bar graphs, groups, types, visual representation, information, color, display, S026/S029]\n[Relations: CONTRASTS_WITH->B08; CONTRASTS_WITH->B11]\nBar graphs are normally used to compare groups or types; a good bar graph gives a visual representation of your information and adds color to your display (S026/S029).\n\nBlock B11\n---------\n[Tags: ABSOLUTE_SCOPE, NUMERIC]\n[Anchors: ABSOLUTE_SCOPE=\"graph\"; NUMERIC=\"S028/S031\"; NUMERIC=\"S032/S033\"]\n[Entities: graph, S028/S031, y-axis, scale, bar, category, S032/S033]\n[Relations: CONTRASTS_WITH->B12; CONTRASTS_WITH->B10; RESULTS_IN->B12]\nFirst, title the graph and determine how high the graph needs to go (S028/S031); y-axis should have a scale and each bar\u2019s height should be proportionate to its category (S032/S033).\n\nBlock B12\n---------\n[Tags: ABSOLUTE_SCOPE, FREQUENCY, MODAL_UNCERTAINTY, NUMERIC, RESULT, CONTRAST, EVIDENCE_ATTRIBUTION]\n[Anchors: FREQUENCY=\"disproportionate\"; ABSOLUTE_SCOPE=\"graph\"; RESULT=\"formatting problems\"; EVIDENCE_ATTRIBUTION=\"story of the data\"; MODAL_UNCERTAINTY=\"unclear\"; CONTRAST=\"differ substantially in scale\"; NUMERIC=\"S032/S033\"]\n[Entities: graph, formatting problems, pie chart, data, scale]\n[Relations: CONTRASTS_WITH->B13; CONTRASTS_WITH->B11; RESULTS_IN->B11; RESULTS_IN->B13]\nVery disproportionate responses can impact the graph's scale and create formatting problems (S034); if the story of the data is unclear you can use a pie chart as backup\u2014pie charts work best with only a few data points that differ substantially in scale (S032/S033).\n\nBlock B13\n---------\n[Tags: NUMERIC]\n[Anchors: NUMERIC=\"S023\"]\n[Entities: graph paper]\n[Relations: CONTRASTS_WITH->B06; CONTRASTS_WITH->B12; CONTRASTS_WITH->B05; PRECEDES->B06]\nYou may use graph paper to help make a great graph (S023).",
+  "diagnostics": {
+    "mode": "global_corpus_summary",
+    "summary_provider": "azure",
+    "summary_model": "gpt-5-mini",
+    "summary_target_ratio": 0.1,
+    "summary_input_mode": "post_structured_summary_artifact",
+    "timings_s": {
+      "summary": 20.869002999999793,
+      "total": 55.70992909997585,
+      "post_structuring": 13.971923099976266
+    },
+    "selected_strategy": "recursive_global_summary",
+    "summary_status": "completed",
+    "summary_stop_reason": "non_compressive_step",
+    "effective_summary_depth": 2,
+    "summary_input_token_estimate": 2514,
+    "summary_output_token_estimate": 394,
+    "summary_target_token_estimate": 251,
+    "summary_achieved_ratio": 0.15672235481304694,
+    "summary_generation": {
+      "summary_status": "completed",
+      "summary_stop_reason": "non_compressive_step",
+      "effective_summary_depth": 2,
+      "summary_input_token_estimate": 2514,
+      "summary_output_token_estimate": 394,
+      "summary_target_ratio": 0.1,
+      "summary_target_token_estimate": 251,
+      "summary_achieved_ratio": 0.15672235481304694,
+      "summary_provider": "azure",
+      "summary_model": "gpt-5-mini",
+      "depths": [
+        {
+          "depth": 1,
+          "input_unit_count": 34,
+          "input_token_estimate": 2514,
+          "batch_count": 2,
+          "batch_target_tokens": 126,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 437,
+          "batch_timings_s": [
+            3.866201299999375,
+            4.574403700011317
+          ]
+        },
+        {
+          "depth": 2,
+          "input_unit_count": 2,
+          "input_token_estimate": 437,
+          "batch_count": 1,
+          "batch_target_tokens": 251,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 394,
+          "batch_timings_s": [
+            6.002217100001872
+          ]
+        },
+        {
+          "depth": 3,
+          "input_unit_count": 1,
+          "input_token_estimate": 394,
+          "batch_count": 1,
+          "batch_target_tokens": 251,
+          "batch_output_cap_tokens": 25000,
+          "output_token_estimate": 395,
+          "batch_timings_s": [
+            6.423639499989804
+          ]
+        }
+      ]
+    },
+    "summary_variant": "pre_post_struct",
+    "summary_artifact_key": "pre_post_struct_comp_10",
+    "source_case_count": 2,
+    "source_case_ids": [
+      "15300",
+      "15103"
+    ],
+    "source_token_estimate": 2514,
+    "prepared_resource_store": {
+      "reused": false,
+      "path": "C:\\Users\\ALVES\\projects\\uem-datascience-tfm-project\\grounded-context\\data\\ready\\ragtruth\\resources\\corpora\\summaries\\pre_struct\\corpus_b25641300ae8fe97\\comp_10__azure__gpt-5-mini__cfg_f833ef4d4af3bfcb.json"
+    },
+    "reused_from_frozen_artifact": false,
+    "source_summary_artifact_key": "pre_struct_comp_10",
+    "post_structuring": {
+      "runtime": {
+        "accelerator": {
+          "torch_available": true,
+          "requested_device": "cuda",
+          "preferred_device": "cuda",
+          "cuda_available": true,
+          "cuda_device_count": 1,
+          "cuda_devices": [
+            "NVIDIA GeForce RTX 3060 Laptop GPU"
+          ]
+        },
+        "annotation": {
+          "model": "fastino/gliner2-base-v1",
+          "device": "cuda:0",
+          "batch_size": 8
+        },
+        "semantic_neighbors": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "device": "cuda:0"
+        },
+        "relations": {
+          "model": "cross-encoder/nli-deberta-v3-base",
+          "device": "cuda:0"
+        },
+        "sentence_parser": {
+          "backend": "spacyparser",
+          "model": "en_core_web_sm",
+          "mode": "dependency_parser"
+        }
+      },
+      "timings_s": {
+        "local_annotation": 5.059510999999475,
+        "neighbor_search": 2.980562699987786,
+        "relation_candidate_build": 0.000315099983708933,
+        "relation_inference": 5.931340800016187,
+        "render": 0.0001934999891091138,
+        "total": 13.971923099976266
+      },
+      "long_sentence_split_count": 0,
+      "block_count": 13,
+      "relation_candidate_count": 47,
+      "visible_relation_count": 46,
+      "internal_relation_count": 12
+    }
+  }
+}

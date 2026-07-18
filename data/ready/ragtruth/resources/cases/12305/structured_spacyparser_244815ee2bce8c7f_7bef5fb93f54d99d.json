@@ -1,0 +1,2477 @@
+{
+  "case_id": "12305",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "7bef5fb93f54d99d",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "1. Cut large, sprouted potatoes into chunks with two or three eyes each, using a sharp knife, being careful to not break the long sprouts.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 49,
+          "end": 52,
+          "confidence": 0.9311633110046387
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 56,
+          "end": 61,
+          "confidence": 0.9373266696929932
+        },
+        {
+          "tag": "CONDITION",
+          "text": "long sprouts",
+          "start": 125,
+          "end": 137,
+          "confidence": 0.5092495679855347
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potatoes",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.8973883986473083
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "knife",
+          "start": 87,
+          "end": 92,
+          "confidence": 0.7952920198440552
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9970773458480835,
+          "semantic_score": 0.7134807109832764,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9966657757759094,
+          "semantic_score": 0.8415288329124451,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9965013265609741,
+          "semantic_score": 0.5971837043762207,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9962028861045837,
+          "semantic_score": 0.703255832195282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8697564601898193,
+          "semantic_score": 0.703255832195282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Place the potato chunks on a tray or cookie sheet, and set them in a cool, dark location overnight so the cut ends can dry out.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "cool, dark location",
+          "start": 69,
+          "end": 88,
+          "confidence": 0.8072240948677063
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "overnight",
+          "start": 89,
+          "end": 98,
+          "confidence": 0.9846397638320923
+        },
+        {
+          "tag": "RESULT",
+          "text": "cut ends",
+          "start": 106,
+          "end": 114,
+          "confidence": 0.8352543115615845
+        },
+        {
+          "tag": "RESULT",
+          "text": "dry out",
+          "start": 119,
+          "end": 126,
+          "confidence": 0.5771629810333252
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potato chunks",
+          "start": 10,
+          "end": 23,
+          "confidence": 0.9433146119117737
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tray",
+          "start": 29,
+          "end": 33,
+          "confidence": 0.9481775164604187
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cookie sheet",
+          "start": 37,
+          "end": 49,
+          "confidence": 0.9804978370666504
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "location",
+          "start": 80,
+          "end": 88,
+          "confidence": 0.6484379172325134
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cut ends",
+          "start": 106,
+          "end": 114,
+          "confidence": 0.74442458152771
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970773458480835,
+          "semantic_score": 0.7134807109832764,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968061447143555,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9967064261436462,
+          "semantic_score": 0.6176228523254395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9960507750511169,
+          "semantic_score": 0.7077842950820923,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.8990444540977478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 29
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Small potatoes can be planted whole.ater the potatoes thoroughly.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Small",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8142229914665222
+        },
+        {
+          "tag": "NEGATION",
+          "text": "whole",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.6059412956237793
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potatoes",
+          "start": 6,
+          "end": 14,
+          "confidence": 0.9931026697158813
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9968231916427612,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9968061447143555,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9966610670089722,
+          "semantic_score": 0.6884024143218994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9966123700141907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.8990444540977478,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8697564601898193,
+          "semantic_score": 0.703255832195282,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.8123739957809448,
+          "semantic_score": 0.6884024143218994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.8123739957809448,
+          "semantic_score": 0.6884024143218994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.7032087445259094,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6065816879272461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Continue watering regularly when the soil is dry to the touch.",
+      "tags": [
+        "FREQUENCY",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "regularly",
+          "start": 18,
+          "end": 27,
+          "confidence": 0.6464397311210632
+        },
+        {
+          "tag": "CONDITION",
+          "text": "dry to the touch",
+          "start": 45,
+          "end": 61,
+          "confidence": 0.4775019884109497
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9970040917396545,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966123700141907,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9965558052062988,
+          "semantic_score": 0.3194614350795746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9963210821151733,
+          "semantic_score": 0.3194614350795746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9354708790779114,
+          "semantic_score": 0.3194614350795746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.6065816879272461,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Add a 4-inch layer of mulch around the plants, pulling it back at least 4 inches from the sprouting potato vines.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4-inch",
+          "start": 6,
+          "end": 12,
+          "confidence": 0.9882351160049438
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "at least 4 inches",
+          "start": 63,
+          "end": 80,
+          "confidence": 0.5695751309394836
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "4 inches",
+          "start": 72,
+          "end": 80,
+          "confidence": 0.8693737387657166
+        },
+        {
+          "tag": "CONDITION",
+          "text": "potato vines",
+          "start": 100,
+          "end": 112,
+          "confidence": 0.6113325953483582
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plants",
+          "start": 39,
+          "end": 45,
+          "confidence": 0.8050367832183838
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potato vines",
+          "start": 100,
+          "end": 112,
+          "confidence": 0.914650559425354
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9970040917396545,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9968660473823547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9968660473823547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9967352747917175,
+          "semantic_score": 0.641231894493103,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Mulch keeps the soil cool while maintaining a consistent moisture level.",
+      "tags": [
+        "NEGATION",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Mulch",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8437153697013855
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Mulch",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.45568230748176575
+        },
+        {
+          "tag": "CONDITION",
+          "text": "soil",
+          "start": 16,
+          "end": 20,
+          "confidence": 0.5070527195930481
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "cool",
+          "start": 21,
+          "end": 25,
+          "confidence": 0.5902432799339294
+        },
+        {
+          "tag": "CONDITION",
+          "text": "moisture level",
+          "start": 57,
+          "end": 71,
+          "confidence": 0.6506925225257874
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mulch",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.9198390245437622
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soil",
+          "start": 16,
+          "end": 20,
+          "confidence": 0.9678001403808594
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "moisture level",
+          "start": 57,
+          "end": 71,
+          "confidence": 0.8341855406761169
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9957669973373413,
+          "semantic_score": 0.4286267161369324,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955741167068481,
+          "semantic_score": 0.3137315511703491,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9955068826675415,
+          "semantic_score": 0.29196012020111084,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9955068826675415,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Overview.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968060255050659,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.996458113193512,
+          "semantic_score": 0.0982840284705162,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9950555562973022,
+          "semantic_score": 0.3222276270389557,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9933937191963196,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Sometimes, even with the best intentions, seed potatoes begin to sprout because you haven't been able to get them in the ground.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "seed potatoes",
+          "start": 42,
+          "end": 55,
+          "confidence": 0.694866418838501
+        },
+        {
+          "tag": "RESULT",
+          "text": "sprout",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.5184023380279541
+        },
+        {
+          "tag": "CONDITION",
+          "text": "ground",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.6273732781410217
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "seed potatoes",
+          "start": 42,
+          "end": 55,
+          "confidence": 0.9988956451416016
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ground",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.6313427090644836
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.99695885181427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.996940016746521,
+          "semantic_score": 0.3281509280204773,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9968934059143066,
+          "semantic_score": 0.7141376733779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968060255050659,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8123739957809448,
+          "semantic_score": 0.6884024143218994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "This can be due to weather conditions or simply because you haven't readied the garden space in time.",
+      "tags": [
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "weather conditions",
+          "start": 19,
+          "end": 37,
+          "confidence": 0.9949771761894226
+        },
+        {
+          "tag": "CONDITION",
+          "text": "garden space",
+          "start": 80,
+          "end": 92,
+          "confidence": 0.587550163269043
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "in time",
+          "start": 93,
+          "end": 100,
+          "confidence": 0.6279265284538269
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "garden space",
+          "start": 80,
+          "end": 92,
+          "confidence": 0.9999419450759888
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.99695885181427,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B08",
+          "confidence": 0.9964393973350525,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9963210821151733,
+          "semantic_score": 0.3194614350795746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.996090829372406,
+          "semantic_score": 0.3281509280204773,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9354708790779114,
+          "semantic_score": 0.3194614350795746,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Seed potatoes go through three stages: young seed, middle aged and old.verview.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "young seed",
+          "start": 39,
+          "end": 49,
+          "confidence": 0.791801929473877
+        },
+        {
+          "tag": "CONDITION",
+          "text": "middle aged",
+          "start": 51,
+          "end": 62,
+          "confidence": 0.8804568648338318
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "middle aged",
+          "start": 51,
+          "end": 62,
+          "confidence": 0.4806966781616211
+        },
+        {
+          "tag": "CONDITION",
+          "text": "old",
+          "start": 67,
+          "end": 70,
+          "confidence": 0.8889068961143494
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "old",
+          "start": 67,
+          "end": 70,
+          "confidence": 0.6386247277259827
+        },
+        {
+          "tag": "RESULT",
+          "text": "old",
+          "start": 67,
+          "end": 70,
+          "confidence": 0.8315366506576538
+        },
+        {
+          "tag": "NEGATION",
+          "text": "verview",
+          "start": 71,
+          "end": 78,
+          "confidence": 0.5266528725624084
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Seed potatoes",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.8602719306945801
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "verview",
+          "start": 71,
+          "end": 78,
+          "confidence": 0.9684150815010071
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9953036308288574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9953036308288574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B09",
+          "confidence": 0.9950276017189026,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9926272034645081,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Sometimes, even with the best intentions, seed potatoes begin to sprout because you haven't been able to get them in the ground.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "seed potatoes",
+          "start": 42,
+          "end": 55,
+          "confidence": 0.694866418838501
+        },
+        {
+          "tag": "RESULT",
+          "text": "sprout",
+          "start": 65,
+          "end": 71,
+          "confidence": 0.5184023380279541
+        },
+        {
+          "tag": "CONDITION",
+          "text": "ground",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.6273732781410217
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "seed potatoes",
+          "start": 42,
+          "end": 55,
+          "confidence": 0.9988956451416016
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ground",
+          "start": 121,
+          "end": 127,
+          "confidence": 0.6313427090644836
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9971394538879395,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.996940016746521,
+          "semantic_score": 0.3281509280204773,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9968934059143066,
+          "semantic_score": 0.7141376733779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966610670089722,
+          "semantic_score": 0.6884024143218994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9192830920219421,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8123739957809448,
+          "semantic_score": 0.6884024143218994,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Instructions.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971394538879395,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9969774484634399,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9969774484634399,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9961183071136475,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9689570665359497,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9689570665359497,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9192830920219421,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B13",
+          "confidence": 0.5668237209320068,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "Turn the soil over in your planned planting area with a hoe or tiller to a depth of 12 inches and break the dirt up finely.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "hoe",
+          "start": 56,
+          "end": 59,
+          "confidence": 0.9390271306037903
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "tiller",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.9293639063835144
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "12 inches",
+          "start": 84,
+          "end": 93,
+          "confidence": 0.9964891672134399
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soil",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.5745232105255127
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "planting area",
+          "start": 35,
+          "end": 48,
+          "confidence": 0.45062005519866943
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hoe",
+          "start": 56,
+          "end": 59,
+          "confidence": 0.8067435622215271
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tiller",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.8352980613708496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dirt",
+          "start": 108,
+          "end": 112,
+          "confidence": 0.5460256338119507
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9964399933815002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9963130354881287,
+          "semantic_score": 0.40300577878952026,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9962348341941833,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9962348341941833,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.5668237209320068,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Remove any large rocks and other debris while hoeing.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "large rocks",
+          "start": 11,
+          "end": 22,
+          "confidence": 0.8730588555335999
+        },
+        {
+          "tag": "NEGATION",
+          "text": "debris",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.824640154838562
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.6520740389823914
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "debris",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.9021149277687073
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hoeing",
+          "start": 46,
+          "end": 52,
+          "confidence": 0.5697229504585266
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9969774484634399,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.996458113193512,
+          "semantic_score": 0.0982840284705162,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9689570665359497,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Dig a trench about 4 inches wide and 6 to 8 inches deep.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4 inches",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.9710078835487366
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "wide",
+          "start": 28,
+          "end": 32,
+          "confidence": 0.5555273294448853
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 to 8 inches",
+          "start": 37,
+          "end": 50,
+          "confidence": 0.9873207807540894
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.99725741147995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968660473823547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B22",
+          "confidence": 0.9353389739990234,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "If you're going to plant more than one row, space them apart by about 24 to 36 inches.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "24 to 36 inches",
+          "start": 70,
+          "end": 85,
+          "confidence": 0.9230368733406067
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.99725741147995,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9967889785766602,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996585488319397,
+          "semantic_score": 0.3972908556461334,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963130354881287,
+          "semantic_score": 0.40300577878952026,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "Cut your potatoes into cubes, about 1 to 2 inches on each side, leaving a sprout on each cube.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1 to 2 inches",
+          "start": 36,
+          "end": 49,
+          "confidence": 0.8736162185668945
+        },
+        {
+          "tag": "NEGATION",
+          "text": "sprout",
+          "start": 74,
+          "end": 80,
+          "confidence": 0.9808536767959595
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potatoes",
+          "start": 9,
+          "end": 17,
+          "confidence": 0.9701639413833618
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sprout",
+          "start": 74,
+          "end": 80,
+          "confidence": 0.9500644207000732
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968934059143066,
+          "semantic_score": 0.7141376733779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9968934059143066,
+          "semantic_score": 0.7141376733779907,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9967889785766602,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9966657757759094,
+          "semantic_score": 0.8415288329124451,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.7032087445259094,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Nonsprouted sections should have two or three eyes on each.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Nonsprouted sections",
+          "start": 0,
+          "end": 20,
+          "confidence": 0.5028700828552246
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "two",
+          "start": 33,
+          "end": 36,
+          "confidence": 0.8438148498535156
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "three",
+          "start": 40,
+          "end": 45,
+          "confidence": 0.8591782450675964
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9964510202407837,
+          "semantic_score": 0.3037581443786621,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9959354400634766,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9959000945091248,
+          "semantic_score": 0.4140385091304779,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.995511531829834,
+          "semantic_score": 0.47016477584838867,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "Place the cubes into the bottom of the trench, separating each cube from the other by about 6 to 8 inches.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "6 to 8",
+          "start": 92,
+          "end": 98,
+          "confidence": 0.7218486666679382
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "6 to 8 inches",
+          "start": 92,
+          "end": 105,
+          "confidence": 0.6595012545585632
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cubes",
+          "start": 10,
+          "end": 15,
+          "confidence": 0.579410195350647
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "trench",
+          "start": 39,
+          "end": 45,
+          "confidence": 0.8628615736961365
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9959354400634766,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9947382807731628,
+          "semantic_score": 0.6685322523117065,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9947382807731628,
+          "semantic_score": 0.6685322523117065,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9936843514442444,
+          "semantic_score": 0.5474191904067993,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Place the sprouted or eye side of the cubes facing up.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "sprouted",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.48036906123161316
+        },
+        {
+          "tag": "NEGATION",
+          "text": "sprouted",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.5240864157676697
+        },
+        {
+          "tag": "NEGATION",
+          "text": "eye",
+          "start": 22,
+          "end": 25,
+          "confidence": 0.5203414559364319
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cubes",
+          "start": 38,
+          "end": 43,
+          "confidence": 0.9462504982948303
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9967098236083984,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9958261251449585,
+          "semantic_score": 0.4662609100341797,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.995511531829834,
+          "semantic_score": 0.47016477584838867,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9936843514442444,
+          "semantic_score": 0.5474191904067993,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "Cover the potatoes with a layer of compost and then replace the dirt on top of the plantings.nstructions.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "compost",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.7010564804077148
+        },
+        {
+          "tag": "NEGATION",
+          "text": "dirt",
+          "start": 64,
+          "end": 68,
+          "confidence": 0.8563421964645386
+        },
+        {
+          "tag": "CONDITION",
+          "text": "nstructions",
+          "start": 93,
+          "end": 104,
+          "confidence": 0.6685513854026794
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "nstructions",
+          "start": 93,
+          "end": 104,
+          "confidence": 0.7354660630226135
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "potatoes",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.986512303352356
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "compost",
+          "start": 35,
+          "end": 42,
+          "confidence": 0.751613974571228
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dirt",
+          "start": 64,
+          "end": 68,
+          "confidence": 0.5711923837661743
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plantings",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.9798737168312073
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "nstructions",
+          "start": 93,
+          "end": 104,
+          "confidence": 0.46227067708969116
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9968231916427612,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967352747917175,
+          "semantic_score": 0.641231894493103,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9967098236083984,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9967064261436462,
+          "semantic_score": 0.6176228523254395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "Turn the soil over in your planned planting area with a hoe or tiller to a depth of 12 inches and break the dirt up finely.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "hoe",
+          "start": 56,
+          "end": 59,
+          "confidence": 0.9390271306037903
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "tiller",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.9293639063835144
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "12 inches",
+          "start": 84,
+          "end": 93,
+          "confidence": 0.9964891672134399
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "soil",
+          "start": 9,
+          "end": 13,
+          "confidence": 0.5745232105255127
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "planting area",
+          "start": 35,
+          "end": 48,
+          "confidence": 0.45062005519866943
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hoe",
+          "start": 56,
+          "end": 59,
+          "confidence": 0.8067435622215271
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tiller",
+          "start": 63,
+          "end": 69,
+          "confidence": 0.8352980613708496
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dirt",
+          "start": 108,
+          "end": 112,
+          "confidence": 0.5460256338119507
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9965739250183105,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9965739250183105,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9964399933815002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9963130354881287,
+          "semantic_score": 0.40300577878952026,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9353389739990234,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.9353389739990234,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Remove any large rocks and other debris while hoeing.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "large rocks",
+          "start": 11,
+          "end": 22,
+          "confidence": 0.8730588555335999
+        },
+        {
+          "tag": "NEGATION",
+          "text": "debris",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.824640154838562
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rocks",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.6520740389823914
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "debris",
+          "start": 33,
+          "end": 39,
+          "confidence": 0.9021149277687073
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "hoeing",
+          "start": 46,
+          "end": 52,
+          "confidence": 0.5697229504585266
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9969774484634399,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9964399933815002,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9689570665359497,
+          "semantic_score": 0.2826559543609619,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Dig a trench about 4 inches wide and 6 to 8 inches deep.",
+      "tags": [
+        "MODAL_UNCERTAINTY",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4 inches",
+          "start": 19,
+          "end": 27,
+          "confidence": 0.9710078835487366
+        },
+        {
+          "tag": "MODAL_UNCERTAINTY",
+          "text": "wide",
+          "start": 28,
+          "end": 32,
+          "confidence": 0.5555273294448853
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "6 to 8 inches",
+          "start": 37,
+          "end": 50,
+          "confidence": 0.9873207807540894
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9972174167633057,
+          "semantic_score": 0.4101020395755768,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9968660473823547,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9965739250183105,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B22",
+          "confidence": 0.9353389739990234,
+          "semantic_score": 0.5445892810821533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.013414999993984,
+      "neighbor_search": 11.562612900001113,
+      "relation_candidate_build": 0.0005778000049758703,
+      "relation_inference": 14.983976000003167
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 24,
+    "relation_candidate_count": 124,
+    "visible_relation_count": 96,
+    "internal_relation_count": 26
+  }
+}

@@ -1,0 +1,3272 @@
+{
+  "case_id": "15369",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "221a9d993082c165",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Visit: http://www.facebook.com/beachbumlivin for up close pictures!!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "http://www.facebook.com/beachbumlivin",
+          "start": 7,
+          "end": 44,
+          "confidence": 0.9154744744300842
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9957115650177002,
+          "semantic_score": 0.18097931146621704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9957115650177002,
+          "semantic_score": 0.18097931146621704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9955332279205322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9941087961196899,
+          "semantic_score": 0.18062986433506012,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9004553556442261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Layering stain for a cool effect!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.996357262134552,
+          "semantic_score": 0.4139136075973511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.996357262134552,
+          "semantic_score": 0.4139136075973511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9955332279205322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955036044120789,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.989188551902771,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.989188551902771,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9865164756774902,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9738976359367371,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9738976359367371,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9004553556442261,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "How to paint furniture then distress it to give your furniture that antique finish.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "distress it",
+          "start": 28,
+          "end": 39,
+          "confidence": 0.4684075713157654
+        },
+        {
+          "tag": "RESULT",
+          "text": "antique finish",
+          "start": 68,
+          "end": 82,
+          "confidence": 0.9471371173858643
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "furniture",
+          "start": 13,
+          "end": 22,
+          "confidence": 0.9944986701011658
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9974594712257385,
+          "semantic_score": 0.559556782245636,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9946041703224182,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9931454658508301,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B23",
+          "confidence": 0.992965817451477,
+          "semantic_score": 0.559556782245636,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9949030876159668,
+          "semantic_score": 0.6041908264160156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.990884006023407,
+          "semantic_score": 0.6041908264160156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9865164756774902,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9584655165672302,
+          "semantic_score": 0.559556782245636,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9565311670303345,
+          "semantic_score": 0.559556782245636,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Refinishing and painting furniture tips and techniques and using Stain to create a cool look.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Stain",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.7307677268981934
+        },
+        {
+          "tag": "RESULT",
+          "text": "cool look",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.8088662624359131
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "furniture",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.8330778479576111
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Stain",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.8053364753723145
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cool look",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.5403289198875427
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9911795258522034,
+          "semantic_score": 0.8989309072494507,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9884907007217407,
+          "semantic_score": 0.5274278521537781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9831090569496155,
+          "semantic_score": 0.5274278521537781,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9703638553619385,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9888437986373901,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9888437986373901,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9871605634689331,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9871605634689331,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "This weeks project I demonstrate how layering stain can give you a really cool look to your furniture project.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "This weeks",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.6036189794540405
+        },
+        {
+          "tag": "CAUSE",
+          "text": "layering stain",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.9670973420143127
+        },
+        {
+          "tag": "RESULT",
+          "text": "cool look",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.9387527108192444
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "layering stain",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.7719313502311707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "furniture project",
+          "start": 92,
+          "end": 109,
+          "confidence": 0.899946928024292
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9955124258995056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9955036044120789,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9920794367790222,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9895809888839722,
+          "semantic_score": 0.6041908264160156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9949030876159668,
+          "semantic_score": 0.6041908264160156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9943205118179321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.990884006023407,
+          "semantic_score": 0.6041908264160156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.989188551902771,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9888437986373901,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9871605634689331,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9863173961639404,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9780223369598389,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9738976359367371,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.6935230493545532,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "It's a very simple finishing technique that anyone can accomplish and get great results!",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "great results",
+          "start": 74,
+          "end": 87,
+          "confidence": 0.916303277015686
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "anyone",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.9927805066108704
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9971787929534912,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996357262134552,
+          "semantic_score": 0.4139136075973511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957115650177002,
+          "semantic_score": 0.18097931146621704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955124258995056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9943205118179321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.6935230493545532,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "THANKS FOR SUBSCRIBING!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9971787929534912,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9953672885894775,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9941087961196899,
+          "semantic_score": 0.18062986433506012,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9935733675956726,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": ":)",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9935733675956726,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9935733675956726,
+          "semantic_score": 0.16172371804714203,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9920060038566589,
+          "semantic_score": 0.16757208108901978,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9841327667236328,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": ".efinishing and painting furniture tips and techniques and using Stain to create a cool look.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Stain",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.7329067587852478
+        },
+        {
+          "tag": "RESULT",
+          "text": "cool look",
+          "start": 83,
+          "end": 92,
+          "confidence": 0.7239003777503967
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "furniture",
+          "start": 25,
+          "end": 34,
+          "confidence": 0.8114576935768127
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Stain",
+          "start": 65,
+          "end": 70,
+          "confidence": 0.7571433186531067
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9919142723083496,
+          "semantic_score": 0.514270544052124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9911795258522034,
+          "semantic_score": 0.8989309072494507,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9908409118652344,
+          "semantic_score": 0.47708219289779663,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9908409118652344,
+          "semantic_score": 0.47708219289779663,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9863173961639404,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9863173961639404,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9780223369598389,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9780223369598389,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "This weeks project I demonstrate how layering stain can give you a really cool look to your furniture project.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "This weeks",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.6036189794540405
+        },
+        {
+          "tag": "CAUSE",
+          "text": "layering stain",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.9670973420143127
+        },
+        {
+          "tag": "RESULT",
+          "text": "cool look",
+          "start": 74,
+          "end": 83,
+          "confidence": 0.9387527108192444
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "layering stain",
+          "start": 37,
+          "end": 51,
+          "confidence": 0.7719313502311707
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "furniture project",
+          "start": 92,
+          "end": 109,
+          "confidence": 0.899946928024292
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9955124258995056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9955036044120789,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9920794367790222,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B11",
+          "confidence": 0.9861170649528503,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9943205118179321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.989188551902771,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9888437986373901,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9871605634689331,
+          "semantic_score": 0.7218186259269714,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9863173961639404,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9780223369598389,
+          "semantic_score": 0.6989351511001587,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9738976359367371,
+          "semantic_score": 0.7288134694099426,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.6935230493545532,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "It's a very simple finishing technique that anyone can accomplish and get great results!",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "great results",
+          "start": 74,
+          "end": 87,
+          "confidence": 0.916303277015686
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "anyone",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.9927805066108704
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9971787929534912,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996357262134552,
+          "semantic_score": 0.4139136075973511,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9957115650177002,
+          "semantic_score": 0.18097931146621704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955124258995056,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.9943205118179321,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.6935230493545532,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "THANKS FOR SUBSCRIBING!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9971787929534912,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9953672885894775,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9953357577323914,
+          "semantic_score": 0.1606261134147644,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9941087961196899,
+          "semantic_score": 0.18062986433506012,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": ":).",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9968169331550598,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9953357577323914,
+          "semantic_score": 0.1606261134147644,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9944939017295837,
+          "semantic_score": 0.19951999187469482,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B14",
+          "confidence": 0.9764094352722168,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "1 - Apply a layer of molding paste, which dries white.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.8676271438598633
+        },
+        {
+          "tag": "CAUSE",
+          "text": "molding paste",
+          "start": 21,
+          "end": 34,
+          "confidence": 0.9497419595718384
+        },
+        {
+          "tag": "RESULT",
+          "text": "dries white",
+          "start": 42,
+          "end": 53,
+          "confidence": 0.873589813709259
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9972361922264099,
+          "semantic_score": 0.6054142713546753,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9971892237663269,
+          "semantic_score": 0.642862856388092,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9971047043800354,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9968169331550598,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.8660573363304138,
+          "semantic_score": 0.5755349397659302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.7898961901664734,
+          "semantic_score": 0.5755349397659302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "- 2 Mix in a rust or dull color, such as yellow ochre or paynes grey.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "- 2",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9863225221633911
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "yellow ochre",
+          "start": 41,
+          "end": 53,
+          "confidence": 0.588557779788971
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paynes grey",
+          "start": 57,
+          "end": 68,
+          "confidence": 0.6360458731651306
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971047043800354,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9968456625938416,
+          "semantic_score": 0.46135109663009644,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9967989921569824,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9966309666633606,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "- 3 Use a palette knife to spread the mixture over the canvas and let dry.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "- 3",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9924799203872681
+        },
+        {
+          "tag": "CAUSE",
+          "text": "mixture",
+          "start": 38,
+          "end": 45,
+          "confidence": 0.46185487508773804
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "palette knife",
+          "start": 10,
+          "end": 23,
+          "confidence": 0.9656291604042053
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "canvas",
+          "start": 55,
+          "end": 61,
+          "confidence": 0.9503211379051208
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9971811771392822,
+          "semantic_score": 0.3855445086956024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9967989921569824,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9965201616287231,
+          "semantic_score": 0.6353816986083984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9958966970443726,
+          "semantic_score": 0.6890377402305603,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9933626651763916,
+          "semantic_score": 0.5454266667366028,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.8827990293502808,
+          "semantic_score": 0.6353816986083984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8440447449684143,
+          "semantic_score": 0.6890377402305603,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.6724309325218201,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.6139126420021057,
+          "semantic_score": 0.6890377402305603,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.5845943689346313,
+          "semantic_score": 0.5454266667366028,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "- 4 Patty uses a stencil to create an embossed design with the remaining molding paste mixture.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "- 4",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.7127619385719299
+        },
+        {
+          "tag": "RESULT",
+          "text": "embossed design",
+          "start": 38,
+          "end": 53,
+          "confidence": 0.9426905512809753
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Patty",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.9830857515335083
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9937912821769714,
+          "semantic_score": 0.44747427105903625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9937782287597656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.992948055267334,
+          "semantic_score": 0.36851513385772705,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9925296902656555,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9888994097709656,
+          "semantic_score": 0.44747427105903625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.6724309325218201,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.6511910557746887,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "- Spread a layer of blue paint and dry this.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blue paint",
+          "start": 20,
+          "end": 30,
+          "confidence": 0.9944165945053101
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9974379539489746,
+          "semantic_score": 0.553805410861969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.997418999671936,
+          "semantic_score": 0.5317897796630859,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9973697662353516,
+          "semantic_score": 0.6575247645378113,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9971892237663269,
+          "semantic_score": 0.642862856388092,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9919593930244446,
+          "semantic_score": 0.553805410861969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9704426527023315,
+          "semantic_score": 0.6575247645378113,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.8827990293502808,
+          "semantic_score": 0.6353816986083984,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.8465865850448608,
+          "semantic_score": 0.6575247645378113,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.6511910557746887,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "- 2 Use a palette knife to spread on acrylic gel medium thinly, and let this dry also.",
+      "tags": [
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "- 2",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9142903089523315
+        },
+        {
+          "tag": "RESULT",
+          "text": "dry",
+          "start": 77,
+          "end": 80,
+          "confidence": 0.6348633766174316
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "palette knife",
+          "start": 10,
+          "end": 23,
+          "confidence": 0.9512618780136108
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "acrylic gel medium",
+          "start": 37,
+          "end": 55,
+          "confidence": 0.916854202747345
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9973697662353516,
+          "semantic_score": 0.6575247645378113,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9972858428955078,
+          "semantic_score": 0.39808493852615356,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9972361922264099,
+          "semantic_score": 0.6054142713546753,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9966309666633606,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9898244738578796,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9704426527023315,
+          "semantic_score": 0.6575247645378113,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.8499522805213928,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.8465865850448608,
+          "semantic_score": 0.6575247645378113,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.8440447449684143,
+          "semantic_score": 0.6890377402305603,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.6139126420021057,
+          "semantic_score": 0.6890377402305603,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "- 3 Paint a thin layer with burnt seanna or an approximate color.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "- 3",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.9597825407981873
+        },
+        {
+          "tag": "CAUSE",
+          "text": "burnt seanna",
+          "start": 28,
+          "end": 40,
+          "confidence": 0.664130687713623
+        },
+        {
+          "tag": "CONDITION",
+          "text": "burnt seanna",
+          "start": 28,
+          "end": 40,
+          "confidence": 0.6240628361701965
+        },
+        {
+          "tag": "CONDITION",
+          "text": "approximate color",
+          "start": 47,
+          "end": 64,
+          "confidence": 0.4949593245983124
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "seanna",
+          "start": 34,
+          "end": 40,
+          "confidence": 0.9944883584976196
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9974379539489746,
+          "semantic_score": 0.553805410861969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.997285008430481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9969744682312012,
+          "semantic_score": 0.5409122705459595,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9961339235305786,
+          "semantic_score": 0.5754420161247253,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9933626651763916,
+          "semantic_score": 0.5454266667366028,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.9932951331138611,
+          "semantic_score": 0.5409122705459595,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B18",
+          "confidence": 0.9919593930244446,
+          "semantic_score": 0.553805410861969,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B19",
+          "confidence": 0.9898244738578796,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B17",
+          "confidence": 0.9888994097709656,
+          "semantic_score": 0.44747427105903625,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9807641506195068,
+          "semantic_score": 0.474226176738739,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.8499522805213928,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.5845943689346313,
+          "semantic_score": 0.5454266667366028,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "4 Dab this with a paper towel or cloth to remove excess paint.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "4",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.991483747959137
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9973399043083191,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.997285008430481,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9970908164978027,
+          "semantic_score": 0.5464795827865601,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9967222809791565,
+          "semantic_score": 0.4804474115371704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.9862005710601807,
+          "semantic_score": 0.4804474115371704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9807641506195068,
+          "semantic_score": 0.474226176738739,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "5 Dry this.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "5",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.9870434403419495
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Dry this",
+          "start": 2,
+          "end": 10,
+          "confidence": 0.688823401927948
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9980394244194031,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9973399043083191,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9972858428955078,
+          "semantic_score": 0.39808493852615356,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9971811771392822,
+          "semantic_score": 0.3855445086956024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9923911690711975,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "Paint your wood piece with a basecoat of flat or satin paint; satin paint is easier to work with, but flat paint results in an older look.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "older look",
+          "start": 127,
+          "end": 137,
+          "confidence": 0.9858361482620239
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wood piece",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.9792755842208862
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "satin paint",
+          "start": 62,
+          "end": 73,
+          "confidence": 0.5582194328308105
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9980394244194031,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9980189800262451,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9978817105293274,
+          "semantic_score": 0.4798482656478882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9976454377174377,
+          "semantic_score": 0.6138111352920532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.9924895763397217,
+          "semantic_score": 0.6138111352920532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B22",
+          "confidence": 0.9923911690711975,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.9917628765106201,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B26",
+          "confidence": 0.9876968264579773,
+          "semantic_score": 0.4798482656478882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9764337539672852,
+          "semantic_score": 0.6138111352920532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9584655165672302,
+          "semantic_score": 0.559556782245636,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B03",
+          "confidence": 0.9565311670303345,
+          "semantic_score": 0.559556782245636,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": "Mix paint that\u2019s two shades darker than your basecoat with an equal amount of glaze.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "two shades",
+          "start": 17,
+          "end": 27,
+          "confidence": 0.9374309182167053
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paint",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.9466985464096069
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basecoat",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.9336047768592834
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "glaze",
+          "start": 78,
+          "end": 83,
+          "confidence": 0.7739152312278748
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9980189800262451,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.997418999671936,
+          "semantic_score": 0.5317897796630859,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9973823428153992,
+          "semantic_score": 0.6794111728668213,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9969744682312012,
+          "semantic_score": 0.5409122705459595,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B20",
+          "confidence": 0.9932951331138611,
+          "semantic_score": 0.5409122705459595,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9917628765106201,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.9880499243736267,
+          "semantic_score": 0.6794111728668213,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.9784151911735535,
+          "semantic_score": 0.6794111728668213,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "Once your basecoat dries, drip a crumpled rag or plastic bag in the glaze mixture.ive new wood a vintage look with paint.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basecoat",
+          "start": 10,
+          "end": 18,
+          "confidence": 0.6849637031555176
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "rag",
+          "start": 42,
+          "end": 45,
+          "confidence": 0.5953745245933533
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "plastic bag",
+          "start": 49,
+          "end": 60,
+          "confidence": 0.7146679759025574
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "glaze mixture",
+          "start": 68,
+          "end": 81,
+          "confidence": 0.4938403367996216
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wood",
+          "start": 90,
+          "end": 94,
+          "confidence": 0.7527773380279541
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "paint",
+          "start": 115,
+          "end": 120,
+          "confidence": 0.6112682819366455
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9976454377174377,
+          "semantic_score": 0.6138111352920532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9973823428153992,
+          "semantic_score": 0.6794111728668213,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9967222809791565,
+          "semantic_score": 0.4804474115371704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9966297745704651,
+          "semantic_score": 0.5755349397659302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9924895763397217,
+          "semantic_score": 0.6138111352920532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B24",
+          "confidence": 0.9880499243736267,
+          "semantic_score": 0.6794111728668213,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B21",
+          "confidence": 0.9862005710601807,
+          "semantic_score": 0.4804474115371704,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B24",
+          "confidence": 0.9784151911735535,
+          "semantic_score": 0.6794111728668213,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B23",
+          "confidence": 0.9764337539672852,
+          "semantic_score": 0.6138111352920532,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B26",
+          "confidence": 0.961061418056488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.953942060470581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.8660573363304138,
+          "semantic_score": 0.5755349397659302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.7898961901664734,
+          "semantic_score": 0.5755349397659302,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B26",
+      "title": "",
+      "text": "You don\u2019t have to wait decades for your wood pieces to acquire a vintage look.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "decades",
+          "start": 23,
+          "end": 30,
+          "confidence": 0.5648894906044006
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "decades",
+          "start": 23,
+          "end": 30,
+          "confidence": 0.9911337494850159
+        },
+        {
+          "tag": "CAUSE",
+          "text": "wood pieces",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.7006434798240662
+        },
+        {
+          "tag": "RESULT",
+          "text": "vintage look",
+          "start": 65,
+          "end": 77,
+          "confidence": 0.9734076261520386
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wood pieces",
+          "start": 40,
+          "end": 51,
+          "confidence": 0.9918032288551331
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vintage look",
+          "start": 65,
+          "end": 77,
+          "confidence": 0.8159149289131165
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9978817105293274,
+          "semantic_score": 0.4798482656478882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9964022636413574,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9958903193473816,
+          "semantic_score": 0.6455171704292297,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B28",
+          "confidence": 0.9940800070762634,
+          "semantic_score": 0.6114022731781006,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B23",
+          "confidence": 0.9876968264579773,
+          "semantic_score": 0.4798482656478882,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B27",
+          "confidence": 0.9642775058746338,
+          "semantic_score": 0.6455171704292297,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B25",
+          "confidence": 0.961061418056488,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.953942060470581,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B27",
+      "title": "",
+      "text": "Instead, duplicate the age-worn finishes you see in antique stores with decorative painting techniques.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Instead",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.4591902196407318
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "duplicate",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.781073808670044
+        },
+        {
+          "tag": "NEGATION",
+          "text": "duplicate",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.730976939201355
+        },
+        {
+          "tag": "RESULT",
+          "text": "duplicate",
+          "start": 9,
+          "end": 18,
+          "confidence": 0.7917966246604919
+        },
+        {
+          "tag": "CONDITION",
+          "text": "age-worn finishes",
+          "start": 23,
+          "end": 40,
+          "confidence": 0.6578096151351929
+        },
+        {
+          "tag": "CONDITION",
+          "text": "antique stores",
+          "start": 52,
+          "end": 66,
+          "confidence": 0.5182826519012451
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "antique stores",
+          "start": 52,
+          "end": 66,
+          "confidence": 0.9736904501914978
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "decorative painting techniques",
+          "start": 72,
+          "end": 102,
+          "confidence": 0.47896113991737366
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9958903193473816,
+          "semantic_score": 0.6455171704292297,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B28",
+          "confidence": 0.9938158988952637,
+          "semantic_score": 0.48330074548721313,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B26",
+          "confidence": 0.99326092004776,
+          "semantic_score": 0.6455171704292297,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9919142723083496,
+          "semantic_score": 0.514270544052124,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B26",
+          "confidence": 0.9642775058746338,
+          "semantic_score": 0.6455171704292297,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B28",
+      "title": "",
+      "text": "You can give your wooden furniture, accessories and cabinetry a vintage patina in little time.",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "vintage patina",
+          "start": 64,
+          "end": 78,
+          "confidence": 0.9495429396629333
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "little time",
+          "start": 82,
+          "end": 93,
+          "confidence": 0.7842873334884644
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "little time",
+          "start": 82,
+          "end": 93,
+          "confidence": 0.9897474050521851
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "wooden furniture",
+          "start": 18,
+          "end": 34,
+          "confidence": 0.9848166108131409
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "accessories",
+          "start": 36,
+          "end": 47,
+          "confidence": 0.9871087670326233
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cabinetry",
+          "start": 52,
+          "end": 61,
+          "confidence": 0.9926250576972961
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "vintage patina",
+          "start": 64,
+          "end": 78,
+          "confidence": 0.5531579256057739
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9940800070762634,
+          "semantic_score": 0.6114022731781006,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9938158988952637,
+          "semantic_score": 0.48330074548721313,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9922997951507568,
+          "semantic_score": 0.43946075439453125,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B26",
+          "confidence": 0.9327594637870789,
+          "semantic_score": 0.6114022731781006,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.120392700002412,
+      "neighbor_search": 11.537766699999338,
+      "relation_candidate_build": 0.000537499989150092,
+      "relation_inference": 14.350025799998548
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 28,
+    "relation_candidate_count": 126,
+    "visible_relation_count": 112,
+    "internal_relation_count": 100
+  }
+}

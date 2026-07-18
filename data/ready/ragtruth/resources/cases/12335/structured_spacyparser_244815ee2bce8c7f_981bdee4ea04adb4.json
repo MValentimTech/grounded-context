@@ -1,0 +1,1775 @@
+{
+  "case_id": "12335",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "981bdee4ea04adb4",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "It thus soothes the senses and relieves stress in the body.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "soothes the senses",
+          "start": 8,
+          "end": 26,
+          "confidence": 0.5799037218093872
+        },
+        {
+          "tag": "RESULT",
+          "text": "relieves stress",
+          "start": 31,
+          "end": 46,
+          "confidence": 0.7852531671524048
+        },
+        {
+          "tag": "CONDITION",
+          "text": "body",
+          "start": 54,
+          "end": 58,
+          "confidence": 0.6052407026290894
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "senses",
+          "start": 20,
+          "end": 26,
+          "confidence": 0.9752410650253296
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stress",
+          "start": 40,
+          "end": 46,
+          "confidence": 0.8524377346038818
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "body",
+          "start": 54,
+          "end": 58,
+          "confidence": 0.969692587852478
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9960228204727173,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9956335425376892,
+          "semantic_score": 0.2959407567977905,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9918820261955261,
+          "semantic_score": 0.47038716077804565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9902856945991516,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9920392036437988,
+          "semantic_score": 0.5136149525642395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9881725907325745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9861201047897339,
+          "semantic_score": 0.44193992018699646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9849125742912292,
+          "semantic_score": 0.47038716077804565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Mix cloves with basil, mint and cardamom in water to make a flavoured tea.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "cloves",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.7085713744163513
+        },
+        {
+          "tag": "CAUSE",
+          "text": "basil",
+          "start": 16,
+          "end": 21,
+          "confidence": 0.46135851740837097
+        },
+        {
+          "tag": "CAUSE",
+          "text": "cardamom",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.46739599108695984
+        },
+        {
+          "tag": "RESULT",
+          "text": "flavoured tea",
+          "start": 60,
+          "end": 73,
+          "confidence": 0.5927079319953918
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cloves",
+          "start": 4,
+          "end": 10,
+          "confidence": 0.9612491726875305
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basil",
+          "start": 16,
+          "end": 21,
+          "confidence": 0.9830922484397888
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mint",
+          "start": 23,
+          "end": 27,
+          "confidence": 0.990456759929657
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cardamom",
+          "start": 32,
+          "end": 40,
+          "confidence": 0.9868367910385132
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 44,
+          "end": 49,
+          "confidence": 0.8578035235404968
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tea",
+          "start": 70,
+          "end": 73,
+          "confidence": 0.7879037261009216
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996593177318573,
+          "semantic_score": 0.6604533195495605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.996184766292572,
+          "semantic_score": 0.47883152961730957,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9960228204727173,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.995770275592804,
+          "semantic_score": 0.6627745032310486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9903297424316406,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9886695742607117,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9881725907325745,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9757039546966553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.970173180103302,
+          "semantic_score": 0.6604533195495605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9679709076881409,
+          "semantic_score": 0.6604533195495605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.931316077709198,
+          "semantic_score": 0.6627745032310486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Take this along with honey to provide you relief from stress.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "honey",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.5905877351760864
+        },
+        {
+          "tag": "NEGATION",
+          "text": "honey",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.7208201289176941
+        },
+        {
+          "tag": "RESULT",
+          "text": "relief",
+          "start": 42,
+          "end": 48,
+          "confidence": 0.7295238971710205
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stress",
+          "start": 54,
+          "end": 60,
+          "confidence": 0.5160099864006042
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "honey",
+          "start": 21,
+          "end": 26,
+          "confidence": 0.9972641468048096
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9961543679237366,
+          "semantic_score": 0.27934014797210693,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9960907101631165,
+          "semantic_score": 0.44270357489585876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9956385493278503,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9954612851142883,
+          "semantic_score": 0.44069981575012207,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9918469190597534,
+          "semantic_score": 0.44270357489585876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9886695742607117,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9849125742912292,
+          "semantic_score": 0.47038716077804565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9794715642929077,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9708443880081177,
+          "semantic_score": 0.44069981575012207,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.8627325892448425,
+          "semantic_score": 0.2841251492500305,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Not just the health benefits, but the skin benefits of clove are equally amazing.",
+      "tags": [
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "health benefits",
+          "start": 13,
+          "end": 28,
+          "confidence": 0.6893894076347351
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "skin benefits",
+          "start": 38,
+          "end": 51,
+          "confidence": 0.5767415165901184
+        },
+        {
+          "tag": "RESULT",
+          "text": "skin benefits",
+          "start": 38,
+          "end": 51,
+          "confidence": 0.9204504489898682
+        },
+        {
+          "tag": "CAUSE",
+          "text": "clove",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.9436299800872803
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "clove",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.9638733267784119
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9907400608062744,
+          "semantic_score": 0.5440390110015869,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.989633321762085,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9886497259140015,
+          "semantic_score": 0.6540526747703552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9860461354255676,
+          "semantic_score": 0.44193992018699646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9892449378967285,
+          "semantic_score": 0.6540526747703552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9861201047897339,
+          "semantic_score": 0.44193992018699646,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9794715642929077,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.7482423782348633,
+          "semantic_score": 0.5440390110015869,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6291552782058716,
+          "semantic_score": 0.5440390110015869,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Due to its analgesic effects, clove tea compresses are an excellent way to relieve pain from any muscle, joint or ligament injury.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "analgesic effects",
+          "start": 11,
+          "end": 28,
+          "confidence": 0.604957640171051
+        },
+        {
+          "tag": "RESULT",
+          "text": "analgesic effects",
+          "start": 11,
+          "end": 28,
+          "confidence": 0.8256619572639465
+        },
+        {
+          "tag": "CAUSE",
+          "text": "clove tea compresses",
+          "start": 30,
+          "end": 50,
+          "confidence": 0.9732629656791687
+        },
+        {
+          "tag": "RESULT",
+          "text": "pain",
+          "start": 83,
+          "end": 87,
+          "confidence": 0.6093583703041077
+        },
+        {
+          "tag": "CONDITION",
+          "text": "muscle",
+          "start": 97,
+          "end": 103,
+          "confidence": 0.9817764163017273
+        },
+        {
+          "tag": "CONDITION",
+          "text": "joint",
+          "start": 105,
+          "end": 110,
+          "confidence": 0.986903190612793
+        },
+        {
+          "tag": "CONDITION",
+          "text": "ligament injury",
+          "start": 114,
+          "end": 129,
+          "confidence": 0.9222013354301453
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "clove tea compresses",
+          "start": 30,
+          "end": 50,
+          "confidence": 0.8292047381401062
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "muscle",
+          "start": 97,
+          "end": 103,
+          "confidence": 0.9870731830596924
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "joint",
+          "start": 105,
+          "end": 110,
+          "confidence": 0.9909805655479431
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ligament",
+          "start": 114,
+          "end": 122,
+          "confidence": 0.9614819884300232
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.997200608253479,
+          "semantic_score": 0.5566712617874146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9967131614685059,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996593177318573,
+          "semantic_score": 0.6604533195495605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9962600469589233,
+          "semantic_score": 0.5409880876541138,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9905281066894531,
+          "semantic_score": 0.5347650051116943,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.970173180103302,
+          "semantic_score": 0.6604533195495605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9679709076881409,
+          "semantic_score": 0.6604533195495605,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9555414915084839,
+          "semantic_score": 0.5566712617874146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.8714943528175354,
+          "semantic_score": 0.5409880876541138,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.7482423782348633,
+          "semantic_score": 0.5440390110015869,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6291552782058716,
+          "semantic_score": 0.5440390110015869,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "It should be applied to unbroken skin.",
+      "tags": [
+        "NEGATION",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.5476657748222351
+        },
+        {
+          "tag": "CONDITION",
+          "text": "unbroken skin",
+          "start": 24,
+          "end": 37,
+          "confidence": 0.9619671106338501
+        },
+        {
+          "tag": "NEGATION",
+          "text": "unbroken skin",
+          "start": 24,
+          "end": 37,
+          "confidence": 0.6411455869674683
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9967378973960876,
+          "semantic_score": 0.30267491936683655,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9967131614685059,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9961543679237366,
+          "semantic_score": 0.27934014797210693,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9956335425376892,
+          "semantic_score": 0.2959407567977905,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "If there is a lot of swelling noted with the injury, then ice-cold tea compresses should be used.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "swelling",
+          "start": 21,
+          "end": 29,
+          "confidence": 0.5979901552200317
+        },
+        {
+          "tag": "RESULT",
+          "text": "swelling",
+          "start": 21,
+          "end": 29,
+          "confidence": 0.5768094658851624
+        },
+        {
+          "tag": "CONDITION",
+          "text": "injury",
+          "start": 45,
+          "end": 51,
+          "confidence": 0.8266351222991943
+        },
+        {
+          "tag": "CAUSE",
+          "text": "ice-cold tea compresses",
+          "start": 58,
+          "end": 81,
+          "confidence": 0.645963191986084
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9972596168518066,
+          "semantic_score": 0.6085467338562012,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9967378973960876,
+          "semantic_score": 0.30267491936683655,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9962600469589233,
+          "semantic_score": 0.5409880876541138,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9960907101631165,
+          "semantic_score": 0.44270357489585876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9918469190597534,
+          "semantic_score": 0.44270357489585876,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8714943528175354,
+          "semantic_score": 0.5409880876541138,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Warm tea works better with arthritic pain.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Warm tea",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8001636266708374
+        },
+        {
+          "tag": "RESULT",
+          "text": "better",
+          "start": 15,
+          "end": 21,
+          "confidence": 0.459359735250473
+        },
+        {
+          "tag": "CONDITION",
+          "text": "arthritic pain",
+          "start": 27,
+          "end": 41,
+          "confidence": 0.9994547963142395
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tea",
+          "start": 5,
+          "end": 8,
+          "confidence": 0.9163981676101685
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "arthritic pain",
+          "start": 27,
+          "end": 41,
+          "confidence": 0.9929547905921936
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9972596168518066,
+          "semantic_score": 0.6085467338562012,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.997200608253479,
+          "semantic_score": 0.5566712617874146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.996184766292572,
+          "semantic_score": 0.47883152961730957,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9961628913879395,
+          "semantic_score": 0.5337296724319458,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9757039546966553,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9708443880081177,
+          "semantic_score": 0.44069981575012207,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9555414915084839,
+          "semantic_score": 0.5566712617874146,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.5842104554176331,
+          "semantic_score": 0.5337296724319458,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Oral Infusion.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Oral Infusion",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.7202869057655334
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9951832890510559,
+          "semantic_score": 0.2841251492500305,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9951832890510559,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9934373497962952,
+          "semantic_score": 0.27932488918304443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9933503270149231,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9755404591560364,
+          "semantic_score": 0.27932488918304443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8627325892448425,
+          "semantic_score": 0.2841251492500305,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.6194631457328796,
+          "semantic_score": 0.34043118357658386,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.582599937915802,
+          "semantic_score": 0.27932488918304443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "For centuries, the drinking of clove tea has been used to soothe abdominal pain.",
+      "tags": [
+        "NUMERIC",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "centuries",
+          "start": 4,
+          "end": 13,
+          "confidence": 0.9877020716667175
+        },
+        {
+          "tag": "CAUSE",
+          "text": "clove tea",
+          "start": 31,
+          "end": 40,
+          "confidence": 0.9828736186027527
+        },
+        {
+          "tag": "RESULT",
+          "text": "soothe",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.7639220952987671
+        },
+        {
+          "tag": "CONDITION",
+          "text": "abdominal pain",
+          "start": 65,
+          "end": 79,
+          "confidence": 0.9932746887207031
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "clove tea",
+          "start": 31,
+          "end": 40,
+          "confidence": 0.9157847166061401
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "abdominal pain",
+          "start": 65,
+          "end": 79,
+          "confidence": 0.9403072595596313
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9961628913879395,
+          "semantic_score": 0.5337296724319458,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.995770275592804,
+          "semantic_score": 0.6627745032310486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953045845031738,
+          "semantic_score": 0.767236590385437,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9946746826171875,
+          "semantic_score": 0.6151931881904602,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9819144606590271,
+          "semantic_score": 0.6151931881904602,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.931316077709198,
+          "semantic_score": 0.6627745032310486,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.5842104554176331,
+          "semantic_score": 0.5337296724319458,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "It has analgesic qualities that work well for those suffering from gas pain or other stomach upset.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "gas pain",
+          "start": 67,
+          "end": 75,
+          "confidence": 0.9979836940765381
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stomach upset",
+          "start": 85,
+          "end": 98,
+          "confidence": 0.9984837174415588
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gas pain",
+          "start": 67,
+          "end": 75,
+          "confidence": 0.9656102657318115
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stomach upset",
+          "start": 85,
+          "end": 98,
+          "confidence": 0.950691819190979
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9941824078559875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9934373497962952,
+          "semantic_score": 0.27932488918304443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9920428395271301,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9628825783729553,
+          "semantic_score": 0.5136149525642395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9938178658485413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9920392036437988,
+          "semantic_score": 0.5136149525642395,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9755404591560364,
+          "semantic_score": 0.27932488918304443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.582599937915802,
+          "semantic_score": 0.27932488918304443,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Cloves stimulate blood flow, saliva production and gastric secretions to aid in digestion.",
+      "tags": [
+        "CONDITION",
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Cloves",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9030898213386536
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "blood flow",
+          "start": 17,
+          "end": 27,
+          "confidence": 0.8878234624862671
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "saliva production",
+          "start": 29,
+          "end": 46,
+          "confidence": 0.9423307180404663
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "gastric secretions",
+          "start": 51,
+          "end": 69,
+          "confidence": 0.9454084038734436
+        },
+        {
+          "tag": "CONDITION",
+          "text": "digestion",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.49712496995925903
+        },
+        {
+          "tag": "RESULT",
+          "text": "digestion",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.6591500043869019
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cloves",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9006012678146362
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "blood flow",
+          "start": 17,
+          "end": 27,
+          "confidence": 0.9984692931175232
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "saliva production",
+          "start": 29,
+          "end": 46,
+          "confidence": 0.999189555644989
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gastric secretions",
+          "start": 51,
+          "end": 69,
+          "confidence": 0.9993158578872681
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "digestion",
+          "start": 80,
+          "end": 89,
+          "confidence": 0.9920657277107239
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9953867793083191,
+          "semantic_score": 0.5347650051116943,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9946746826171875,
+          "semantic_score": 0.6151931881904602,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9941824078559875,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9925016164779663,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9938178658485413,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9905281066894531,
+          "semantic_score": 0.5347650051116943,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9903297424316406,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9892449378967285,
+          "semantic_score": 0.6540526747703552,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9819144606590271,
+          "semantic_score": 0.6151931881904602,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.6194631457328796,
+          "semantic_score": 0.34043118357658386,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.564489199998206,
+      "neighbor_search": 11.40916749999451,
+      "relation_candidate_build": 0.00018360000103712082,
+      "relation_inference": 12.136695400011376
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 12,
+    "relation_candidate_count": 56,
+    "visible_relation_count": 48,
+    "internal_relation_count": 52
+  }
+}

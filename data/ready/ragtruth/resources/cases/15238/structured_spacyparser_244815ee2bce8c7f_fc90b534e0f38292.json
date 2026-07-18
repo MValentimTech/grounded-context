@@ -1,0 +1,971 @@
+{
+  "case_id": "15238",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "fc90b534e0f38292",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "Introduction to Visual Merchandising: The visual merchandiser is aware of the retail strategy and the company goals of the retailer in order to project the same in the store.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "retail strategy",
+          "start": 78,
+          "end": 93,
+          "confidence": 0.6093680262565613
+        },
+        {
+          "tag": "CAUSE",
+          "text": "company goals",
+          "start": 102,
+          "end": 115,
+          "confidence": 0.6695501804351807
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Visual Merchandising",
+          "start": 16,
+          "end": 36,
+          "confidence": 0.47842711210250854
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "visual merchandiser",
+          "start": 42,
+          "end": 61,
+          "confidence": 0.9111828207969666
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "retail strategy",
+          "start": 78,
+          "end": 93,
+          "confidence": 0.9701951742172241
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "company goals",
+          "start": 102,
+          "end": 115,
+          "confidence": 0.945160984992981
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "retailer",
+          "start": 123,
+          "end": 131,
+          "confidence": 0.9746699333190918
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "store",
+          "start": 168,
+          "end": 173,
+          "confidence": 0.9655278325080872
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9966734647750854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9717349410057068,
+          "semantic_score": 0.09275847673416138,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9688854217529297,
+          "semantic_score": 0.3224315047264099,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B04",
+          "confidence": 0.9465855360031128,
+          "semantic_score": 0.09275847673416138,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8142600655555725,
+          "semantic_score": 0.700705885887146,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 31
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Earlier retailers used advertising as the only media to attract customers to the store. ROLE OF MERCHANDISER.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "advertising",
+          "start": 23,
+          "end": 34,
+          "confidence": 0.9327237606048584
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "retailers",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.8778794407844543
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "customers",
+          "start": 64,
+          "end": 73,
+          "confidence": 0.8450456261634827
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "store",
+          "start": 81,
+          "end": 86,
+          "confidence": 0.8288591504096985
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "MERCHANDISER",
+          "start": 96,
+          "end": 108,
+          "confidence": 0.9904760122299194
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950509667396545,
+          "semantic_score": 0.2536442279815674,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9750176072120667,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9654504656791687,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9107115864753723,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Marketing brings horse to the water but visual merchandising makes the. horse drink.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Marketing",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9680976867675781
+        },
+        {
+          "tag": "CAUSE",
+          "text": "visual merchandising",
+          "start": 40,
+          "end": 60,
+          "confidence": 0.926850438117981
+        },
+        {
+          "tag": "RESULT",
+          "text": "horse drink",
+          "start": 72,
+          "end": 83,
+          "confidence": 0.5497810244560242
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Marketing",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9580868482589722
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Marketing",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.5040826797485352
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "water",
+          "start": 30,
+          "end": 35,
+          "confidence": 0.594280481338501
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "visual merchandising",
+          "start": 40,
+          "end": 60,
+          "confidence": 0.9864428043365479
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "horse",
+          "start": 72,
+          "end": 77,
+          "confidence": 0.876554548740387
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9972171783447266,
+          "semantic_score": 0.3167124390602112,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9969520568847656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969322681427002,
+          "semantic_score": 0.34337130188941956,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9966734647750854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8215006589889526,
+          "semantic_score": 0.36334067583084106,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "G. Surrendar.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "G. Surrendar",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.8707535266876221
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "G. Surrendar",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.6999130845069885
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9969520568847656,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9874316453933716,
+          "semantic_score": 0.23330998420715332,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9789237380027771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B03",
+          "confidence": 0.9775547981262207,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "(2001)39.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "39",
+          "start": 6,
+          "end": 8,
+          "confidence": 0.8555488586425781
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "2001",
+          "start": 1,
+          "end": 5,
+          "confidence": 0.6957646608352661
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9874316453933716,
+          "semantic_score": 0.23330998420715332,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.7622277736663818,
+          "semantic_score": 0.2182905673980713,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.7525104284286499,
+          "semantic_score": 0.23330998420715332,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.8507360816001892,
+          "semantic_score": 0.1035066619515419,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 5
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "This chapter presents.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9763062596321106,
+          "semantic_score": 0.25919127464294434,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B04",
+          "confidence": 0.8935300707817078,
+          "semantic_score": 0.25919127464294434,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.7622277736663818,
+          "semantic_score": 0.2182905673980713,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Summary of literature published in the field of visual merchandising.",
+      "tags": [
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "literature",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.4558050036430359
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "literature",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.9661023616790771
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "visual merchandising",
+          "start": 48,
+          "end": 68,
+          "confidence": 0.9234139323234558
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9969322681427002,
+          "semantic_score": 0.34337130188941956,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9618865847587585,
+          "semantic_score": 0.35463809967041016,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.8919203281402588,
+          "semantic_score": 0.34337130188941956,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.874172031879425,
+          "semantic_score": 0.6495627164840698,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9295015931129456,
+          "semantic_score": 0.6337728500366211,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "specially to understand its theoretical aspects.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.963822603225708,
+          "semantic_score": 0.48222026228904724,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "It tries to explain how Visual.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Visual",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.6109057664871216
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "It",
+          "start": 0,
+          "end": 2,
+          "confidence": 0.676899790763855
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Visual",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.8500129580497742
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9972171783447266,
+          "semantic_score": 0.3167124390602112,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.963822603225708,
+          "semantic_score": 0.48222026228904724,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9618865847587585,
+          "semantic_score": 0.35463809967041016,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9427603483200073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The main objective of this paper is to study the influence of visual merchandising, especially the one related to the shop windows, on consumer buying behaviour according to the sex, and to the store attributes most valued by consumers in shopping centres.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "visual merchandising",
+          "start": 62,
+          "end": 82,
+          "confidence": 0.6545200347900391
+        },
+        {
+          "tag": "CAUSE",
+          "text": "consumer buying behaviour",
+          "start": 135,
+          "end": 160,
+          "confidence": 0.5172016024589539
+        },
+        {
+          "tag": "CONDITION",
+          "text": "sex",
+          "start": 178,
+          "end": 181,
+          "confidence": 0.7475429177284241
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "paper",
+          "start": 27,
+          "end": 32,
+          "confidence": 0.5604820251464844
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "visual merchandising",
+          "start": 62,
+          "end": 82,
+          "confidence": 0.9548572301864624
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shop windows",
+          "start": 118,
+          "end": 130,
+          "confidence": 0.9626194834709167
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "consumer buying behaviour",
+          "start": 135,
+          "end": 160,
+          "confidence": 0.9356547594070435
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sex",
+          "start": 178,
+          "end": 181,
+          "confidence": 0.8097935914993286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "store attributes",
+          "start": 194,
+          "end": 210,
+          "confidence": 0.8957995176315308
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "consumers",
+          "start": 226,
+          "end": 235,
+          "confidence": 0.8083086609840393
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "shopping centres",
+          "start": 239,
+          "end": 255,
+          "confidence": 0.8919621706008911
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9964698553085327,
+          "semantic_score": 0.36334067583084106,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9831101894378662,
+          "semantic_score": 0.36334067583084106,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9725960493087769,
+          "semantic_score": 0.1035066619515419,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9618273377418518,
+          "semantic_score": 0.42572879791259766,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9427603483200073,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9295015931129456,
+          "semantic_score": 0.6337728500366211,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.8507360816001892,
+          "semantic_score": 0.1035066619515419,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8215006589889526,
+          "semantic_score": 0.36334067583084106,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.8142600655555725,
+          "semantic_score": 0.700705885887146,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 46
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 8.716647000008379,
+      "neighbor_search": 11.463147900009062,
+      "relation_candidate_build": 0.0002595999976620078,
+      "relation_inference": 11.337415200003306
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 42,
+    "visible_relation_count": 34,
+    "internal_relation_count": 10
+  }
+}

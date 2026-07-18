@@ -1,0 +1,1148 @@
+{
+  "case_id": "14394",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "eb2007627d4f1cfb",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "When, how much and how often Indianapolis, Indiana has snow \u2014 with monthly and yearly averages for total days and inches of snowfall, snow accumulation, heavy snowstorms and first snowfall.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Indianapolis, Indiana",
+          "start": 29,
+          "end": 50,
+          "confidence": 0.8446353077888489
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "monthly",
+          "start": 67,
+          "end": 74,
+          "confidence": 0.7521907091140747
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "monthly",
+          "start": 67,
+          "end": 74,
+          "confidence": 0.7797548174858093
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "yearly",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.7769044041633606
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "yearly",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.7308241128921509
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "total days",
+          "start": 99,
+          "end": 109,
+          "confidence": 0.7293660640716553
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "inches",
+          "start": 114,
+          "end": 120,
+          "confidence": 0.8675681352615356
+        },
+        {
+          "tag": "CAUSE",
+          "text": "snow",
+          "start": 134,
+          "end": 138,
+          "confidence": 0.8029060363769531
+        },
+        {
+          "tag": "RESULT",
+          "text": "snow",
+          "start": 134,
+          "end": 138,
+          "confidence": 0.564948320388794
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "heavy snowstorms",
+          "start": 153,
+          "end": 169,
+          "confidence": 0.4625237286090851
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "first snowfall",
+          "start": 174,
+          "end": 188,
+          "confidence": 0.48658597469329834
+        },
+        {
+          "tag": "CAUSE",
+          "text": "snowfall",
+          "start": 180,
+          "end": 188,
+          "confidence": 0.47517600655555725
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indianapolis, Indiana",
+          "start": 29,
+          "end": 50,
+          "confidence": 0.9521597027778625
+        }
+      ],
+      "relations": [
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B03",
+          "confidence": 0.9887048602104187,
+          "semantic_score": 0.6146284341812134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9772714376449585,
+          "semantic_score": 0.50710529088974,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9749768376350403,
+          "semantic_score": 0.6146284341812134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.971197783946991,
+          "semantic_score": 0.6146284341812134,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "Snowfall and snow accumulation averages for: Fort Wayne Gary & Michigan City South Bend.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Snowfall",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.49172648787498474
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "snow accumulation",
+          "start": 13,
+          "end": 30,
+          "confidence": 0.5382309556007385
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Fort Wayne Gary",
+          "start": 45,
+          "end": 60,
+          "confidence": 0.9991040825843811
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Michigan City South Bend",
+          "start": 63,
+          "end": 87,
+          "confidence": 0.9992272853851318
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950945377349854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B03",
+          "confidence": 0.9921277761459351,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9898500442504883,
+          "semantic_score": 0.4650111794471741,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9892371296882629,
+          "semantic_score": 0.4650111794471741,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Hot, Humid Weather in Indiana Average Weather in Indianapolis Indiana, United States.",
+      "tags": [
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Indiana",
+          "start": 22,
+          "end": 29,
+          "confidence": 0.9515380263328552
+        },
+        {
+          "tag": "RESULT",
+          "text": "Average Weather",
+          "start": 30,
+          "end": 45,
+          "confidence": 0.5349867343902588
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indiana",
+          "start": 22,
+          "end": 29,
+          "confidence": 0.9053588509559631
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indianapolis",
+          "start": 49,
+          "end": 61,
+          "confidence": 0.8748677372932434
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "United States",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.5533387064933777
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "United States",
+          "start": 71,
+          "end": 84,
+          "confidence": 0.45515793561935425
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9950945377349854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9936586022377014,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.989816427230835,
+          "semantic_score": 0.43318259716033936,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9890835881233215,
+          "semantic_score": 0.43318259716033936,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "In Indianapolis, the summers are long, warm, humid, and wet; the winters are chilly and windy; and it is partly cloudy year round.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CONTRAST"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "summers",
+          "start": 21,
+          "end": 28,
+          "confidence": 0.563670814037323
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "summers",
+          "start": 21,
+          "end": 28,
+          "confidence": 0.47365039587020874
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "long",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.5868315696716309
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "long",
+          "start": 33,
+          "end": 37,
+          "confidence": 0.7075827121734619
+        },
+        {
+          "tag": "CONDITION",
+          "text": "warm",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.552422046661377
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "warm",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.4761847257614136
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "warm",
+          "start": 39,
+          "end": 43,
+          "confidence": 0.5754095315933228
+        },
+        {
+          "tag": "CONDITION",
+          "text": "humid",
+          "start": 45,
+          "end": 50,
+          "confidence": 0.6898126006126404
+        },
+        {
+          "tag": "CONDITION",
+          "text": "wet",
+          "start": 56,
+          "end": 59,
+          "confidence": 0.5951213240623474
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "winters",
+          "start": 65,
+          "end": 72,
+          "confidence": 0.6991919279098511
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "chilly",
+          "start": 77,
+          "end": 83,
+          "confidence": 0.5556855201721191
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "chilly",
+          "start": 77,
+          "end": 83,
+          "confidence": 0.7759923934936523
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "windy",
+          "start": 88,
+          "end": 93,
+          "confidence": 0.4903385639190674
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "windy",
+          "start": 88,
+          "end": 93,
+          "confidence": 0.47623947262763977
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "windy",
+          "start": 88,
+          "end": 93,
+          "confidence": 0.6581825017929077
+        },
+        {
+          "tag": "NEGATION",
+          "text": "partly cloudy",
+          "start": 105,
+          "end": 118,
+          "confidence": 0.4623068571090698
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "year round",
+          "start": 119,
+          "end": 129,
+          "confidence": 0.5243091583251953
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "year round",
+          "start": 119,
+          "end": 129,
+          "confidence": 0.5801013112068176
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indianapolis",
+          "start": 3,
+          "end": 15,
+          "confidence": 0.999858021736145
+        }
+      ],
+      "relations": [
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9955852031707764,
+          "semantic_score": 0.36922603845596313,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9955434203147888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9948717951774597,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9942668080329895,
+          "semantic_score": 0.5244054794311523,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 30
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Over the course of the year, the temperature typically varies from 22\u00b0F to 85\u00b0F and is rarely below 3\u00b0F or above 92\u00b0F.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "22\u00b0F",
+          "start": 67,
+          "end": 71,
+          "confidence": 0.981910765171051
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "85\u00b0F",
+          "start": 75,
+          "end": 79,
+          "confidence": 0.9970583915710449
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "3\u00b0F",
+          "start": 100,
+          "end": 103,
+          "confidence": 0.9977891445159912
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "92\u00b0F",
+          "start": 113,
+          "end": 117,
+          "confidence": 0.9979037046432495
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "temperature",
+          "start": 33,
+          "end": 44,
+          "confidence": 0.9179176688194275
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9955434203147888,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9942162036895752,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9925705790519714,
+          "semantic_score": 0.33380061388015747,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9876712560653687,
+          "semantic_score": 0.4262405037879944,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 32
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "Wettest year was recorded in 1876 at Indianapolis : 57.65 inches of measured rain.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "Wettest year",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.7820918560028076
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1876",
+          "start": 29,
+          "end": 33,
+          "confidence": 0.5093331933021545
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1876",
+          "start": 29,
+          "end": 33,
+          "confidence": 0.4788343012332916
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Indianapolis",
+          "start": 37,
+          "end": 49,
+          "confidence": 0.8493458032608032
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "57.65 inches",
+          "start": 52,
+          "end": 64,
+          "confidence": 0.9771539568901062
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indianapolis",
+          "start": 37,
+          "end": 49,
+          "confidence": 0.9931883811950684
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9954094290733337,
+          "semantic_score": 0.7687606811523438,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9948717951774597,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9943186640739441,
+          "semantic_score": 0.3897702693939209,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9942162036895752,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "1 Driest year was recorded in 1934 at Indianapolis : 24.97 inches of measured rain.",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "Driest year",
+          "start": 2,
+          "end": 13,
+          "confidence": 0.7191099524497986
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1934",
+          "start": 30,
+          "end": 34,
+          "confidence": 0.6954344511032104
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Indianapolis",
+          "start": 38,
+          "end": 50,
+          "confidence": 0.8109369277954102
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "24.97 inches",
+          "start": 53,
+          "end": 65,
+          "confidence": 0.9594594836235046
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Indianapolis",
+          "start": 38,
+          "end": 50,
+          "confidence": 0.9931148886680603
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9954094290733337,
+          "semantic_score": 0.7687606811523438,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9942777752876282,
+          "semantic_score": 0.4079461693763733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9942668080329895,
+          "semantic_score": 0.5244054794311523,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9894651174545288,
+          "semantic_score": 0.3762581944465637,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "2",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.988704264163971,
+          "semantic_score": 0.03992948681116104,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9877033233642578,
+          "semantic_score": 0.15439294278621674,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9716572165489197,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9692942500114441,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Most snow fall recorded in 1979 in Rockford : 74.5 inches in one season.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1979",
+          "start": 27,
+          "end": 31,
+          "confidence": 0.46338579058647156
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Rockford",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.8610587120056152
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "74.5 inches",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.976213812828064
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "one season",
+          "start": 61,
+          "end": 71,
+          "confidence": 0.9837507605552673
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rockford",
+          "start": 35,
+          "end": 43,
+          "confidence": 0.9949199557304382
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9943186640739441,
+          "semantic_score": 0.3897702693939209,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9942777752876282,
+          "semantic_score": 0.4079461693763733,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9909650087356567,
+          "semantic_score": 0.4650111794471741,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.99003005027771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "3 Maximum monthly precipitation: over 16 inches in July 2003 and 2004 at Kokomo .",
+      "tags": [
+        "FREQUENCY",
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "3",
+          "start": 0,
+          "end": 1,
+          "confidence": 0.4675253927707672
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "Maximum monthly",
+          "start": 2,
+          "end": 17,
+          "confidence": 0.6022500991821289
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "16 inches",
+          "start": 38,
+          "end": 47,
+          "confidence": 0.881201446056366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "July 2003",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.6235855221748352
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "July 2003",
+          "start": 51,
+          "end": 60,
+          "confidence": 0.7842145562171936
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "2004",
+          "start": 65,
+          "end": 69,
+          "confidence": 0.9521259069442749
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "2004",
+          "start": 65,
+          "end": 69,
+          "confidence": 0.48266124725341797
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Kokomo",
+          "start": 73,
+          "end": 79,
+          "confidence": 0.9488250613212585
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Kokomo",
+          "start": 73,
+          "end": 79,
+          "confidence": 0.9879300594329834
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9925705790519714,
+          "semantic_score": 0.33380061388015747,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.99003005027771,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.989794909954071,
+          "semantic_score": 0.38903021812438965,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9894651174545288,
+          "semantic_score": 0.3762581944465637,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 16
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 14.495371600001818,
+      "neighbor_search": 12.501658100009081,
+      "relation_candidate_build": 0.00030529999639838934,
+      "relation_inference": 12.003851700006635
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 42,
+    "visible_relation_count": 40,
+    "internal_relation_count": 0
+  }
+}

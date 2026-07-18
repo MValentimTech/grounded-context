@@ -1,0 +1,2027 @@
+{
+  "case_id": "15542",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "d6ac63a58bd640f8",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "How does a reverse raffle work?",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9970719814300537,
+          "semantic_score": 0.8251217007637024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9965940117835999,
+          "semantic_score": 0.535342812538147,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9965156316757202,
+          "semantic_score": 0.5234912633895874,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9935091137886047,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9912487268447876,
+          "semantic_score": 0.535342812538147,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "\u2666",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967201352119446,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9935091137886047,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B01",
+          "confidence": 0.9602541327476501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.8021839261054993,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "The reverse raffle is a raffle but backwards.",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "CONTRAST",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "raffle",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.5160618424415588
+        },
+        {
+          "tag": "CONTRAST",
+          "text": "backwards",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.678613543510437
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "backwards",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.6266612410545349
+        },
+        {
+          "tag": "NEGATION",
+          "text": "backwards",
+          "start": 35,
+          "end": 44,
+          "confidence": 0.6939849257469177
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "reverse raffle",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.6247459053993225
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "raffle",
+          "start": 24,
+          "end": 30,
+          "confidence": 0.4672473669052124
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9977831244468689,
+          "semantic_score": 0.46005624532699585,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9974465370178223,
+          "semantic_score": 0.4239184558391571,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9970719814300537,
+          "semantic_score": 0.8251217007637024,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9967201352119446,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.8325795531272888,
+          "semantic_score": 0.46005624532699585,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "\u2666",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9967201352119446,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.994345486164093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9591951966285706,
+          "semantic_score": 0.22307294607162476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8021839261054993,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "Your entry ticket has a number on it from 1 to approximately 55.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "1",
+          "start": 42,
+          "end": 43,
+          "confidence": 0.9439126253128052
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "55",
+          "start": 61,
+          "end": 63,
+          "confidence": 0.994014322757721
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9969547986984253,
+          "semantic_score": 0.5029429197311401,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9964756369590759,
+          "semantic_score": 0.4112013280391693,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9956949949264526,
+          "semantic_score": 0.46460264921188354,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.994345486164093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "\u2666",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9955716133117676,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.994345486164093,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9591951966285706,
+          "semantic_score": 0.22307294607162476,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8021839261054993,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Tickets are $50 each and a table consists of 20 individuals, which constitutes one complete ticket at $1000.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$50",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.9991187453269958
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "20",
+          "start": 45,
+          "end": 47,
+          "confidence": 0.977130651473999
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "$1000",
+          "start": 102,
+          "end": 107,
+          "confidence": 0.9973094463348389
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tickets",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6404122710227966
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "table",
+          "start": 27,
+          "end": 32,
+          "confidence": 0.5786673426628113
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9969547986984253,
+          "semantic_score": 0.5029429197311401,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9968044757843018,
+          "semantic_score": 0.5023906826972961,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9966975450515747,
+          "semantic_score": 0.39882272481918335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9965041875839233,
+          "semantic_score": 0.526321291923523,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9816234111785889,
+          "semantic_score": 0.5023906826972961,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.969014585018158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9059364199638367,
+          "semantic_score": 0.526321291923523,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 22
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "and two $500 prizes (one for the early bird drawing and one for the first ticket pulled).",
+      "tags": [
+        "NUMERIC",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "$500",
+          "start": 8,
+          "end": 12,
+          "confidence": 0.9973853230476379
+        },
+        {
+          "tag": "CONDITION",
+          "text": "early bird drawing",
+          "start": 33,
+          "end": 51,
+          "confidence": 0.7366867661476135
+        },
+        {
+          "tag": "CONDITION",
+          "text": "first ticket pulled",
+          "start": 68,
+          "end": 87,
+          "confidence": 0.8680106997489929
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "early bird drawing",
+          "start": 33,
+          "end": 51,
+          "confidence": 0.9236700534820557
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "first ticket pulled",
+          "start": 68,
+          "end": 87,
+          "confidence": 0.8649742007255554
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9968044757843018,
+          "semantic_score": 0.5023906826972961,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9964756369590759,
+          "semantic_score": 0.4112013280391693,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9962595701217651,
+          "semantic_score": 0.5145702958106995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9962527751922607,
+          "semantic_score": 0.5632460117340088,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9816234111785889,
+          "semantic_score": 0.5023906826972961,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9597370028495789,
+          "semantic_score": 0.3981502950191498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "individuals totaling twenty.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "individuals",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9341508150100708
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9966975450515747,
+          "semantic_score": 0.39882272481918335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9943033456802368,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9875056743621826,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.969222366809845,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9756571054458618,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 4
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "How does the 50-50 draw work?",
+      "tags": [
+        "NUMERIC",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "50-50",
+          "start": 13,
+          "end": 18,
+          "confidence": 0.9984862208366394
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "draw",
+          "start": 19,
+          "end": 23,
+          "confidence": 0.5086175203323364
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9894554018974304,
+          "semantic_score": 0.5827736854553223,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9875056743621826,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9874897599220276,
+          "semantic_score": 0.4185292720794678,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9835994243621826,
+          "semantic_score": 0.7245545387268066,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9830495715141296,
+          "semantic_score": 0.5827736854553223,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9756571054458618,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9712796211242676,
+          "semantic_score": 0.4185292720794678,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9390711188316345,
+          "semantic_score": 0.7245545387268066,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "The 50-50 draw is essentially a raffle held during a single day at a particular event.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "50-50",
+          "start": 4,
+          "end": 9,
+          "confidence": 0.9944381713867188
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "single day",
+          "start": 53,
+          "end": 63,
+          "confidence": 0.9904100894927979
+        },
+        {
+          "tag": "CONDITION",
+          "text": "particular event",
+          "start": 69,
+          "end": 85,
+          "confidence": 0.5531970858573914
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "50-50 draw",
+          "start": 4,
+          "end": 14,
+          "confidence": 0.8337408900260925
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "raffle",
+          "start": 32,
+          "end": 38,
+          "confidence": 0.8925068974494934
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "event",
+          "start": 80,
+          "end": 85,
+          "confidence": 0.7889153361320496
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9974465370178223,
+          "semantic_score": 0.4239184558391571,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9965156316757202,
+          "semantic_score": 0.5234912633895874,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.995641827583313,
+          "semantic_score": 0.5625283718109131,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.994091808795929,
+          "semantic_score": 0.4976266622543335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9822444319725037,
+          "semantic_score": 0.4976266622543335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9390711188316345,
+          "semantic_score": 0.7245545387268066,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B12",
+          "confidence": 0.857276976108551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.771477460861206,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Tickets are sold to patrons throughout the stadium during the event by roaming staff equipped with handheld electronic mobile devices.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Tickets",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.6482069492340088
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Tickets",
+          "start": 0,
+          "end": 7,
+          "confidence": 0.7138455510139465
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "patrons",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.9417864680290222
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stadium",
+          "start": 43,
+          "end": 50,
+          "confidence": 0.9068691730499268
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "event",
+          "start": 62,
+          "end": 67,
+          "confidence": 0.6433179974555969
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "staff",
+          "start": 79,
+          "end": 84,
+          "confidence": 0.9210366010665894
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "handheld electronic mobile devices",
+          "start": 99,
+          "end": 133,
+          "confidence": 0.845726490020752
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9958016276359558,
+          "semantic_score": 0.45749133825302124,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.994813084602356,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9944674968719482,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9932767152786255,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.970437228679657,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.969014585018158,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.857276976108551,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.771477460861206,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "The gross proceeds of 50-50 tickets sold at the event go into a prize pool.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "50-50",
+          "start": 22,
+          "end": 27,
+          "confidence": 0.9978243112564087
+        },
+        {
+          "tag": "NEGATION",
+          "text": "prize pool",
+          "start": 64,
+          "end": 74,
+          "confidence": 0.9007623791694641
+        },
+        {
+          "tag": "RESULT",
+          "text": "prize pool",
+          "start": 64,
+          "end": 74,
+          "confidence": 0.9731842875480652
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gross proceeds",
+          "start": 4,
+          "end": 18,
+          "confidence": 0.5749348998069763
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "tickets",
+          "start": 28,
+          "end": 35,
+          "confidence": 0.7759495973587036
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "event",
+          "start": 48,
+          "end": 53,
+          "confidence": 0.7550960779190063
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prize pool",
+          "start": 64,
+          "end": 74,
+          "confidence": 0.9430146813392639
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9965041875839233,
+          "semantic_score": 0.526321291923523,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9963938593864441,
+          "semantic_score": 0.31083616614341736,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9963636994361877,
+          "semantic_score": 0.6597113609313965,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962527751922607,
+          "semantic_score": 0.5632460117340088,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9712796211242676,
+          "semantic_score": 0.4185292720794678,
+          "candidate_channels": [
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9059364199638367,
+          "semantic_score": 0.526321291923523,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.7352328896522522,
+          "semantic_score": 0.31083616614341736,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "50% of the prize pool will go to the winner of the random draw which occurs towards the end of the event.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "50%",
+          "start": 0,
+          "end": 3,
+          "confidence": 0.997338593006134
+        },
+        {
+          "tag": "RESULT",
+          "text": "winner",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.6692379117012024
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "end of the event",
+          "start": 88,
+          "end": 104,
+          "confidence": 0.7076284885406494
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "prize pool",
+          "start": 11,
+          "end": 21,
+          "confidence": 0.935941219329834
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "winner",
+          "start": 37,
+          "end": 43,
+          "confidence": 0.9487264752388
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "random draw",
+          "start": 51,
+          "end": 62,
+          "confidence": 0.9473876357078552
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "event",
+          "start": 99,
+          "end": 104,
+          "confidence": 0.8656867742538452
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9965729713439941,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963636994361877,
+          "semantic_score": 0.6597113609313965,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9944674968719482,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9933266639709473,
+          "semantic_score": 0.6077290177345276,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9830495715141296,
+          "semantic_score": 0.5827736854553223,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.970437228679657,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9690501689910889,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9506347179412842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "The remaining 50% will be set aside for a charitable purpose chosen by the sporting club.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "50%",
+          "start": 14,
+          "end": 17,
+          "confidence": 0.9998063445091248
+        },
+        {
+          "tag": "CAUSE",
+          "text": "charitable purpose",
+          "start": 42,
+          "end": 60,
+          "confidence": 0.9722073078155518
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "sporting club",
+          "start": 75,
+          "end": 88,
+          "confidence": 0.9988638162612915
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9965729713439941,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9959802627563477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.994091808795929,
+          "semantic_score": 0.4976266622543335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9814541935920715,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B16",
+          "confidence": 0.9844628572463989,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B11",
+          "confidence": 0.9822444319725037,
+          "semantic_score": 0.4976266622543335,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9690501689910889,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9653729200363159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B14",
+          "confidence": 0.9506347179412842,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "anchor"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Drinks and dinner are included with your ticket price.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "ticket price",
+          "start": 41,
+          "end": 53,
+          "confidence": 0.9770805835723877
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Drinks",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9229550361633301
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "dinner",
+          "start": 11,
+          "end": 17,
+          "confidence": 0.928019642829895
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "ticket price",
+          "start": 41,
+          "end": 53,
+          "confidence": 0.9164054989814758
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9968938827514648,
+          "semantic_score": 0.6601822376251221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9960721731185913,
+          "semantic_score": 0.5504769682884216,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9959802627563477,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955086708068848,
+          "semantic_score": 0.49864429235458374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B15",
+          "confidence": 0.9844628572463989,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9653729200363159,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "\u2666",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9941049218177795,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.993928074836731,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.8021839261054993,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.8021839261054993,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9185010194778442,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "In addition to your ticket entry, you will have the opportunity to participate in cash tip board raffles.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "ticket entry",
+          "start": 20,
+          "end": 32,
+          "confidence": 0.5530188679695129
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "cash tip board",
+          "start": 82,
+          "end": 96,
+          "confidence": 0.8418987989425659
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9977831244468689,
+          "semantic_score": 0.46005624532699585,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9965940117835999,
+          "semantic_score": 0.535342812538147,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9960615038871765,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9951909780502319,
+          "semantic_score": 0.363287091255188,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9912487268447876,
+          "semantic_score": 0.535342812538147,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B20",
+          "confidence": 0.9883318543434143,
+          "semantic_score": 0.363287091255188,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B17",
+          "confidence": 0.9185010194778442,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8325795531272888,
+          "semantic_score": 0.46005624532699585,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 20
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "not included in the ticket price.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9968938827514648,
+          "semantic_score": 0.6601822376251221,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9964807629585266,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9962595701217651,
+          "semantic_score": 0.5145702958106995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9960615038871765,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 7
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "have the chance to win $10,000!!",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "$10,000",
+          "start": 23,
+          "end": 30,
+          "confidence": 0.8039165735244751
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9964807629585266,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9963938593864441,
+          "semantic_score": 0.31083616614341736,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9956297874450684,
+          "semantic_score": 0.3981502950191498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9951909780502319,
+          "semantic_score": 0.363287091255188,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9883318543434143,
+          "semantic_score": 0.363287091255188,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9597370028495789,
+          "semantic_score": 0.3981502950191498,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.7352328896522522,
+          "semantic_score": 0.31083616614341736,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.363467100003618,
+      "neighbor_search": 11.650987000000896,
+      "relation_candidate_build": 0.000702000004821457,
+      "relation_inference": 13.347703000006732
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 20,
+    "relation_candidate_count": 98,
+    "visible_relation_count": 80,
+    "internal_relation_count": 42
+  }
+}

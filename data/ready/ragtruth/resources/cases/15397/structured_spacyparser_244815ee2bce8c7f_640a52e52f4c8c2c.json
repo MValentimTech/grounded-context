@@ -1,0 +1,1772 @@
+{
+  "case_id": "15397",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "640a52e52f4c8c2c",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "So ask your My Singing Monsters question for iPhone-iPod and get answers from real gamers or answer questions and share your insights and experience with the rest of the gaming community.nswer from: Guest.",
+      "tags": [
+        "NEGATION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "real gamers",
+          "start": 78,
+          "end": 89,
+          "confidence": 0.5111389756202698
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Guest",
+          "start": 199,
+          "end": 204,
+          "confidence": 0.8795115351676941
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "iPhone-iPod",
+          "start": 45,
+          "end": 56,
+          "confidence": 0.46204620599746704
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gamers",
+          "start": 83,
+          "end": 89,
+          "confidence": 0.6412327289581299
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "gaming community",
+          "start": 170,
+          "end": 186,
+          "confidence": 0.9547011852264404
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Guest",
+          "start": 199,
+          "end": 204,
+          "confidence": 0.9951308965682983
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9953291416168213,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B02",
+          "confidence": 0.9837093353271484,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.978104293346405,
+          "semantic_score": 0.4674173593521118,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B02",
+          "confidence": 0.9766623973846436,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9826287031173706,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 39
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "You need to breed a Maw with a Potbelly...",
+      "tags": [
+        "NEGATION",
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "EXCEPTION"
+      ],
+      "anchors": [
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Maw",
+          "start": 20,
+          "end": 23,
+          "confidence": 0.5737553834915161
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Potbelly",
+          "start": 31,
+          "end": 39,
+          "confidence": 0.9041570425033569
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "...",
+          "start": 39,
+          "end": 42,
+          "confidence": 0.6661256551742554
+        },
+        {
+          "tag": "NEGATION",
+          "text": "...",
+          "start": 39,
+          "end": 42,
+          "confidence": 0.6298965215682983
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Maw",
+          "start": 20,
+          "end": 23,
+          "confidence": 0.99732506275177
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Potbelly",
+          "start": 31,
+          "end": 39,
+          "confidence": 0.9966287016868591
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9968972206115723,
+          "semantic_score": 0.44216710329055786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9962115287780762,
+          "semantic_score": 0.4332464337348938,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9958081245422363,
+          "semantic_score": 0.42647963762283325,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9953291416168213,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9826287031173706,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9542199969291687,
+          "semantic_score": 0.42647963762283325,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.7069346904754639,
+          "semantic_score": 0.4332464337348938,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "There are other combinations also..",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9941853880882263,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9935628175735474,
+          "semantic_score": 0.23285767436027527,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9931495785713196,
+          "semantic_score": 0.2517137825489044,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9901425838470459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "As mentioned by precious poster, you need to combine correct elements in order to breed your desired monster (in this instance, you need Water, Snow & Leaf to get Bowgart).",
+      "tags": [
+        "CAUSE",
+        "RESULT",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "precious poster",
+          "start": 16,
+          "end": 31,
+          "confidence": 0.7089014649391174
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Water",
+          "start": 137,
+          "end": 142,
+          "confidence": 0.6558860540390015
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Snow",
+          "start": 144,
+          "end": 148,
+          "confidence": 0.47849971055984497
+        },
+        {
+          "tag": "RESULT",
+          "text": "Bowgart",
+          "start": 163,
+          "end": 170,
+          "confidence": 0.9882702827453613
+        }
+      ],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "precious poster",
+          "start": 16,
+          "end": 31,
+          "confidence": 0.9998798370361328
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Bowgart",
+          "start": 163,
+          "end": 170,
+          "confidence": 0.9995182752609253
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9958081245422363,
+          "semantic_score": 0.42647963762283325,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9919963479042053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9901425838470459,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B02",
+          "confidence": 0.9896923899650574,
+          "semantic_score": 0.42647963762283325,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9875703454017639,
+          "semantic_score": 0.4506060481071472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9542199969291687,
+          "semantic_score": 0.42647963762283325,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9283690452575684,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 35
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "My Singing Monsters: Shugabeats Monster breeding guide.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shugabeats",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.7071310877799988
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Shugabeats",
+          "start": 21,
+          "end": 31,
+          "confidence": 0.6477514505386353
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.995147168636322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9929389953613281,
+          "semantic_score": 0.7910479307174683,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9919963479042053,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9919913411140442,
+          "semantic_score": 0.616483211517334,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9900521636009216,
+          "semantic_score": 0.616483211517334,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9829416871070862,
+          "semantic_score": 0.7910479307174683,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9743360877037048,
+          "semantic_score": 0.7150560021400452,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9283690452575684,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "You must obtain the Shugabush Monster from the other island.",
+      "tags": [
+        "NEGATION",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Shugabush Monster",
+          "start": 20,
+          "end": 37,
+          "confidence": 0.8810734748840332
+        },
+        {
+          "tag": "CONDITION",
+          "text": "other island",
+          "start": 47,
+          "end": 59,
+          "confidence": 0.9559440612792969
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shugabush Monster",
+          "start": 20,
+          "end": 37,
+          "confidence": 0.9993242025375366
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "other island",
+          "start": 47,
+          "end": 59,
+          "confidence": 0.5117015242576599
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "other island",
+          "start": 47,
+          "end": 59,
+          "confidence": 0.9771522879600525
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9964137673377991,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9960668683052063,
+          "semantic_score": 0.4201335310935974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.995147168636322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B07",
+          "confidence": 0.9926188588142395,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9883798360824585,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "Doing this will turn your Shugabush Monsters into an egg then you will need to hatch them and then buy the breeding structure then breed them using the combination below.o breed the Shugabeats, you need to use the Shugabush and the Furcorn in the Shugabush Island breeding structure to get this monster.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "egg",
+          "start": 53,
+          "end": 56,
+          "confidence": 0.5925324559211731
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "Shugabush",
+          "start": 214,
+          "end": 223,
+          "confidence": 0.6806765794754028
+        },
+        {
+          "tag": "CONDITION",
+          "text": "Shugabush Island breeding structure",
+          "start": 247,
+          "end": 282,
+          "confidence": 0.5924733281135559
+        },
+        {
+          "tag": "RESULT",
+          "text": "monster",
+          "start": 295,
+          "end": 302,
+          "confidence": 0.5002787709236145
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shugabush Monsters",
+          "start": 26,
+          "end": 44,
+          "confidence": 0.9068993926048279
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shugabeats",
+          "start": 182,
+          "end": 192,
+          "confidence": 0.8987200260162354
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Furcorn",
+          "start": 232,
+          "end": 239,
+          "confidence": 0.9144261479377747
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shugabush",
+          "start": 247,
+          "end": 256,
+          "confidence": 0.9303052425384521
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breeding structure",
+          "start": 264,
+          "end": 282,
+          "confidence": 0.9211074113845825
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "monster",
+          "start": 295,
+          "end": 302,
+          "confidence": 0.6266682147979736
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B10",
+          "confidence": 0.9967553019523621,
+          "semantic_score": 0.4619828164577484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B06",
+          "confidence": 0.9966713786125183,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9964137673377991,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B06",
+          "confidence": 0.9960507750511169,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9900521636009216,
+          "semantic_score": 0.616483211517334,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9883798360824585,
+          "semantic_score": 0.6406404376029968,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9875703454017639,
+          "semantic_score": 0.4506060481071472,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9837152361869812,
+          "semantic_score": 0.4619828164577484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9797599911689758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 56
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "BREEDING NOTES: Keep in mind that breeding the monsters left or right does not matter.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "left or right",
+          "start": 56,
+          "end": 69,
+          "confidence": 0.5579946637153625
+        },
+        {
+          "tag": "NEGATION",
+          "text": "does not matter",
+          "start": 70,
+          "end": 85,
+          "confidence": 0.5259210467338562
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "monsters",
+          "start": 47,
+          "end": 55,
+          "confidence": 0.9712151885032654
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9955999851226807,
+          "semantic_score": 0.5419467687606812,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.994664192199707,
+          "semantic_score": 0.5386327505111694,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9944267272949219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9944041967391968,
+          "semantic_score": 0.4828043580055237,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9797599911689758,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "Generation 2 My Singing Monsters Combo Breeding.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Generation 2",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.831960916519165
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Generation 2",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.5383410453796387
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Singing Monsters",
+          "start": 16,
+          "end": 32,
+          "confidence": 0.8058505058288574
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9941644072532654,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9937404990196228,
+          "semantic_score": 0.6319642066955566,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9931898713111877,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.991569459438324,
+          "semantic_score": 0.8356958031654358,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9743360877037048,
+          "semantic_score": 0.7150560021400452,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7036411166191101,
+          "semantic_score": 0.6319642066955566,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "Generation 2 monsters can be created by breeding two Generation 1 monsters or combination of a basic and a Generation 1 monster.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Generation 2",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.9285451769828796
+        },
+        {
+          "tag": "CAUSE",
+          "text": "breeding two Generation 1 monsters",
+          "start": 40,
+          "end": 74,
+          "confidence": 0.66986483335495
+        },
+        {
+          "tag": "CAUSE",
+          "text": "combination",
+          "start": 78,
+          "end": 89,
+          "confidence": 0.4880092740058899
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Generation 1",
+          "start": 107,
+          "end": 119,
+          "confidence": 0.9547553062438965
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Generation 2 monsters",
+          "start": 0,
+          "end": 21,
+          "confidence": 0.9952223896980286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Generation 1 monsters",
+          "start": 53,
+          "end": 74,
+          "confidence": 0.995960533618927
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "basic",
+          "start": 95,
+          "end": 100,
+          "confidence": 0.9747734665870667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Generation 1 monster",
+          "start": 107,
+          "end": 127,
+          "confidence": 0.97735196352005
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9961727261543274,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9944041967391968,
+          "semantic_score": 0.4828043580055237,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9937404990196228,
+          "semantic_score": 0.6319642066955566,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9931495785713196,
+          "semantic_score": 0.2517137825489044,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9837152361869812,
+          "semantic_score": 0.4619828164577484,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7036411166191101,
+          "semantic_score": 0.6319642066955566,
+          "candidate_channels": [
+            "adjacent",
+            "anchor",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "Either breeding method is not 100% guarantee.",
+      "tags": [
+        "NUMERIC",
+        "EXCEPTION",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "breeding method",
+          "start": 7,
+          "end": 22,
+          "confidence": 0.6578378677368164
+        },
+        {
+          "tag": "EXCEPTION",
+          "text": "not 100% guarantee",
+          "start": 26,
+          "end": 44,
+          "confidence": 0.6553075909614563
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "100%",
+          "start": 30,
+          "end": 34,
+          "confidence": 0.873979389667511
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "breeding method",
+          "start": 7,
+          "end": 22,
+          "confidence": 0.8858509659767151
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9963930249214172,
+          "semantic_score": 0.4810921549797058,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9962115287780762,
+          "semantic_score": 0.4332464337348938,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9961727261543274,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9955999851226807,
+          "semantic_score": 0.5419467687606812,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.7069346904754639,
+          "semantic_score": 0.4332464337348938,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 9
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "Simply keep on trying if you fail to get the breed that you are looking for.thereal",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "thereal",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.6522974371910095
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "thereal",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.8925665020942688
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "thereal",
+          "start": 76,
+          "end": 83,
+          "confidence": 0.7154307961463928
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9968972206115723,
+          "semantic_score": 0.44216710329055786,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9963930249214172,
+          "semantic_score": 0.4810921549797058,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9959040284156799,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9907159805297852,
+          "semantic_score": 0.41445547342300415,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B13",
+          "confidence": 0.9009382128715515,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "My Singing Monsters Breed Combo.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Singing Monsters Breed Combo",
+          "start": 3,
+          "end": 31,
+          "confidence": 0.846657931804657
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9959040284156799,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.994664192199707,
+          "semantic_score": 0.5386327505111694,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9946422576904297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9944092631340027,
+          "semantic_score": 0.3164861798286438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9829416871070862,
+          "semantic_score": 0.7910479307174683,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9009382128715515,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "Ethereal monsters and island are special additions to the game on My Singing Monsters\u2019 1 year anniversary.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Ethereal monsters",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9541381597518921
+        },
+        {
+          "tag": "NEGATION",
+          "text": "island",
+          "start": 22,
+          "end": 28,
+          "confidence": 0.9753897190093994
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1 year",
+          "start": 87,
+          "end": 93,
+          "confidence": 0.6183463931083679
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "1 year anniversary",
+          "start": 87,
+          "end": 105,
+          "confidence": 0.7081177234649658
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ethereal monsters",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9895026683807373
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "island",
+          "start": 22,
+          "end": 28,
+          "confidence": 0.9787219166755676
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Singing Monsters",
+          "start": 69,
+          "end": 85,
+          "confidence": 0.8649091124534607
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960668683052063,
+          "semantic_score": 0.4201335310935974,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.995184600353241,
+          "semantic_score": 0.5624972581863403,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9946422576904297,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9931898713111877,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 19
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "Ethereal monsters possess special elements: Plasma, Mech, Shadow, Crystal, and Poison.",
+      "tags": [
+        "NEGATION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Plasma",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.9999157190322876
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Mech",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.9998457431793213
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Shadow",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.9998791217803955
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Crystal",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.9999706745147705
+        },
+        {
+          "tag": "NEGATION",
+          "text": "Poison",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.9997711777687073
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ethereal monsters",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.9919419288635254
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Plasma",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.8887729644775391
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Mech",
+          "start": 52,
+          "end": 56,
+          "confidence": 0.9347110986709595
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Shadow",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.9457994103431702
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Crystal",
+          "start": 66,
+          "end": 73,
+          "confidence": 0.968998908996582
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Poison",
+          "start": 79,
+          "end": 85,
+          "confidence": 0.9073678851127625
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B16",
+          "confidence": 0.9956721067428589,
+          "semantic_score": 0.7595210075378418,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9916812777519226,
+          "semantic_score": 0.5431371331214905,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9899619817733765,
+          "semantic_score": 0.24102149903774261,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 17
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "Basic Ethereal monsters are consider very rare.",
+      "tags": [
+        "FREQUENCY"
+      ],
+      "anchors": [
+        {
+          "tag": "FREQUENCY",
+          "text": "very rare",
+          "start": 37,
+          "end": 46,
+          "confidence": 0.9381299614906311
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Ethereal monsters",
+          "start": 6,
+          "end": 23,
+          "confidence": 0.9609891772270203
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9956721067428589,
+          "semantic_score": 0.7595210075378418,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.995184600353241,
+          "semantic_score": 0.5624972581863403,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9944092631340027,
+          "semantic_score": 0.3164861798286438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B13",
+          "confidence": 0.7015720009803772,
+          "semantic_score": 0.3164861798286438,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 8
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.063449099994614,
+      "neighbor_search": 11.511976800000411,
+      "relation_candidate_build": 0.0003434999962337315,
+      "relation_inference": 12.371737200010102
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 16,
+    "relation_candidate_count": 68,
+    "visible_relation_count": 63,
+    "internal_relation_count": 26
+  }
+}

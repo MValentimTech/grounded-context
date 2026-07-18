@@ -1,0 +1,2901 @@
+{
+  "case_id": "15455",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "cff93fab0a22cebb",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "How did the colonists react to the stamp act of 1765?",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "stamp act of 1765",
+          "start": 35,
+          "end": 52,
+          "confidence": 0.9987138509750366
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1765",
+          "start": 48,
+          "end": 52,
+          "confidence": 0.9988873600959778
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonists",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.9853567481040955
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "stamp act of 1765",
+          "start": 35,
+          "end": 52,
+          "confidence": 0.6471443176269531
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "stamp act of 1765",
+          "start": 35,
+          "end": 52,
+          "confidence": 0.8805955052375793
+        }
+      ],
+      "relations": [
+        {
+          "label": "CAUSES",
+          "target_block_id": "B21",
+          "confidence": 0.9883909225463867,
+          "semantic_score": 0.32917630672454834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B06",
+          "confidence": 0.988335907459259,
+          "semantic_score": 0.6310142278671265,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B20",
+          "confidence": 0.9863141775131226,
+          "semantic_score": 0.6443270444869995,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B11",
+          "confidence": 0.9851130247116089,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9855090975761414,
+          "semantic_score": 0.5821806192398071,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9750483632087708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9690091013908386,
+          "semantic_score": 0.43923628330230713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9397616982460022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "The colonists reacted in many ways, violent and non-violent.",
+      "tags": [
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "RESULT",
+          "text": "violent",
+          "start": 36,
+          "end": 43,
+          "confidence": 0.8099786639213562
+        },
+        {
+          "tag": "RESULT",
+          "text": "non-violent",
+          "start": 48,
+          "end": 59,
+          "confidence": 0.878724217414856
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonists",
+          "start": 4,
+          "end": 13,
+          "confidence": 0.9985393285751343
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9943227767944336,
+          "semantic_score": 0.22451427578926086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9943165183067322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9941616654396057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9934210181236267,
+          "semantic_score": 0.467456579208374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9872204661369324,
+          "semantic_score": 0.22451427578926086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9857757687568665,
+          "semantic_score": 0.467456579208374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9750483632087708,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.6972466111183167,
+          "semantic_score": 0.22451427578926086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.633547306060791,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Most times it would start out as a peaceful protest like holding signs and saying chants like No Taxation without\u2026 Representation.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "peaceful protest",
+          "start": 35,
+          "end": 51,
+          "confidence": 0.9635855555534363
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "No Taxation without\u2026 Representation",
+          "start": 94,
+          "end": 129,
+          "confidence": 0.7892419695854187
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9950466156005859,
+          "semantic_score": 0.37763336300849915,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9941616654396057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9918345212936401,
+          "semantic_score": 0.3544674515724182,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9914101958274841,
+          "semantic_score": 0.5068644285202026,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "Then some of the Red Coats would come along to cause a fight and get people arrested.",
+      "tags": [
+        "CAUSE",
+        "RESULT"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "Red Coats",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.5644539594650269
+        },
+        {
+          "tag": "CAUSE",
+          "text": "fight",
+          "start": 55,
+          "end": 60,
+          "confidence": 0.9350331425666809
+        },
+        {
+          "tag": "RESULT",
+          "text": "arrested",
+          "start": 76,
+          "end": 84,
+          "confidence": 0.992301344871521
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Red Coats",
+          "start": 17,
+          "end": 26,
+          "confidence": 0.9766966104507446
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 69,
+          "end": 75,
+          "confidence": 0.8715856075286865
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.996491014957428,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9960671067237854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9950466156005859,
+          "semantic_score": 0.37763336300849915,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CAUSES",
+          "target_block_id": "B05",
+          "confidence": 0.9949799180030823,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9946407079696655,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9893414974212646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9872204661369324,
+          "semantic_score": 0.22451427578926086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9857202172279358,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9681620597839355,
+          "semantic_score": 0.23675529658794403,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.6972466111183167,
+          "semantic_score": 0.22451427578926086,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 18
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "April: SUGAR ACT & CURRENCY ACT are passed by Parliament.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "April",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8946289420127869
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "April",
+          "start": 0,
+          "end": 5,
+          "confidence": 0.8362442851066589
+        },
+        {
+          "tag": "CAUSE",
+          "text": "SUGAR ACT",
+          "start": 7,
+          "end": 16,
+          "confidence": 0.6980606317520142
+        },
+        {
+          "tag": "CAUSE",
+          "text": "CURRENCY ACT",
+          "start": 19,
+          "end": 31,
+          "confidence": 0.5593220591545105
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "SUGAR ACT",
+          "start": 7,
+          "end": 16,
+          "confidence": 0.45129895210266113
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Parliament",
+          "start": 46,
+          "end": 56,
+          "confidence": 0.9581693410873413
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.996491014957428,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9942033886909485,
+          "semantic_score": 0.5889691114425659,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B04",
+          "confidence": 0.9939985275268555,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9936514496803284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9946407079696655,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B04",
+          "confidence": 0.9893414974212646,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9840652346611023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9829710125923157,
+          "semantic_score": 0.5889691114425659,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B14",
+          "confidence": 0.9761106371879578,
+          "semantic_score": 0.5421147346496582,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "1765____.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1765____",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.7198342084884644
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9945088028907776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9940181970596313,
+          "semantic_score": 0.5754711627960205,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9936514496803284,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9933736324310303,
+          "semantic_score": 0.8051908016204834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "March 22:",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "March 22",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9565207958221436
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "March 22",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8904209733009338
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9945088028907776,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9922635555267334,
+          "semantic_score": 0.36452674865722656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9825793504714966,
+          "semantic_score": 0.3051152229309082,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9814147353172302,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "STAMP ACT is passed by Parliament to raise funds for the mainte-.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "STAMP ACT",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.9550139904022217
+        },
+        {
+          "tag": "NEGATION",
+          "text": "mainte-",
+          "start": 57,
+          "end": 64,
+          "confidence": 0.6221093535423279
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "STAMP ACT",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.6362548470497131
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "STAMP ACT",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8385411500930786
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Parliament",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.9195683002471924
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "mainte-",
+          "start": 57,
+          "end": 64,
+          "confidence": 0.7965371012687683
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9942033886909485,
+          "semantic_score": 0.5889691114425659,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.993257999420166,
+          "semantic_score": 0.6830636262893677,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9920675754547119,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9918528199195862,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9829710125923157,
+          "semantic_score": 0.5889691114425659,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9785948395729065,
+          "semantic_score": 0.37768736481666565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9429122805595398,
+          "semantic_score": 0.5477912425994873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "nance of British troops in the colonies.",
+      "tags": [
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "British troops",
+          "start": 9,
+          "end": 23,
+          "confidence": 0.4605821669101715
+        },
+        {
+          "tag": "CONDITION",
+          "text": "colonies",
+          "start": 31,
+          "end": 39,
+          "confidence": 0.6266897320747375
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "British troops",
+          "start": 9,
+          "end": 23,
+          "confidence": 0.711398184299469
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonies",
+          "start": 31,
+          "end": 39,
+          "confidence": 0.93045973777771
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9922690987586975,
+          "semantic_score": 0.4244154393672943,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9920675754547119,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9904708862304688,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B08",
+          "confidence": 0.9890627264976501,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9769922494888306,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9583274126052856,
+          "semantic_score": 0.4244154393672943,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9081416726112366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 8
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "The first direct tax imposed.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "direct tax",
+          "start": 10,
+          "end": 20,
+          "confidence": 0.756412148475647
+        }
+      ],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9934163093566895,
+          "semantic_score": 0.4625273644924164,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9914884567260742,
+          "semantic_score": 0.37768736481666565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9877822995185852,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.976452648639679,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9785948395729065,
+          "semantic_score": 0.37768736481666565,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9769922494888306,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.7432759404182434,
+          "semantic_score": 0.4625273644924164,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B11",
+      "title": "",
+      "text": "on the colonists, it requires the use of tax-stamped paper for all.",
+      "tags": [
+        "CONDITION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "tax-stamped paper",
+          "start": 41,
+          "end": 58,
+          "confidence": 0.7170593738555908
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "tax-stamped paper",
+          "start": 41,
+          "end": 58,
+          "confidence": 0.8679506182670593
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonists",
+          "start": 7,
+          "end": 16,
+          "confidence": 0.9953535795211792
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9944649338722229,
+          "semantic_score": 0.4953594207763672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9943165183067322,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9934163093566895,
+          "semantic_score": 0.4625273644924164,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9932835102081299,
+          "semantic_score": 0.6820012331008911,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B12",
+          "confidence": 0.9739454984664917,
+          "semantic_score": 0.4953594207763672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9397616982460022,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.7432759404182434,
+          "semantic_score": 0.4625273644924164,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.633547306060791,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 16
+    },
+    {
+      "block_id": "B12",
+      "title": "",
+      "text": "newspapers, magazines, legal documents, etc. 1765____.",
+      "tags": [
+        "NUMERIC",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "newspapers",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9216177463531494
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "magazines",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.8911967873573303
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "legal documents",
+          "start": 23,
+          "end": 38,
+          "confidence": 0.8660353422164917
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "1765____",
+          "start": 45,
+          "end": 53,
+          "confidence": 0.6070160269737244
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "newspapers",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.760689377784729
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "newspapers",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.637749195098877
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "magazines",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.7975965738296509
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "magazines",
+          "start": 12,
+          "end": 21,
+          "confidence": 0.6038709282875061
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "legal documents",
+          "start": 23,
+          "end": 38,
+          "confidence": 0.8133877515792847
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "legal documents",
+          "start": 23,
+          "end": 38,
+          "confidence": 0.5688106417655945
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9944649338722229,
+          "semantic_score": 0.4953594207763672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9933736324310303,
+          "semantic_score": 0.8051908016204834,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.992416262626648,
+          "semantic_score": 0.4350830316543579,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9859721660614014,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9855090975761414,
+          "semantic_score": 0.5821806192398071,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B11",
+          "confidence": 0.9739454984664917,
+          "semantic_score": 0.4953594207763672,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B13",
+      "title": "",
+      "text": "March 22:",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "March 22",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9565207958221436
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "March 22",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.8904209733009338
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9922635555267334,
+          "semantic_score": 0.36452674865722656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.9859721660614014,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9825793504714966,
+          "semantic_score": 0.3051152229309082,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9785943031311035,
+          "semantic_score": 1.0,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 3
+    },
+    {
+      "block_id": "B14",
+      "title": "",
+      "text": "STAMP ACT is passed by Parliament to fund the maintenance.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "STAMP ACT",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8980785608291626
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "STAMP ACT",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.7157461643218994
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "STAMP ACT",
+          "start": 0,
+          "end": 9,
+          "confidence": 0.8509754538536072
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Parliament",
+          "start": 23,
+          "end": 33,
+          "confidence": 0.9781397581100464
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "maintenance",
+          "start": 46,
+          "end": 57,
+          "confidence": 0.6349605917930603
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9924915432929993,
+          "semantic_score": 0.7414427995681763,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9921739101409912,
+          "semantic_score": 0.5421147346496582,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.9897012710571289,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9894359111785889,
+          "semantic_score": 0.8467598557472229,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9761106371879578,
+          "semantic_score": 0.5421147346496582,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 11
+    },
+    {
+      "block_id": "B15",
+      "title": "",
+      "text": "of British troops in the colonies after the French and Indian War.",
+      "tags": [
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "French and Indian War",
+          "start": 44,
+          "end": 65,
+          "confidence": 0.8933752775192261
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "British troops",
+          "start": 3,
+          "end": 17,
+          "confidence": 0.872165322303772
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonies",
+          "start": 25,
+          "end": 33,
+          "confidence": 0.9642623662948608
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "French and Indian War",
+          "start": 44,
+          "end": 65,
+          "confidence": 0.7818995714187622
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9922009706497192,
+          "semantic_score": 0.4447772204875946,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9912458062171936,
+          "semantic_score": 0.4337230920791626,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9907673001289368,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B14",
+          "confidence": 0.9902635812759399,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9768363833427429,
+          "semantic_score": 0.4447772204875946,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B16",
+          "confidence": 0.9670441746711731,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9128385186195374,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B16",
+      "title": "",
+      "text": "The first direct tax imposed by Parliament, it requires the use of.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Parliament",
+          "start": 32,
+          "end": 42,
+          "confidence": 0.9356486797332764
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9809891581535339,
+          "semantic_score": 0.5477912425994873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9803020358085632,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B15",
+          "confidence": 0.977508008480072,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9741407036781311,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9840652346611023,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9670441746711731,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.9429122805595398,
+          "semantic_score": 0.5477912425994873,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B17",
+      "title": "",
+      "text": "tax-stamped paper for all newspapers, legal documents, etc.",
+      "tags": [
+        "NEGATION",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "tax-stamped paper",
+          "start": 0,
+          "end": 17,
+          "confidence": 0.6695599555969238
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "newspapers",
+          "start": 26,
+          "end": 36,
+          "confidence": 0.7923941612243652
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "legal documents",
+          "start": 38,
+          "end": 53,
+          "confidence": 0.7773501873016357
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "newspapers",
+          "start": 26,
+          "end": 36,
+          "confidence": 0.9380002021789551
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "newspapers",
+          "start": 26,
+          "end": 36,
+          "confidence": 0.8186677694320679
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "legal documents",
+          "start": 38,
+          "end": 53,
+          "confidence": 0.9477477073669434
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "legal documents",
+          "start": 38,
+          "end": 53,
+          "confidence": 0.8689045906066895
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9932835102081299,
+          "semantic_score": 0.6820012331008911,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9885282516479492,
+          "semantic_score": 0.4287729263305664,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.985751211643219,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B18",
+          "confidence": 0.9838343858718872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 13
+    },
+    {
+      "block_id": "B18",
+      "title": "",
+      "text": "Summer/Fall: Public protests, legislative resolutions, town meetings, and.",
+      "tags": [
+        "TEMPORAL",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Summer/Fall",
+          "start": 0,
+          "end": 11,
+          "confidence": 0.9596079587936401
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Public protests",
+          "start": 13,
+          "end": 28,
+          "confidence": 0.9925117492675781
+        },
+        {
+          "tag": "CAUSE",
+          "text": "legislative resolutions",
+          "start": 30,
+          "end": 53,
+          "confidence": 0.9521548748016357
+        },
+        {
+          "tag": "CAUSE",
+          "text": "town meetings",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.9482679963111877
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Public protests",
+          "start": 13,
+          "end": 28,
+          "confidence": 0.9636021852493286
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "legislative resolutions",
+          "start": 30,
+          "end": 53,
+          "confidence": 0.9002572894096375
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "town meetings",
+          "start": 55,
+          "end": 68,
+          "confidence": 0.9686130881309509
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9914101958274841,
+          "semantic_score": 0.5068644285202026,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9883628487586975,
+          "semantic_score": 0.23675529658794403,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B04",
+          "confidence": 0.9865375757217407,
+          "semantic_score": 0.23675529658794403,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B17",
+          "confidence": 0.9838343858718872,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9821522831916809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9681620597839355,
+          "semantic_score": 0.23675529658794403,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 15
+    },
+    {
+      "block_id": "B19",
+      "title": "",
+      "text": "citizen boycotts of British goods occur throughout the colonies.",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CONDITION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "citizen boycotts",
+          "start": 0,
+          "end": 16,
+          "confidence": 0.8467940092086792
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "British",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.4762119650840759
+        },
+        {
+          "tag": "CONDITION",
+          "text": "colonies",
+          "start": 55,
+          "end": 63,
+          "confidence": 0.673489511013031
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "British goods",
+          "start": 20,
+          "end": 33,
+          "confidence": 0.4883330762386322
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "British",
+          "start": 20,
+          "end": 27,
+          "confidence": 0.6220804452896118
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonies",
+          "start": 55,
+          "end": 63,
+          "confidence": 0.9190469980239868
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.993064820766449,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9918345212936401,
+          "semantic_score": 0.3544674515724182,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B11",
+          "confidence": 0.9916567802429199,
+          "semantic_score": 0.44931560754776,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9916280508041382,
+          "semantic_score": 0.45103803277015686,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B18",
+          "confidence": 0.9821522831916809,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.9634125232696533,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9128385186195374,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9081416726112366,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B20",
+      "title": "",
+      "text": "Nov. 1: Stamp Act goes into effect.",
+      "tags": [
+        "NUMERIC",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Nov. 1",
+          "start": 0,
+          "end": 6,
+          "confidence": 0.9952933192253113
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Stamp Act",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.9914427399635315
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Stamp Act",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.9871711134910583
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "Stamp Act",
+          "start": 8,
+          "end": 17,
+          "confidence": 0.893829882144928
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9922034740447998,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9920445680618286,
+          "semantic_score": 0.7185462713241577,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.990908145904541,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B19",
+          "confidence": 0.9897609353065491,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 10
+    },
+    {
+      "block_id": "B21",
+      "title": "",
+      "text": "1766____.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "1766____",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.7279614210128784
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9940181970596313,
+          "semantic_score": 0.5754711627960205,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B12",
+          "confidence": 0.992416262626648,
+          "semantic_score": 0.4350830316543579,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B20",
+          "confidence": 0.9922034740447998,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.985923171043396,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B22",
+      "title": "",
+      "text": "March 18: STAMP ACT is repealed by Parliament, which also passes.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "CAUSE",
+        "RESULT",
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "March 18",
+          "start": 0,
+          "end": 8,
+          "confidence": 0.9696148037910461
+        },
+        {
+          "tag": "CAUSE",
+          "text": "STAMP ACT",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.835493266582489
+        },
+        {
+          "tag": "NEGATION",
+          "text": "repealed",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.6755322813987732
+        },
+        {
+          "tag": "RESULT",
+          "text": "repealed",
+          "start": 23,
+          "end": 31,
+          "confidence": 0.6587335467338562
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "passes",
+          "start": 58,
+          "end": 64,
+          "confidence": 0.7180035710334778
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "STAMP ACT",
+          "start": 10,
+          "end": 19,
+          "confidence": 0.7615013122558594
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Parliament",
+          "start": 35,
+          "end": 45,
+          "confidence": 0.9713369607925415
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.993257999420166,
+          "semantic_score": 0.6830636262893677,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.9924915432929993,
+          "semantic_score": 0.7414427995681763,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9922635555267334,
+          "semantic_score": 0.36452674865722656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B13",
+          "confidence": 0.9922635555267334,
+          "semantic_score": 0.36452674865722656,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 14
+    },
+    {
+      "block_id": "B23",
+      "title": "",
+      "text": "DECLARATORY ACT to affirm its authority to \u201cmake laws . .",
+      "tags": [
+        "ABSOLUTE_SCOPE",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "DECLARATORY ACT",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.7019370198249817
+        },
+        {
+          "tag": "ABSOLUTE_SCOPE",
+          "text": "authority",
+          "start": 30,
+          "end": 39,
+          "confidence": 0.5268347859382629
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "DECLARATORY ACT",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.4523026645183563
+        },
+        {
+          "label": "SOURCE_ENTITY",
+          "text": "DECLARATORY ACT",
+          "start": 0,
+          "end": 15,
+          "confidence": 0.7370576858520508
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "authority",
+          "start": 30,
+          "end": 39,
+          "confidence": 0.6221728324890137
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "laws",
+          "start": 49,
+          "end": 53,
+          "confidence": 0.4537223279476166
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9890233278274536,
+          "semantic_score": 0.34849879145622253,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B22",
+          "confidence": 0.9836984872817993,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B22",
+          "confidence": 0.9777104258537292,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B14",
+          "confidence": 0.976881206035614,
+          "semantic_score": 0.3512383699417114,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B24",
+      "title": "",
+      "text": ".",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B21",
+          "confidence": 0.9858037233352661,
+          "semantic_score": 0.13609164953231812,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9811813235282898,
+          "semantic_score": 0.265049010515213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B23",
+          "confidence": 0.9752787947654724,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9660228490829468,
+          "semantic_score": 0.5665631294250488,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 1
+    },
+    {
+      "block_id": "B25",
+      "title": "",
+      "text": "of.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9936476349830627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9913241863250732,
+          "semantic_score": 0.2179410457611084,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B27",
+          "confidence": 0.9882007837295532,
+          "semantic_score": 0.26996538043022156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9660228490829468,
+          "semantic_score": 0.5665631294250488,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.968696117401123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    },
+    {
+      "block_id": "B26",
+      "title": "",
+      "text": "sufficient force and validity to bind the colonies and people of.",
+      "tags": [
+        "NEGATION",
+        "CAUSE"
+      ],
+      "anchors": [
+        {
+          "tag": "CAUSE",
+          "text": "force",
+          "start": 11,
+          "end": 16,
+          "confidence": 0.6775705218315125
+        },
+        {
+          "tag": "NEGATION",
+          "text": "colonies",
+          "start": 42,
+          "end": 50,
+          "confidence": 0.46795374155044556
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "colonies",
+          "start": 42,
+          "end": 50,
+          "confidence": 0.9346665740013123
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 55,
+          "end": 61,
+          "confidence": 0.955715000629425
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B04",
+          "confidence": 0.9960671067237854,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9936476349830627,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9934210181236267,
+          "semantic_score": 0.467456579208374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.993064820766449,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9857757687568665,
+          "semantic_score": 0.467456579208374,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B04",
+          "confidence": 0.9857202172279358,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B15",
+          "confidence": 0.9768363833427429,
+          "semantic_score": 0.4447772204875946,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.9690091013908386,
+          "semantic_score": 0.43923628330230713,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B25",
+          "confidence": 0.968696117401123,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B19",
+          "confidence": 0.9634125232696533,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9583274126052856,
+          "semantic_score": 0.4244154393672943,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B27",
+          "confidence": 0.7641637921333313,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    },
+    {
+      "block_id": "B27",
+      "title": "",
+      "text": "America .",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B25",
+          "confidence": 0.9882007837295532,
+          "semantic_score": 0.26996538043022156,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B19",
+          "confidence": 0.9850062727928162,
+          "semantic_score": 0.2232956886291504,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B24",
+          "confidence": 0.9811813235282898,
+          "semantic_score": 0.265049010515213,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B26",
+          "confidence": 0.9805468916893005,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B26",
+          "confidence": 0.7641637921333313,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 2
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.759022600002936,
+      "neighbor_search": 11.532245099995635,
+      "relation_candidate_build": 0.0006577000021934509,
+      "relation_inference": 15.412543899990851
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 27,
+    "relation_candidate_count": 150,
+    "visible_relation_count": 108,
+    "internal_relation_count": 58
+  }
+}

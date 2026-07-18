@@ -1,0 +1,1557 @@
+{
+  "case_id": "15552",
+  "benchmark": "ragtruth",
+  "structuring_signature": {
+    "sentence_parser_backend": "spacyparser",
+    "spacy_sentence_model": "en_core_web_sm",
+    "stanza_sentence_language": "en",
+    "gliner_model": "fastino/gliner2-base-v1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "relation_model": "cross-encoder/nli-deberta-v3-base",
+    "tag_threshold": 0.45,
+    "entity_threshold": 0.45,
+    "relation_threshold": 0.55,
+    "neighbor_count": 3,
+    "max_visible_relations": 4,
+    "gliner_batch_size": 8,
+    "max_sentence_tokens": 80
+  },
+  "source_context_hash": "19eeb28de378e2df",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "title": "",
+      "text": "If You Were Born Today, October 14: You have a great interest in, and eye for, form and structure.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "Born Today",
+          "start": 12,
+          "end": 22,
+          "confidence": 0.5233389139175415
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Today",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.830175518989563
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "October 14",
+          "start": 24,
+          "end": 34,
+          "confidence": 0.9493784308433533
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "You",
+          "start": 36,
+          "end": 39,
+          "confidence": 0.6314225792884827
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9955723285675049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.994421660900116,
+          "semantic_score": 0.6079078912734985,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9940104484558105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9928419589996338,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9806391596794128,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.97060227394104,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.8815308809280396,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.7741949558258057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B02",
+      "title": "",
+      "text": "You would make a good architect, interior decorator, designer, or any profession that combines art and structure.",
+      "tags": [
+        "COMPARISON"
+      ],
+      "anchors": [
+        {
+          "tag": "COMPARISON",
+          "text": "architect",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.4683758616447449
+        },
+        {
+          "tag": "COMPARISON",
+          "text": "designer",
+          "start": 53,
+          "end": 61,
+          "confidence": 0.5329310894012451
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "architect",
+          "start": 22,
+          "end": 31,
+          "confidence": 0.9953489899635315
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "interior decorator",
+          "start": 33,
+          "end": 51,
+          "confidence": 0.9861965775489807
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "designer",
+          "start": 53,
+          "end": 61,
+          "confidence": 0.9970172643661499
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "profession",
+          "start": 70,
+          "end": 80,
+          "confidence": 0.9275357127189636
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "art",
+          "start": 95,
+          "end": 98,
+          "confidence": 0.9004895091056824
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "structure",
+          "start": 103,
+          "end": 112,
+          "confidence": 0.8717616200447083
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.995329737663269,
+          "semantic_score": 0.20167125761508942,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9928419589996338,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B03",
+          "confidence": 0.9909152388572693,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "PRECEDES",
+          "target_block_id": "B05",
+          "confidence": 0.9886016249656677,
+          "semantic_score": 0.19973206520080566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9898797273635864,
+          "semantic_score": 0.20167125761508942,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9879196882247925,
+          "semantic_score": 0.19973206520080566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.9806391596794128,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.97060227394104,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9452449083328247,
+          "semantic_score": 0.19973206520080566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.8005666732788086,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B03",
+      "title": "",
+      "text": "Born Today: Personality Profiles.",
+      "tags": [
+        "NEGATION",
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "NEGATION",
+          "text": "Born Today",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.46955832839012146
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Today",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.6950748562812805
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "Today",
+          "start": 5,
+          "end": 10,
+          "confidence": 0.7644631862640381
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Personality Profiles",
+          "start": 12,
+          "end": 32,
+          "confidence": 0.9957177042961121
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9912794232368469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B02",
+          "confidence": 0.9909152388572693,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9885685443878174,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9811098575592041,
+          "semantic_score": 0.4810067415237427,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9145594239234924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.8005666732788086,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 6
+    },
+    {
+      "block_id": "B04",
+      "title": "",
+      "text": "What follows are general characteristics for people born on a date in any birth year, based on Astrology, Numerology, and Cartomancy.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION",
+        "CAUSE",
+        "EVIDENCE_ATTRIBUTION"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "date",
+          "start": 62,
+          "end": 66,
+          "confidence": 0.601900577545166
+        },
+        {
+          "tag": "CONDITION",
+          "text": "birth year",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.5198543667793274
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "birth year",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.7172750234603882
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "birth year",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.5218148827552795
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Astrology",
+          "start": 95,
+          "end": 104,
+          "confidence": 0.82719886302948
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Astrology",
+          "start": 95,
+          "end": 104,
+          "confidence": 0.7933387160301208
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Numerology",
+          "start": 106,
+          "end": 116,
+          "confidence": 0.7491176724433899
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Numerology",
+          "start": 106,
+          "end": 116,
+          "confidence": 0.7248079180717468
+        },
+        {
+          "tag": "CAUSE",
+          "text": "Cartomancy",
+          "start": 122,
+          "end": 132,
+          "confidence": 0.7050660252571106
+        },
+        {
+          "tag": "EVIDENCE_ATTRIBUTION",
+          "text": "Cartomancy",
+          "start": 122,
+          "end": 132,
+          "confidence": 0.7175700068473816
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people",
+          "start": 45,
+          "end": 51,
+          "confidence": 0.7177378535270691
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "date",
+          "start": 62,
+          "end": 66,
+          "confidence": 0.5298388004302979
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "birth year",
+          "start": 74,
+          "end": 84,
+          "confidence": 0.7585815787315369
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Astrology",
+          "start": 95,
+          "end": 104,
+          "confidence": 0.7295013070106506
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Numerology",
+          "start": 106,
+          "end": 116,
+          "confidence": 0.7548664808273315
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Cartomancy",
+          "start": 122,
+          "end": 132,
+          "confidence": 0.7861365079879761
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9840158224105835,
+          "semantic_score": 0.5256683826446533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B05",
+          "confidence": 0.9827535152435303,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9740796089172363,
+          "semantic_score": 0.37700021266937256,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B01",
+          "confidence": 0.9724918603897095,
+          "semantic_score": 0.5256683826446533,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        }
+      ],
+      "token_count": 25
+    },
+    {
+      "block_id": "B05",
+      "title": "",
+      "text": "If You Were Born Today, October 1: You are a success-oriented, charming, and personally powerful individual.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Today",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.7201971411705017
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "October 1",
+          "start": 24,
+          "end": 33,
+          "confidence": 0.9535284042358398
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "You",
+          "start": 35,
+          "end": 38,
+          "confidence": 0.4668876528739929
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "individual",
+          "start": 97,
+          "end": 107,
+          "confidence": 0.7854354977607727
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9933446645736694,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9932657480239868,
+          "semantic_score": 0.7169554829597473,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9910056591033936,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SUPPORTS",
+          "target_block_id": "B10",
+          "confidence": 0.9900897741317749,
+          "semantic_score": 0.24045133590698242,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9879196882247925,
+          "semantic_score": 0.19973206520080566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9830554723739624,
+          "semantic_score": 0.7169554829597473,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9745597839355469,
+          "semantic_score": 0.24045133590698242,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B02",
+          "confidence": 0.9452449083328247,
+          "semantic_score": 0.19973206520080566,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.6072956919670105,
+          "semantic_score": 0.31362807750701904,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 23
+    },
+    {
+      "block_id": "B06",
+      "title": "",
+      "text": "You are at your best when you are in control, your own boss, or working on your own.",
+      "tags": [
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "in control",
+          "start": 34,
+          "end": 44,
+          "confidence": 0.5116181969642639
+        },
+        {
+          "tag": "CONDITION",
+          "text": "your own boss",
+          "start": 46,
+          "end": 59,
+          "confidence": 0.4513182044029236
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "your",
+          "start": 11,
+          "end": 15,
+          "confidence": 0.4576623737812042
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 26,
+          "end": 29,
+          "confidence": 0.9873467087745667
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "boss",
+          "start": 55,
+          "end": 59,
+          "confidence": 0.9579654335975647
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "your own",
+          "start": 75,
+          "end": 83,
+          "confidence": 0.8456757068634033
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9973024129867554,
+          "semantic_score": 0.430163711309433,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9960087537765503,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9955723285675049,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9955659508705139,
+          "semantic_score": 0.5033119916915894,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B02",
+          "confidence": 0.9898797273635864,
+          "semantic_score": 0.20167125761508942,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.989307701587677,
+          "semantic_score": 0.5033119916915894,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9887363314628601,
+          "semantic_score": 0.430163711309433,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9773700833320618,
+          "semantic_score": 0.430163711309433,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9588813781738281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B01",
+          "confidence": 0.8815308809280396,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B01",
+          "confidence": 0.7741949558258057,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.6072956919670105,
+          "semantic_score": 0.31362807750701904,
+          "candidate_channels": [
+            "adjacent",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 21
+    },
+    {
+      "block_id": "B07",
+      "title": "",
+      "text": "However, you get along with others and have the necessary \u201cpeople skills\u201d to do so, although occasionally your impatience comes through!",
+      "tags": [
+        "FREQUENCY",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "CONDITION",
+          "text": "people skills",
+          "start": 59,
+          "end": 72,
+          "confidence": 0.7213685512542725
+        },
+        {
+          "tag": "FREQUENCY",
+          "text": "impatience",
+          "start": 111,
+          "end": 121,
+          "confidence": 0.9607338309288025
+        },
+        {
+          "tag": "TEMPORAL",
+          "text": "impatience",
+          "start": 111,
+          "end": 121,
+          "confidence": 0.4850335717201233
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "others",
+          "start": 28,
+          "end": 34,
+          "confidence": 0.7222872972488403
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "people skills",
+          "start": 59,
+          "end": 72,
+          "confidence": 0.9363290071487427
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9973024129867554,
+          "semantic_score": 0.430163711309433,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.9970787763595581,
+          "semantic_score": 0.38151460886001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9970285296440125,
+          "semantic_score": 0.2870272099971771,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B08",
+          "confidence": 0.9959200620651245,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9892781972885132,
+          "semantic_score": 0.38151460886001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9887363314628601,
+          "semantic_score": 0.430163711309433,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.9773700833320618,
+          "semantic_score": 0.430163711309433,
+          "candidate_channels": [
+            "adjacent",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.9528155326843262,
+          "semantic_score": 0.2870272099971771,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 26
+    },
+    {
+      "block_id": "B08",
+      "title": "",
+      "text": "Famous people born today: Charlton Heston, Jackie Collins, Anne Rice, Susan Sarandon, Alicia Silverstone, Rachael Leigh Cook, Buster Keaton.",
+      "tags": [
+        "NUMERIC"
+      ],
+      "anchors": [
+        {
+          "tag": "NUMERIC",
+          "text": "Charlton Heston",
+          "start": 26,
+          "end": 41,
+          "confidence": 0.8416124582290649
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Jackie Collins",
+          "start": 43,
+          "end": 57,
+          "confidence": 0.9604657292366028
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Anne Rice",
+          "start": 59,
+          "end": 68,
+          "confidence": 0.9843610525131226
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Susan Sarandon",
+          "start": 70,
+          "end": 84,
+          "confidence": 0.9261027574539185
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Alicia Silverstone",
+          "start": 86,
+          "end": 104,
+          "confidence": 0.9800658226013184
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Rachael Leigh Cook",
+          "start": 106,
+          "end": 124,
+          "confidence": 0.9002746343612671
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "Buster Keaton",
+          "start": 126,
+          "end": 139,
+          "confidence": 0.8683950901031494
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Charlton Heston",
+          "start": 26,
+          "end": 41,
+          "confidence": 0.9998366832733154
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Jackie Collins",
+          "start": 43,
+          "end": 57,
+          "confidence": 0.9988864064216614
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Anne Rice",
+          "start": 59,
+          "end": 68,
+          "confidence": 0.9994564652442932
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Susan Sarandon",
+          "start": 70,
+          "end": 84,
+          "confidence": 0.9992770552635193
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Alicia Silverstone",
+          "start": 86,
+          "end": 104,
+          "confidence": 0.9996933937072754
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Rachael Leigh Cook",
+          "start": 106,
+          "end": 124,
+          "confidence": 0.9992152452468872
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "Buster Keaton",
+          "start": 126,
+          "end": 139,
+          "confidence": 0.9993453621864319
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9959200620651245,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.9940586090087891,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "RESULTS_IN",
+          "target_block_id": "B09",
+          "confidence": 0.9863966107368469,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B05",
+          "confidence": 0.9853712320327759,
+          "semantic_score": 0.32798483967781067,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.7157134413719177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 27
+    },
+    {
+      "block_id": "B09",
+      "title": "",
+      "text": "If You Were Born Today, October 5: Although restless at heart, you are a person who craves stability and security.",
+      "tags": [
+        "NUMERIC",
+        "TEMPORAL",
+        "CONDITION"
+      ],
+      "anchors": [
+        {
+          "tag": "TEMPORAL",
+          "text": "Today",
+          "start": 17,
+          "end": 22,
+          "confidence": 0.8020541071891785
+        },
+        {
+          "tag": "NUMERIC",
+          "text": "October 5",
+          "start": 24,
+          "end": 33,
+          "confidence": 0.959105372428894
+        },
+        {
+          "tag": "CONDITION",
+          "text": "stability",
+          "start": 91,
+          "end": 100,
+          "confidence": 0.6683714985847473
+        },
+        {
+          "tag": "CONDITION",
+          "text": "security",
+          "start": 105,
+          "end": 113,
+          "confidence": 0.6543912887573242
+        }
+      ],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 63,
+          "end": 66,
+          "confidence": 0.8032317757606506
+        },
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "person",
+          "start": 73,
+          "end": 79,
+          "confidence": 0.524318277835846
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970285296440125,
+          "semantic_score": 0.2870272099971771,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9960087537765503,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B10",
+          "confidence": 0.994819700717926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.994421660900116,
+          "semantic_score": 0.6079078912734985,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B05",
+          "confidence": 0.9830554723739624,
+          "semantic_score": 0.7169554829597473,
+          "candidate_channels": [
+            "anchor",
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B10",
+          "confidence": 0.9682134389877319,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B06",
+          "confidence": 0.9588813781738281,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B07",
+          "confidence": 0.9528155326843262,
+          "semantic_score": 0.2870272099971771,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B03",
+          "confidence": 0.9145594239234924,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "anchor"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B10",
+          "confidence": 0.7957436442375183,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B08",
+          "confidence": 0.7157134413719177,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 24
+    },
+    {
+      "block_id": "B10",
+      "title": "",
+      "text": "This is why you work so hard at whatever you do.",
+      "tags": [
+        "ASSERTION"
+      ],
+      "anchors": [],
+      "entities": [
+        {
+          "label": "RELEVANT_ENTITY",
+          "text": "you",
+          "start": 12,
+          "end": 15,
+          "confidence": 0.9776408076286316
+        }
+      ],
+      "relations": [
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B07",
+          "confidence": 0.9970787763595581,
+          "semantic_score": 0.38151460886001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B06",
+          "confidence": 0.9955659508705139,
+          "semantic_score": 0.5033119916915894,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B09",
+          "confidence": 0.994819700717926,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "CONTRASTS_WITH",
+          "target_block_id": "B01",
+          "confidence": 0.9940104484558105,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "entity"
+          ],
+          "internal_only": false
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B06",
+          "confidence": 0.989307701587677,
+          "semantic_score": 0.5033119916915894,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B07",
+          "confidence": 0.9892781972885132,
+          "semantic_score": 0.38151460886001587,
+          "candidate_channels": [
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B05",
+          "confidence": 0.9745597839355469,
+          "semantic_score": 0.24045133590698242,
+          "candidate_channels": [
+            "entity",
+            "semantic"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "LINKED_ENTITIES",
+          "target_block_id": "B09",
+          "confidence": 0.9682134389877319,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        },
+        {
+          "label": "SAME_ENTITY",
+          "target_block_id": "B09",
+          "confidence": 0.7957436442375183,
+          "semantic_score": 0.0,
+          "candidate_channels": [
+            "adjacent",
+            "entity"
+          ],
+          "internal_only": true
+        }
+      ],
+      "token_count": 12
+    }
+  ],
+  "diagnostics": {
+    "runtime": {
+      "accelerator": {
+        "torch_available": true,
+        "requested_device": "cuda",
+        "preferred_device": "cuda",
+        "cuda_available": true,
+        "cuda_device_count": 1,
+        "cuda_devices": [
+          "NVIDIA GeForce RTX 3060 Laptop GPU"
+        ]
+      },
+      "annotation": {
+        "model": "fastino/gliner2-base-v1",
+        "device": "cuda:0",
+        "batch_size": 8
+      },
+      "semantic_neighbors": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cuda:0"
+      },
+      "relations": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "device": "cuda:0"
+      },
+      "sentence_parser": {
+        "backend": "spacyparser",
+        "model": "en_core_web_sm",
+        "mode": "dependency_parser"
+      }
+    },
+    "timings_s": {
+      "local_annotation": 9.740455300008762,
+      "neighbor_search": 11.462457999994513,
+      "relation_candidate_build": 0.00028590000874828547,
+      "relation_inference": 11.786813000013353
+    },
+    "long_sentence_split_count": 0,
+    "block_count": 10,
+    "relation_candidate_count": 51,
+    "visible_relation_count": 40,
+    "internal_relation_count": 42
+  }
+}
